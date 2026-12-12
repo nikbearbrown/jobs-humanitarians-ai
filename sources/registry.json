@@ -54,5 +54,131 @@
     "source_type": "official_organization_page",
     "checked_on": "2026-12-12",
     "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mit-about": {
+    "title": "About MIT",
+    "url": "https://web.mit.edu/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-csail": {
+    "title": "MIT CSAIL: About",
+    "url": "https://www.csail.mit.edu/about",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "northeastern-about": {
+    "title": "About Northeastern University",
+    "url": "https://www.northeastern.edu/about/about-northeastern/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "bls-about": {
+    "title": "About the Bureau of Labor Statistics",
+    "url": "https://www.bls.gov/about-bls/home.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "ai2-about": {
+    "title": "Ai2: About",
+    "url": "https://allenai.org/about",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "onet-interface-designers": {
+    "title": "O*NET: Web and Digital Interface Designers",
+    "url": "https://www.onetonline.org/link/custom/15-1255.00",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "onet-programming": {
+    "title": "O*NET: Programming",
+    "url": "https://www.onetonline.org/find/descriptor/result/2.B.3.e",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "onet-computers": {
+    "title": "O*NET: Computers and Electronics",
+    "url": "https://www.onetonline.org/find/descriptor/result/2.C.3.a",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "onet-written": {
+    "title": "O*NET: Written Comprehension",
+    "url": "https://www.onetonline.org/find/descriptor/result/1.A.1.a.1",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
+  },
+  "python-faq": {
+    "title": "Python General FAQ",
+    "url": "https://docs.python.org/3/faq/general.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "nace-internship": {
+    "title": "NACE internship definition",
+    "url": "https://www.naceweb.org/internships",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-six-three": {
+    "title": "MIT: Computer Science and Engineering degree chart",
+    "url": "https://catalog.mit.edu/degree-charts/computer-science-engineering-course-6-3/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-eecs": {
+    "title": "MIT EECS catalog program descriptions",
+    "url": "https://catalog.mit.edu/schools/engineering/electrical-engineering-computer-science/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "mit-subject-six": {
+    "title": "MIT: Course 6 subject catalog",
+    "url": "https://catalog.mit.edu/subjects/6/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "neu-analytics-certificate": {
+    "title": "Northeastern: Data Analytics Engineering Graduate Certificate, Boston",
+    "url": "https://catalog.northeastern.edu/graduate/engineering/mechanical-industrial/data-analytics-engineering-graduate-certificate/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "aws-cloud-exam": {
+    "title": "AWS Certified Cloud Practitioner exam guide",
+    "url": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "ma-pe-license": {
+    "title": "Massachusetts: professional engineer license application",
+    "url": "https://www.mass.gov/how-to/apply-for-a-professional-engineer-or-professional-land-surveyor-license",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "ma-pe-board": {
+    "title": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
+    "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summary only; no original page text or media."
   }
 }

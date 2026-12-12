@@ -1,0 +1,65 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "course",
+  "entity_id": "mit-6-1020",
+  "visibility": "internal",
+  "display_name": {
+    "value": "MIT 6.1020 Software Construction",
+    "evidence": [
+      {
+        "source_id": "mit-subject-six",
+        "locator": "6.1020 Software Construction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An MIT subject on constructing software. This is a catalog entry, not a particular term section.",
+    "evidence": [
+      {
+        "source_id": "mit-subject-six",
+        "locator": "6.1020 Software Construction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "course_code": {
+      "value": "6.1020",
+      "evidence": [
+        {
+          "source_id": "mit-subject-six",
+          "locator": "6.1020 Software Construction"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "credits": {
+      "value": {
+        "value": 15,
+        "unit": "MIT units"
+      },
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "6.1020 row: 15 units"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "mit",
+      "evidence": [
+        {
+          "source_id": "mit-subject-six",
+          "locator": "MIT Electrical Engineering and Computer Science subject catalog"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "notes": []
+}

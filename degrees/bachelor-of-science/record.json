@@ -1,0 +1,40 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "degree",
+  "entity_id": "bachelor-of-science",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Bachelor of Science",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science programs, including Course 6-3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A bachelor’s degree award type, distinct from an institution’s specific program or admission requirements.",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science programs, including Course 6-3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "award_level": {
+      "value": "bachelors",
+      "evidence": [
+        {
+          "source_id": "mit-eecs",
+          "locator": "Course 6-3 award heading"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": []
+}

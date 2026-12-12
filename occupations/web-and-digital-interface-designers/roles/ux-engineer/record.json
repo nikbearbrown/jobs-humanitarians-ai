@@ -1,0 +1,54 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "role",
+  "entity_id": "ux-engineer",
+  "visibility": "internal",
+  "display_name": {
+    "value": "UX Engineer",
+    "evidence": [
+      {
+        "source_id": "onet-interface-designers",
+        "locator": "Occupation description and sample reported titles"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A role title used in interface design and engineering work. Employers can emphasize design, prototyping or production implementation.",
+    "evidence": [
+      {
+        "source_id": "onet-interface-designers",
+        "locator": "Occupation description and sample reported titles"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "mapping_basis": {
+      "value": "Reported job title in O*NET; the directory placement is a documented example, not a universal assignment.",
+      "evidence": [
+        {
+          "source_id": "onet-interface-designers",
+          "locator": "Sample of reported job titles"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [
+    {
+      "predicate": "role_of",
+      "target_id": "web-and-digital-interface-designers",
+      "evidence": [
+        {
+          "source_id": "onet-interface-designers",
+          "locator": "Sample of reported job titles: UX Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "notes": [
+    "Use a specific posting’s duties to classify that job. UX Engineer has no separate SOC code in this entry."
+  ]
+}

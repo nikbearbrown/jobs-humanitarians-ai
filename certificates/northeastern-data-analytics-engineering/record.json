@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "certificate",
+  "entity_id": "northeastern-data-analytics-engineering",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Northeastern Data Analytics Engineering Graduate Certificate (Boston)",
+    "evidence": [
+      {
+        "source_id": "neu-analytics-certificate",
+        "locator": "Program overview for the Boston offering"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An academic graduate certificate focused on methods for drawing useful information from large datasets.",
+    "evidence": [
+      {
+        "source_id": "neu-analytics-certificate",
+        "locator": "Program overview for the Boston offering"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "certificate_kind": {
+      "value": "academic_graduate_certificate",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Program and award title"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "northeastern-university",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Northeastern University Academic Catalog, Boston offering"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "notes": []
+}

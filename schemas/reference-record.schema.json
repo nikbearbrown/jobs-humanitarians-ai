@@ -1,0 +1,1333 @@
+{
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "record_type": {
+      "enum": [
+        "occupation",
+        "role",
+        "skill",
+        "knowledge",
+        "ability",
+        "technology",
+        "experience_type",
+        "degree",
+        "degree_program",
+        "certificate",
+        "certification",
+        "license",
+        "course"
+      ]
+    },
+    "entity_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "visibility": {
+      "const": "internal"
+    },
+    "display_name": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "facts": {
+      "type": "object"
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "predicate": {
+            "enum": [
+              "role_of",
+              "offered_by",
+              "awards",
+              "includes_course"
+            ]
+          },
+          "target_id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "evidence": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "review_status": {
+            "enum": [
+              "candidate",
+              "source_checked",
+              "reviewed"
+            ]
+          }
+        },
+        "required": [
+          "predicate",
+          "target_id",
+          "evidence",
+          "review_status"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "notes": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_type",
+    "entity_id",
+    "visibility",
+    "display_name",
+    "description",
+    "facts",
+    "relations",
+    "notes"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "occupation_facts": {
+      "type": "object",
+      "properties": {
+        "classification": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "object",
+              "properties": {
+                "taxonomy": {
+                  "const": "O*NET-SOC"
+                },
+                "code": {
+                  "type": "string",
+                  "pattern": "^\\d{2}-\\d{4}\\.\\d{2}$"
+                },
+                "release": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "taxonomy",
+                "code",
+                "release"
+              ],
+              "additionalProperties": false
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "classification"
+      ],
+      "additionalProperties": false
+    },
+    "role_facts": {
+      "type": "object",
+      "properties": {
+        "mapping_basis": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "mapping_basis"
+      ],
+      "additionalProperties": false
+    },
+    "skill_facts": {
+      "type": "object",
+      "properties": {
+        "descriptor": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "object",
+              "properties": {
+                "vocabulary": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "category": {
+                  "const": "transferable_skill"
+                }
+              },
+              "required": [
+                "vocabulary",
+                "code",
+                "category"
+              ],
+              "additionalProperties": false
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "descriptor"
+      ],
+      "additionalProperties": false
+    },
+    "knowledge_facts": {
+      "type": "object",
+      "properties": {
+        "descriptor": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "object",
+              "properties": {
+                "vocabulary": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "category": {
+                  "const": "knowledge"
+                }
+              },
+              "required": [
+                "vocabulary",
+                "code",
+                "category"
+              ],
+              "additionalProperties": false
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "descriptor"
+      ],
+      "additionalProperties": false
+    },
+    "ability_facts": {
+      "type": "object",
+      "properties": {
+        "descriptor": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "object",
+              "properties": {
+                "vocabulary": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "code": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "category": {
+                  "const": "ability"
+                }
+              },
+              "required": [
+                "vocabulary",
+                "code",
+                "category"
+              ],
+              "additionalProperties": false
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "descriptor"
+      ],
+      "additionalProperties": false
+    },
+    "technology_facts": {
+      "type": "object",
+      "properties": {
+        "technology_kind": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "enum": [
+                "programming_language",
+                "library",
+                "framework",
+                "platform",
+                "tool",
+                "standard"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "technology_kind"
+      ],
+      "additionalProperties": false
+    },
+    "experience_type_facts": {
+      "type": "object",
+      "properties": {
+        "experience_kind": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "experience_kind"
+      ],
+      "additionalProperties": false
+    },
+    "degree_facts": {
+      "type": "object",
+      "properties": {
+        "award_level": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "enum": [
+                "associates",
+                "bachelors",
+                "masters",
+                "doctorate",
+                "professional"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "award_level"
+      ],
+      "additionalProperties": false
+    },
+    "degree_program_facts": {
+      "type": "object",
+      "properties": {
+        "program_code": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "program_code"
+      ],
+      "additionalProperties": false
+    },
+    "certificate_facts": {
+      "type": "object",
+      "properties": {
+        "certificate_kind": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "enum": [
+                "academic_graduate_certificate",
+                "academic_undergraduate_certificate",
+                "completion_certificate"
+              ]
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "certificate_kind"
+      ],
+      "additionalProperties": false
+    },
+    "certification_facts": {
+      "type": "object",
+      "properties": {
+        "issuer_name": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        },
+        "exam_code": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "issuer_name"
+      ],
+      "additionalProperties": false
+    },
+    "license_facts": {
+      "type": "object",
+      "properties": {
+        "regulator_name": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        },
+        "jurisdiction": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "regulator_name",
+        "jurisdiction"
+      ],
+      "additionalProperties": false
+    },
+    "course_facts": {
+      "type": "object",
+      "properties": {
+        "course_code": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "string",
+              "minLength": 1
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        },
+        "credits": {
+          "type": "object",
+          "properties": {
+            "value": {
+              "type": "object",
+              "properties": {
+                "value": {
+                  "type": "number",
+                  "exclusiveMinimum": 0
+                },
+                "unit": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "value",
+                "unit"
+              ],
+              "additionalProperties": false
+            },
+            "evidence": {
+              "type": "array",
+              "minItems": 1,
+              "items": {
+                "type": "object",
+                "properties": {
+                  "source_id": {
+                    "type": "string",
+                    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                  },
+                  "locator": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "source_id",
+                  "locator"
+                ],
+                "additionalProperties": false
+              }
+            },
+            "review_status": {
+              "enum": [
+                "candidate",
+                "source_checked",
+                "reviewed"
+              ]
+            }
+          },
+          "required": [
+            "value",
+            "evidence",
+            "review_status"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "course_code"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "occupation"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/occupation_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "role"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/role_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "skill"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/skill_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "knowledge"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/knowledge_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "ability"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/ability_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "technology"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/technology_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "experience_type"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/experience_type_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "degree"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/degree_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "degree_program"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/degree_program_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "certificate"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/certificate_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "certification"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/certification_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "license"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/license_facts"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "record_type": {
+            "const": "course"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "facts": {
+            "$ref": "#/$defs/course_facts"
+          }
+        }
+      }
+    }
+  ]
+}

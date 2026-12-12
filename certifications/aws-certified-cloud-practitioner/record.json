@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "certification",
+  "entity_id": "aws-certified-cloud-practitioner",
+  "visibility": "internal",
+  "display_name": {
+    "value": "AWS Certified Cloud Practitioner",
+    "evidence": [
+      {
+        "source_id": "aws-cloud-exam",
+        "locator": "CLF-C02 exam guide introduction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An AWS certification covering foundational knowledge of the AWS Cloud.",
+    "evidence": [
+      {
+        "source_id": "aws-cloud-exam",
+        "locator": "CLF-C02 exam guide introduction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "issuer_name": {
+      "value": "Amazon Web Services",
+      "evidence": [
+        {
+          "source_id": "aws-cloud-exam",
+          "locator": "AWS Certification exam guide"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "exam_code": {
+      "value": "CLF-C02",
+      "evidence": [
+        {
+          "source_id": "aws-cloud-exam",
+          "locator": "Exam guide heading"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "A professional certification, not an academic degree, course-completion certificate, or practice license."
+  ]
+}

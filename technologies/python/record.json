@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "technology",
+  "entity_id": "python",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Python",
+    "evidence": [
+      {
+        "source_id": "python-faq",
+        "locator": "What is Python?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A general-purpose programming language with an interactive interpreter.",
+    "evidence": [
+      {
+        "source_id": "python-faq",
+        "locator": "What is Python?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "technology_kind": {
+      "value": "programming_language",
+      "evidence": [
+        {
+          "source_id": "python-faq",
+          "locator": "What is Python?"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Technology and skill are separate entries. No person’s proficiency is implied."
+  ]
+}

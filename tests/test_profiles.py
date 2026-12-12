@@ -60,7 +60,7 @@ class ProfileTest(unittest.TestCase):
         with tempfile.TemporaryDirectory() as t:
             p = Path(t)
             (p / "README.md").write_text("stale")
-            with patch.object(build, "collect", return_value=(self.sources, {"one": (p, {})})), \
+            with patch("build_references.generate", return_value=([],0)), patch.object(build, "collect", return_value=(self.sources, {"one": (p, {})})), \
                  patch.object(build, "render", return_value="expected"), patch.object(build, "ROOT", p), \
                  patch.object(sys, "argv", ["build.py", "--check"]):
                 self.assertEqual(build.main(), 1)

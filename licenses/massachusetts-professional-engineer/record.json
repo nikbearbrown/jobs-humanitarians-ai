@@ -1,0 +1,52 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "license",
+  "entity_id": "massachusetts-professional-engineer",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Massachusetts Professional Engineer License",
+    "evidence": [
+      {
+        "source_id": "ma-pe-license",
+        "locator": "Professional engineer license application information"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A professional license administered by the Massachusetts board. Consult the board for current rules and application details.",
+    "evidence": [
+      {
+        "source_id": "ma-pe-license",
+        "locator": "Professional engineer license application information"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "regulator_name": {
+      "value": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
+      "evidence": [
+        {
+          "source_id": "ma-pe-board",
+          "locator": "Board heading"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "jurisdiction": {
+      "value": "Massachusetts, United States",
+      "evidence": [
+        {
+          "source_id": "ma-pe-license",
+          "locator": "Massachusetts application and board name"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "This entry identifies the credential and regulator. It does not determine eligibility or claim the license is required for software engineering."
+  ]
+}

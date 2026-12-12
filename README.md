@@ -2,6 +2,8 @@
 
 Private reference data and generated profiles for the [Humanitarians Jobs MCP server](https://github.com/nikbearbrown/humanitarians-jobs-mcp). The server code and API contract stay in that repo.
 
+**[Browse all 20 examples, with Markdown and JSON side by side](docs/examples.md).**
+
 **Start with [MassRobotics](organizations/nonprofits/massrobotics/README.md)**, a nonprofit with a core organization record and an extension. [Boston Dynamics](organizations/companies/boston-dynamics/README.md) demonstrates a company needing just the core record.
 
 | Family | Repository location |
@@ -13,7 +15,7 @@ Private reference data and generated profiles for the [Humanitarians Jobs MCP se
 | Experience types | [experience-types](experience-types/) describes experience, not anybody's personal history |
 | Evidence and checks | [sources](sources/), [schemas](schemas/), [manifests](manifests/) |
 
-The first batch implements organization profiles. Other families are reserved directories, not populated data. No live jobs, private résumés, or raw encyclopedia dumps are committed.
+The starter examples cover every listed family. Each page is generated from its JSON and the evidence registry; no bulk imports have been run. No live jobs, private résumés, or raw encyclopedia dumps are committed.
 
 ## Build and check
 

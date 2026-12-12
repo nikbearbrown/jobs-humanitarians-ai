@@ -140,10 +140,16 @@ def main():
     group.add_argument("--show", metavar="ORGANIZATION_ID")
     args = p.parse_args()
     sources, records = collect()
+    import build_references
     if args.show:
-        if args.show not in records:
-            p.error("Unknown organization ID")
-        print(json.dumps(records[args.show][1], ensure_ascii=False, indent=2))
+        if args.show in records:
+            result = records[args.show][1]
+        else:
+            ref, _ = build_references.collect_references(sources, records)
+            if args.show not in ref:
+                p.error("Unknown entity ID")
+            result = ref[args.show][1]
+        print(json.dumps(result, ensure_ascii=False, indent=2))
         return 0
     missing = []
     for folder, merged in records.values():
@@ -154,10 +160,12 @@ def main():
                 missing.append(str(path.relative_to(ROOT)))
         else:
             path.write_text(content, encoding="utf-8")
+    stale, n = build_references.generate(sources, records, check=args.check)
+    missing.extend(stale)
     if missing:
         print("Regenerate stale pages: " + ", ".join(missing), file=sys.stderr)
         return 1
-    print(f"{len(records)} organization pages {'verified' if args.check else 'generated'}.")
+    print(f"{len(records)} organization pages + {n} reference pages {'verified' if args.check else 'generated'}.")
     return 0
 
 if __name__ == "__main__":

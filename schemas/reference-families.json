@@ -1,0 +1,92 @@
+{
+  "families": {
+    "occupation": {
+      "directory": "occupations",
+      "label": "Occupation"
+    },
+    "role": {
+      "directory": "occupations",
+      "label": "Role"
+    },
+    "skill": {
+      "directory": "skills",
+      "label": "Skill"
+    },
+    "knowledge": {
+      "directory": "knowledge",
+      "label": "Knowledge"
+    },
+    "ability": {
+      "directory": "abilities",
+      "label": "Ability"
+    },
+    "technology": {
+      "directory": "technologies",
+      "label": "Technology"
+    },
+    "experience_type": {
+      "directory": "experience-types",
+      "label": "Experience type"
+    },
+    "degree": {
+      "directory": "degrees",
+      "label": "Degree"
+    },
+    "degree_program": {
+      "directory": "degree-programs",
+      "label": "Degree program"
+    },
+    "certificate": {
+      "directory": "certificates",
+      "label": "Certificate"
+    },
+    "certification": {
+      "directory": "certifications",
+      "label": "Certification"
+    },
+    "license": {
+      "directory": "licenses",
+      "label": "License"
+    },
+    "course": {
+      "directory": "courses",
+      "label": "Course"
+    }
+  },
+  "relationships": {
+    "role_of": {
+      "subject_types": [
+        "role"
+      ],
+      "target_types": [
+        "occupation"
+      ]
+    },
+    "offered_by": {
+      "subject_types": [
+        "degree_program",
+        "certificate",
+        "course"
+      ],
+      "target_types": [
+        "organization"
+      ]
+    },
+    "awards": {
+      "subject_types": [
+        "degree_program"
+      ],
+      "target_types": [
+        "degree"
+      ]
+    },
+    "includes_course": {
+      "subject_types": [
+        "degree_program"
+      ],
+      "target_types": [
+        "course"
+      ]
+    }
+  }
+}

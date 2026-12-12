@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "knowledge",
+  "entity_id": "computers-and-electronics",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Computers and Electronics",
+    "evidence": [
+      {
+        "source_id": "onet-computers",
+        "locator": "Knowledge descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of electronic components, computing hardware, software and programming concepts.",
+    "evidence": [
+      {
+        "source_id": "onet-computers",
+        "locator": "Knowledge descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.3.a",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-computers",
+          "locator": "Descriptor heading and element code"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": []
+}

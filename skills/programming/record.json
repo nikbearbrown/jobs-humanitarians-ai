@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "skill",
+  "entity_id": "programming",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Programming",
+    "evidence": [
+      {
+        "source_id": "onet-programming",
+        "locator": "Programming descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Writing computer programs to carry out specified tasks.",
+    "evidence": [
+      {
+        "source_id": "onet-programming",
+        "locator": "Programming descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.B.3.e",
+        "category": "transferable_skill"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-programming",
+          "locator": "Descriptor heading and element code"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "A skill is something a person practices and can demonstrate. Naming a programming language is not evidence of proficiency."
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "ability",
+  "entity_id": "written-comprehension",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Written Comprehension",
+    "evidence": [
+      {
+        "source_id": "onet-written",
+        "locator": "Ability descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to understand ideas and information expressed in writing.",
+    "evidence": [
+      {
+        "source_id": "onet-written",
+        "locator": "Ability descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.1.a.1",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-written",
+          "locator": "Descriptor heading and element code"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": []
+}

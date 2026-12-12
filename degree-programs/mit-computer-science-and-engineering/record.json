@@ -1,0 +1,74 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "degree_program",
+  "entity_id": "mit-computer-science-and-engineering",
+  "visibility": "internal",
+  "display_name": {
+    "value": "MIT Computer Science and Engineering (Course 6-3)",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science in Computer Science and Engineering (Course 6-3)"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An MIT undergraduate program covering software, computer systems and theoretical computer science.",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science in Computer Science and Engineering (Course 6-3)"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "program_code": {
+      "value": "6-3",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart heading"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "mit",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "MIT Course 6-3 degree chart"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "awards",
+      "target_id": "bachelor-of-science",
+      "evidence": [
+        {
+          "source_id": "mit-eecs",
+          "locator": "Course 6-3 award"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1020",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1020 Software Construction"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "notes": []
+}

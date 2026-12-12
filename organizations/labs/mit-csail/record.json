@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "organization",
+  "organization_id": "mit-csail",
+  "organization_type": "lab",
+  "visibility": "internal",
+  "display_name": {
+    "value": "MIT Computer Science and Artificial Intelligence Laboratory",
+    "evidence": [
+      {
+        "source_id": "mit-csail",
+        "locator": "About and CSAIL responses to OSTP"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An MIT laboratory that conducts research in computing and artificial intelligence.",
+    "evidence": [
+      {
+        "source_id": "mit-csail",
+        "locator": "About and CSAIL responses to OSTP"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "website_url": {
+    "value": "https://www.csail.mit.edu/",
+    "evidence": [
+      {
+        "source_id": "mit-csail",
+        "locator": "Official organization website"
+      }
+    ],
+    "review_status": "source_checked"
+  }
+}

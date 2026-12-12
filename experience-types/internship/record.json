@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "experience_type",
+  "entity_id": "internship",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Internship",
+    "evidence": [
+      {
+        "source_id": "nace-internship",
+        "locator": "Internship definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A period of experiential learning that applies academic knowledge in a workplace setting.",
+    "evidence": [
+      {
+        "source_id": "nace-internship",
+        "locator": "Internship definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "experience_kind": {
+      "value": "work_based_learning",
+      "evidence": [
+        {
+          "source_id": "nace-internship",
+          "locator": "Internship definition"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "This describes a kind of experience. An employer decides whether an internship counts toward a particular requirement."
+  ]
+}
