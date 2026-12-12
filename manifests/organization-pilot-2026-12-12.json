@@ -1,0 +1,9 @@
+{
+  "batch_id": "organization-pilot-2026-12-12",
+  "status": "private_starter",
+  "organization_ids": [
+    "massrobotics",
+    "boston-dynamics"
+  ],
+  "coverage": "Two first-party examples; no production imports. Wikipedia and Lexicon batch imports are separate."
+}

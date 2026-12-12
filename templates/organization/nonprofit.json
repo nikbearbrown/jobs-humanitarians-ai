@@ -1,0 +1,15 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "nonprofit_extension",
+  "organization_id": "example-organization",
+  "mission": {
+    "value": "Replace with the sourced public-benefit purpose.",
+    "evidence": [
+      {
+        "source_id": "example-source",
+        "locator": "Replace with exact heading or locator"
+      }
+    ],
+    "review_status": "candidate"
+  }
+}

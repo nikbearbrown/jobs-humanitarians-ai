@@ -1,0 +1,412 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "schema_version": {
+      "const": "0.1.0"
+    },
+    "record_type": {
+      "const": "organization"
+    },
+    "organization_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "organization_type": {
+      "enum": [
+        "company",
+        "nonprofit",
+        "university",
+        "lab",
+        "government_agency",
+        "research_institute"
+      ]
+    },
+    "visibility": {
+      "const": "internal"
+    },
+    "display_name": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "description": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "website_url": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "string",
+          "format": "uri",
+          "pattern": "^https://[^\\s<>]+$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "headquarters_area": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "object",
+          "properties": {
+            "city": {
+              "type": "string",
+              "minLength": 1
+            },
+            "region": {
+              "type": "string",
+              "minLength": 1
+            },
+            "country_code": {
+              "type": "string",
+              "pattern": "^[A-Z]{2}$"
+            }
+          },
+          "required": [
+            "city",
+            "region",
+            "country_code"
+          ],
+          "additionalProperties": false
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "office_areas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "value": {
+            "type": "object",
+            "properties": {
+              "city": {
+                "type": "string",
+                "minLength": 1
+              },
+              "region": {
+                "type": "string",
+                "minLength": 1
+              },
+              "country_code": {
+                "type": "string",
+                "pattern": "^[A-Z]{2}$"
+              }
+            },
+            "required": [
+              "city",
+              "region",
+              "country_code"
+            ],
+            "additionalProperties": false
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "review_status": {
+            "enum": [
+              "candidate",
+              "source_checked",
+              "reviewed"
+            ]
+          }
+        },
+        "required": [
+          "value",
+          "evidence",
+          "review_status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 1
+    },
+    "focus_areas": {
+      "type": "object",
+      "properties": {
+        "value": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "source_id": {
+                "type": "string",
+                "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+              },
+              "locator": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "source_id",
+              "locator"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 1
+        },
+        "review_status": {
+          "enum": [
+            "candidate",
+            "source_checked",
+            "reviewed"
+          ]
+        }
+      },
+      "required": [
+        "value",
+        "evidence",
+        "review_status"
+      ],
+      "additionalProperties": false
+    },
+    "recruiting_routes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "route_type": {
+            "enum": [
+              "official_careers_page",
+              "verified_board",
+              "shared_or_parent_route"
+            ]
+          },
+          "route_url": {
+            "type": "string",
+            "format": "uri",
+            "pattern": "^https://[^\\s<>]+$"
+          },
+          "scope": {
+            "type": "string",
+            "minLength": 1
+          },
+          "evidence": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "source_id": {
+                  "type": "string",
+                  "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "source_id",
+                "locator"
+              ],
+              "additionalProperties": false
+            },
+            "minItems": 1
+          },
+          "review_status": {
+            "enum": [
+              "candidate",
+              "source_checked",
+              "reviewed"
+            ]
+          }
+        },
+        "required": [
+          "route_type",
+          "route_url",
+          "scope",
+          "evidence",
+          "review_status"
+        ],
+        "additionalProperties": false
+      },
+      "minItems": 0
+    }
+  },
+  "required": [
+    "schema_version",
+    "record_type",
+    "organization_id",
+    "organization_type",
+    "visibility",
+    "display_name",
+    "description"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,58 @@
+{
+  "mass-home": {
+    "title": "MassRobotics homepage",
+    "url": "https://www.massrobotics.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-about": {
+    "title": "MassRobotics mission and history",
+    "url": "https://www.massrobotics.org/about-us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-residents": {
+    "title": "MassRobotics resident startups",
+    "url": "https://www.massrobotics.org/startups/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-jobs": {
+    "title": "MassRobotics resident job listings",
+    "url": "https://www.massrobotics.org/massrobotics-resident-startups/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "mass-events": {
+    "title": "MassRobotics ecosystem career events",
+    "url": "https://www.massrobotics.org/robotics-ai-job-opportunities/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bd-about": {
+    "title": "About Boston Dynamics",
+    "url": "https://bostondynamics.com/about/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bd-faq": {
+    "title": "Boston Dynamics FAQ",
+    "url": "https://bostondynamics.com/faq/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  },
+  "bd-careers": {
+    "title": "Boston Dynamics careers",
+    "url": "https://bostondynamics.com/careers/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-12",
+    "reuse": "Paraphrased factual summaries and links only; no page text or media."
+  }
+}

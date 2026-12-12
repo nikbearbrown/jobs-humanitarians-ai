@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "propertyNames": {
+    "type": "string",
+    "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+  },
+  "additionalProperties": {
+    "type": "object",
+    "properties": {
+      "title": {
+        "type": "string",
+        "minLength": 1
+      },
+      "url": {
+        "type": "string",
+        "format": "uri",
+        "pattern": "^https://[^\\s<>]+$"
+      },
+      "source_type": {
+        "type": "string",
+        "minLength": 1
+      },
+      "checked_on": {
+        "type": "string",
+        "format": "date"
+      },
+      "reuse": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "required": [
+      "title",
+      "url",
+      "source_type",
+      "checked_on",
+      "reuse"
+    ],
+    "additionalProperties": false
+  }
+}

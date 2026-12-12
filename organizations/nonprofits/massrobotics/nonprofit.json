@@ -1,0 +1,55 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "nonprofit_extension",
+  "organization_id": "massrobotics",
+  "mission": {
+    "value": "Help robotics and Physical AI startups develop, test, and bring products to market.",
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Nonprofit mission"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "beneficiaries": {
+    "value": [
+      "Robotics entrepreneurs and startups"
+    ],
+    "evidence": [
+      {
+        "source_id": "mass-residents",
+        "locator": "Resident startup program"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "programs": [
+    {
+      "value": {
+        "name": "Resident startup program",
+        "description": "Provides workspace, access to equipment, mentoring, and industry connections."
+      },
+      "evidence": [
+        {
+          "source_id": "mass-residents",
+          "locator": "Startup benefits and shared lab equipment"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "value": {
+        "name": "Robotics and AI career events",
+        "description": "Convenes career fairs and shares opportunities across the robotics ecosystem."
+      },
+      "evidence": [
+        {
+          "source_id": "mass-events",
+          "locator": "Career fairs and career newsletter"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ]
+}

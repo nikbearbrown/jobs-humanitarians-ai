@@ -1,0 +1,78 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "organization",
+  "organization_id": "massrobotics",
+  "organization_type": "nonprofit",
+  "visibility": "internal",
+  "display_name": {
+    "value": "MassRobotics",
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Organization home page"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An independent robotics innovation hub based in Boston.",
+    "evidence": [
+      {
+        "source_id": "mass-about",
+        "locator": "Opening summary"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "website_url": {
+    "value": "https://www.massrobotics.org/",
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Organization home page"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
+    },
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Headquarters and geographic reach"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "focus_areas": {
+    "value": [
+      "Robotics",
+      "Physical AI"
+    ],
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Mission and technology areas"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.massrobotics.org/massrobotics-resident-startups/",
+      "scope": "Lists jobs with resident companies. Confirm the employer on the original listing; this is not MassRobotics’ own careers page.",
+      "evidence": [
+        {
+          "source_id": "mass-jobs",
+          "locator": "Resident listings introduction and disclaimer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ]
+}
