@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "skill",
+  "entity_id": "science",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Science",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.A.1.f"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Using scientific rules and methods to solve problems.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.A.1.f"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.A.1.f",
+        "category": "essential_skill"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.A.1.f"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

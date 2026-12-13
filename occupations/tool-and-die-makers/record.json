@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "occupation",
+  "entity_id": "tool-and-die-makers",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Tool and Die Makers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-4111.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Analyze specifications, lay out metal stock, set up and operate machine tools, and fit and assemble parts to make and repair dies, cutting tools, jigs, fixtures, gauges, and machinists' hand tools.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 51-4111.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "51-4111.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 51-4111.00"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "O*NET occupation description, reproduced as a reference. No individual job or credential requirement is implied."
+  ]
+}

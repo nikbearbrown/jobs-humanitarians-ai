@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "occupation",
+  "entity_id": "aerospace-engineers",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Aerospace Engineers",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 17-2011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Perform engineering duties in designing, constructing, and testing aircraft, missiles, and spacecraft. May conduct basic and applied research to evaluate adaptability of materials and equipment to aircraft design and manufacture. May recommend improvements in testing equipment and techniques.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 17-2011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "17-2011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 17-2011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "O*NET occupation description, reproduced as a reference. No individual job or credential requirement is implied."
+  ]
+}

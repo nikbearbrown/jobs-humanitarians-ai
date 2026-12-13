@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "knowledge",
+  "entity_id": "chemistry",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Chemistry",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.4.c"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of the chemical composition, structure, and properties of substances and of the chemical processes and transformations that they undergo. This includes uses of chemicals and their interactions, danger signs, production techniques, and disposal methods.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.4.c"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.4.c",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.C.4.c"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

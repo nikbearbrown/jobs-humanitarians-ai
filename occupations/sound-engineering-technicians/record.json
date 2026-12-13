@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "occupation",
+  "entity_id": "sound-engineering-technicians",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Sound Engineering Technicians",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 27-4014.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Assemble and operate equipment to record, synchronize, mix, edit, or reproduce sound, including music, voices, or sound effects, for theater, video, film, television, podcasts, sporting events, and other productions.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 27-4014.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "27-4014.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 27-4014.00"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "O*NET occupation description, reproduced as a reference. No individual job or credential requirement is implied."
+  ]
+}

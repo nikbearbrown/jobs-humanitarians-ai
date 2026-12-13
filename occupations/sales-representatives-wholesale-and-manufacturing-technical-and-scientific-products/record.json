@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "occupation",
+  "entity_id": "sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 41-4011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Sell goods for wholesalers or manufacturers where technical or scientific knowledge is required in such areas as biology, engineering, chemistry, and electronics, normally obtained from at least 2 years of postsecondary education.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 41-4011.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "41-4011.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 41-4011.00"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "O*NET occupation description, reproduced as a reference. No individual job or credential requirement is implied."
+  ]
+}

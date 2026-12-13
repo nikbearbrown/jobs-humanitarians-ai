@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "occupation",
+  "entity_id": "elementary-school-teachers-except-special-education",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Elementary School Teachers, Except Special Education",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-2021.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Teach academic and social skills to students at the elementary school level.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Occupation Data.txt: 25-2021.00"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "classification": {
+      "value": {
+        "taxonomy": "O*NET-SOC",
+        "code": "25-2021.00",
+        "release": "31.0"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Occupation Data.txt: 25-2021.00"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "O*NET occupation description, reproduced as a reference. No individual job or credential requirement is implied."
+  ]
+}

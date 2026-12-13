@@ -1,0 +1,37 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "organization",
+  "organization_id": "glidance",
+  "organization_type": "company",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Glidance",
+    "evidence": [
+      {
+        "source_id": "massrobotics-resident-directory",
+        "locator": "Resident Startups directory card: Glidance"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Listed by MassRobotics in its resident startup directory. This is an ecosystem listing, not a hiring or headquarters claim.",
+    "evidence": [
+      {
+        "source_id": "massrobotics-resident-directory",
+        "locator": "Resident Startups directory card: Glidance"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "website_url": {
+    "value": "https://glidance.io/",
+    "evidence": [
+      {
+        "source_id": "massrobotics-resident-directory",
+        "locator": "Resident Startups directory card: Glidance"
+      }
+    ],
+    "review_status": "source_checked"
+  }
+}

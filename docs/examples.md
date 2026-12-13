@@ -6,18 +6,1402 @@ A subtype extension adds facts to a record without copying the shared organizati
 
 | Family | Entry | Human page | Machine record |
 | --- | --- | --- | --- |
+| Company | ABB LTD | [Markdown](../organizations/companies/sec-1091587/README.md) | [JSON](../organizations/companies/sec-1091587/record.json) |
+| Company | ACUMINO | [Markdown](../organizations/companies/acumino/README.md) | [JSON](../organizations/companies/acumino/record.json) |
+| Company | ADOBE INC. | [Markdown](../organizations/companies/sec-796343/README.md) | [JSON](../organizations/companies/sec-796343/record.json) |
+| Company | ADVANCED MICRO DEVICES INC | [Markdown](../organizations/companies/sec-2488/README.md) | [JSON](../organizations/companies/sec-2488/record.json) |
+| Company | AIR Robotics | [Markdown](../organizations/companies/air-robotics/README.md) | [JSON](../organizations/companies/air-robotics/record.json) |
+| Company | AMAZON COM INC | [Markdown](../organizations/companies/sec-1018724/README.md) | [JSON](../organizations/companies/sec-1018724/record.json) |
+| Company | ATDev | [Markdown](../organizations/companies/atdev/README.md) | [JSON](../organizations/companies/atdev/record.json) |
+| Company | Able Innovations | [Markdown](../organizations/companies/able-innovations/README.md) | [JSON](../organizations/companies/able-innovations/record.json) |
+| Company | Activ Surgical | [Markdown](../organizations/companies/activ-surgical/README.md) | [JSON](../organizations/companies/activ-surgical/record.json) |
+| Company | AirShare | [Markdown](../organizations/companies/airshare/README.md) | [JSON](../organizations/companies/airshare/record.json) |
+| Company | Algorized | [Markdown](../organizations/companies/algorized/README.md) | [JSON](../organizations/companies/algorized/record.json) |
+| Company | Almetra | [Markdown](../organizations/companies/almetra/README.md) | [JSON](../organizations/companies/almetra/record.json) |
+| Company | Alphabet Inc. | [Markdown](../organizations/companies/sec-1652044/README.md) | [JSON](../organizations/companies/sec-1652044/record.json) |
+| Company | Apparel Robotics Corporation | [Markdown](../organizations/companies/apparel-robotics-corporation/README.md) | [JSON](../organizations/companies/apparel-robotics-corporation/record.json) |
+| Company | Apple Inc. | [Markdown](../organizations/companies/sec-320193/README.md) | [JSON](../organizations/companies/sec-320193/record.json) |
+| Company | Arista Networks, Inc. | [Markdown](../organizations/companies/sec-1596532/README.md) | [JSON](../organizations/companies/sec-1596532/record.json) |
+| Company | Ascend Robotics | [Markdown](../organizations/companies/ascend-robotics/README.md) | [JSON](../organizations/companies/ascend-robotics/record.json) |
+| Company | Aura Intelligent Systems | [Markdown](../organizations/companies/aura-intelligent-systems/README.md) | [JSON](../organizations/companies/aura-intelligent-systems/record.json) |
+| Company | Autodesk, Inc. | [Markdown](../organizations/companies/sec-769397/README.md) | [JSON](../organizations/companies/sec-769397/record.json) |
+| Company | Ava Robotics | [Markdown](../organizations/companies/ava-robotics/README.md) | [JSON](../organizations/companies/ava-robotics/record.json) |
+| Company | BIOMARIN PHARMACEUTICAL INC | [Markdown](../organizations/companies/sec-1048477/README.md) | [JSON](../organizations/companies/sec-1048477/record.json) |
+| Company | Black-I Robotics | [Markdown](../organizations/companies/black-i-robotics/README.md) | [JSON](../organizations/companies/black-i-robotics/record.json) |
+| Company | Bobbin Embedded | [Markdown](../organizations/companies/bobbin-embedded/README.md) | [JSON](../organizations/companies/bobbin-embedded/record.json) |
 | Company | Boston Dynamics | [Markdown](../organizations/companies/boston-dynamics/README.md) | [JSON](../organizations/companies/boston-dynamics/record.json) |
+| Company | Brecourt Solutions | [Markdown](../organizations/companies/brecourt-solutions/README.md) | [JSON](../organizations/companies/brecourt-solutions/record.json) |
+| Company | Bridge Appliances | [Markdown](../organizations/companies/bridge-appliances/README.md) | [JSON](../organizations/companies/bridge-appliances/record.json) |
+| Company | Broadcom Inc. | [Markdown](../organizations/companies/sec-1730168/README.md) | [JSON](../organizations/companies/sec-1730168/record.json) |
+| Company | CADENCE DESIGN SYSTEMS INC | [Markdown](../organizations/companies/sec-813672/README.md) | [JSON](../organizations/companies/sec-813672/record.json) |
+| Company | COR-Platform | [Markdown](../organizations/companies/cor-platform/README.md) | [JSON](../organizations/companies/cor-platform/record.json) |
+| Company | CRABI Robotics | [Markdown](../organizations/companies/crabi-robotics/README.md) | [JSON](../organizations/companies/crabi-robotics/record.json) |
+| Company | Canvair | [Markdown](../organizations/companies/canvair/README.md) | [JSON](../organizations/companies/canvair/record.json) |
+| Company | Cerulion | [Markdown](../organizations/companies/cerulion/README.md) | [JSON](../organizations/companies/cerulion/record.json) |
+| Company | ChronoSpace | [Markdown](../organizations/companies/chronospace/README.md) | [JSON](../organizations/companies/chronospace/record.json) |
+| Company | Cleo | [Markdown](../organizations/companies/cleo/README.md) | [JSON](../organizations/companies/cleo/record.json) |
+| Company | Cloudflare, Inc. | [Markdown](../organizations/companies/sec-1477333/README.md) | [JSON](../organizations/companies/sec-1477333/record.json) |
+| Company | Cobionix | [Markdown](../organizations/companies/cobionix/README.md) | [JSON](../organizations/companies/cobionix/record.json) |
+| Company | Code Metal | [Markdown](../organizations/companies/code-metal/README.md) | [JSON](../organizations/companies/code-metal/record.json) |
+| Company | Cogniteam | [Markdown](../organizations/companies/cogniteam/README.md) | [JSON](../organizations/companies/cogniteam/record.json) |
+| Company | Collabots | [Markdown](../organizations/companies/collabots/README.md) | [JSON](../organizations/companies/collabots/record.json) |
+| Company | Compotics | [Markdown](../organizations/companies/compotics/README.md) | [JSON](../organizations/companies/compotics/record.json) |
+| Company | CrowdStrike Holdings, Inc. | [Markdown](../organizations/companies/sec-1535527/README.md) | [JSON](../organizations/companies/sec-1535527/record.json) |
+| Company | Datadog, Inc. | [Markdown](../organizations/companies/sec-1561550/README.md) | [JSON](../organizations/companies/sec-1561550/record.json) |
+| Company | Dawn Industries | [Markdown](../organizations/companies/dawn-industries/README.md) | [JSON](../organizations/companies/dawn-industries/record.json) |
+| Company | Dephy | [Markdown](../organizations/companies/dephy/README.md) | [JSON](../organizations/companies/dephy/record.json) |
+| Company | DigitalOcean Holdings, Inc. | [Markdown](../organizations/companies/sec-1582961/README.md) | [JSON](../organizations/companies/sec-1582961/record.json) |
+| Company | Dusty Robotics | [Markdown](../organizations/companies/dusty-robotics/README.md) | [JSON](../organizations/companies/dusty-robotics/record.json) |
+| Company | Fastly, Inc. | [Markdown](../organizations/companies/sec-1517413/README.md) | [JSON](../organizations/companies/sec-1517413/record.json) |
+| Company | Flexxbotics | [Markdown](../organizations/companies/flexxbotics/README.md) | [JSON](../organizations/companies/flexxbotics/record.json) |
+| Company | GE HealthCare Technologies Inc. | [Markdown](../organizations/companies/sec-1932393/README.md) | [JSON](../organizations/companies/sec-1932393/record.json) |
+| Company | Gaia AI | [Markdown](../organizations/companies/gaia-ai/README.md) | [JSON](../organizations/companies/gaia-ai/record.json) |
+| Company | General Robotics | [Markdown](../organizations/companies/general-robotics/README.md) | [JSON](../organizations/companies/general-robotics/record.json) |
+| Company | Gitinama | [Markdown](../organizations/companies/gitinama/README.md) | [JSON](../organizations/companies/gitinama/record.json) |
+| Company | Glidance | [Markdown](../organizations/companies/glidance/README.md) | [JSON](../organizations/companies/glidance/record.json) |
+| Company | GreenSight | [Markdown](../organizations/companies/greensight/README.md) | [JSON](../organizations/companies/greensight/record.json) |
+| Company | Guardant Health, Inc. | [Markdown](../organizations/companies/sec-1576280/README.md) | [JSON](../organizations/companies/sec-1576280/record.json) |
+| Company | HUBSPOT INC | [Markdown](../organizations/companies/sec-1404655/README.md) | [JSON](../organizations/companies/sec-1404655/record.json) |
+| Company | Haply Robotics | [Markdown](../organizations/companies/haply-robotics/README.md) | [JSON](../organizations/companies/haply-robotics/record.json) |
+| Company | Hathaway Robotics | [Markdown](../organizations/companies/hathaway-robotics/README.md) | [JSON](../organizations/companies/hathaway-robotics/record.json) |
+| Company | Haystack Ag | [Markdown](../organizations/companies/haystack-ag/README.md) | [JSON](../organizations/companies/haystack-ag/record.json) |
+| Company | Humanoid | [Markdown](../organizations/companies/humanoid/README.md) | [JSON](../organizations/companies/humanoid/record.json) |
+| Company | INTEL CORP | [Markdown](../organizations/companies/sec-50863/README.md) | [JSON](../organizations/companies/sec-50863/record.json) |
+| Company | INTERNATIONAL BUSINESS MACHINES CORP | [Markdown](../organizations/companies/sec-51143/README.md) | [JSON](../organizations/companies/sec-51143/record.json) |
+| Company | INTUITIVE SURGICAL INC | [Markdown](../organizations/companies/sec-1035267/README.md) | [JSON](../organizations/companies/sec-1035267/record.json) |
+| Company | IntuitiveMotion AI Inc. | [Markdown](../organizations/companies/intuitivemotion-ai-inc/README.md) | [JSON](../organizations/companies/intuitivemotion-ai-inc/record.json) |
+| Company | Kairox Systems | [Markdown](../organizations/companies/kairox-systems/README.md) | [JSON](../organizations/companies/kairox-systems/record.json) |
+| Company | Kinetic Blocks | [Markdown](../organizations/companies/kinetic-blocks/README.md) | [JSON](../organizations/companies/kinetic-blocks/record.json) |
+| Company | Kraken Robotics | [Markdown](../organizations/companies/kraken-robotics/README.md) | [JSON](../organizations/companies/kraken-robotics/record.json) |
+| Company | LMI Technologies \(Formerly Fringe AI\) | [Markdown](../organizations/companies/lmi-technologies-formerly-fringe-ai/README.md) | [JSON](../organizations/companies/lmi-technologies-formerly-fringe-ai/record.json) |
+| Company | LabyrinthAI | [Markdown](../organizations/companies/labyrinthai/README.md) | [JSON](../organizations/companies/labyrinthai/record.json) |
+| Company | Logicboots | [Markdown](../organizations/companies/logicboots/README.md) | [JSON](../organizations/companies/logicboots/record.json) |
+| Company | Luminous | [Markdown](../organizations/companies/luminous/README.md) | [JSON](../organizations/companies/luminous/record.json) |
+| Company | MANHATTAN ASSOCIATES INC | [Markdown](../organizations/companies/sec-1056696/README.md) | [JSON](../organizations/companies/sec-1056696/record.json) |
+| Company | MICROSOFT CORP | [Markdown](../organizations/companies/sec-789019/README.md) | [JSON](../organizations/companies/sec-789019/record.json) |
+| Company | MVP Robotics | [Markdown](../organizations/companies/mvp-robotics/README.md) | [JSON](../organizations/companies/mvp-robotics/record.json) |
+| Company | Maglev Aero | [Markdown](../organizations/companies/maglev-aero/README.md) | [JSON](../organizations/companies/maglev-aero/record.json) |
+| Company | Mapless AI | [Markdown](../organizations/companies/mapless-ai/README.md) | [JSON](../organizations/companies/mapless-ai/record.json) |
+| Company | Mente | [Markdown](../organizations/companies/mente/README.md) | [JSON](../organizations/companies/mente/record.json) |
+| Company | Meta Platforms, Inc. | [Markdown](../organizations/companies/sec-1326801/README.md) | [JSON](../organizations/companies/sec-1326801/record.json) |
+| Company | ModalAI | [Markdown](../organizations/companies/modalai/README.md) | [JSON](../organizations/companies/modalai/record.json) |
+| Company | MongoDB, Inc. | [Markdown](../organizations/companies/sec-1441816/README.md) | [JSON](../organizations/companies/sec-1441816/record.json) |
+| Company | NVIDIA CORP | [Markdown](../organizations/companies/sec-1045810/README.md) | [JSON](../organizations/companies/sec-1045810/record.json) |
+| Company | NeXtera | [Markdown](../organizations/companies/nextera/README.md) | [JSON](../organizations/companies/nextera/record.json) |
+| Company | NeuBlox | [Markdown](../organizations/companies/neublox/README.md) | [JSON](../organizations/companies/neublox/record.json) |
+| Company | Nexterity | [Markdown](../organizations/companies/nexterity/README.md) | [JSON](../organizations/companies/nexterity/record.json) |
+| Company | ORACLE CORP | [Markdown](../organizations/companies/sec-1341439/README.md) | [JSON](../organizations/companies/sec-1341439/record.json) |
+| Company | Oligo | [Markdown](../organizations/companies/oligo/README.md) | [JSON](../organizations/companies/oligo/record.json) |
+| Company | Onyx | [Markdown](../organizations/companies/onyx/README.md) | [JSON](../organizations/companies/onyx/record.json) |
+| Company | Ori | [Markdown](../organizations/companies/ori/README.md) | [JSON](../organizations/companies/ori/record.json) |
+| Company | PSYONIC | [Markdown](../organizations/companies/psyonic/README.md) | [JSON](../organizations/companies/psyonic/record.json) |
+| Company | Palantir Technologies Inc. | [Markdown](../organizations/companies/sec-1321655/README.md) | [JSON](../organizations/companies/sec-1321655/record.json) |
+| Company | Palmr | [Markdown](../organizations/companies/palmr/README.md) | [JSON](../organizations/companies/palmr/record.json) |
+| Company | Palo Alto Networks Inc | [Markdown](../organizations/companies/sec-1327567/README.md) | [JSON](../organizations/companies/sec-1327567/record.json) |
+| Company | Prosperous Robotics | [Markdown](../organizations/companies/prosperous-robotics/README.md) | [JSON](../organizations/companies/prosperous-robotics/record.json) |
+| Company | QUALCOMM INC/DE | [Markdown](../organizations/companies/sec-804328/README.md) | [JSON](../organizations/companies/sec-804328/record.json) |
+| Company | ROCKWELL AUTOMATION, INC | [Markdown](../organizations/companies/sec-1024478/README.md) | [JSON](../organizations/companies/sec-1024478/record.json) |
+| Company | Ras Labs | [Markdown](../organizations/companies/ras-labs/README.md) | [JSON](../organizations/companies/ras-labs/record.json) |
+| Company | RayLife | [Markdown](../organizations/companies/raylife/README.md) | [JSON](../organizations/companies/raylife/record.json) |
+| Company | RealBotics | [Markdown](../organizations/companies/realbotics/README.md) | [JSON](../organizations/companies/realbotics/record.json) |
+| Company | Realtime Robotics | [Markdown](../organizations/companies/realtime-robotics/README.md) | [JSON](../organizations/companies/realtime-robotics/record.json) |
+| Company | ReviMo | [Markdown](../organizations/companies/revimo/README.md) | [JSON](../organizations/companies/revimo/record.json) |
+| Company | Revolute Robotics | [Markdown](../organizations/companies/revolute-robotics/README.md) | [JSON](../organizations/companies/revolute-robotics/record.json) |
+| Company | Rhoman Aerospace | [Markdown](../organizations/companies/rhoman-aerospace/README.md) | [JSON](../organizations/companies/rhoman-aerospace/record.json) |
+| Company | Riibotics | [Markdown](../organizations/companies/riibotics/README.md) | [JSON](../organizations/companies/riibotics/record.json) |
+| Company | Robot on Rails | [Markdown](../organizations/companies/robot-on-rails/README.md) | [JSON](../organizations/companies/robot-on-rails/record.json) |
+| Company | Rowbot Systems | [Markdown](../organizations/companies/rowbot-systems/README.md) | [JSON](../organizations/companies/rowbot-systems/record.json) |
+| Company | SYNOPSYS INC | [Markdown](../organizations/companies/sec-883241/README.md) | [JSON](../organizations/companies/sec-883241/record.json) |
+| Company | Sable Robotics | [Markdown](../organizations/companies/sable-robotics/README.md) | [JSON](../organizations/companies/sable-robotics/record.json) |
+| Company | Salesforce, Inc. | [Markdown](../organizations/companies/sec-1108524/README.md) | [JSON](../organizations/companies/sec-1108524/record.json) |
+| Company | Scalable Robotics | [Markdown](../organizations/companies/scalable-robotics/README.md) | [JSON](../organizations/companies/scalable-robotics/record.json) |
+| Company | ServiceNow, Inc. | [Markdown](../organizations/companies/sec-1373715/README.md) | [JSON](../organizations/companies/sec-1373715/record.json) |
+| Company | Simpl Automation | [Markdown](../organizations/companies/simpl-automation/README.md) | [JSON](../organizations/companies/simpl-automation/record.json) |
+| Company | SmartDrone | [Markdown](../organizations/companies/smartdrone/README.md) | [JSON](../organizations/companies/smartdrone/record.json) |
+| Company | Snowflake Inc. | [Markdown](../organizations/companies/sec-1640147/README.md) | [JSON](../organizations/companies/sec-1640147/record.json) |
+| Company | Spiral Technology | [Markdown](../organizations/companies/spiral-technology/README.md) | [JSON](../organizations/companies/spiral-technology/record.json) |
+| Company | SteelSense | [Markdown](../organizations/companies/steelsense/README.md) | [JSON](../organizations/companies/steelsense/record.json) |
+| Company | Super Robotics | [Markdown](../organizations/companies/super-robotics/README.md) | [JSON](../organizations/companies/super-robotics/record.json) |
+| Company | Synthium | [Markdown](../organizations/companies/synthium/README.md) | [JSON](../organizations/companies/synthium/record.json) |
+| Company | TERADYNE, INC | [Markdown](../organizations/companies/sec-97210/README.md) | [JSON](../organizations/companies/sec-97210/record.json) |
+| Company | TP7 AI Robotics | [Markdown](../organizations/companies/tp7-ai-robotics/README.md) | [JSON](../organizations/companies/tp7-ai-robotics/record.json) |
+| Company | TWILIO INC | [Markdown](../organizations/companies/sec-1447669/README.md) | [JSON](../organizations/companies/sec-1447669/record.json) |
+| Company | Tatum Robotics | [Markdown](../organizations/companies/tatum-robotics/README.md) | [JSON](../organizations/companies/tatum-robotics/record.json) |
+| Company | Teladoc Health, Inc. | [Markdown](../organizations/companies/sec-1477449/README.md) | [JSON](../organizations/companies/sec-1477449/record.json) |
+| Company | Tempus AI, Inc. | [Markdown](../organizations/companies/sec-1717115/README.md) | [JSON](../organizations/companies/sec-1717115/record.json) |
+| Company | Tennibot | [Markdown](../organizations/companies/tennibot/README.md) | [JSON](../organizations/companies/tennibot/record.json) |
+| Company | Tesla, Inc. | [Markdown](../organizations/companies/sec-1318605/README.md) | [JSON](../organizations/companies/sec-1318605/record.json) |
+| Company | Thinking Robots | [Markdown](../organizations/companies/thinking-robots/README.md) | [JSON](../organizations/companies/thinking-robots/record.json) |
+| Company | Tombot | [Markdown](../organizations/companies/tombot/README.md) | [JSON](../organizations/companies/tombot/record.json) |
+| Company | Transcend Mechanics | [Markdown](../organizations/companies/transcend-mechanics/README.md) | [JSON](../organizations/companies/transcend-mechanics/record.json) |
+| Company | Tutor Intelligence | [Markdown](../organizations/companies/tutor-intelligence/README.md) | [JSON](../organizations/companies/tutor-intelligence/record.json) |
+| Company | UiPath, Inc. | [Markdown](../organizations/companies/sec-1734722/README.md) | [JSON](../organizations/companies/sec-1734722/record.json) |
+| Company | VEEVA SYSTEMS INC | [Markdown](../organizations/companies/sec-1393052/README.md) | [JSON](../organizations/companies/sec-1393052/record.json) |
+| Company | Vizi AI | [Markdown](../organizations/companies/vizi-ai/README.md) | [JSON](../organizations/companies/vizi-ai/record.json) |
+| Company | Whelix | [Markdown](../organizations/companies/whelix/README.md) | [JSON](../organizations/companies/whelix/record.json) |
+| Company | WiBotic | [Markdown](../organizations/companies/wibotic/README.md) | [JSON](../organizations/companies/wibotic/record.json) |
+| Company | XYZ Robotics | [Markdown](../organizations/companies/xyz-robotics/README.md) | [JSON](../organizations/companies/xyz-robotics/record.json) |
+| Company | ZEBRA TECHNOLOGIES CORP | [Markdown](../organizations/companies/sec-877212/README.md) | [JSON](../organizations/companies/sec-877212/record.json) |
+| Company | Zscaler, Inc. | [Markdown](../organizations/companies/sec-1713683/README.md) | [JSON](../organizations/companies/sec-1713683/record.json) |
+| Company | ZuluSolar | [Markdown](../organizations/companies/zulusolar/README.md) | [JSON](../organizations/companies/zulusolar/record.json) |
+| Company | sereact | [Markdown](../organizations/companies/sereact/README.md) | [JSON](../organizations/companies/sereact/record.json) |
+| Company | untill | [Markdown](../organizations/companies/untill/README.md) | [JSON](../organizations/companies/untill/record.json) |
 | Nonprofit | MassRobotics | [Markdown](../organizations/nonprofits/massrobotics/README.md) | [JSON](../organizations/nonprofits/massrobotics/record.json) · [Nonprofit extension](../organizations/nonprofits/massrobotics/nonprofit.json) |
 | University | Massachusetts Institute of Technology | [Markdown](../organizations/universities/mit/README.md) | [JSON](../organizations/universities/mit/record.json) |
 | University | Northeastern University | [Markdown](../organizations/universities/northeastern-university/README.md) | [JSON](../organizations/universities/northeastern-university/record.json) |
 | Lab | MIT Computer Science and Artificial Intelligence Laboratory | [Markdown](../organizations/labs/mit-csail/README.md) | [JSON](../organizations/labs/mit-csail/record.json) |
 | Government agency | U.S. Bureau of Labor Statistics | [Markdown](../organizations/government-agencies/us-bureau-of-labor-statistics/README.md) | [JSON](../organizations/government-agencies/us-bureau-of-labor-statistics/record.json) |
 | Research institute | Allen Institute for AI \(Ai2\) | [Markdown](../organizations/research-institutes/allen-institute-for-ai/README.md) | [JSON](../organizations/research-institutes/allen-institute-for-ai/record.json) |
+| Occupation | Accountants and Auditors | [Markdown](../occupations/accountants-and-auditors/README.md) | [JSON](../occupations/accountants-and-auditors/record.json) |
+| Occupation | Actors | [Markdown](../occupations/actors/README.md) | [JSON](../occupations/actors/record.json) |
+| Occupation | Actuaries | [Markdown](../occupations/actuaries/README.md) | [JSON](../occupations/actuaries/record.json) |
+| Occupation | Acupuncturists | [Markdown](../occupations/acupuncturists/README.md) | [JSON](../occupations/acupuncturists/record.json) |
+| Occupation | Acute Care Nurses | [Markdown](../occupations/acute-care-nurses/README.md) | [JSON](../occupations/acute-care-nurses/record.json) |
+| Occupation | Adapted Physical Education Specialists | [Markdown](../occupations/adapted-physical-education-specialists/README.md) | [JSON](../occupations/adapted-physical-education-specialists/record.json) |
+| Occupation | Adhesive Bonding Machine Operators and Tenders | [Markdown](../occupations/adhesive-bonding-machine-operators-and-tenders/README.md) | [JSON](../occupations/adhesive-bonding-machine-operators-and-tenders/record.json) |
+| Occupation | Administrative Law Judges, Adjudicators, and Hearing Officers | [Markdown](../occupations/administrative-law-judges-adjudicators-and-hearing-officers/README.md) | [JSON](../occupations/administrative-law-judges-adjudicators-and-hearing-officers/record.json) |
+| Occupation | Administrative Services Managers | [Markdown](../occupations/administrative-services-managers/README.md) | [JSON](../occupations/administrative-services-managers/record.json) |
+| Occupation | Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors | [Markdown](../occupations/adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors/README.md) | [JSON](../occupations/adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors/record.json) |
+| Occupation | Advanced Practice Psychiatric Nurses | [Markdown](../occupations/advanced-practice-psychiatric-nurses/README.md) | [JSON](../occupations/advanced-practice-psychiatric-nurses/record.json) |
+| Occupation | Advertising Sales Agents | [Markdown](../occupations/advertising-sales-agents/README.md) | [JSON](../occupations/advertising-sales-agents/record.json) |
+| Occupation | Advertising and Promotions Managers | [Markdown](../occupations/advertising-and-promotions-managers/README.md) | [JSON](../occupations/advertising-and-promotions-managers/record.json) |
+| Occupation | Aerospace Engineering and Operations Technologists and Technicians | [Markdown](../occupations/aerospace-engineering-and-operations-technologists-and-technicians/README.md) | [JSON](../occupations/aerospace-engineering-and-operations-technologists-and-technicians/record.json) |
+| Occupation | Aerospace Engineers | [Markdown](../occupations/aerospace-engineers/README.md) | [JSON](../occupations/aerospace-engineers/record.json) |
+| Occupation | Agents and Business Managers of Artists, Performers, and Athletes | [Markdown](../occupations/agents-and-business-managers-of-artists-performers-and-athletes/README.md) | [JSON](../occupations/agents-and-business-managers-of-artists-performers-and-athletes/record.json) |
+| Occupation | Agricultural Engineers | [Markdown](../occupations/agricultural-engineers/README.md) | [JSON](../occupations/agricultural-engineers/record.json) |
+| Occupation | Agricultural Equipment Operators | [Markdown](../occupations/agricultural-equipment-operators/README.md) | [JSON](../occupations/agricultural-equipment-operators/record.json) |
+| Occupation | Agricultural Inspectors | [Markdown](../occupations/agricultural-inspectors/README.md) | [JSON](../occupations/agricultural-inspectors/record.json) |
+| Occupation | Agricultural Sciences Teachers, Postsecondary | [Markdown](../occupations/agricultural-sciences-teachers-postsecondary/README.md) | [JSON](../occupations/agricultural-sciences-teachers-postsecondary/record.json) |
+| Occupation | Agricultural Technicians | [Markdown](../occupations/agricultural-technicians/README.md) | [JSON](../occupations/agricultural-technicians/record.json) |
+| Occupation | Agricultural Workers, All Other | [Markdown](../occupations/agricultural-workers-all-other/README.md) | [JSON](../occupations/agricultural-workers-all-other/record.json) |
+| Occupation | Air Crew Members | [Markdown](../occupations/air-crew-members/README.md) | [JSON](../occupations/air-crew-members/record.json) |
+| Occupation | Air Crew Officers | [Markdown](../occupations/air-crew-officers/README.md) | [JSON](../occupations/air-crew-officers/record.json) |
+| Occupation | Air Traffic Controllers | [Markdown](../occupations/air-traffic-controllers/README.md) | [JSON](../occupations/air-traffic-controllers/record.json) |
+| Occupation | Aircraft Cargo Handling Supervisors | [Markdown](../occupations/aircraft-cargo-handling-supervisors/README.md) | [JSON](../occupations/aircraft-cargo-handling-supervisors/record.json) |
+| Occupation | Aircraft Launch and Recovery Officers | [Markdown](../occupations/aircraft-launch-and-recovery-officers/README.md) | [JSON](../occupations/aircraft-launch-and-recovery-officers/record.json) |
+| Occupation | Aircraft Launch and Recovery Specialists | [Markdown](../occupations/aircraft-launch-and-recovery-specialists/README.md) | [JSON](../occupations/aircraft-launch-and-recovery-specialists/record.json) |
+| Occupation | Aircraft Mechanics and Service Technicians | [Markdown](../occupations/aircraft-mechanics-and-service-technicians/README.md) | [JSON](../occupations/aircraft-mechanics-and-service-technicians/record.json) |
+| Occupation | Aircraft Service Attendants | [Markdown](../occupations/aircraft-service-attendants/README.md) | [JSON](../occupations/aircraft-service-attendants/record.json) |
+| Occupation | Aircraft Structure, Surfaces, Rigging, and Systems Assemblers | [Markdown](../occupations/aircraft-structure-surfaces-rigging-and-systems-assemblers/README.md) | [JSON](../occupations/aircraft-structure-surfaces-rigging-and-systems-assemblers/record.json) |
+| Occupation | Airfield Operations Specialists | [Markdown](../occupations/airfield-operations-specialists/README.md) | [JSON](../occupations/airfield-operations-specialists/record.json) |
+| Occupation | Airline Pilots, Copilots, and Flight Engineers | [Markdown](../occupations/airline-pilots-copilots-and-flight-engineers/README.md) | [JSON](../occupations/airline-pilots-copilots-and-flight-engineers/record.json) |
+| Occupation | Allergists and Immunologists | [Markdown](../occupations/allergists-and-immunologists/README.md) | [JSON](../occupations/allergists-and-immunologists/record.json) |
+| Occupation | Ambulance Drivers and Attendants, Except Emergency Medical Technicians | [Markdown](../occupations/ambulance-drivers-and-attendants-except-emergency-medical-technicians/README.md) | [JSON](../occupations/ambulance-drivers-and-attendants-except-emergency-medical-technicians/record.json) |
+| Occupation | Amusement and Recreation Attendants | [Markdown](../occupations/amusement-and-recreation-attendants/README.md) | [JSON](../occupations/amusement-and-recreation-attendants/record.json) |
+| Occupation | Anesthesiologist Assistants | [Markdown](../occupations/anesthesiologist-assistants/README.md) | [JSON](../occupations/anesthesiologist-assistants/record.json) |
+| Occupation | Anesthesiologists | [Markdown](../occupations/anesthesiologists/README.md) | [JSON](../occupations/anesthesiologists/record.json) |
+| Occupation | Animal Breeders | [Markdown](../occupations/animal-breeders/README.md) | [JSON](../occupations/animal-breeders/record.json) |
+| Occupation | Animal Caretakers | [Markdown](../occupations/animal-caretakers/README.md) | [JSON](../occupations/animal-caretakers/record.json) |
+| Occupation | Animal Control Workers | [Markdown](../occupations/animal-control-workers/README.md) | [JSON](../occupations/animal-control-workers/record.json) |
+| Occupation | Animal Scientists | [Markdown](../occupations/animal-scientists/README.md) | [JSON](../occupations/animal-scientists/record.json) |
+| Occupation | Animal Trainers | [Markdown](../occupations/animal-trainers/README.md) | [JSON](../occupations/animal-trainers/record.json) |
+| Occupation | Anthropologists and Archeologists | [Markdown](../occupations/anthropologists-and-archeologists/README.md) | [JSON](../occupations/anthropologists-and-archeologists/record.json) |
+| Occupation | Anthropology and Archeology Teachers, Postsecondary | [Markdown](../occupations/anthropology-and-archeology-teachers-postsecondary/README.md) | [JSON](../occupations/anthropology-and-archeology-teachers-postsecondary/record.json) |
+| Occupation | Appraisers and Assessors of Real Estate | [Markdown](../occupations/appraisers-and-assessors-of-real-estate/README.md) | [JSON](../occupations/appraisers-and-assessors-of-real-estate/record.json) |
+| Occupation | Appraisers of Personal and Business Property | [Markdown](../occupations/appraisers-of-personal-and-business-property/README.md) | [JSON](../occupations/appraisers-of-personal-and-business-property/record.json) |
+| Occupation | Arbitrators, Mediators, and Conciliators | [Markdown](../occupations/arbitrators-mediators-and-conciliators/README.md) | [JSON](../occupations/arbitrators-mediators-and-conciliators/record.json) |
+| Occupation | Architects, Except Landscape and Naval | [Markdown](../occupations/architects-except-landscape-and-naval/README.md) | [JSON](../occupations/architects-except-landscape-and-naval/record.json) |
+| Occupation | Architectural and Civil Drafters | [Markdown](../occupations/architectural-and-civil-drafters/README.md) | [JSON](../occupations/architectural-and-civil-drafters/record.json) |
+| Occupation | Architectural and Engineering Managers | [Markdown](../occupations/architectural-and-engineering-managers/README.md) | [JSON](../occupations/architectural-and-engineering-managers/record.json) |
+| Occupation | Architecture Teachers, Postsecondary | [Markdown](../occupations/architecture-teachers-postsecondary/README.md) | [JSON](../occupations/architecture-teachers-postsecondary/record.json) |
+| Occupation | Archivists | [Markdown](../occupations/archivists/README.md) | [JSON](../occupations/archivists/record.json) |
+| Occupation | Area, Ethnic, and Cultural Studies Teachers, Postsecondary | [Markdown](../occupations/area-ethnic-and-cultural-studies-teachers-postsecondary/README.md) | [JSON](../occupations/area-ethnic-and-cultural-studies-teachers-postsecondary/record.json) |
+| Occupation | Armored Assault Vehicle Crew Members | [Markdown](../occupations/armored-assault-vehicle-crew-members/README.md) | [JSON](../occupations/armored-assault-vehicle-crew-members/record.json) |
+| Occupation | Armored Assault Vehicle Officers | [Markdown](../occupations/armored-assault-vehicle-officers/README.md) | [JSON](../occupations/armored-assault-vehicle-officers/record.json) |
+| Occupation | Art Directors | [Markdown](../occupations/art-directors/README.md) | [JSON](../occupations/art-directors/record.json) |
+| Occupation | Art Therapists | [Markdown](../occupations/art-therapists/README.md) | [JSON](../occupations/art-therapists/record.json) |
+| Occupation | Art, Drama, and Music Teachers, Postsecondary | [Markdown](../occupations/art-drama-and-music-teachers-postsecondary/README.md) | [JSON](../occupations/art-drama-and-music-teachers-postsecondary/record.json) |
+| Occupation | Artillery and Missile Crew Members | [Markdown](../occupations/artillery-and-missile-crew-members/README.md) | [JSON](../occupations/artillery-and-missile-crew-members/record.json) |
+| Occupation | Artillery and Missile Officers | [Markdown](../occupations/artillery-and-missile-officers/README.md) | [JSON](../occupations/artillery-and-missile-officers/record.json) |
+| Occupation | Artists and Related Workers, All Other | [Markdown](../occupations/artists-and-related-workers-all-other/README.md) | [JSON](../occupations/artists-and-related-workers-all-other/record.json) |
+| Occupation | Assemblers and Fabricators, All Other | [Markdown](../occupations/assemblers-and-fabricators-all-other/README.md) | [JSON](../occupations/assemblers-and-fabricators-all-other/record.json) |
+| Occupation | Astronomers | [Markdown](../occupations/astronomers/README.md) | [JSON](../occupations/astronomers/record.json) |
+| Occupation | Athletes and Sports Competitors | [Markdown](../occupations/athletes-and-sports-competitors/README.md) | [JSON](../occupations/athletes-and-sports-competitors/record.json) |
+| Occupation | Athletic Trainers | [Markdown](../occupations/athletic-trainers/README.md) | [JSON](../occupations/athletic-trainers/record.json) |
+| Occupation | Atmospheric and Space Scientists | [Markdown](../occupations/atmospheric-and-space-scientists/README.md) | [JSON](../occupations/atmospheric-and-space-scientists/record.json) |
+| Occupation | Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary | [Markdown](../occupations/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary/README.md) | [JSON](../occupations/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary/record.json) |
+| Occupation | Audio and Video Technicians | [Markdown](../occupations/audio-and-video-technicians/README.md) | [JSON](../occupations/audio-and-video-technicians/record.json) |
+| Occupation | Audiologists | [Markdown](../occupations/audiologists/README.md) | [JSON](../occupations/audiologists/record.json) |
+| Occupation | Audiovisual Equipment Installers and Repairers | [Markdown](../occupations/audiovisual-equipment-installers-and-repairers/README.md) | [JSON](../occupations/audiovisual-equipment-installers-and-repairers/record.json) |
+| Occupation | Automotive Body and Related Repairers | [Markdown](../occupations/automotive-body-and-related-repairers/README.md) | [JSON](../occupations/automotive-body-and-related-repairers/record.json) |
+| Occupation | Automotive Engineering Technicians | [Markdown](../occupations/automotive-engineering-technicians/README.md) | [JSON](../occupations/automotive-engineering-technicians/record.json) |
+| Occupation | Automotive Engineers | [Markdown](../occupations/automotive-engineers/README.md) | [JSON](../occupations/automotive-engineers/record.json) |
+| Occupation | Automotive Glass Installers and Repairers | [Markdown](../occupations/automotive-glass-installers-and-repairers/README.md) | [JSON](../occupations/automotive-glass-installers-and-repairers/record.json) |
+| Occupation | Automotive Service Technicians and Mechanics | [Markdown](../occupations/automotive-service-technicians-and-mechanics/README.md) | [JSON](../occupations/automotive-service-technicians-and-mechanics/record.json) |
+| Occupation | Automotive and Watercraft Service Attendants | [Markdown](../occupations/automotive-and-watercraft-service-attendants/README.md) | [JSON](../occupations/automotive-and-watercraft-service-attendants/record.json) |
+| Occupation | Aviation Inspectors | [Markdown](../occupations/aviation-inspectors/README.md) | [JSON](../occupations/aviation-inspectors/record.json) |
+| Occupation | Avionics Technicians | [Markdown](../occupations/avionics-technicians/README.md) | [JSON](../occupations/avionics-technicians/record.json) |
+| Occupation | Baggage Porters and Bellhops | [Markdown](../occupations/baggage-porters-and-bellhops/README.md) | [JSON](../occupations/baggage-porters-and-bellhops/record.json) |
+| Occupation | Bailiffs | [Markdown](../occupations/bailiffs/README.md) | [JSON](../occupations/bailiffs/record.json) |
+| Occupation | Bakers | [Markdown](../occupations/bakers/README.md) | [JSON](../occupations/bakers/record.json) |
+| Occupation | Barbers | [Markdown](../occupations/barbers/README.md) | [JSON](../occupations/barbers/record.json) |
+| Occupation | Baristas | [Markdown](../occupations/baristas/README.md) | [JSON](../occupations/baristas/record.json) |
+| Occupation | Bartenders | [Markdown](../occupations/bartenders/README.md) | [JSON](../occupations/bartenders/record.json) |
+| Occupation | Bicycle Repairers | [Markdown](../occupations/bicycle-repairers/README.md) | [JSON](../occupations/bicycle-repairers/record.json) |
+| Occupation | Bill and Account Collectors | [Markdown](../occupations/bill-and-account-collectors/README.md) | [JSON](../occupations/bill-and-account-collectors/record.json) |
+| Occupation | Billing and Posting Clerks | [Markdown](../occupations/billing-and-posting-clerks/README.md) | [JSON](../occupations/billing-and-posting-clerks/record.json) |
+| Occupation | Biochemists and Biophysicists | [Markdown](../occupations/biochemists-and-biophysicists/README.md) | [JSON](../occupations/biochemists-and-biophysicists/record.json) |
+| Occupation | Bioengineers and Biomedical Engineers | [Markdown](../occupations/bioengineers-and-biomedical-engineers/README.md) | [JSON](../occupations/bioengineers-and-biomedical-engineers/record.json) |
+| Occupation | Biofuels Processing Technicians | [Markdown](../occupations/biofuels-processing-technicians/README.md) | [JSON](../occupations/biofuels-processing-technicians/record.json) |
+| Occupation | Biofuels Production Managers | [Markdown](../occupations/biofuels-production-managers/README.md) | [JSON](../occupations/biofuels-production-managers/record.json) |
+| Occupation | Biofuels/Biodiesel Technology and Product Development Managers | [Markdown](../occupations/biofuels-biodiesel-technology-and-product-development-managers/README.md) | [JSON](../occupations/biofuels-biodiesel-technology-and-product-development-managers/record.json) |
+| Occupation | Bioinformatics Scientists | [Markdown](../occupations/bioinformatics-scientists/README.md) | [JSON](../occupations/bioinformatics-scientists/record.json) |
+| Occupation | Bioinformatics Technicians | [Markdown](../occupations/bioinformatics-technicians/README.md) | [JSON](../occupations/bioinformatics-technicians/record.json) |
+| Occupation | Biological Science Teachers, Postsecondary | [Markdown](../occupations/biological-science-teachers-postsecondary/README.md) | [JSON](../occupations/biological-science-teachers-postsecondary/record.json) |
+| Occupation | Biological Scientists, All Other | [Markdown](../occupations/biological-scientists-all-other/README.md) | [JSON](../occupations/biological-scientists-all-other/record.json) |
+| Occupation | Biological Technicians | [Markdown](../occupations/biological-technicians/README.md) | [JSON](../occupations/biological-technicians/record.json) |
+| Occupation | Biologists | [Markdown](../occupations/biologists/README.md) | [JSON](../occupations/biologists/record.json) |
+| Occupation | Biomass Plant Technicians | [Markdown](../occupations/biomass-plant-technicians/README.md) | [JSON](../occupations/biomass-plant-technicians/record.json) |
+| Occupation | Biomass Power Plant Managers | [Markdown](../occupations/biomass-power-plant-managers/README.md) | [JSON](../occupations/biomass-power-plant-managers/record.json) |
+| Occupation | Biostatisticians | [Markdown](../occupations/biostatisticians/README.md) | [JSON](../occupations/biostatisticians/record.json) |
+| Occupation | Blockchain Engineers | [Markdown](../occupations/blockchain-engineers/README.md) | [JSON](../occupations/blockchain-engineers/record.json) |
+| Occupation | Boilermakers | [Markdown](../occupations/boilermakers/README.md) | [JSON](../occupations/boilermakers/record.json) |
+| Occupation | Bookkeeping, Accounting, and Auditing Clerks | [Markdown](../occupations/bookkeeping-accounting-and-auditing-clerks/README.md) | [JSON](../occupations/bookkeeping-accounting-and-auditing-clerks/record.json) |
+| Occupation | Brickmasons and Blockmasons | [Markdown](../occupations/brickmasons-and-blockmasons/README.md) | [JSON](../occupations/brickmasons-and-blockmasons/record.json) |
+| Occupation | Bridge and Lock Tenders | [Markdown](../occupations/bridge-and-lock-tenders/README.md) | [JSON](../occupations/bridge-and-lock-tenders/record.json) |
+| Occupation | Broadcast Announcers and Radio Disc Jockeys | [Markdown](../occupations/broadcast-announcers-and-radio-disc-jockeys/README.md) | [JSON](../occupations/broadcast-announcers-and-radio-disc-jockeys/record.json) |
+| Occupation | Broadcast Technicians | [Markdown](../occupations/broadcast-technicians/README.md) | [JSON](../occupations/broadcast-technicians/record.json) |
+| Occupation | Brokerage Clerks | [Markdown](../occupations/brokerage-clerks/README.md) | [JSON](../occupations/brokerage-clerks/record.json) |
+| Occupation | Brownfield Redevelopment Specialists and Site Managers | [Markdown](../occupations/brownfield-redevelopment-specialists-and-site-managers/README.md) | [JSON](../occupations/brownfield-redevelopment-specialists-and-site-managers/record.json) |
+| Occupation | Budget Analysts | [Markdown](../occupations/budget-analysts/README.md) | [JSON](../occupations/budget-analysts/record.json) |
+| Occupation | Building Cleaning Workers, All Other | [Markdown](../occupations/building-cleaning-workers-all-other/README.md) | [JSON](../occupations/building-cleaning-workers-all-other/record.json) |
+| Occupation | Bus Drivers, School | [Markdown](../occupations/bus-drivers-school/README.md) | [JSON](../occupations/bus-drivers-school/record.json) |
+| Occupation | Bus Drivers, Transit and Intercity | [Markdown](../occupations/bus-drivers-transit-and-intercity/README.md) | [JSON](../occupations/bus-drivers-transit-and-intercity/record.json) |
+| Occupation | Bus and Truck Mechanics and Diesel Engine Specialists | [Markdown](../occupations/bus-and-truck-mechanics-and-diesel-engine-specialists/README.md) | [JSON](../occupations/bus-and-truck-mechanics-and-diesel-engine-specialists/record.json) |
+| Occupation | Business Continuity Planners | [Markdown](../occupations/business-continuity-planners/README.md) | [JSON](../occupations/business-continuity-planners/record.json) |
+| Occupation | Business Intelligence Analysts | [Markdown](../occupations/business-intelligence-analysts/README.md) | [JSON](../occupations/business-intelligence-analysts/record.json) |
+| Occupation | Business Operations Specialists, All Other | [Markdown](../occupations/business-operations-specialists-all-other/README.md) | [JSON](../occupations/business-operations-specialists-all-other/record.json) |
+| Occupation | Business Teachers, Postsecondary | [Markdown](../occupations/business-teachers-postsecondary/README.md) | [JSON](../occupations/business-teachers-postsecondary/record.json) |
+| Occupation | Butchers and Meat Cutters | [Markdown](../occupations/butchers-and-meat-cutters/README.md) | [JSON](../occupations/butchers-and-meat-cutters/record.json) |
+| Occupation | Buyers and Purchasing Agents, Farm Products | [Markdown](../occupations/buyers-and-purchasing-agents-farm-products/README.md) | [JSON](../occupations/buyers-and-purchasing-agents-farm-products/record.json) |
+| Occupation | Cabinetmakers and Bench Carpenters | [Markdown](../occupations/cabinetmakers-and-bench-carpenters/README.md) | [JSON](../occupations/cabinetmakers-and-bench-carpenters/record.json) |
+| Occupation | Calibration Technologists and Technicians | [Markdown](../occupations/calibration-technologists-and-technicians/README.md) | [JSON](../occupations/calibration-technologists-and-technicians/record.json) |
+| Occupation | Camera Operators, Television, Video, and Film | [Markdown](../occupations/camera-operators-television-video-and-film/README.md) | [JSON](../occupations/camera-operators-television-video-and-film/record.json) |
+| Occupation | Camera and Photographic Equipment Repairers | [Markdown](../occupations/camera-and-photographic-equipment-repairers/README.md) | [JSON](../occupations/camera-and-photographic-equipment-repairers/record.json) |
+| Occupation | Captains, Mates, and Pilots of Water Vessels | [Markdown](../occupations/captains-mates-and-pilots-of-water-vessels/README.md) | [JSON](../occupations/captains-mates-and-pilots-of-water-vessels/record.json) |
+| Occupation | Cardiologists | [Markdown](../occupations/cardiologists/README.md) | [JSON](../occupations/cardiologists/record.json) |
+| Occupation | Cardiovascular Technologists and Technicians | [Markdown](../occupations/cardiovascular-technologists-and-technicians/README.md) | [JSON](../occupations/cardiovascular-technologists-and-technicians/record.json) |
+| Occupation | Career/Technical Education Teachers, Middle School | [Markdown](../occupations/career-technical-education-teachers-middle-school/README.md) | [JSON](../occupations/career-technical-education-teachers-middle-school/record.json) |
+| Occupation | Career/Technical Education Teachers, Postsecondary | [Markdown](../occupations/career-technical-education-teachers-postsecondary/README.md) | [JSON](../occupations/career-technical-education-teachers-postsecondary/record.json) |
+| Occupation | Career/Technical Education Teachers, Secondary School | [Markdown](../occupations/career-technical-education-teachers-secondary-school/README.md) | [JSON](../occupations/career-technical-education-teachers-secondary-school/record.json) |
+| Occupation | Cargo and Freight Agents | [Markdown](../occupations/cargo-and-freight-agents/README.md) | [JSON](../occupations/cargo-and-freight-agents/record.json) |
+| Occupation | Carpenters | [Markdown](../occupations/carpenters/README.md) | [JSON](../occupations/carpenters/record.json) |
+| Occupation | Carpet Installers | [Markdown](../occupations/carpet-installers/README.md) | [JSON](../occupations/carpet-installers/record.json) |
+| Occupation | Cartographers and Photogrammetrists | [Markdown](../occupations/cartographers-and-photogrammetrists/README.md) | [JSON](../occupations/cartographers-and-photogrammetrists/record.json) |
+| Occupation | Cashiers | [Markdown](../occupations/cashiers/README.md) | [JSON](../occupations/cashiers/record.json) |
+| Occupation | Cement Masons and Concrete Finishers | [Markdown](../occupations/cement-masons-and-concrete-finishers/README.md) | [JSON](../occupations/cement-masons-and-concrete-finishers/record.json) |
+| Occupation | Chefs and Head Cooks | [Markdown](../occupations/chefs-and-head-cooks/README.md) | [JSON](../occupations/chefs-and-head-cooks/record.json) |
+| Occupation | Chemical Engineers | [Markdown](../occupations/chemical-engineers/README.md) | [JSON](../occupations/chemical-engineers/record.json) |
+| Occupation | Chemical Equipment Operators and Tenders | [Markdown](../occupations/chemical-equipment-operators-and-tenders/README.md) | [JSON](../occupations/chemical-equipment-operators-and-tenders/record.json) |
+| Occupation | Chemical Plant and System Operators | [Markdown](../occupations/chemical-plant-and-system-operators/README.md) | [JSON](../occupations/chemical-plant-and-system-operators/record.json) |
+| Occupation | Chemical Technicians | [Markdown](../occupations/chemical-technicians/README.md) | [JSON](../occupations/chemical-technicians/record.json) |
+| Occupation | Chemistry Teachers, Postsecondary | [Markdown](../occupations/chemistry-teachers-postsecondary/README.md) | [JSON](../occupations/chemistry-teachers-postsecondary/record.json) |
+| Occupation | Chemists | [Markdown](../occupations/chemists/README.md) | [JSON](../occupations/chemists/record.json) |
+| Occupation | Chief Executives | [Markdown](../occupations/chief-executives/README.md) | [JSON](../occupations/chief-executives/record.json) |
+| Occupation | Chief Sustainability Officers | [Markdown](../occupations/chief-sustainability-officers/README.md) | [JSON](../occupations/chief-sustainability-officers/record.json) |
+| Occupation | Child, Family, and School Social Workers | [Markdown](../occupations/child-family-and-school-social-workers/README.md) | [JSON](../occupations/child-family-and-school-social-workers/record.json) |
+| Occupation | Childcare Workers | [Markdown](../occupations/childcare-workers/README.md) | [JSON](../occupations/childcare-workers/record.json) |
+| Occupation | Chiropractors | [Markdown](../occupations/chiropractors/README.md) | [JSON](../occupations/chiropractors/record.json) |
+| Occupation | Choreographers | [Markdown](../occupations/choreographers/README.md) | [JSON](../occupations/choreographers/record.json) |
+| Occupation | Civil Engineering Technologists and Technicians | [Markdown](../occupations/civil-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/civil-engineering-technologists-and-technicians/record.json) |
+| Occupation | Civil Engineers | [Markdown](../occupations/civil-engineers/README.md) | [JSON](../occupations/civil-engineers/record.json) |
+| Occupation | Claims Adjusters, Examiners, and Investigators | [Markdown](../occupations/claims-adjusters-examiners-and-investigators/README.md) | [JSON](../occupations/claims-adjusters-examiners-and-investigators/record.json) |
+| Occupation | Cleaners of Vehicles and Equipment | [Markdown](../occupations/cleaners-of-vehicles-and-equipment/README.md) | [JSON](../occupations/cleaners-of-vehicles-and-equipment/record.json) |
+| Occupation | Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders | [Markdown](../occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/README.md) | [JSON](../occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/record.json) |
+| Occupation | Clergy | [Markdown](../occupations/clergy/README.md) | [JSON](../occupations/clergy/record.json) |
+| Occupation | Climate Change Policy Analysts | [Markdown](../occupations/climate-change-policy-analysts/README.md) | [JSON](../occupations/climate-change-policy-analysts/record.json) |
+| Occupation | Clinical Data Managers | [Markdown](../occupations/clinical-data-managers/README.md) | [JSON](../occupations/clinical-data-managers/record.json) |
+| Occupation | Clinical Neuropsychologists | [Markdown](../occupations/clinical-neuropsychologists/README.md) | [JSON](../occupations/clinical-neuropsychologists/record.json) |
+| Occupation | Clinical Nurse Specialists | [Markdown](../occupations/clinical-nurse-specialists/README.md) | [JSON](../occupations/clinical-nurse-specialists/record.json) |
+| Occupation | Clinical Research Coordinators | [Markdown](../occupations/clinical-research-coordinators/README.md) | [JSON](../occupations/clinical-research-coordinators/record.json) |
+| Occupation | Clinical and Counseling Psychologists | [Markdown](../occupations/clinical-and-counseling-psychologists/README.md) | [JSON](../occupations/clinical-and-counseling-psychologists/record.json) |
+| Occupation | Coaches and Scouts | [Markdown](../occupations/coaches-and-scouts/README.md) | [JSON](../occupations/coaches-and-scouts/record.json) |
+| Occupation | Coating, Painting, and Spraying Machine Setters, Operators, and Tenders | [Markdown](../occupations/coating-painting-and-spraying-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/coating-painting-and-spraying-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Coil Winders, Tapers, and Finishers | [Markdown](../occupations/coil-winders-tapers-and-finishers/README.md) | [JSON](../occupations/coil-winders-tapers-and-finishers/record.json) |
+| Occupation | Coin, Vending, and Amusement Machine Servicers and Repairers | [Markdown](../occupations/coin-vending-and-amusement-machine-servicers-and-repairers/README.md) | [JSON](../occupations/coin-vending-and-amusement-machine-servicers-and-repairers/record.json) |
+| Occupation | Command and Control Center Officers | [Markdown](../occupations/command-and-control-center-officers/README.md) | [JSON](../occupations/command-and-control-center-officers/record.json) |
+| Occupation | Command and Control Center Specialists | [Markdown](../occupations/command-and-control-center-specialists/README.md) | [JSON](../occupations/command-and-control-center-specialists/record.json) |
+| Occupation | Commercial Divers | [Markdown](../occupations/commercial-divers/README.md) | [JSON](../occupations/commercial-divers/record.json) |
+| Occupation | Commercial Pilots | [Markdown](../occupations/commercial-pilots/README.md) | [JSON](../occupations/commercial-pilots/record.json) |
+| Occupation | Commercial and Industrial Designers | [Markdown](../occupations/commercial-and-industrial-designers/README.md) | [JSON](../occupations/commercial-and-industrial-designers/record.json) |
+| Occupation | Communications Equipment Operators, All Other | [Markdown](../occupations/communications-equipment-operators-all-other/README.md) | [JSON](../occupations/communications-equipment-operators-all-other/record.json) |
+| Occupation | Communications Teachers, Postsecondary | [Markdown](../occupations/communications-teachers-postsecondary/README.md) | [JSON](../occupations/communications-teachers-postsecondary/record.json) |
+| Occupation | Community Health Workers | [Markdown](../occupations/community-health-workers/README.md) | [JSON](../occupations/community-health-workers/record.json) |
+| Occupation | Community and Social Service Specialists, All Other | [Markdown](../occupations/community-and-social-service-specialists-all-other/README.md) | [JSON](../occupations/community-and-social-service-specialists-all-other/record.json) |
+| Occupation | Compensation and Benefits Managers | [Markdown](../occupations/compensation-and-benefits-managers/README.md) | [JSON](../occupations/compensation-and-benefits-managers/record.json) |
+| Occupation | Compensation, Benefits, and Job Analysis Specialists | [Markdown](../occupations/compensation-benefits-and-job-analysis-specialists/README.md) | [JSON](../occupations/compensation-benefits-and-job-analysis-specialists/record.json) |
+| Occupation | Compliance Managers | [Markdown](../occupations/compliance-managers/README.md) | [JSON](../occupations/compliance-managers/record.json) |
+| Occupation | Compliance Officers | [Markdown](../occupations/compliance-officers/README.md) | [JSON](../occupations/compliance-officers/record.json) |
+| Occupation | Computer Hardware Engineers | [Markdown](../occupations/computer-hardware-engineers/README.md) | [JSON](../occupations/computer-hardware-engineers/record.json) |
+| Occupation | Computer Network Architects | [Markdown](../occupations/computer-network-architects/README.md) | [JSON](../occupations/computer-network-architects/record.json) |
+| Occupation | Computer Network Support Specialists | [Markdown](../occupations/computer-network-support-specialists/README.md) | [JSON](../occupations/computer-network-support-specialists/record.json) |
+| Occupation | Computer Numerically Controlled Tool Operators | [Markdown](../occupations/computer-numerically-controlled-tool-operators/README.md) | [JSON](../occupations/computer-numerically-controlled-tool-operators/record.json) |
+| Occupation | Computer Numerically Controlled Tool Programmers | [Markdown](../occupations/computer-numerically-controlled-tool-programmers/README.md) | [JSON](../occupations/computer-numerically-controlled-tool-programmers/record.json) |
+| Occupation | Computer Occupations, All Other | [Markdown](../occupations/computer-occupations-all-other/README.md) | [JSON](../occupations/computer-occupations-all-other/record.json) |
+| Occupation | Computer Programmers | [Markdown](../occupations/computer-programmers/README.md) | [JSON](../occupations/computer-programmers/record.json) |
+| Occupation | Computer Science Teachers, Postsecondary | [Markdown](../occupations/computer-science-teachers-postsecondary/README.md) | [JSON](../occupations/computer-science-teachers-postsecondary/record.json) |
+| Occupation | Computer Systems Analysts | [Markdown](../occupations/computer-systems-analysts/README.md) | [JSON](../occupations/computer-systems-analysts/record.json) |
+| Occupation | Computer Systems Engineers/Architects | [Markdown](../occupations/computer-systems-engineers-architects/README.md) | [JSON](../occupations/computer-systems-engineers-architects/record.json) |
+| Occupation | Computer User Support Specialists | [Markdown](../occupations/computer-user-support-specialists/README.md) | [JSON](../occupations/computer-user-support-specialists/record.json) |
+| Occupation | Computer and Information Research Scientists | [Markdown](../occupations/computer-and-information-research-scientists/README.md) | [JSON](../occupations/computer-and-information-research-scientists/record.json) |
+| Occupation | Computer and Information Systems Managers | [Markdown](../occupations/computer-and-information-systems-managers/README.md) | [JSON](../occupations/computer-and-information-systems-managers/record.json) |
+| Occupation | Computer, Automated Teller, and Office Machine Repairers | [Markdown](../occupations/computer-automated-teller-and-office-machine-repairers/README.md) | [JSON](../occupations/computer-automated-teller-and-office-machine-repairers/record.json) |
+| Occupation | Concierges | [Markdown](../occupations/concierges/README.md) | [JSON](../occupations/concierges/record.json) |
+| Occupation | Conservation Scientists | [Markdown](../occupations/conservation-scientists/README.md) | [JSON](../occupations/conservation-scientists/record.json) |
+| Occupation | Construction Laborers | [Markdown](../occupations/construction-laborers/README.md) | [JSON](../occupations/construction-laborers/record.json) |
+| Occupation | Construction Managers | [Markdown](../occupations/construction-managers/README.md) | [JSON](../occupations/construction-managers/record.json) |
+| Occupation | Construction and Building Inspectors | [Markdown](../occupations/construction-and-building-inspectors/README.md) | [JSON](../occupations/construction-and-building-inspectors/record.json) |
+| Occupation | Construction and Related Workers, All Other | [Markdown](../occupations/construction-and-related-workers-all-other/README.md) | [JSON](../occupations/construction-and-related-workers-all-other/record.json) |
+| Occupation | Continuous Mining Machine Operators | [Markdown](../occupations/continuous-mining-machine-operators/README.md) | [JSON](../occupations/continuous-mining-machine-operators/record.json) |
+| Occupation | Control and Valve Installers and Repairers, Except Mechanical Door | [Markdown](../occupations/control-and-valve-installers-and-repairers-except-mechanical-door/README.md) | [JSON](../occupations/control-and-valve-installers-and-repairers-except-mechanical-door/record.json) |
+| Occupation | Conveyor Operators and Tenders | [Markdown](../occupations/conveyor-operators-and-tenders/README.md) | [JSON](../occupations/conveyor-operators-and-tenders/record.json) |
+| Occupation | Cooks, All Other | [Markdown](../occupations/cooks-all-other/README.md) | [JSON](../occupations/cooks-all-other/record.json) |
+| Occupation | Cooks, Fast Food | [Markdown](../occupations/cooks-fast-food/README.md) | [JSON](../occupations/cooks-fast-food/record.json) |
+| Occupation | Cooks, Institution and Cafeteria | [Markdown](../occupations/cooks-institution-and-cafeteria/README.md) | [JSON](../occupations/cooks-institution-and-cafeteria/record.json) |
+| Occupation | Cooks, Private Household | [Markdown](../occupations/cooks-private-household/README.md) | [JSON](../occupations/cooks-private-household/record.json) |
+| Occupation | Cooks, Restaurant | [Markdown](../occupations/cooks-restaurant/README.md) | [JSON](../occupations/cooks-restaurant/record.json) |
+| Occupation | Cooks, Short Order | [Markdown](../occupations/cooks-short-order/README.md) | [JSON](../occupations/cooks-short-order/record.json) |
+| Occupation | Cooling and Freezing Equipment Operators and Tenders | [Markdown](../occupations/cooling-and-freezing-equipment-operators-and-tenders/README.md) | [JSON](../occupations/cooling-and-freezing-equipment-operators-and-tenders/record.json) |
+| Occupation | Coroners | [Markdown](../occupations/coroners/README.md) | [JSON](../occupations/coroners/record.json) |
+| Occupation | Correctional Officers and Jailers | [Markdown](../occupations/correctional-officers-and-jailers/README.md) | [JSON](../occupations/correctional-officers-and-jailers/record.json) |
+| Occupation | Correspondence Clerks | [Markdown](../occupations/correspondence-clerks/README.md) | [JSON](../occupations/correspondence-clerks/record.json) |
+| Occupation | Cost Estimators | [Markdown](../occupations/cost-estimators/README.md) | [JSON](../occupations/cost-estimators/record.json) |
+| Occupation | Costume Attendants | [Markdown](../occupations/costume-attendants/README.md) | [JSON](../occupations/costume-attendants/record.json) |
+| Occupation | Counselors, All Other | [Markdown](../occupations/counselors-all-other/README.md) | [JSON](../occupations/counselors-all-other/record.json) |
+| Occupation | Counter and Rental Clerks | [Markdown](../occupations/counter-and-rental-clerks/README.md) | [JSON](../occupations/counter-and-rental-clerks/record.json) |
+| Occupation | Couriers and Messengers | [Markdown](../occupations/couriers-and-messengers/README.md) | [JSON](../occupations/couriers-and-messengers/record.json) |
+| Occupation | Court Reporters and Simultaneous Captioners | [Markdown](../occupations/court-reporters-and-simultaneous-captioners/README.md) | [JSON](../occupations/court-reporters-and-simultaneous-captioners/record.json) |
+| Occupation | Court, Municipal, and License Clerks | [Markdown](../occupations/court-municipal-and-license-clerks/README.md) | [JSON](../occupations/court-municipal-and-license-clerks/record.json) |
+| Occupation | Craft Artists | [Markdown](../occupations/craft-artists/README.md) | [JSON](../occupations/craft-artists/record.json) |
+| Occupation | Crane and Tower Operators | [Markdown](../occupations/crane-and-tower-operators/README.md) | [JSON](../occupations/crane-and-tower-operators/record.json) |
+| Occupation | Credit Analysts | [Markdown](../occupations/credit-analysts/README.md) | [JSON](../occupations/credit-analysts/record.json) |
+| Occupation | Credit Authorizers, Checkers, and Clerks | [Markdown](../occupations/credit-authorizers-checkers-and-clerks/README.md) | [JSON](../occupations/credit-authorizers-checkers-and-clerks/record.json) |
+| Occupation | Credit Counselors | [Markdown](../occupations/credit-counselors/README.md) | [JSON](../occupations/credit-counselors/record.json) |
+| Occupation | Crematory Operators | [Markdown](../occupations/crematory-operators/README.md) | [JSON](../occupations/crematory-operators/record.json) |
+| Occupation | Criminal Justice and Law Enforcement Teachers, Postsecondary | [Markdown](../occupations/criminal-justice-and-law-enforcement-teachers-postsecondary/README.md) | [JSON](../occupations/criminal-justice-and-law-enforcement-teachers-postsecondary/record.json) |
+| Occupation | Critical Care Nurses | [Markdown](../occupations/critical-care-nurses/README.md) | [JSON](../occupations/critical-care-nurses/record.json) |
+| Occupation | Crossing Guards and Flaggers | [Markdown](../occupations/crossing-guards-and-flaggers/README.md) | [JSON](../occupations/crossing-guards-and-flaggers/record.json) |
+| Occupation | Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders | [Markdown](../occupations/crushing-grinding-and-polishing-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/crushing-grinding-and-polishing-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Curators | [Markdown](../occupations/curators/README.md) | [JSON](../occupations/curators/record.json) |
+| Occupation | Customer Service Representatives | [Markdown](../occupations/customer-service-representatives/README.md) | [JSON](../occupations/customer-service-representatives/record.json) |
+| Occupation | Customs Brokers | [Markdown](../occupations/customs-brokers/README.md) | [JSON](../occupations/customs-brokers/record.json) |
+| Occupation | Customs and Border Protection Officers | [Markdown](../occupations/customs-and-border-protection-officers/README.md) | [JSON](../occupations/customs-and-border-protection-officers/record.json) |
+| Occupation | Cutters and Trimmers, Hand | [Markdown](../occupations/cutters-and-trimmers-hand/README.md) | [JSON](../occupations/cutters-and-trimmers-hand/record.json) |
+| Occupation | Cutting and Slicing Machine Setters, Operators, and Tenders | [Markdown](../occupations/cutting-and-slicing-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/cutting-and-slicing-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/cutting-punching-and-press-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/cutting-punching-and-press-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Cytogenetic Technologists | [Markdown](../occupations/cytogenetic-technologists/README.md) | [JSON](../occupations/cytogenetic-technologists/record.json) |
+| Occupation | Cytotechnologists | [Markdown](../occupations/cytotechnologists/README.md) | [JSON](../occupations/cytotechnologists/record.json) |
+| Occupation | Dancers | [Markdown](../occupations/dancers/README.md) | [JSON](../occupations/dancers/record.json) |
+| Occupation | Data Entry Keyers | [Markdown](../occupations/data-entry-keyers/README.md) | [JSON](../occupations/data-entry-keyers/record.json) |
+| Occupation | Data Scientists | [Markdown](../occupations/data-scientists/README.md) | [JSON](../occupations/data-scientists/record.json) |
+| Occupation | Data Warehousing Specialists | [Markdown](../occupations/data-warehousing-specialists/README.md) | [JSON](../occupations/data-warehousing-specialists/record.json) |
+| Occupation | Database Administrators | [Markdown](../occupations/database-administrators/README.md) | [JSON](../occupations/database-administrators/record.json) |
+| Occupation | Database Architects | [Markdown](../occupations/database-architects/README.md) | [JSON](../occupations/database-architects/record.json) |
+| Occupation | Demonstrators and Product Promoters | [Markdown](../occupations/demonstrators-and-product-promoters/README.md) | [JSON](../occupations/demonstrators-and-product-promoters/record.json) |
+| Occupation | Dental Assistants | [Markdown](../occupations/dental-assistants/README.md) | [JSON](../occupations/dental-assistants/record.json) |
+| Occupation | Dental Hygienists | [Markdown](../occupations/dental-hygienists/README.md) | [JSON](../occupations/dental-hygienists/record.json) |
+| Occupation | Dental Laboratory Technicians | [Markdown](../occupations/dental-laboratory-technicians/README.md) | [JSON](../occupations/dental-laboratory-technicians/record.json) |
+| Occupation | Dentists, All Other Specialists | [Markdown](../occupations/dentists-all-other-specialists/README.md) | [JSON](../occupations/dentists-all-other-specialists/record.json) |
+| Occupation | Dentists, General | [Markdown](../occupations/dentists-general/README.md) | [JSON](../occupations/dentists-general/record.json) |
+| Occupation | Dermatologists | [Markdown](../occupations/dermatologists/README.md) | [JSON](../occupations/dermatologists/record.json) |
+| Occupation | Derrick Operators, Oil and Gas | [Markdown](../occupations/derrick-operators-oil-and-gas/README.md) | [JSON](../occupations/derrick-operators-oil-and-gas/record.json) |
+| Occupation | Designers, All Other | [Markdown](../occupations/designers-all-other/README.md) | [JSON](../occupations/designers-all-other/record.json) |
+| Occupation | Desktop Publishers | [Markdown](../occupations/desktop-publishers/README.md) | [JSON](../occupations/desktop-publishers/record.json) |
+| Occupation | Detectives and Criminal Investigators | [Markdown](../occupations/detectives-and-criminal-investigators/README.md) | [JSON](../occupations/detectives-and-criminal-investigators/record.json) |
+| Occupation | Diagnostic Medical Sonographers | [Markdown](../occupations/diagnostic-medical-sonographers/README.md) | [JSON](../occupations/diagnostic-medical-sonographers/record.json) |
+| Occupation | Dietetic Technicians | [Markdown](../occupations/dietetic-technicians/README.md) | [JSON](../occupations/dietetic-technicians/record.json) |
+| Occupation | Dietitians and Nutritionists | [Markdown](../occupations/dietitians-and-nutritionists/README.md) | [JSON](../occupations/dietitians-and-nutritionists/record.json) |
+| Occupation | Digital Forensics Analysts | [Markdown](../occupations/digital-forensics-analysts/README.md) | [JSON](../occupations/digital-forensics-analysts/record.json) |
+| Occupation | Dining Room and Cafeteria Attendants and Bartender Helpers | [Markdown](../occupations/dining-room-and-cafeteria-attendants-and-bartender-helpers/README.md) | [JSON](../occupations/dining-room-and-cafeteria-attendants-and-bartender-helpers/record.json) |
+| Occupation | Directors, Religious Activities and Education | [Markdown](../occupations/directors-religious-activities-and-education/README.md) | [JSON](../occupations/directors-religious-activities-and-education/record.json) |
+| Occupation | Disc Jockeys, Except Radio | [Markdown](../occupations/disc-jockeys-except-radio/README.md) | [JSON](../occupations/disc-jockeys-except-radio/record.json) |
+| Occupation | Dishwashers | [Markdown](../occupations/dishwashers/README.md) | [JSON](../occupations/dishwashers/record.json) |
+| Occupation | Dispatchers, Except Police, Fire, and Ambulance | [Markdown](../occupations/dispatchers-except-police-fire-and-ambulance/README.md) | [JSON](../occupations/dispatchers-except-police-fire-and-ambulance/record.json) |
+| Occupation | Document Management Specialists | [Markdown](../occupations/document-management-specialists/README.md) | [JSON](../occupations/document-management-specialists/record.json) |
+| Occupation | Door-to-Door Sales Workers, News and Street Vendors, and Related Workers | [Markdown](../occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/README.md) | [JSON](../occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/record.json) |
+| Occupation | Drafters, All Other | [Markdown](../occupations/drafters-all-other/README.md) | [JSON](../occupations/drafters-all-other/record.json) |
+| Occupation | Dredge Operators | [Markdown](../occupations/dredge-operators/README.md) | [JSON](../occupations/dredge-operators/record.json) |
+| Occupation | Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Driver/Sales Workers | [Markdown](../occupations/driver-sales-workers/README.md) | [JSON](../occupations/driver-sales-workers/record.json) |
+| Occupation | Drywall and Ceiling Tile Installers | [Markdown](../occupations/drywall-and-ceiling-tile-installers/README.md) | [JSON](../occupations/drywall-and-ceiling-tile-installers/record.json) |
+| Occupation | Earth Drillers, Except Oil and Gas | [Markdown](../occupations/earth-drillers-except-oil-and-gas/README.md) | [JSON](../occupations/earth-drillers-except-oil-and-gas/record.json) |
+| Occupation | Economics Teachers, Postsecondary | [Markdown](../occupations/economics-teachers-postsecondary/README.md) | [JSON](../occupations/economics-teachers-postsecondary/record.json) |
+| Occupation | Economists | [Markdown](../occupations/economists/README.md) | [JSON](../occupations/economists/record.json) |
+| Occupation | Editors | [Markdown](../occupations/editors/README.md) | [JSON](../occupations/editors/record.json) |
+| Occupation | Education Administrators, All Other | [Markdown](../occupations/education-administrators-all-other/README.md) | [JSON](../occupations/education-administrators-all-other/record.json) |
+| Occupation | Education Administrators, Kindergarten through Secondary | [Markdown](../occupations/education-administrators-kindergarten-through-secondary/README.md) | [JSON](../occupations/education-administrators-kindergarten-through-secondary/record.json) |
+| Occupation | Education Administrators, Postsecondary | [Markdown](../occupations/education-administrators-postsecondary/README.md) | [JSON](../occupations/education-administrators-postsecondary/record.json) |
+| Occupation | Education Teachers, Postsecondary | [Markdown](../occupations/education-teachers-postsecondary/README.md) | [JSON](../occupations/education-teachers-postsecondary/record.json) |
+| Occupation | Education and Childcare Administrators, Preschool and Daycare | [Markdown](../occupations/education-and-childcare-administrators-preschool-and-daycare/README.md) | [JSON](../occupations/education-and-childcare-administrators-preschool-and-daycare/record.json) |
+| Occupation | Educational Instruction and Library Workers, All Other | [Markdown](../occupations/educational-instruction-and-library-workers-all-other/README.md) | [JSON](../occupations/educational-instruction-and-library-workers-all-other/record.json) |
+| Occupation | Educational, Guidance, and Career Counselors and Advisors | [Markdown](../occupations/educational-guidance-and-career-counselors-and-advisors/README.md) | [JSON](../occupations/educational-guidance-and-career-counselors-and-advisors/record.json) |
+| Occupation | Electric Motor, Power Tool, and Related Repairers | [Markdown](../occupations/electric-motor-power-tool-and-related-repairers/README.md) | [JSON](../occupations/electric-motor-power-tool-and-related-repairers/record.json) |
+| Occupation | Electrical Engineers | [Markdown](../occupations/electrical-engineers/README.md) | [JSON](../occupations/electrical-engineers/record.json) |
+| Occupation | Electrical Power-Line Installers and Repairers | [Markdown](../occupations/electrical-power-line-installers-and-repairers/README.md) | [JSON](../occupations/electrical-power-line-installers-and-repairers/record.json) |
+| Occupation | Electrical and Electronic Engineering Technologists and Technicians | [Markdown](../occupations/electrical-and-electronic-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/electrical-and-electronic-engineering-technologists-and-technicians/record.json) |
+| Occupation | Electrical and Electronic Equipment Assemblers | [Markdown](../occupations/electrical-and-electronic-equipment-assemblers/README.md) | [JSON](../occupations/electrical-and-electronic-equipment-assemblers/record.json) |
+| Occupation | Electrical and Electronics Drafters | [Markdown](../occupations/electrical-and-electronics-drafters/README.md) | [JSON](../occupations/electrical-and-electronics-drafters/record.json) |
+| Occupation | Electrical and Electronics Installers and Repairers, Transportation Equipment | [Markdown](../occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/README.md) | [JSON](../occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/record.json) |
+| Occupation | Electrical and Electronics Repairers, Commercial and Industrial Equipment | [Markdown](../occupations/electrical-and-electronics-repairers-commercial-and-industrial-equipment/README.md) | [JSON](../occupations/electrical-and-electronics-repairers-commercial-and-industrial-equipment/record.json) |
+| Occupation | Electrical and Electronics Repairers, Powerhouse, Substation, and Relay | [Markdown](../occupations/electrical-and-electronics-repairers-powerhouse-substation-and-relay/README.md) | [JSON](../occupations/electrical-and-electronics-repairers-powerhouse-substation-and-relay/record.json) |
+| Occupation | Electricians | [Markdown](../occupations/electricians/README.md) | [JSON](../occupations/electricians/record.json) |
+| Occupation | Electro-Mechanical and Mechatronics Technologists and Technicians | [Markdown](../occupations/electro-mechanical-and-mechatronics-technologists-and-technicians/README.md) | [JSON](../occupations/electro-mechanical-and-mechatronics-technologists-and-technicians/record.json) |
+| Occupation | Electromechanical Equipment Assemblers | [Markdown](../occupations/electromechanical-equipment-assemblers/README.md) | [JSON](../occupations/electromechanical-equipment-assemblers/record.json) |
+| Occupation | Electronic Equipment Installers and Repairers, Motor Vehicles | [Markdown](../occupations/electronic-equipment-installers-and-repairers-motor-vehicles/README.md) | [JSON](../occupations/electronic-equipment-installers-and-repairers-motor-vehicles/record.json) |
+| Occupation | Electronics Engineers, Except Computer | [Markdown](../occupations/electronics-engineers-except-computer/README.md) | [JSON](../occupations/electronics-engineers-except-computer/record.json) |
+| Occupation | Elementary School Teachers, Except Special Education | [Markdown](../occupations/elementary-school-teachers-except-special-education/README.md) | [JSON](../occupations/elementary-school-teachers-except-special-education/record.json) |
+| Occupation | Elevator and Escalator Installers and Repairers | [Markdown](../occupations/elevator-and-escalator-installers-and-repairers/README.md) | [JSON](../occupations/elevator-and-escalator-installers-and-repairers/record.json) |
+| Occupation | Eligibility Interviewers, Government Programs | [Markdown](../occupations/eligibility-interviewers-government-programs/README.md) | [JSON](../occupations/eligibility-interviewers-government-programs/record.json) |
+| Occupation | Embalmers | [Markdown](../occupations/embalmers/README.md) | [JSON](../occupations/embalmers/record.json) |
+| Occupation | Emergency Management Directors | [Markdown](../occupations/emergency-management-directors/README.md) | [JSON](../occupations/emergency-management-directors/record.json) |
+| Occupation | Emergency Medical Technicians | [Markdown](../occupations/emergency-medical-technicians/README.md) | [JSON](../occupations/emergency-medical-technicians/record.json) |
+| Occupation | Emergency Medicine Physicians | [Markdown](../occupations/emergency-medicine-physicians/README.md) | [JSON](../occupations/emergency-medicine-physicians/record.json) |
+| Occupation | Endoscopy Technicians | [Markdown](../occupations/endoscopy-technicians/README.md) | [JSON](../occupations/endoscopy-technicians/record.json) |
+| Occupation | Energy Auditors | [Markdown](../occupations/energy-auditors/README.md) | [JSON](../occupations/energy-auditors/record.json) |
+| Occupation | Energy Engineers, Except Wind and Solar | [Markdown](../occupations/energy-engineers-except-wind-and-solar/README.md) | [JSON](../occupations/energy-engineers-except-wind-and-solar/record.json) |
+| Occupation | Engine and Other Machine Assemblers | [Markdown](../occupations/engine-and-other-machine-assemblers/README.md) | [JSON](../occupations/engine-and-other-machine-assemblers/record.json) |
+| Occupation | Engineering Teachers, Postsecondary | [Markdown](../occupations/engineering-teachers-postsecondary/README.md) | [JSON](../occupations/engineering-teachers-postsecondary/record.json) |
+| Occupation | Engineering Technologists and Technicians, Except Drafters, All Other | [Markdown](../occupations/engineering-technologists-and-technicians-except-drafters-all-other/README.md) | [JSON](../occupations/engineering-technologists-and-technicians-except-drafters-all-other/record.json) |
+| Occupation | Engineers, All Other | [Markdown](../occupations/engineers-all-other/README.md) | [JSON](../occupations/engineers-all-other/record.json) |
+| Occupation | English Language and Literature Teachers, Postsecondary | [Markdown](../occupations/english-language-and-literature-teachers-postsecondary/README.md) | [JSON](../occupations/english-language-and-literature-teachers-postsecondary/record.json) |
+| Occupation | Entertainers and Performers, Sports and Related Workers, All Other | [Markdown](../occupations/entertainers-and-performers-sports-and-related-workers-all-other/README.md) | [JSON](../occupations/entertainers-and-performers-sports-and-related-workers-all-other/record.json) |
+| Occupation | Entertainment Attendants and Related Workers, All Other | [Markdown](../occupations/entertainment-attendants-and-related-workers-all-other/README.md) | [JSON](../occupations/entertainment-attendants-and-related-workers-all-other/record.json) |
+| Occupation | Entertainment and Recreation Managers, Except Gambling | [Markdown](../occupations/entertainment-and-recreation-managers-except-gambling/README.md) | [JSON](../occupations/entertainment-and-recreation-managers-except-gambling/record.json) |
+| Occupation | Environmental Compliance Inspectors | [Markdown](../occupations/environmental-compliance-inspectors/README.md) | [JSON](../occupations/environmental-compliance-inspectors/record.json) |
+| Occupation | Environmental Economists | [Markdown](../occupations/environmental-economists/README.md) | [JSON](../occupations/environmental-economists/record.json) |
+| Occupation | Environmental Engineering Technologists and Technicians | [Markdown](../occupations/environmental-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/environmental-engineering-technologists-and-technicians/record.json) |
+| Occupation | Environmental Engineers | [Markdown](../occupations/environmental-engineers/README.md) | [JSON](../occupations/environmental-engineers/record.json) |
+| Occupation | Environmental Restoration Planners | [Markdown](../occupations/environmental-restoration-planners/README.md) | [JSON](../occupations/environmental-restoration-planners/record.json) |
+| Occupation | Environmental Science Teachers, Postsecondary | [Markdown](../occupations/environmental-science-teachers-postsecondary/README.md) | [JSON](../occupations/environmental-science-teachers-postsecondary/record.json) |
+| Occupation | Environmental Science and Protection Technicians, Including Health | [Markdown](../occupations/environmental-science-and-protection-technicians-including-health/README.md) | [JSON](../occupations/environmental-science-and-protection-technicians-including-health/record.json) |
+| Occupation | Environmental Scientists and Specialists, Including Health | [Markdown](../occupations/environmental-scientists-and-specialists-including-health/README.md) | [JSON](../occupations/environmental-scientists-and-specialists-including-health/record.json) |
+| Occupation | Epidemiologists | [Markdown](../occupations/epidemiologists/README.md) | [JSON](../occupations/epidemiologists/record.json) |
+| Occupation | Equal Opportunity Representatives and Officers | [Markdown](../occupations/equal-opportunity-representatives-and-officers/README.md) | [JSON](../occupations/equal-opportunity-representatives-and-officers/record.json) |
+| Occupation | Etchers and Engravers | [Markdown](../occupations/etchers-and-engravers/README.md) | [JSON](../occupations/etchers-and-engravers/record.json) |
+| Occupation | Excavating and Loading Machine and Dragline Operators, Surface Mining | [Markdown](../occupations/excavating-and-loading-machine-and-dragline-operators-surface-mining/README.md) | [JSON](../occupations/excavating-and-loading-machine-and-dragline-operators-surface-mining/record.json) |
+| Occupation | Executive Secretaries and Executive Administrative Assistants | [Markdown](../occupations/executive-secretaries-and-executive-administrative-assistants/README.md) | [JSON](../occupations/executive-secretaries-and-executive-administrative-assistants/record.json) |
+| Occupation | Exercise Physiologists | [Markdown](../occupations/exercise-physiologists/README.md) | [JSON](../occupations/exercise-physiologists/record.json) |
+| Occupation | Exercise Trainers and Group Fitness Instructors | [Markdown](../occupations/exercise-trainers-and-group-fitness-instructors/README.md) | [JSON](../occupations/exercise-trainers-and-group-fitness-instructors/record.json) |
+| Occupation | Explosives Workers, Ordnance Handling Experts, and Blasters | [Markdown](../occupations/explosives-workers-ordnance-handling-experts-and-blasters/README.md) | [JSON](../occupations/explosives-workers-ordnance-handling-experts-and-blasters/record.json) |
+| Occupation | Extraction Workers, All Other | [Markdown](../occupations/extraction-workers-all-other/README.md) | [JSON](../occupations/extraction-workers-all-other/record.json) |
+| Occupation | Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers | [Markdown](../occupations/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers/README.md) | [JSON](../occupations/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers/record.json) |
+| Occupation | Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders | [Markdown](../occupations/extruding-forming-pressing-and-compacting-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/extruding-forming-pressing-and-compacting-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Fabric and Apparel Patternmakers | [Markdown](../occupations/fabric-and-apparel-patternmakers/README.md) | [JSON](../occupations/fabric-and-apparel-patternmakers/record.json) |
+| Occupation | Facilities Managers | [Markdown](../occupations/facilities-managers/README.md) | [JSON](../occupations/facilities-managers/record.json) |
+| Occupation | Fallers | [Markdown](../occupations/fallers/README.md) | [JSON](../occupations/fallers/record.json) |
+| Occupation | Family Medicine Physicians | [Markdown](../occupations/family-medicine-physicians/README.md) | [JSON](../occupations/family-medicine-physicians/record.json) |
+| Occupation | Family and Consumer Sciences Teachers, Postsecondary | [Markdown](../occupations/family-and-consumer-sciences-teachers-postsecondary/README.md) | [JSON](../occupations/family-and-consumer-sciences-teachers-postsecondary/record.json) |
+| Occupation | Farm Equipment Mechanics and Service Technicians | [Markdown](../occupations/farm-equipment-mechanics-and-service-technicians/README.md) | [JSON](../occupations/farm-equipment-mechanics-and-service-technicians/record.json) |
+| Occupation | Farm Labor Contractors | [Markdown](../occupations/farm-labor-contractors/README.md) | [JSON](../occupations/farm-labor-contractors/record.json) |
+| Occupation | Farm and Home Management Educators | [Markdown](../occupations/farm-and-home-management-educators/README.md) | [JSON](../occupations/farm-and-home-management-educators/record.json) |
+| Occupation | Farmers, Ranchers, and Other Agricultural Managers | [Markdown](../occupations/farmers-ranchers-and-other-agricultural-managers/README.md) | [JSON](../occupations/farmers-ranchers-and-other-agricultural-managers/record.json) |
+| Occupation | Farmworkers and Laborers, Crop, Nursery, and Greenhouse | [Markdown](../occupations/farmworkers-and-laborers-crop-nursery-and-greenhouse/README.md) | [JSON](../occupations/farmworkers-and-laborers-crop-nursery-and-greenhouse/record.json) |
+| Occupation | Farmworkers, Farm, Ranch, and Aquacultural Animals | [Markdown](../occupations/farmworkers-farm-ranch-and-aquacultural-animals/README.md) | [JSON](../occupations/farmworkers-farm-ranch-and-aquacultural-animals/record.json) |
+| Occupation | Fashion Designers | [Markdown](../occupations/fashion-designers/README.md) | [JSON](../occupations/fashion-designers/record.json) |
+| Occupation | Fast Food and Counter Workers | [Markdown](../occupations/fast-food-and-counter-workers/README.md) | [JSON](../occupations/fast-food-and-counter-workers/record.json) |
+| Occupation | Fence Erectors | [Markdown](../occupations/fence-erectors/README.md) | [JSON](../occupations/fence-erectors/record.json) |
+| Occupation | Fiberglass Laminators and Fabricators | [Markdown](../occupations/fiberglass-laminators-and-fabricators/README.md) | [JSON](../occupations/fiberglass-laminators-and-fabricators/record.json) |
+| Occupation | File Clerks | [Markdown](../occupations/file-clerks/README.md) | [JSON](../occupations/file-clerks/record.json) |
+| Occupation | Film and Video Editors | [Markdown](../occupations/film-and-video-editors/README.md) | [JSON](../occupations/film-and-video-editors/record.json) |
+| Occupation | Financial Clerks, All Other | [Markdown](../occupations/financial-clerks-all-other/README.md) | [JSON](../occupations/financial-clerks-all-other/record.json) |
+| Occupation | Financial Examiners | [Markdown](../occupations/financial-examiners/README.md) | [JSON](../occupations/financial-examiners/record.json) |
+| Occupation | Financial Managers | [Markdown](../occupations/financial-managers/README.md) | [JSON](../occupations/financial-managers/record.json) |
+| Occupation | Financial Quantitative Analysts | [Markdown](../occupations/financial-quantitative-analysts/README.md) | [JSON](../occupations/financial-quantitative-analysts/record.json) |
+| Occupation | Financial Risk Specialists | [Markdown](../occupations/financial-risk-specialists/README.md) | [JSON](../occupations/financial-risk-specialists/record.json) |
+| Occupation | Financial Specialists, All Other | [Markdown](../occupations/financial-specialists-all-other/README.md) | [JSON](../occupations/financial-specialists-all-other/record.json) |
+| Occupation | Financial and Investment Analysts | [Markdown](../occupations/financial-and-investment-analysts/README.md) | [JSON](../occupations/financial-and-investment-analysts/record.json) |
+| Occupation | Fine Artists, Including Painters, Sculptors, and Illustrators | [Markdown](../occupations/fine-artists-including-painters-sculptors-and-illustrators/README.md) | [JSON](../occupations/fine-artists-including-painters-sculptors-and-illustrators/record.json) |
+| Occupation | Fire Inspectors and Investigators | [Markdown](../occupations/fire-inspectors-and-investigators/README.md) | [JSON](../occupations/fire-inspectors-and-investigators/record.json) |
+| Occupation | Fire-Prevention and Protection Engineers | [Markdown](../occupations/fire-prevention-and-protection-engineers/README.md) | [JSON](../occupations/fire-prevention-and-protection-engineers/record.json) |
+| Occupation | Firefighters | [Markdown](../occupations/firefighters/README.md) | [JSON](../occupations/firefighters/record.json) |
+| Occupation | First-Line Supervisors of Air Crew Members | [Markdown](../occupations/first-line-supervisors-of-air-crew-members/README.md) | [JSON](../occupations/first-line-supervisors-of-air-crew-members/record.json) |
+| Occupation | First-Line Supervisors of All Other Tactical Operations Specialists | [Markdown](../occupations/first-line-supervisors-of-all-other-tactical-operations-specialists/README.md) | [JSON](../occupations/first-line-supervisors-of-all-other-tactical-operations-specialists/record.json) |
+| Occupation | First-Line Supervisors of Construction Trades and Extraction Workers | [Markdown](../occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/record.json) |
+| Occupation | First-Line Supervisors of Correctional Officers | [Markdown](../occupations/first-line-supervisors-of-correctional-officers/README.md) | [JSON](../occupations/first-line-supervisors-of-correctional-officers/record.json) |
+| Occupation | First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services | [Markdown](../occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/README.md) | [JSON](../occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/record.json) |
+| Occupation | First-Line Supervisors of Farming, Fishing, and Forestry Workers | [Markdown](../occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/record.json) |
+| Occupation | First-Line Supervisors of Firefighting and Prevention Workers | [Markdown](../occupations/first-line-supervisors-of-firefighting-and-prevention-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-firefighting-and-prevention-workers/record.json) |
+| Occupation | First-Line Supervisors of Food Preparation and Serving Workers | [Markdown](../occupations/first-line-supervisors-of-food-preparation-and-serving-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-food-preparation-and-serving-workers/record.json) |
+| Occupation | First-Line Supervisors of Gambling Services Workers | [Markdown](../occupations/first-line-supervisors-of-gambling-services-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-gambling-services-workers/record.json) |
+| Occupation | First-Line Supervisors of Helpers, Laborers, and Material Movers, Hand | [Markdown](../occupations/first-line-supervisors-of-helpers-laborers-and-material-movers-hand/README.md) | [JSON](../occupations/first-line-supervisors-of-helpers-laborers-and-material-movers-hand/record.json) |
+| Occupation | First-Line Supervisors of Housekeeping and Janitorial Workers | [Markdown](../occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/record.json) |
+| Occupation | First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers | [Markdown](../occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/record.json) |
+| Occupation | First-Line Supervisors of Material-Moving Machine and Vehicle Operators | [Markdown](../occupations/first-line-supervisors-of-material-moving-machine-and-vehicle-operators/README.md) | [JSON](../occupations/first-line-supervisors-of-material-moving-machine-and-vehicle-operators/record.json) |
+| Occupation | First-Line Supervisors of Mechanics, Installers, and Repairers | [Markdown](../occupations/first-line-supervisors-of-mechanics-installers-and-repairers/README.md) | [JSON](../occupations/first-line-supervisors-of-mechanics-installers-and-repairers/record.json) |
+| Occupation | First-Line Supervisors of Non-Retail Sales Workers | [Markdown](../occupations/first-line-supervisors-of-non-retail-sales-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-non-retail-sales-workers/record.json) |
+| Occupation | First-Line Supervisors of Office and Administrative Support Workers | [Markdown](../occupations/first-line-supervisors-of-office-and-administrative-support-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-office-and-administrative-support-workers/record.json) |
+| Occupation | First-Line Supervisors of Passenger Attendants | [Markdown](../occupations/first-line-supervisors-of-passenger-attendants/README.md) | [JSON](../occupations/first-line-supervisors-of-passenger-attendants/record.json) |
+| Occupation | First-Line Supervisors of Personal Service Workers | [Markdown](../occupations/first-line-supervisors-of-personal-service-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-personal-service-workers/record.json) |
+| Occupation | First-Line Supervisors of Police and Detectives | [Markdown](../occupations/first-line-supervisors-of-police-and-detectives/README.md) | [JSON](../occupations/first-line-supervisors-of-police-and-detectives/record.json) |
+| Occupation | First-Line Supervisors of Production and Operating Workers | [Markdown](../occupations/first-line-supervisors-of-production-and-operating-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-production-and-operating-workers/record.json) |
+| Occupation | First-Line Supervisors of Protective Service Workers, All Other | [Markdown](../occupations/first-line-supervisors-of-protective-service-workers-all-other/README.md) | [JSON](../occupations/first-line-supervisors-of-protective-service-workers-all-other/record.json) |
+| Occupation | First-Line Supervisors of Retail Sales Workers | [Markdown](../occupations/first-line-supervisors-of-retail-sales-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-retail-sales-workers/record.json) |
+| Occupation | First-Line Supervisors of Security Workers | [Markdown](../occupations/first-line-supervisors-of-security-workers/README.md) | [JSON](../occupations/first-line-supervisors-of-security-workers/record.json) |
+| Occupation | First-Line Supervisors of Transportation Workers, All Other | [Markdown](../occupations/first-line-supervisors-of-transportation-workers-all-other/README.md) | [JSON](../occupations/first-line-supervisors-of-transportation-workers-all-other/record.json) |
+| Occupation | First-Line Supervisors of Weapons Specialists/Crew Members | [Markdown](../occupations/first-line-supervisors-of-weapons-specialists-crew-members/README.md) | [JSON](../occupations/first-line-supervisors-of-weapons-specialists-crew-members/record.json) |
+| Occupation | Fish and Game Wardens | [Markdown](../occupations/fish-and-game-wardens/README.md) | [JSON](../occupations/fish-and-game-wardens/record.json) |
+| Occupation | Fishing and Hunting Workers | [Markdown](../occupations/fishing-and-hunting-workers/README.md) | [JSON](../occupations/fishing-and-hunting-workers/record.json) |
+| Occupation | Fitness and Wellness Coordinators | [Markdown](../occupations/fitness-and-wellness-coordinators/README.md) | [JSON](../occupations/fitness-and-wellness-coordinators/record.json) |
+| Occupation | Flight Attendants | [Markdown](../occupations/flight-attendants/README.md) | [JSON](../occupations/flight-attendants/record.json) |
+| Occupation | Floor Layers, Except Carpet, Wood, and Hard Tiles | [Markdown](../occupations/floor-layers-except-carpet-wood-and-hard-tiles/README.md) | [JSON](../occupations/floor-layers-except-carpet-wood-and-hard-tiles/record.json) |
+| Occupation | Floor Sanders and Finishers | [Markdown](../occupations/floor-sanders-and-finishers/README.md) | [JSON](../occupations/floor-sanders-and-finishers/record.json) |
+| Occupation | Floral Designers | [Markdown](../occupations/floral-designers/README.md) | [JSON](../occupations/floral-designers/record.json) |
+| Occupation | Food Batchmakers | [Markdown](../occupations/food-batchmakers/README.md) | [JSON](../occupations/food-batchmakers/record.json) |
+| Occupation | Food Cooking Machine Operators and Tenders | [Markdown](../occupations/food-cooking-machine-operators-and-tenders/README.md) | [JSON](../occupations/food-cooking-machine-operators-and-tenders/record.json) |
+| Occupation | Food Preparation Workers | [Markdown](../occupations/food-preparation-workers/README.md) | [JSON](../occupations/food-preparation-workers/record.json) |
+| Occupation | Food Preparation and Serving Related Workers, All Other | [Markdown](../occupations/food-preparation-and-serving-related-workers-all-other/README.md) | [JSON](../occupations/food-preparation-and-serving-related-workers-all-other/record.json) |
+| Occupation | Food Processing Workers, All Other | [Markdown](../occupations/food-processing-workers-all-other/README.md) | [JSON](../occupations/food-processing-workers-all-other/record.json) |
+| Occupation | Food Science Technicians | [Markdown](../occupations/food-science-technicians/README.md) | [JSON](../occupations/food-science-technicians/record.json) |
+| Occupation | Food Scientists and Technologists | [Markdown](../occupations/food-scientists-and-technologists/README.md) | [JSON](../occupations/food-scientists-and-technologists/record.json) |
+| Occupation | Food Servers, Nonrestaurant | [Markdown](../occupations/food-servers-nonrestaurant/README.md) | [JSON](../occupations/food-servers-nonrestaurant/record.json) |
+| Occupation | Food Service Managers | [Markdown](../occupations/food-service-managers/README.md) | [JSON](../occupations/food-service-managers/record.json) |
+| Occupation | Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders | [Markdown](../occupations/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders/README.md) | [JSON](../occupations/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders/record.json) |
+| Occupation | Foreign Language and Literature Teachers, Postsecondary | [Markdown](../occupations/foreign-language-and-literature-teachers-postsecondary/README.md) | [JSON](../occupations/foreign-language-and-literature-teachers-postsecondary/record.json) |
+| Occupation | Forensic Science Technicians | [Markdown](../occupations/forensic-science-technicians/README.md) | [JSON](../occupations/forensic-science-technicians/record.json) |
+| Occupation | Forest Fire Inspectors and Prevention Specialists | [Markdown](../occupations/forest-fire-inspectors-and-prevention-specialists/README.md) | [JSON](../occupations/forest-fire-inspectors-and-prevention-specialists/record.json) |
+| Occupation | Forest and Conservation Technicians | [Markdown](../occupations/forest-and-conservation-technicians/README.md) | [JSON](../occupations/forest-and-conservation-technicians/record.json) |
+| Occupation | Forest and Conservation Workers | [Markdown](../occupations/forest-and-conservation-workers/README.md) | [JSON](../occupations/forest-and-conservation-workers/record.json) |
+| Occupation | Foresters | [Markdown](../occupations/foresters/README.md) | [JSON](../occupations/foresters/record.json) |
+| Occupation | Forestry and Conservation Science Teachers, Postsecondary | [Markdown](../occupations/forestry-and-conservation-science-teachers-postsecondary/README.md) | [JSON](../occupations/forestry-and-conservation-science-teachers-postsecondary/record.json) |
+| Occupation | Forging Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/forging-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/forging-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Foundry Mold and Coremakers | [Markdown](../occupations/foundry-mold-and-coremakers/README.md) | [JSON](../occupations/foundry-mold-and-coremakers/record.json) |
+| Occupation | Fraud Examiners, Investigators and Analysts | [Markdown](../occupations/fraud-examiners-investigators-and-analysts/README.md) | [JSON](../occupations/fraud-examiners-investigators-and-analysts/record.json) |
+| Occupation | Freight Forwarders | [Markdown](../occupations/freight-forwarders/README.md) | [JSON](../occupations/freight-forwarders/record.json) |
+| Occupation | Fuel Cell Engineers | [Markdown](../occupations/fuel-cell-engineers/README.md) | [JSON](../occupations/fuel-cell-engineers/record.json) |
+| Occupation | Fundraisers | [Markdown](../occupations/fundraisers/README.md) | [JSON](../occupations/fundraisers/record.json) |
+| Occupation | Fundraising Managers | [Markdown](../occupations/fundraising-managers/README.md) | [JSON](../occupations/fundraising-managers/record.json) |
+| Occupation | Funeral Attendants | [Markdown](../occupations/funeral-attendants/README.md) | [JSON](../occupations/funeral-attendants/record.json) |
+| Occupation | Funeral Home Managers | [Markdown](../occupations/funeral-home-managers/README.md) | [JSON](../occupations/funeral-home-managers/record.json) |
+| Occupation | Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders | [Markdown](../occupations/furnace-kiln-oven-drier-and-kettle-operators-and-tenders/README.md) | [JSON](../occupations/furnace-kiln-oven-drier-and-kettle-operators-and-tenders/record.json) |
+| Occupation | Furniture Finishers | [Markdown](../occupations/furniture-finishers/README.md) | [JSON](../occupations/furniture-finishers/record.json) |
+| Occupation | Gambling Cage Workers | [Markdown](../occupations/gambling-cage-workers/README.md) | [JSON](../occupations/gambling-cage-workers/record.json) |
+| Occupation | Gambling Change Persons and Booth Cashiers | [Markdown](../occupations/gambling-change-persons-and-booth-cashiers/README.md) | [JSON](../occupations/gambling-change-persons-and-booth-cashiers/record.json) |
+| Occupation | Gambling Dealers | [Markdown](../occupations/gambling-dealers/README.md) | [JSON](../occupations/gambling-dealers/record.json) |
+| Occupation | Gambling Managers | [Markdown](../occupations/gambling-managers/README.md) | [JSON](../occupations/gambling-managers/record.json) |
+| Occupation | Gambling Service Workers, All Other | [Markdown](../occupations/gambling-service-workers-all-other/README.md) | [JSON](../occupations/gambling-service-workers-all-other/record.json) |
+| Occupation | Gambling Surveillance Officers and Gambling Investigators | [Markdown](../occupations/gambling-surveillance-officers-and-gambling-investigators/README.md) | [JSON](../occupations/gambling-surveillance-officers-and-gambling-investigators/record.json) |
+| Occupation | Gambling and Sports Book Writers and Runners | [Markdown](../occupations/gambling-and-sports-book-writers-and-runners/README.md) | [JSON](../occupations/gambling-and-sports-book-writers-and-runners/record.json) |
+| Occupation | Gas Compressor and Gas Pumping Station Operators | [Markdown](../occupations/gas-compressor-and-gas-pumping-station-operators/README.md) | [JSON](../occupations/gas-compressor-and-gas-pumping-station-operators/record.json) |
+| Occupation | Gas Plant Operators | [Markdown](../occupations/gas-plant-operators/README.md) | [JSON](../occupations/gas-plant-operators/record.json) |
+| Occupation | Gem and Diamond Workers | [Markdown](../occupations/gem-and-diamond-workers/README.md) | [JSON](../occupations/gem-and-diamond-workers/record.json) |
+| Occupation | General Internal Medicine Physicians | [Markdown](../occupations/general-internal-medicine-physicians/README.md) | [JSON](../occupations/general-internal-medicine-physicians/record.json) |
+| Occupation | General and Operations Managers | [Markdown](../occupations/general-and-operations-managers/README.md) | [JSON](../occupations/general-and-operations-managers/record.json) |
+| Occupation | Genetic Counselors | [Markdown](../occupations/genetic-counselors/README.md) | [JSON](../occupations/genetic-counselors/record.json) |
+| Occupation | Geneticists | [Markdown](../occupations/geneticists/README.md) | [JSON](../occupations/geneticists/record.json) |
+| Occupation | Geodetic Surveyors | [Markdown](../occupations/geodetic-surveyors/README.md) | [JSON](../occupations/geodetic-surveyors/record.json) |
+| Occupation | Geographers | [Markdown](../occupations/geographers/README.md) | [JSON](../occupations/geographers/record.json) |
+| Occupation | Geographic Information Systems Technologists and Technicians | [Markdown](../occupations/geographic-information-systems-technologists-and-technicians/README.md) | [JSON](../occupations/geographic-information-systems-technologists-and-technicians/record.json) |
+| Occupation | Geography Teachers, Postsecondary | [Markdown](../occupations/geography-teachers-postsecondary/README.md) | [JSON](../occupations/geography-teachers-postsecondary/record.json) |
+| Occupation | Geological Technicians, Except Hydrologic Technicians | [Markdown](../occupations/geological-technicians-except-hydrologic-technicians/README.md) | [JSON](../occupations/geological-technicians-except-hydrologic-technicians/record.json) |
+| Occupation | Geoscientists, Except Hydrologists and Geographers | [Markdown](../occupations/geoscientists-except-hydrologists-and-geographers/README.md) | [JSON](../occupations/geoscientists-except-hydrologists-and-geographers/record.json) |
+| Occupation | Geothermal Production Managers | [Markdown](../occupations/geothermal-production-managers/README.md) | [JSON](../occupations/geothermal-production-managers/record.json) |
+| Occupation | Geothermal Technicians | [Markdown](../occupations/geothermal-technicians/README.md) | [JSON](../occupations/geothermal-technicians/record.json) |
+| Occupation | Glass Blowers, Molders, Benders, and Finishers | [Markdown](../occupations/glass-blowers-molders-benders-and-finishers/README.md) | [JSON](../occupations/glass-blowers-molders-benders-and-finishers/record.json) |
+| Occupation | Glaziers | [Markdown](../occupations/glaziers/README.md) | [JSON](../occupations/glaziers/record.json) |
+| Occupation | Government Property Inspectors and Investigators | [Markdown](../occupations/government-property-inspectors-and-investigators/README.md) | [JSON](../occupations/government-property-inspectors-and-investigators/record.json) |
+| Occupation | Graders and Sorters, Agricultural Products | [Markdown](../occupations/graders-and-sorters-agricultural-products/README.md) | [JSON](../occupations/graders-and-sorters-agricultural-products/record.json) |
+| Occupation | Graphic Designers | [Markdown](../occupations/graphic-designers/README.md) | [JSON](../occupations/graphic-designers/record.json) |
+| Occupation | Grinding and Polishing Workers, Hand | [Markdown](../occupations/grinding-and-polishing-workers-hand/README.md) | [JSON](../occupations/grinding-and-polishing-workers-hand/record.json) |
+| Occupation | Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Grounds Maintenance Workers, All Other | [Markdown](../occupations/grounds-maintenance-workers-all-other/README.md) | [JSON](../occupations/grounds-maintenance-workers-all-other/record.json) |
+| Occupation | Hairdressers, Hairstylists, and Cosmetologists | [Markdown](../occupations/hairdressers-hairstylists-and-cosmetologists/README.md) | [JSON](../occupations/hairdressers-hairstylists-and-cosmetologists/record.json) |
+| Occupation | Hazardous Materials Removal Workers | [Markdown](../occupations/hazardous-materials-removal-workers/README.md) | [JSON](../occupations/hazardous-materials-removal-workers/record.json) |
+| Occupation | Health Education Specialists | [Markdown](../occupations/health-education-specialists/README.md) | [JSON](../occupations/health-education-specialists/record.json) |
+| Occupation | Health Informatics Specialists | [Markdown](../occupations/health-informatics-specialists/README.md) | [JSON](../occupations/health-informatics-specialists/record.json) |
+| Occupation | Health Information Technologists and Medical Registrars | [Markdown](../occupations/health-information-technologists-and-medical-registrars/README.md) | [JSON](../occupations/health-information-technologists-and-medical-registrars/record.json) |
+| Occupation | Health Specialties Teachers, Postsecondary | [Markdown](../occupations/health-specialties-teachers-postsecondary/README.md) | [JSON](../occupations/health-specialties-teachers-postsecondary/record.json) |
+| Occupation | Health Technologists and Technicians, All Other | [Markdown](../occupations/health-technologists-and-technicians-all-other/README.md) | [JSON](../occupations/health-technologists-and-technicians-all-other/record.json) |
+| Occupation | Health and Safety Engineers, Except Mining Safety Engineers and Inspectors | [Markdown](../occupations/health-and-safety-engineers-except-mining-safety-engineers-and-inspectors/README.md) | [JSON](../occupations/health-and-safety-engineers-except-mining-safety-engineers-and-inspectors/record.json) |
+| Occupation | Healthcare Diagnosing or Treating Practitioners, All Other | [Markdown](../occupations/healthcare-diagnosing-or-treating-practitioners-all-other/README.md) | [JSON](../occupations/healthcare-diagnosing-or-treating-practitioners-all-other/record.json) |
+| Occupation | Healthcare Practitioners and Technical Workers, All Other | [Markdown](../occupations/healthcare-practitioners-and-technical-workers-all-other/README.md) | [JSON](../occupations/healthcare-practitioners-and-technical-workers-all-other/record.json) |
+| Occupation | Healthcare Social Workers | [Markdown](../occupations/healthcare-social-workers/README.md) | [JSON](../occupations/healthcare-social-workers/record.json) |
+| Occupation | Healthcare Support Workers, All Other | [Markdown](../occupations/healthcare-support-workers-all-other/README.md) | [JSON](../occupations/healthcare-support-workers-all-other/record.json) |
+| Occupation | Hearing Aid Specialists | [Markdown](../occupations/hearing-aid-specialists/README.md) | [JSON](../occupations/hearing-aid-specialists/record.json) |
+| Occupation | Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Heating, Air Conditioning, and Refrigeration Mechanics and Installers | [Markdown](../occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/README.md) | [JSON](../occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/record.json) |
+| Occupation | Heavy and Tractor-Trailer Truck Drivers | [Markdown](../occupations/heavy-and-tractor-trailer-truck-drivers/README.md) | [JSON](../occupations/heavy-and-tractor-trailer-truck-drivers/record.json) |
+| Occupation | Helpers, Construction Trades, All Other | [Markdown](../occupations/helpers-construction-trades-all-other/README.md) | [JSON](../occupations/helpers-construction-trades-all-other/record.json) |
+| Occupation | Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters | [Markdown](../occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/README.md) | [JSON](../occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/record.json) |
+| Occupation | Helpers--Carpenters | [Markdown](../occupations/helpers-carpenters/README.md) | [JSON](../occupations/helpers-carpenters/record.json) |
+| Occupation | Helpers--Electricians | [Markdown](../occupations/helpers-electricians/README.md) | [JSON](../occupations/helpers-electricians/record.json) |
+| Occupation | Helpers--Extraction Workers | [Markdown](../occupations/helpers-extraction-workers/README.md) | [JSON](../occupations/helpers-extraction-workers/record.json) |
+| Occupation | Helpers--Installation, Maintenance, and Repair Workers | [Markdown](../occupations/helpers-installation-maintenance-and-repair-workers/README.md) | [JSON](../occupations/helpers-installation-maintenance-and-repair-workers/record.json) |
+| Occupation | Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons | [Markdown](../occupations/helpers-painters-paperhangers-plasterers-and-stucco-masons/README.md) | [JSON](../occupations/helpers-painters-paperhangers-plasterers-and-stucco-masons/record.json) |
+| Occupation | Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters | [Markdown](../occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/README.md) | [JSON](../occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/record.json) |
+| Occupation | Helpers--Production Workers | [Markdown](../occupations/helpers-production-workers/README.md) | [JSON](../occupations/helpers-production-workers/record.json) |
+| Occupation | Helpers--Roofers | [Markdown](../occupations/helpers-roofers/README.md) | [JSON](../occupations/helpers-roofers/record.json) |
+| Occupation | Highway Maintenance Workers | [Markdown](../occupations/highway-maintenance-workers/README.md) | [JSON](../occupations/highway-maintenance-workers/record.json) |
+| Occupation | Histology Technicians | [Markdown](../occupations/histology-technicians/README.md) | [JSON](../occupations/histology-technicians/record.json) |
+| Occupation | Historians | [Markdown](../occupations/historians/README.md) | [JSON](../occupations/historians/record.json) |
+| Occupation | History Teachers, Postsecondary | [Markdown](../occupations/history-teachers-postsecondary/README.md) | [JSON](../occupations/history-teachers-postsecondary/record.json) |
+| Occupation | Histotechnologists | [Markdown](../occupations/histotechnologists/README.md) | [JSON](../occupations/histotechnologists/record.json) |
+| Occupation | Hoist and Winch Operators | [Markdown](../occupations/hoist-and-winch-operators/README.md) | [JSON](../occupations/hoist-and-winch-operators/record.json) |
+| Occupation | Home Appliance Repairers | [Markdown](../occupations/home-appliance-repairers/README.md) | [JSON](../occupations/home-appliance-repairers/record.json) |
+| Occupation | Home Health Aides | [Markdown](../occupations/home-health-aides/README.md) | [JSON](../occupations/home-health-aides/record.json) |
+| Occupation | Hospitalists | [Markdown](../occupations/hospitalists/README.md) | [JSON](../occupations/hospitalists/record.json) |
+| Occupation | Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop | [Markdown](../occupations/hosts-and-hostesses-restaurant-lounge-and-coffee-shop/README.md) | [JSON](../occupations/hosts-and-hostesses-restaurant-lounge-and-coffee-shop/record.json) |
+| Occupation | Hotel, Motel, and Resort Desk Clerks | [Markdown](../occupations/hotel-motel-and-resort-desk-clerks/README.md) | [JSON](../occupations/hotel-motel-and-resort-desk-clerks/record.json) |
+| Occupation | Human Factors Engineers and Ergonomists | [Markdown](../occupations/human-factors-engineers-and-ergonomists/README.md) | [JSON](../occupations/human-factors-engineers-and-ergonomists/record.json) |
+| Occupation | Human Resources Assistants, Except Payroll and Timekeeping | [Markdown](../occupations/human-resources-assistants-except-payroll-and-timekeeping/README.md) | [JSON](../occupations/human-resources-assistants-except-payroll-and-timekeeping/record.json) |
+| Occupation | Human Resources Managers | [Markdown](../occupations/human-resources-managers/README.md) | [JSON](../occupations/human-resources-managers/record.json) |
+| Occupation | Human Resources Specialists | [Markdown](../occupations/human-resources-specialists/README.md) | [JSON](../occupations/human-resources-specialists/record.json) |
+| Occupation | Hydroelectric Plant Technicians | [Markdown](../occupations/hydroelectric-plant-technicians/README.md) | [JSON](../occupations/hydroelectric-plant-technicians/record.json) |
+| Occupation | Hydroelectric Production Managers | [Markdown](../occupations/hydroelectric-production-managers/README.md) | [JSON](../occupations/hydroelectric-production-managers/record.json) |
+| Occupation | Hydrologic Technicians | [Markdown](../occupations/hydrologic-technicians/README.md) | [JSON](../occupations/hydrologic-technicians/record.json) |
+| Occupation | Hydrologists | [Markdown](../occupations/hydrologists/README.md) | [JSON](../occupations/hydrologists/record.json) |
+| Occupation | Industrial Ecologists | [Markdown](../occupations/industrial-ecologists/README.md) | [JSON](../occupations/industrial-ecologists/record.json) |
+| Occupation | Industrial Engineering Technologists and Technicians | [Markdown](../occupations/industrial-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/industrial-engineering-technologists-and-technicians/record.json) |
+| Occupation | Industrial Engineers | [Markdown](../occupations/industrial-engineers/README.md) | [JSON](../occupations/industrial-engineers/record.json) |
+| Occupation | Industrial Machinery Mechanics | [Markdown](../occupations/industrial-machinery-mechanics/README.md) | [JSON](../occupations/industrial-machinery-mechanics/record.json) |
+| Occupation | Industrial Production Managers | [Markdown](../occupations/industrial-production-managers/README.md) | [JSON](../occupations/industrial-production-managers/record.json) |
+| Occupation | Industrial Truck and Tractor Operators | [Markdown](../occupations/industrial-truck-and-tractor-operators/README.md) | [JSON](../occupations/industrial-truck-and-tractor-operators/record.json) |
+| Occupation | Industrial-Organizational Psychologists | [Markdown](../occupations/industrial-organizational-psychologists/README.md) | [JSON](../occupations/industrial-organizational-psychologists/record.json) |
+| Occupation | Infantry | [Markdown](../occupations/infantry/README.md) | [JSON](../occupations/infantry/record.json) |
+| Occupation | Infantry Officers | [Markdown](../occupations/infantry-officers/README.md) | [JSON](../occupations/infantry-officers/record.json) |
+| Occupation | Information Security Analysts | [Markdown](../occupations/information-security-analysts/README.md) | [JSON](../occupations/information-security-analysts/record.json) |
+| Occupation | Information Security Engineers | [Markdown](../occupations/information-security-engineers/README.md) | [JSON](../occupations/information-security-engineers/record.json) |
+| Occupation | Information Technology Project Managers | [Markdown](../occupations/information-technology-project-managers/README.md) | [JSON](../occupations/information-technology-project-managers/record.json) |
+| Occupation | Information and Record Clerks, All Other | [Markdown](../occupations/information-and-record-clerks-all-other/README.md) | [JSON](../occupations/information-and-record-clerks-all-other/record.json) |
+| Occupation | Inspectors, Testers, Sorters, Samplers, and Weighers | [Markdown](../occupations/inspectors-testers-sorters-samplers-and-weighers/README.md) | [JSON](../occupations/inspectors-testers-sorters-samplers-and-weighers/record.json) |
+| Occupation | Installation, Maintenance, and Repair Workers, All Other | [Markdown](../occupations/installation-maintenance-and-repair-workers-all-other/README.md) | [JSON](../occupations/installation-maintenance-and-repair-workers-all-other/record.json) |
+| Occupation | Instructional Coordinators | [Markdown](../occupations/instructional-coordinators/README.md) | [JSON](../occupations/instructional-coordinators/record.json) |
+| Occupation | Insulation Workers, Floor, Ceiling, and Wall | [Markdown](../occupations/insulation-workers-floor-ceiling-and-wall/README.md) | [JSON](../occupations/insulation-workers-floor-ceiling-and-wall/record.json) |
+| Occupation | Insulation Workers, Mechanical | [Markdown](../occupations/insulation-workers-mechanical/README.md) | [JSON](../occupations/insulation-workers-mechanical/record.json) |
+| Occupation | Insurance Appraisers, Auto Damage | [Markdown](../occupations/insurance-appraisers-auto-damage/README.md) | [JSON](../occupations/insurance-appraisers-auto-damage/record.json) |
+| Occupation | Insurance Claims and Policy Processing Clerks | [Markdown](../occupations/insurance-claims-and-policy-processing-clerks/README.md) | [JSON](../occupations/insurance-claims-and-policy-processing-clerks/record.json) |
+| Occupation | Insurance Sales Agents | [Markdown](../occupations/insurance-sales-agents/README.md) | [JSON](../occupations/insurance-sales-agents/record.json) |
+| Occupation | Insurance Underwriters | [Markdown](../occupations/insurance-underwriters/README.md) | [JSON](../occupations/insurance-underwriters/record.json) |
+| Occupation | Intelligence Analysts | [Markdown](../occupations/intelligence-analysts/README.md) | [JSON](../occupations/intelligence-analysts/record.json) |
+| Occupation | Interior Designers | [Markdown](../occupations/interior-designers/README.md) | [JSON](../occupations/interior-designers/record.json) |
+| Occupation | Interpreters and Translators | [Markdown](../occupations/interpreters-and-translators/README.md) | [JSON](../occupations/interpreters-and-translators/record.json) |
+| Occupation | Interviewers, Except Eligibility and Loan | [Markdown](../occupations/interviewers-except-eligibility-and-loan/README.md) | [JSON](../occupations/interviewers-except-eligibility-and-loan/record.json) |
+| Occupation | Investment Fund Managers | [Markdown](../occupations/investment-fund-managers/README.md) | [JSON](../occupations/investment-fund-managers/record.json) |
+| Occupation | Janitors and Cleaners, Except Maids and Housekeeping Cleaners | [Markdown](../occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/README.md) | [JSON](../occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/record.json) |
+| Occupation | Jewelers and Precious Stone and Metal Workers | [Markdown](../occupations/jewelers-and-precious-stone-and-metal-workers/README.md) | [JSON](../occupations/jewelers-and-precious-stone-and-metal-workers/record.json) |
+| Occupation | Judges, Magistrate Judges, and Magistrates | [Markdown](../occupations/judges-magistrate-judges-and-magistrates/README.md) | [JSON](../occupations/judges-magistrate-judges-and-magistrates/record.json) |
+| Occupation | Judicial Law Clerks | [Markdown](../occupations/judicial-law-clerks/README.md) | [JSON](../occupations/judicial-law-clerks/record.json) |
+| Occupation | Kindergarten Teachers, Except Special Education | [Markdown](../occupations/kindergarten-teachers-except-special-education/README.md) | [JSON](../occupations/kindergarten-teachers-except-special-education/record.json) |
+| Occupation | Labor Relations Specialists | [Markdown](../occupations/labor-relations-specialists/README.md) | [JSON](../occupations/labor-relations-specialists/record.json) |
+| Occupation | Laborers and Freight, Stock, and Material Movers, Hand | [Markdown](../occupations/laborers-and-freight-stock-and-material-movers-hand/README.md) | [JSON](../occupations/laborers-and-freight-stock-and-material-movers-hand/record.json) |
+| Occupation | Landscape Architects | [Markdown](../occupations/landscape-architects/README.md) | [JSON](../occupations/landscape-architects/record.json) |
+| Occupation | Landscaping and Groundskeeping Workers | [Markdown](../occupations/landscaping-and-groundskeeping-workers/README.md) | [JSON](../occupations/landscaping-and-groundskeeping-workers/record.json) |
+| Occupation | Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Laundry and Dry-Cleaning Workers | [Markdown](../occupations/laundry-and-dry-cleaning-workers/README.md) | [JSON](../occupations/laundry-and-dry-cleaning-workers/record.json) |
+| Occupation | Law Teachers, Postsecondary | [Markdown](../occupations/law-teachers-postsecondary/README.md) | [JSON](../occupations/law-teachers-postsecondary/record.json) |
+| Occupation | Lawyers | [Markdown](../occupations/lawyers/README.md) | [JSON](../occupations/lawyers/record.json) |
+| Occupation | Layout Workers, Metal and Plastic | [Markdown](../occupations/layout-workers-metal-and-plastic/README.md) | [JSON](../occupations/layout-workers-metal-and-plastic/record.json) |
+| Occupation | Legal Secretaries and Administrative Assistants | [Markdown](../occupations/legal-secretaries-and-administrative-assistants/README.md) | [JSON](../occupations/legal-secretaries-and-administrative-assistants/record.json) |
+| Occupation | Legal Support Workers, All Other | [Markdown](../occupations/legal-support-workers-all-other/README.md) | [JSON](../occupations/legal-support-workers-all-other/record.json) |
+| Occupation | Legislators | [Markdown](../occupations/legislators/README.md) | [JSON](../occupations/legislators/record.json) |
+| Occupation | Librarians and Media Collections Specialists | [Markdown](../occupations/librarians-and-media-collections-specialists/README.md) | [JSON](../occupations/librarians-and-media-collections-specialists/record.json) |
+| Occupation | Library Assistants, Clerical | [Markdown](../occupations/library-assistants-clerical/README.md) | [JSON](../occupations/library-assistants-clerical/record.json) |
+| Occupation | Library Science Teachers, Postsecondary | [Markdown](../occupations/library-science-teachers-postsecondary/README.md) | [JSON](../occupations/library-science-teachers-postsecondary/record.json) |
+| Occupation | Library Technicians | [Markdown](../occupations/library-technicians/README.md) | [JSON](../occupations/library-technicians/record.json) |
+| Occupation | Licensed Practical and Licensed Vocational Nurses | [Markdown](../occupations/licensed-practical-and-licensed-vocational-nurses/README.md) | [JSON](../occupations/licensed-practical-and-licensed-vocational-nurses/record.json) |
+| Occupation | Life Scientists, All Other | [Markdown](../occupations/life-scientists-all-other/README.md) | [JSON](../occupations/life-scientists-all-other/record.json) |
+| Occupation | Life, Physical, and Social Science Technicians, All Other | [Markdown](../occupations/life-physical-and-social-science-technicians-all-other/README.md) | [JSON](../occupations/life-physical-and-social-science-technicians-all-other/record.json) |
+| Occupation | Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers | [Markdown](../occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/README.md) | [JSON](../occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/record.json) |
+| Occupation | Light Truck Drivers | [Markdown](../occupations/light-truck-drivers/README.md) | [JSON](../occupations/light-truck-drivers/record.json) |
+| Occupation | Lighting Technicians | [Markdown](../occupations/lighting-technicians/README.md) | [JSON](../occupations/lighting-technicians/record.json) |
+| Occupation | Loading and Moving Machine Operators, Underground Mining | [Markdown](../occupations/loading-and-moving-machine-operators-underground-mining/README.md) | [JSON](../occupations/loading-and-moving-machine-operators-underground-mining/record.json) |
+| Occupation | Loan Interviewers and Clerks | [Markdown](../occupations/loan-interviewers-and-clerks/README.md) | [JSON](../occupations/loan-interviewers-and-clerks/record.json) |
+| Occupation | Loan Officers | [Markdown](../occupations/loan-officers/README.md) | [JSON](../occupations/loan-officers/record.json) |
+| Occupation | Locker Room, Coatroom, and Dressing Room Attendants | [Markdown](../occupations/locker-room-coatroom-and-dressing-room-attendants/README.md) | [JSON](../occupations/locker-room-coatroom-and-dressing-room-attendants/record.json) |
+| Occupation | Locksmiths and Safe Repairers | [Markdown](../occupations/locksmiths-and-safe-repairers/README.md) | [JSON](../occupations/locksmiths-and-safe-repairers/record.json) |
+| Occupation | Locomotive Engineers | [Markdown](../occupations/locomotive-engineers/README.md) | [JSON](../occupations/locomotive-engineers/record.json) |
+| Occupation | Lodging Managers | [Markdown](../occupations/lodging-managers/README.md) | [JSON](../occupations/lodging-managers/record.json) |
+| Occupation | Log Graders and Scalers | [Markdown](../occupations/log-graders-and-scalers/README.md) | [JSON](../occupations/log-graders-and-scalers/record.json) |
+| Occupation | Logging Equipment Operators | [Markdown](../occupations/logging-equipment-operators/README.md) | [JSON](../occupations/logging-equipment-operators/record.json) |
+| Occupation | Logging Workers, All Other | [Markdown](../occupations/logging-workers-all-other/README.md) | [JSON](../occupations/logging-workers-all-other/record.json) |
+| Occupation | Logisticians | [Markdown](../occupations/logisticians/README.md) | [JSON](../occupations/logisticians/record.json) |
+| Occupation | Logistics Analysts | [Markdown](../occupations/logistics-analysts/README.md) | [JSON](../occupations/logistics-analysts/record.json) |
+| Occupation | Logistics Engineers | [Markdown](../occupations/logistics-engineers/README.md) | [JSON](../occupations/logistics-engineers/record.json) |
+| Occupation | Loss Prevention Managers | [Markdown](../occupations/loss-prevention-managers/README.md) | [JSON](../occupations/loss-prevention-managers/record.json) |
+| Occupation | Low Vision Therapists, Orientation and Mobility Specialists, and Vision Rehabilitation Therapists | [Markdown](../occupations/low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists/README.md) | [JSON](../occupations/low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists/record.json) |
+| Occupation | Machine Feeders and Offbearers | [Markdown](../occupations/machine-feeders-and-offbearers/README.md) | [JSON](../occupations/machine-feeders-and-offbearers/record.json) |
+| Occupation | Machinists | [Markdown](../occupations/machinists/README.md) | [JSON](../occupations/machinists/record.json) |
+| Occupation | Magnetic Resonance Imaging Technologists | [Markdown](../occupations/magnetic-resonance-imaging-technologists/README.md) | [JSON](../occupations/magnetic-resonance-imaging-technologists/record.json) |
+| Occupation | Maids and Housekeeping Cleaners | [Markdown](../occupations/maids-and-housekeeping-cleaners/README.md) | [JSON](../occupations/maids-and-housekeeping-cleaners/record.json) |
+| Occupation | Mail Clerks and Mail Machine Operators, Except Postal Service | [Markdown](../occupations/mail-clerks-and-mail-machine-operators-except-postal-service/README.md) | [JSON](../occupations/mail-clerks-and-mail-machine-operators-except-postal-service/record.json) |
+| Occupation | Maintenance Workers, Machinery | [Markdown](../occupations/maintenance-workers-machinery/README.md) | [JSON](../occupations/maintenance-workers-machinery/record.json) |
+| Occupation | Maintenance and Repair Workers, General | [Markdown](../occupations/maintenance-and-repair-workers-general/README.md) | [JSON](../occupations/maintenance-and-repair-workers-general/record.json) |
+| Occupation | Makeup Artists, Theatrical and Performance | [Markdown](../occupations/makeup-artists-theatrical-and-performance/README.md) | [JSON](../occupations/makeup-artists-theatrical-and-performance/record.json) |
+| Occupation | Management Analysts | [Markdown](../occupations/management-analysts/README.md) | [JSON](../occupations/management-analysts/record.json) |
+| Occupation | Managers, All Other | [Markdown](../occupations/managers-all-other/README.md) | [JSON](../occupations/managers-all-other/record.json) |
+| Occupation | Manicurists and Pedicurists | [Markdown](../occupations/manicurists-and-pedicurists/README.md) | [JSON](../occupations/manicurists-and-pedicurists/record.json) |
+| Occupation | Manufactured Building and Mobile Home Installers | [Markdown](../occupations/manufactured-building-and-mobile-home-installers/README.md) | [JSON](../occupations/manufactured-building-and-mobile-home-installers/record.json) |
+| Occupation | Manufacturing Engineers | [Markdown](../occupations/manufacturing-engineers/README.md) | [JSON](../occupations/manufacturing-engineers/record.json) |
+| Occupation | Marine Engineers and Naval Architects | [Markdown](../occupations/marine-engineers-and-naval-architects/README.md) | [JSON](../occupations/marine-engineers-and-naval-architects/record.json) |
+| Occupation | Market Research Analysts and Marketing Specialists | [Markdown](../occupations/market-research-analysts-and-marketing-specialists/README.md) | [JSON](../occupations/market-research-analysts-and-marketing-specialists/record.json) |
+| Occupation | Marketing Managers | [Markdown](../occupations/marketing-managers/README.md) | [JSON](../occupations/marketing-managers/record.json) |
+| Occupation | Marriage and Family Therapists | [Markdown](../occupations/marriage-and-family-therapists/README.md) | [JSON](../occupations/marriage-and-family-therapists/record.json) |
+| Occupation | Massage Therapists | [Markdown](../occupations/massage-therapists/README.md) | [JSON](../occupations/massage-therapists/record.json) |
+| Occupation | Material Moving Workers, All Other | [Markdown](../occupations/material-moving-workers-all-other/README.md) | [JSON](../occupations/material-moving-workers-all-other/record.json) |
+| Occupation | Materials Engineers | [Markdown](../occupations/materials-engineers/README.md) | [JSON](../occupations/materials-engineers/record.json) |
+| Occupation | Materials Scientists | [Markdown](../occupations/materials-scientists/README.md) | [JSON](../occupations/materials-scientists/record.json) |
+| Occupation | Mathematical Science Occupations, All Other | [Markdown](../occupations/mathematical-science-occupations-all-other/README.md) | [JSON](../occupations/mathematical-science-occupations-all-other/record.json) |
+| Occupation | Mathematical Science Teachers, Postsecondary | [Markdown](../occupations/mathematical-science-teachers-postsecondary/README.md) | [JSON](../occupations/mathematical-science-teachers-postsecondary/record.json) |
+| Occupation | Mathematicians | [Markdown](../occupations/mathematicians/README.md) | [JSON](../occupations/mathematicians/record.json) |
+| Occupation | Meat, Poultry, and Fish Cutters and Trimmers | [Markdown](../occupations/meat-poultry-and-fish-cutters-and-trimmers/README.md) | [JSON](../occupations/meat-poultry-and-fish-cutters-and-trimmers/record.json) |
+| Occupation | Mechanical Door Repairers | [Markdown](../occupations/mechanical-door-repairers/README.md) | [JSON](../occupations/mechanical-door-repairers/record.json) |
+| Occupation | Mechanical Drafters | [Markdown](../occupations/mechanical-drafters/README.md) | [JSON](../occupations/mechanical-drafters/record.json) |
+| Occupation | Mechanical Engineering Technologists and Technicians | [Markdown](../occupations/mechanical-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/mechanical-engineering-technologists-and-technicians/record.json) |
+| Occupation | Mechanical Engineers | [Markdown](../occupations/mechanical-engineers/README.md) | [JSON](../occupations/mechanical-engineers/record.json) |
+| Occupation | Mechatronics Engineers | [Markdown](../occupations/mechatronics-engineers/README.md) | [JSON](../occupations/mechatronics-engineers/record.json) |
+| Occupation | Media Programming Directors | [Markdown](../occupations/media-programming-directors/README.md) | [JSON](../occupations/media-programming-directors/record.json) |
+| Occupation | Media Technical Directors/Managers | [Markdown](../occupations/media-technical-directors-managers/README.md) | [JSON](../occupations/media-technical-directors-managers/record.json) |
+| Occupation | Media and Communication Equipment Workers, All Other | [Markdown](../occupations/media-and-communication-equipment-workers-all-other/README.md) | [JSON](../occupations/media-and-communication-equipment-workers-all-other/record.json) |
+| Occupation | Media and Communication Workers, All Other | [Markdown](../occupations/media-and-communication-workers-all-other/README.md) | [JSON](../occupations/media-and-communication-workers-all-other/record.json) |
+| Occupation | Medical Appliance Technicians | [Markdown](../occupations/medical-appliance-technicians/README.md) | [JSON](../occupations/medical-appliance-technicians/record.json) |
+| Occupation | Medical Assistants | [Markdown](../occupations/medical-assistants/README.md) | [JSON](../occupations/medical-assistants/record.json) |
+| Occupation | Medical Dosimetrists | [Markdown](../occupations/medical-dosimetrists/README.md) | [JSON](../occupations/medical-dosimetrists/record.json) |
+| Occupation | Medical Equipment Preparers | [Markdown](../occupations/medical-equipment-preparers/README.md) | [JSON](../occupations/medical-equipment-preparers/record.json) |
+| Occupation | Medical Equipment Repairers | [Markdown](../occupations/medical-equipment-repairers/README.md) | [JSON](../occupations/medical-equipment-repairers/record.json) |
+| Occupation | Medical Records Specialists | [Markdown](../occupations/medical-records-specialists/README.md) | [JSON](../occupations/medical-records-specialists/record.json) |
+| Occupation | Medical Scientists, Except Epidemiologists | [Markdown](../occupations/medical-scientists-except-epidemiologists/README.md) | [JSON](../occupations/medical-scientists-except-epidemiologists/record.json) |
+| Occupation | Medical Secretaries and Administrative Assistants | [Markdown](../occupations/medical-secretaries-and-administrative-assistants/README.md) | [JSON](../occupations/medical-secretaries-and-administrative-assistants/record.json) |
+| Occupation | Medical Transcriptionists | [Markdown](../occupations/medical-transcriptionists/README.md) | [JSON](../occupations/medical-transcriptionists/record.json) |
+| Occupation | Medical and Clinical Laboratory Technicians | [Markdown](../occupations/medical-and-clinical-laboratory-technicians/README.md) | [JSON](../occupations/medical-and-clinical-laboratory-technicians/record.json) |
+| Occupation | Medical and Clinical Laboratory Technologists | [Markdown](../occupations/medical-and-clinical-laboratory-technologists/README.md) | [JSON](../occupations/medical-and-clinical-laboratory-technologists/record.json) |
+| Occupation | Medical and Health Services Managers | [Markdown](../occupations/medical-and-health-services-managers/README.md) | [JSON](../occupations/medical-and-health-services-managers/record.json) |
+| Occupation | Meeting, Convention, and Event Planners | [Markdown](../occupations/meeting-convention-and-event-planners/README.md) | [JSON](../occupations/meeting-convention-and-event-planners/record.json) |
+| Occupation | Mental Health Counselors | [Markdown](../occupations/mental-health-counselors/README.md) | [JSON](../occupations/mental-health-counselors/record.json) |
+| Occupation | Mental Health and Substance Abuse Social Workers | [Markdown](../occupations/mental-health-and-substance-abuse-social-workers/README.md) | [JSON](../occupations/mental-health-and-substance-abuse-social-workers/record.json) |
+| Occupation | Merchandise Displayers and Window Trimmers | [Markdown](../occupations/merchandise-displayers-and-window-trimmers/README.md) | [JSON](../occupations/merchandise-displayers-and-window-trimmers/record.json) |
+| Occupation | Metal Workers and Plastic Workers, All Other | [Markdown](../occupations/metal-workers-and-plastic-workers-all-other/README.md) | [JSON](../occupations/metal-workers-and-plastic-workers-all-other/record.json) |
+| Occupation | Metal-Refining Furnace Operators and Tenders | [Markdown](../occupations/metal-refining-furnace-operators-and-tenders/README.md) | [JSON](../occupations/metal-refining-furnace-operators-and-tenders/record.json) |
+| Occupation | Meter Readers, Utilities | [Markdown](../occupations/meter-readers-utilities/README.md) | [JSON](../occupations/meter-readers-utilities/record.json) |
+| Occupation | Microbiologists | [Markdown](../occupations/microbiologists/README.md) | [JSON](../occupations/microbiologists/record.json) |
+| Occupation | Microsystems Engineers | [Markdown](../occupations/microsystems-engineers/README.md) | [JSON](../occupations/microsystems-engineers/record.json) |
+| Occupation | Middle School Teachers, Except Special and Career/Technical Education | [Markdown](../occupations/middle-school-teachers-except-special-and-career-technical-education/README.md) | [JSON](../occupations/middle-school-teachers-except-special-and-career-technical-education/record.json) |
+| Occupation | Midwives | [Markdown](../occupations/midwives/README.md) | [JSON](../occupations/midwives/record.json) |
+| Occupation | Military Enlisted Tactical Operations and Air/Weapons Specialists and Crew Members, All Other | [Markdown](../occupations/military-enlisted-tactical-operations-and-air-weapons-specialists-and-crew-members-all-other/README.md) | [JSON](../occupations/military-enlisted-tactical-operations-and-air-weapons-specialists-and-crew-members-all-other/record.json) |
+| Occupation | Military Officer Special and Tactical Operations Leaders, All Other | [Markdown](../occupations/military-officer-special-and-tactical-operations-leaders-all-other/README.md) | [JSON](../occupations/military-officer-special-and-tactical-operations-leaders-all-other/record.json) |
+| Occupation | Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Millwrights | [Markdown](../occupations/millwrights/README.md) | [JSON](../occupations/millwrights/record.json) |
+| Occupation | Mining and Geological Engineers, Including Mining Safety Engineers | [Markdown](../occupations/mining-and-geological-engineers-including-mining-safety-engineers/README.md) | [JSON](../occupations/mining-and-geological-engineers-including-mining-safety-engineers/record.json) |
+| Occupation | Mixing and Blending Machine Setters, Operators, and Tenders | [Markdown](../occupations/mixing-and-blending-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/mixing-and-blending-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Mobile Heavy Equipment Mechanics, Except Engines | [Markdown](../occupations/mobile-heavy-equipment-mechanics-except-engines/README.md) | [JSON](../occupations/mobile-heavy-equipment-mechanics-except-engines/record.json) |
+| Occupation | Model Makers, Metal and Plastic | [Markdown](../occupations/model-makers-metal-and-plastic/README.md) | [JSON](../occupations/model-makers-metal-and-plastic/record.json) |
+| Occupation | Model Makers, Wood | [Markdown](../occupations/model-makers-wood/README.md) | [JSON](../occupations/model-makers-wood/record.json) |
+| Occupation | Models | [Markdown](../occupations/models/README.md) | [JSON](../occupations/models/record.json) |
+| Occupation | Molders, Shapers, and Casters, Except Metal and Plastic | [Markdown](../occupations/molders-shapers-and-casters-except-metal-and-plastic/README.md) | [JSON](../occupations/molders-shapers-and-casters-except-metal-and-plastic/record.json) |
+| Occupation | Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Molecular and Cellular Biologists | [Markdown](../occupations/molecular-and-cellular-biologists/README.md) | [JSON](../occupations/molecular-and-cellular-biologists/record.json) |
+| Occupation | Morticians, Undertakers, and Funeral Arrangers | [Markdown](../occupations/morticians-undertakers-and-funeral-arrangers/README.md) | [JSON](../occupations/morticians-undertakers-and-funeral-arrangers/record.json) |
+| Occupation | Motion Picture Projectionists | [Markdown](../occupations/motion-picture-projectionists/README.md) | [JSON](../occupations/motion-picture-projectionists/record.json) |
+| Occupation | Motor Vehicle Operators, All Other | [Markdown](../occupations/motor-vehicle-operators-all-other/README.md) | [JSON](../occupations/motor-vehicle-operators-all-other/record.json) |
+| Occupation | Motorboat Mechanics and Service Technicians | [Markdown](../occupations/motorboat-mechanics-and-service-technicians/README.md) | [JSON](../occupations/motorboat-mechanics-and-service-technicians/record.json) |
+| Occupation | Motorboat Operators | [Markdown](../occupations/motorboat-operators/README.md) | [JSON](../occupations/motorboat-operators/record.json) |
+| Occupation | Motorcycle Mechanics | [Markdown](../occupations/motorcycle-mechanics/README.md) | [JSON](../occupations/motorcycle-mechanics/record.json) |
+| Occupation | Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Museum Technicians and Conservators | [Markdown](../occupations/museum-technicians-and-conservators/README.md) | [JSON](../occupations/museum-technicians-and-conservators/record.json) |
+| Occupation | Music Directors and Composers | [Markdown](../occupations/music-directors-and-composers/README.md) | [JSON](../occupations/music-directors-and-composers/record.json) |
+| Occupation | Music Therapists | [Markdown](../occupations/music-therapists/README.md) | [JSON](../occupations/music-therapists/record.json) |
+| Occupation | Musical Instrument Repairers and Tuners | [Markdown](../occupations/musical-instrument-repairers-and-tuners/README.md) | [JSON](../occupations/musical-instrument-repairers-and-tuners/record.json) |
+| Occupation | Musicians and Singers | [Markdown](../occupations/musicians-and-singers/README.md) | [JSON](../occupations/musicians-and-singers/record.json) |
+| Occupation | Nannies | [Markdown](../occupations/nannies/README.md) | [JSON](../occupations/nannies/record.json) |
+| Occupation | Nanosystems Engineers | [Markdown](../occupations/nanosystems-engineers/README.md) | [JSON](../occupations/nanosystems-engineers/record.json) |
+| Occupation | Nanotechnology Engineering Technologists and Technicians | [Markdown](../occupations/nanotechnology-engineering-technologists-and-technicians/README.md) | [JSON](../occupations/nanotechnology-engineering-technologists-and-technicians/record.json) |
+| Occupation | Natural Sciences Managers | [Markdown](../occupations/natural-sciences-managers/README.md) | [JSON](../occupations/natural-sciences-managers/record.json) |
+| Occupation | Naturopathic Physicians | [Markdown](../occupations/naturopathic-physicians/README.md) | [JSON](../occupations/naturopathic-physicians/record.json) |
+| Occupation | Network and Computer Systems Administrators | [Markdown](../occupations/network-and-computer-systems-administrators/README.md) | [JSON](../occupations/network-and-computer-systems-administrators/record.json) |
+| Occupation | Neurodiagnostic Technologists | [Markdown](../occupations/neurodiagnostic-technologists/README.md) | [JSON](../occupations/neurodiagnostic-technologists/record.json) |
+| Occupation | Neurologists | [Markdown](../occupations/neurologists/README.md) | [JSON](../occupations/neurologists/record.json) |
+| Occupation | Neuropsychologists | [Markdown](../occupations/neuropsychologists/README.md) | [JSON](../occupations/neuropsychologists/record.json) |
+| Occupation | New Accounts Clerks | [Markdown](../occupations/new-accounts-clerks/README.md) | [JSON](../occupations/new-accounts-clerks/record.json) |
+| Occupation | News Analysts, Reporters, and Journalists | [Markdown](../occupations/news-analysts-reporters-and-journalists/README.md) | [JSON](../occupations/news-analysts-reporters-and-journalists/record.json) |
+| Occupation | Non-Destructive Testing Specialists | [Markdown](../occupations/non-destructive-testing-specialists/README.md) | [JSON](../occupations/non-destructive-testing-specialists/record.json) |
+| Occupation | Nuclear Engineers | [Markdown](../occupations/nuclear-engineers/README.md) | [JSON](../occupations/nuclear-engineers/record.json) |
+| Occupation | Nuclear Medicine Technologists | [Markdown](../occupations/nuclear-medicine-technologists/README.md) | [JSON](../occupations/nuclear-medicine-technologists/record.json) |
+| Occupation | Nuclear Monitoring Technicians | [Markdown](../occupations/nuclear-monitoring-technicians/README.md) | [JSON](../occupations/nuclear-monitoring-technicians/record.json) |
+| Occupation | Nuclear Power Reactor Operators | [Markdown](../occupations/nuclear-power-reactor-operators/README.md) | [JSON](../occupations/nuclear-power-reactor-operators/record.json) |
+| Occupation | Nuclear Technicians | [Markdown](../occupations/nuclear-technicians/README.md) | [JSON](../occupations/nuclear-technicians/record.json) |
+| Occupation | Nurse Anesthetists | [Markdown](../occupations/nurse-anesthetists/README.md) | [JSON](../occupations/nurse-anesthetists/record.json) |
+| Occupation | Nurse Midwives | [Markdown](../occupations/nurse-midwives/README.md) | [JSON](../occupations/nurse-midwives/record.json) |
+| Occupation | Nurse Practitioners | [Markdown](../occupations/nurse-practitioners/README.md) | [JSON](../occupations/nurse-practitioners/record.json) |
+| Occupation | Nursing Assistants | [Markdown](../occupations/nursing-assistants/README.md) | [JSON](../occupations/nursing-assistants/record.json) |
+| Occupation | Nursing Instructors and Teachers, Postsecondary | [Markdown](../occupations/nursing-instructors-and-teachers-postsecondary/README.md) | [JSON](../occupations/nursing-instructors-and-teachers-postsecondary/record.json) |
+| Occupation | Obstetricians and Gynecologists | [Markdown](../occupations/obstetricians-and-gynecologists/README.md) | [JSON](../occupations/obstetricians-and-gynecologists/record.json) |
+| Occupation | Occupational Health and Safety Specialists | [Markdown](../occupations/occupational-health-and-safety-specialists/README.md) | [JSON](../occupations/occupational-health-and-safety-specialists/record.json) |
+| Occupation | Occupational Health and Safety Technicians | [Markdown](../occupations/occupational-health-and-safety-technicians/README.md) | [JSON](../occupations/occupational-health-and-safety-technicians/record.json) |
+| Occupation | Occupational Therapists | [Markdown](../occupations/occupational-therapists/README.md) | [JSON](../occupations/occupational-therapists/record.json) |
+| Occupation | Occupational Therapy Aides | [Markdown](../occupations/occupational-therapy-aides/README.md) | [JSON](../occupations/occupational-therapy-aides/record.json) |
+| Occupation | Occupational Therapy Assistants | [Markdown](../occupations/occupational-therapy-assistants/README.md) | [JSON](../occupations/occupational-therapy-assistants/record.json) |
+| Occupation | Office Clerks, General | [Markdown](../occupations/office-clerks-general/README.md) | [JSON](../occupations/office-clerks-general/record.json) |
+| Occupation | Office Machine Operators, Except Computer | [Markdown](../occupations/office-machine-operators-except-computer/README.md) | [JSON](../occupations/office-machine-operators-except-computer/record.json) |
+| Occupation | Office and Administrative Support Workers, All Other | [Markdown](../occupations/office-and-administrative-support-workers-all-other/README.md) | [JSON](../occupations/office-and-administrative-support-workers-all-other/record.json) |
+| Occupation | Online Merchants | [Markdown](../occupations/online-merchants/README.md) | [JSON](../occupations/online-merchants/record.json) |
+| Occupation | Operating Engineers and Other Construction Equipment Operators | [Markdown](../occupations/operating-engineers-and-other-construction-equipment-operators/README.md) | [JSON](../occupations/operating-engineers-and-other-construction-equipment-operators/record.json) |
+| Occupation | Operations Research Analysts | [Markdown](../occupations/operations-research-analysts/README.md) | [JSON](../occupations/operations-research-analysts/record.json) |
+| Occupation | Ophthalmic Laboratory Technicians | [Markdown](../occupations/ophthalmic-laboratory-technicians/README.md) | [JSON](../occupations/ophthalmic-laboratory-technicians/record.json) |
+| Occupation | Ophthalmic Medical Technicians | [Markdown](../occupations/ophthalmic-medical-technicians/README.md) | [JSON](../occupations/ophthalmic-medical-technicians/record.json) |
+| Occupation | Ophthalmic Medical Technologists | [Markdown](../occupations/ophthalmic-medical-technologists/README.md) | [JSON](../occupations/ophthalmic-medical-technologists/record.json) |
+| Occupation | Ophthalmologists, Except Pediatric | [Markdown](../occupations/ophthalmologists-except-pediatric/README.md) | [JSON](../occupations/ophthalmologists-except-pediatric/record.json) |
+| Occupation | Opticians, Dispensing | [Markdown](../occupations/opticians-dispensing/README.md) | [JSON](../occupations/opticians-dispensing/record.json) |
+| Occupation | Optometrists | [Markdown](../occupations/optometrists/README.md) | [JSON](../occupations/optometrists/record.json) |
+| Occupation | Oral and Maxillofacial Surgeons | [Markdown](../occupations/oral-and-maxillofacial-surgeons/README.md) | [JSON](../occupations/oral-and-maxillofacial-surgeons/record.json) |
+| Occupation | Order Clerks | [Markdown](../occupations/order-clerks/README.md) | [JSON](../occupations/order-clerks/record.json) |
+| Occupation | Orderlies | [Markdown](../occupations/orderlies/README.md) | [JSON](../occupations/orderlies/record.json) |
+| Occupation | Orthodontists | [Markdown](../occupations/orthodontists/README.md) | [JSON](../occupations/orthodontists/record.json) |
+| Occupation | Orthopedic Surgeons, Except Pediatric | [Markdown](../occupations/orthopedic-surgeons-except-pediatric/README.md) | [JSON](../occupations/orthopedic-surgeons-except-pediatric/record.json) |
+| Occupation | Orthoptists | [Markdown](../occupations/orthoptists/README.md) | [JSON](../occupations/orthoptists/record.json) |
+| Occupation | Orthotists and Prosthetists | [Markdown](../occupations/orthotists-and-prosthetists/README.md) | [JSON](../occupations/orthotists-and-prosthetists/record.json) |
+| Occupation | Outdoor Power Equipment and Other Small Engine Mechanics | [Markdown](../occupations/outdoor-power-equipment-and-other-small-engine-mechanics/README.md) | [JSON](../occupations/outdoor-power-equipment-and-other-small-engine-mechanics/record.json) |
+| Occupation | Packaging and Filling Machine Operators and Tenders | [Markdown](../occupations/packaging-and-filling-machine-operators-and-tenders/README.md) | [JSON](../occupations/packaging-and-filling-machine-operators-and-tenders/record.json) |
+| Occupation | Packers and Packagers, Hand | [Markdown](../occupations/packers-and-packagers-hand/README.md) | [JSON](../occupations/packers-and-packagers-hand/record.json) |
+| Occupation | Painters, Construction and Maintenance | [Markdown](../occupations/painters-construction-and-maintenance/README.md) | [JSON](../occupations/painters-construction-and-maintenance/record.json) |
+| Occupation | Painting, Coating, and Decorating Workers | [Markdown](../occupations/painting-coating-and-decorating-workers/README.md) | [JSON](../occupations/painting-coating-and-decorating-workers/record.json) |
+| Occupation | Paper Goods Machine Setters, Operators, and Tenders | [Markdown](../occupations/paper-goods-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/paper-goods-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Paperhangers | [Markdown](../occupations/paperhangers/README.md) | [JSON](../occupations/paperhangers/record.json) |
+| Occupation | Paralegals and Legal Assistants | [Markdown](../occupations/paralegals-and-legal-assistants/README.md) | [JSON](../occupations/paralegals-and-legal-assistants/record.json) |
+| Occupation | Paramedics | [Markdown](../occupations/paramedics/README.md) | [JSON](../occupations/paramedics/record.json) |
+| Occupation | Park Naturalists | [Markdown](../occupations/park-naturalists/README.md) | [JSON](../occupations/park-naturalists/record.json) |
+| Occupation | Parking Attendants | [Markdown](../occupations/parking-attendants/README.md) | [JSON](../occupations/parking-attendants/record.json) |
+| Occupation | Parking Enforcement Workers | [Markdown](../occupations/parking-enforcement-workers/README.md) | [JSON](../occupations/parking-enforcement-workers/record.json) |
+| Occupation | Parts Salespersons | [Markdown](../occupations/parts-salespersons/README.md) | [JSON](../occupations/parts-salespersons/record.json) |
+| Occupation | Passenger Attendants | [Markdown](../occupations/passenger-attendants/README.md) | [JSON](../occupations/passenger-attendants/record.json) |
+| Occupation | Patient Representatives | [Markdown](../occupations/patient-representatives/README.md) | [JSON](../occupations/patient-representatives/record.json) |
+| Occupation | Patternmakers, Metal and Plastic | [Markdown](../occupations/patternmakers-metal-and-plastic/README.md) | [JSON](../occupations/patternmakers-metal-and-plastic/record.json) |
+| Occupation | Patternmakers, Wood | [Markdown](../occupations/patternmakers-wood/README.md) | [JSON](../occupations/patternmakers-wood/record.json) |
+| Occupation | Paving, Surfacing, and Tamping Equipment Operators | [Markdown](../occupations/paving-surfacing-and-tamping-equipment-operators/README.md) | [JSON](../occupations/paving-surfacing-and-tamping-equipment-operators/record.json) |
+| Occupation | Payroll and Timekeeping Clerks | [Markdown](../occupations/payroll-and-timekeeping-clerks/README.md) | [JSON](../occupations/payroll-and-timekeeping-clerks/record.json) |
+| Occupation | Pediatric Surgeons | [Markdown](../occupations/pediatric-surgeons/README.md) | [JSON](../occupations/pediatric-surgeons/record.json) |
+| Occupation | Pediatricians, General | [Markdown](../occupations/pediatricians-general/README.md) | [JSON](../occupations/pediatricians-general/record.json) |
+| Occupation | Penetration Testers | [Markdown](../occupations/penetration-testers/README.md) | [JSON](../occupations/penetration-testers/record.json) |
+| Occupation | Personal Care Aides | [Markdown](../occupations/personal-care-aides/README.md) | [JSON](../occupations/personal-care-aides/record.json) |
+| Occupation | Personal Care and Service Workers, All Other | [Markdown](../occupations/personal-care-and-service-workers-all-other/README.md) | [JSON](../occupations/personal-care-and-service-workers-all-other/record.json) |
+| Occupation | Personal Financial Advisors | [Markdown](../occupations/personal-financial-advisors/README.md) | [JSON](../occupations/personal-financial-advisors/record.json) |
+| Occupation | Personal Service Managers, All Other | [Markdown](../occupations/personal-service-managers-all-other/README.md) | [JSON](../occupations/personal-service-managers-all-other/record.json) |
+| Occupation | Pest Control Workers | [Markdown](../occupations/pest-control-workers/README.md) | [JSON](../occupations/pest-control-workers/record.json) |
+| Occupation | Pesticide Handlers, Sprayers, and Applicators, Vegetation | [Markdown](../occupations/pesticide-handlers-sprayers-and-applicators-vegetation/README.md) | [JSON](../occupations/pesticide-handlers-sprayers-and-applicators-vegetation/record.json) |
+| Occupation | Petroleum Engineers | [Markdown](../occupations/petroleum-engineers/README.md) | [JSON](../occupations/petroleum-engineers/record.json) |
+| Occupation | Petroleum Pump System Operators, Refinery Operators, and Gaugers | [Markdown](../occupations/petroleum-pump-system-operators-refinery-operators-and-gaugers/README.md) | [JSON](../occupations/petroleum-pump-system-operators-refinery-operators-and-gaugers/record.json) |
+| Occupation | Pharmacists | [Markdown](../occupations/pharmacists/README.md) | [JSON](../occupations/pharmacists/record.json) |
+| Occupation | Pharmacy Aides | [Markdown](../occupations/pharmacy-aides/README.md) | [JSON](../occupations/pharmacy-aides/record.json) |
+| Occupation | Pharmacy Technicians | [Markdown](../occupations/pharmacy-technicians/README.md) | [JSON](../occupations/pharmacy-technicians/record.json) |
+| Occupation | Philosophy and Religion Teachers, Postsecondary | [Markdown](../occupations/philosophy-and-religion-teachers-postsecondary/README.md) | [JSON](../occupations/philosophy-and-religion-teachers-postsecondary/record.json) |
+| Occupation | Phlebotomists | [Markdown](../occupations/phlebotomists/README.md) | [JSON](../occupations/phlebotomists/record.json) |
+| Occupation | Photographers | [Markdown](../occupations/photographers/README.md) | [JSON](../occupations/photographers/record.json) |
+| Occupation | Photographic Process Workers and Processing Machine Operators | [Markdown](../occupations/photographic-process-workers-and-processing-machine-operators/README.md) | [JSON](../occupations/photographic-process-workers-and-processing-machine-operators/record.json) |
+| Occupation | Photonics Engineers | [Markdown](../occupations/photonics-engineers/README.md) | [JSON](../occupations/photonics-engineers/record.json) |
+| Occupation | Photonics Technicians | [Markdown](../occupations/photonics-technicians/README.md) | [JSON](../occupations/photonics-technicians/record.json) |
+| Occupation | Physical Medicine and Rehabilitation Physicians | [Markdown](../occupations/physical-medicine-and-rehabilitation-physicians/README.md) | [JSON](../occupations/physical-medicine-and-rehabilitation-physicians/record.json) |
+| Occupation | Physical Scientists, All Other | [Markdown](../occupations/physical-scientists-all-other/README.md) | [JSON](../occupations/physical-scientists-all-other/record.json) |
+| Occupation | Physical Therapist Aides | [Markdown](../occupations/physical-therapist-aides/README.md) | [JSON](../occupations/physical-therapist-aides/record.json) |
+| Occupation | Physical Therapist Assistants | [Markdown](../occupations/physical-therapist-assistants/README.md) | [JSON](../occupations/physical-therapist-assistants/record.json) |
+| Occupation | Physical Therapists | [Markdown](../occupations/physical-therapists/README.md) | [JSON](../occupations/physical-therapists/record.json) |
+| Occupation | Physician Assistants | [Markdown](../occupations/physician-assistants/README.md) | [JSON](../occupations/physician-assistants/record.json) |
+| Occupation | Physicians, All Other | [Markdown](../occupations/physicians-all-other/README.md) | [JSON](../occupations/physicians-all-other/record.json) |
+| Occupation | Physicians, Pathologists | [Markdown](../occupations/physicians-pathologists/README.md) | [JSON](../occupations/physicians-pathologists/record.json) |
+| Occupation | Physicists | [Markdown](../occupations/physicists/README.md) | [JSON](../occupations/physicists/record.json) |
+| Occupation | Physics Teachers, Postsecondary | [Markdown](../occupations/physics-teachers-postsecondary/README.md) | [JSON](../occupations/physics-teachers-postsecondary/record.json) |
+| Occupation | Pile Driver Operators | [Markdown](../occupations/pile-driver-operators/README.md) | [JSON](../occupations/pile-driver-operators/record.json) |
+| Occupation | Pipelayers | [Markdown](../occupations/pipelayers/README.md) | [JSON](../occupations/pipelayers/record.json) |
+| Occupation | Plant and System Operators, All Other | [Markdown](../occupations/plant-and-system-operators-all-other/README.md) | [JSON](../occupations/plant-and-system-operators-all-other/record.json) |
+| Occupation | Plasterers and Stucco Masons | [Markdown](../occupations/plasterers-and-stucco-masons/README.md) | [JSON](../occupations/plasterers-and-stucco-masons/record.json) |
+| Occupation | Plating Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Plumbers, Pipefitters, and Steamfitters | [Markdown](../occupations/plumbers-pipefitters-and-steamfitters/README.md) | [JSON](../occupations/plumbers-pipefitters-and-steamfitters/record.json) |
+| Occupation | Podiatrists | [Markdown](../occupations/podiatrists/README.md) | [JSON](../occupations/podiatrists/record.json) |
+| Occupation | Poets, Lyricists and Creative Writers | [Markdown](../occupations/poets-lyricists-and-creative-writers/README.md) | [JSON](../occupations/poets-lyricists-and-creative-writers/record.json) |
+| Occupation | Police Identification and Records Officers | [Markdown](../occupations/police-identification-and-records-officers/README.md) | [JSON](../occupations/police-identification-and-records-officers/record.json) |
+| Occupation | Police and Sheriff's Patrol Officers | [Markdown](../occupations/police-and-sheriff-s-patrol-officers/README.md) | [JSON](../occupations/police-and-sheriff-s-patrol-officers/record.json) |
+| Occupation | Political Science Teachers, Postsecondary | [Markdown](../occupations/political-science-teachers-postsecondary/README.md) | [JSON](../occupations/political-science-teachers-postsecondary/record.json) |
+| Occupation | Political Scientists | [Markdown](../occupations/political-scientists/README.md) | [JSON](../occupations/political-scientists/record.json) |
+| Occupation | Postal Service Clerks | [Markdown](../occupations/postal-service-clerks/README.md) | [JSON](../occupations/postal-service-clerks/record.json) |
+| Occupation | Postal Service Mail Carriers | [Markdown](../occupations/postal-service-mail-carriers/README.md) | [JSON](../occupations/postal-service-mail-carriers/record.json) |
+| Occupation | Postal Service Mail Sorters, Processors, and Processing Machine Operators | [Markdown](../occupations/postal-service-mail-sorters-processors-and-processing-machine-operators/README.md) | [JSON](../occupations/postal-service-mail-sorters-processors-and-processing-machine-operators/record.json) |
+| Occupation | Postmasters and Mail Superintendents | [Markdown](../occupations/postmasters-and-mail-superintendents/README.md) | [JSON](../occupations/postmasters-and-mail-superintendents/record.json) |
+| Occupation | Postsecondary Teachers, All Other | [Markdown](../occupations/postsecondary-teachers-all-other/README.md) | [JSON](../occupations/postsecondary-teachers-all-other/record.json) |
+| Occupation | Potters, Manufacturing | [Markdown](../occupations/potters-manufacturing/README.md) | [JSON](../occupations/potters-manufacturing/record.json) |
+| Occupation | Pourers and Casters, Metal | [Markdown](../occupations/pourers-and-casters-metal/README.md) | [JSON](../occupations/pourers-and-casters-metal/record.json) |
+| Occupation | Power Distributors and Dispatchers | [Markdown](../occupations/power-distributors-and-dispatchers/README.md) | [JSON](../occupations/power-distributors-and-dispatchers/record.json) |
+| Occupation | Power Plant Operators | [Markdown](../occupations/power-plant-operators/README.md) | [JSON](../occupations/power-plant-operators/record.json) |
+| Occupation | Precision Agriculture Technicians | [Markdown](../occupations/precision-agriculture-technicians/README.md) | [JSON](../occupations/precision-agriculture-technicians/record.json) |
+| Occupation | Precision Instrument and Equipment Repairers, All Other | [Markdown](../occupations/precision-instrument-and-equipment-repairers-all-other/README.md) | [JSON](../occupations/precision-instrument-and-equipment-repairers-all-other/record.json) |
+| Occupation | Prepress Technicians and Workers | [Markdown](../occupations/prepress-technicians-and-workers/README.md) | [JSON](../occupations/prepress-technicians-and-workers/record.json) |
+| Occupation | Preschool Teachers, Except Special Education | [Markdown](../occupations/preschool-teachers-except-special-education/README.md) | [JSON](../occupations/preschool-teachers-except-special-education/record.json) |
+| Occupation | Pressers, Textile, Garment, and Related Materials | [Markdown](../occupations/pressers-textile-garment-and-related-materials/README.md) | [JSON](../occupations/pressers-textile-garment-and-related-materials/record.json) |
+| Occupation | Preventive Medicine Physicians | [Markdown](../occupations/preventive-medicine-physicians/README.md) | [JSON](../occupations/preventive-medicine-physicians/record.json) |
+| Occupation | Print Binding and Finishing Workers | [Markdown](../occupations/print-binding-and-finishing-workers/README.md) | [JSON](../occupations/print-binding-and-finishing-workers/record.json) |
+| Occupation | Printing Press Operators | [Markdown](../occupations/printing-press-operators/README.md) | [JSON](../occupations/printing-press-operators/record.json) |
+| Occupation | Private Detectives and Investigators | [Markdown](../occupations/private-detectives-and-investigators/README.md) | [JSON](../occupations/private-detectives-and-investigators/record.json) |
+| Occupation | Probation Officers and Correctional Treatment Specialists | [Markdown](../occupations/probation-officers-and-correctional-treatment-specialists/README.md) | [JSON](../occupations/probation-officers-and-correctional-treatment-specialists/record.json) |
+| Occupation | Procurement Clerks | [Markdown](../occupations/procurement-clerks/README.md) | [JSON](../occupations/procurement-clerks/record.json) |
+| Occupation | Producers and Directors | [Markdown](../occupations/producers-and-directors/README.md) | [JSON](../occupations/producers-and-directors/record.json) |
+| Occupation | Production Workers, All Other | [Markdown](../occupations/production-workers-all-other/README.md) | [JSON](../occupations/production-workers-all-other/record.json) |
+| Occupation | Production, Planning, and Expediting Clerks | [Markdown](../occupations/production-planning-and-expediting-clerks/README.md) | [JSON](../occupations/production-planning-and-expediting-clerks/record.json) |
+| Occupation | Project Management Specialists | [Markdown](../occupations/project-management-specialists/README.md) | [JSON](../occupations/project-management-specialists/record.json) |
+| Occupation | Proofreaders and Copy Markers | [Markdown](../occupations/proofreaders-and-copy-markers/README.md) | [JSON](../occupations/proofreaders-and-copy-markers/record.json) |
+| Occupation | Property, Real Estate, and Community Association Managers | [Markdown](../occupations/property-real-estate-and-community-association-managers/README.md) | [JSON](../occupations/property-real-estate-and-community-association-managers/record.json) |
+| Occupation | Prosthodontists | [Markdown](../occupations/prosthodontists/README.md) | [JSON](../occupations/prosthodontists/record.json) |
+| Occupation | Protective Service Workers, All Other | [Markdown](../occupations/protective-service-workers-all-other/README.md) | [JSON](../occupations/protective-service-workers-all-other/record.json) |
+| Occupation | Psychiatric Aides | [Markdown](../occupations/psychiatric-aides/README.md) | [JSON](../occupations/psychiatric-aides/record.json) |
+| Occupation | Psychiatric Technicians | [Markdown](../occupations/psychiatric-technicians/README.md) | [JSON](../occupations/psychiatric-technicians/record.json) |
+| Occupation | Psychiatrists | [Markdown](../occupations/psychiatrists/README.md) | [JSON](../occupations/psychiatrists/record.json) |
+| Occupation | Psychologists, All Other | [Markdown](../occupations/psychologists-all-other/README.md) | [JSON](../occupations/psychologists-all-other/record.json) |
+| Occupation | Psychology Teachers, Postsecondary | [Markdown](../occupations/psychology-teachers-postsecondary/README.md) | [JSON](../occupations/psychology-teachers-postsecondary/record.json) |
+| Occupation | Public Relations Managers | [Markdown](../occupations/public-relations-managers/README.md) | [JSON](../occupations/public-relations-managers/record.json) |
+| Occupation | Public Relations Specialists | [Markdown](../occupations/public-relations-specialists/README.md) | [JSON](../occupations/public-relations-specialists/record.json) |
+| Occupation | Public Safety Telecommunicators | [Markdown](../occupations/public-safety-telecommunicators/README.md) | [JSON](../occupations/public-safety-telecommunicators/record.json) |
+| Occupation | Pump Operators, Except Wellhead Pumpers | [Markdown](../occupations/pump-operators-except-wellhead-pumpers/README.md) | [JSON](../occupations/pump-operators-except-wellhead-pumpers/record.json) |
+| Occupation | Purchasing Agents, Except Wholesale, Retail, and Farm Products | [Markdown](../occupations/purchasing-agents-except-wholesale-retail-and-farm-products/README.md) | [JSON](../occupations/purchasing-agents-except-wholesale-retail-and-farm-products/record.json) |
+| Occupation | Purchasing Managers | [Markdown](../occupations/purchasing-managers/README.md) | [JSON](../occupations/purchasing-managers/record.json) |
+| Occupation | Quality Control Analysts | [Markdown](../occupations/quality-control-analysts/README.md) | [JSON](../occupations/quality-control-analysts/record.json) |
+| Occupation | Quality Control Systems Managers | [Markdown](../occupations/quality-control-systems-managers/README.md) | [JSON](../occupations/quality-control-systems-managers/record.json) |
+| Occupation | Radiation Therapists | [Markdown](../occupations/radiation-therapists/README.md) | [JSON](../occupations/radiation-therapists/record.json) |
+| Occupation | Radio Frequency Identification Device Specialists | [Markdown](../occupations/radio-frequency-identification-device-specialists/README.md) | [JSON](../occupations/radio-frequency-identification-device-specialists/record.json) |
+| Occupation | Radio, Cellular, and Tower Equipment Installers and Repairers | [Markdown](../occupations/radio-cellular-and-tower-equipment-installers-and-repairers/README.md) | [JSON](../occupations/radio-cellular-and-tower-equipment-installers-and-repairers/record.json) |
+| Occupation | Radiologic Technologists and Technicians | [Markdown](../occupations/radiologic-technologists-and-technicians/README.md) | [JSON](../occupations/radiologic-technologists-and-technicians/record.json) |
+| Occupation | Radiologists | [Markdown](../occupations/radiologists/README.md) | [JSON](../occupations/radiologists/record.json) |
+| Occupation | Rail Car Repairers | [Markdown](../occupations/rail-car-repairers/README.md) | [JSON](../occupations/rail-car-repairers/record.json) |
+| Occupation | Rail Transportation Workers, All Other | [Markdown](../occupations/rail-transportation-workers-all-other/README.md) | [JSON](../occupations/rail-transportation-workers-all-other/record.json) |
+| Occupation | Rail Yard Engineers, Dinkey Operators, and Hostlers | [Markdown](../occupations/rail-yard-engineers-dinkey-operators-and-hostlers/README.md) | [JSON](../occupations/rail-yard-engineers-dinkey-operators-and-hostlers/record.json) |
+| Occupation | Rail-Track Laying and Maintenance Equipment Operators | [Markdown](../occupations/rail-track-laying-and-maintenance-equipment-operators/README.md) | [JSON](../occupations/rail-track-laying-and-maintenance-equipment-operators/record.json) |
+| Occupation | Railroad Brake, Signal, and Switch Operators and Locomotive Firers | [Markdown](../occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/README.md) | [JSON](../occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/record.json) |
+| Occupation | Railroad Conductors and Yardmasters | [Markdown](../occupations/railroad-conductors-and-yardmasters/README.md) | [JSON](../occupations/railroad-conductors-and-yardmasters/record.json) |
+| Occupation | Range Managers | [Markdown](../occupations/range-managers/README.md) | [JSON](../occupations/range-managers/record.json) |
+| Occupation | Real Estate Brokers | [Markdown](../occupations/real-estate-brokers/README.md) | [JSON](../occupations/real-estate-brokers/record.json) |
+| Occupation | Real Estate Sales Agents | [Markdown](../occupations/real-estate-sales-agents/README.md) | [JSON](../occupations/real-estate-sales-agents/record.json) |
+| Occupation | Receptionists and Information Clerks | [Markdown](../occupations/receptionists-and-information-clerks/README.md) | [JSON](../occupations/receptionists-and-information-clerks/record.json) |
+| Occupation | Recreation Workers | [Markdown](../occupations/recreation-workers/README.md) | [JSON](../occupations/recreation-workers/record.json) |
+| Occupation | Recreation and Fitness Studies Teachers, Postsecondary | [Markdown](../occupations/recreation-and-fitness-studies-teachers-postsecondary/README.md) | [JSON](../occupations/recreation-and-fitness-studies-teachers-postsecondary/record.json) |
+| Occupation | Recreational Therapists | [Markdown](../occupations/recreational-therapists/README.md) | [JSON](../occupations/recreational-therapists/record.json) |
+| Occupation | Recreational Vehicle Service Technicians | [Markdown](../occupations/recreational-vehicle-service-technicians/README.md) | [JSON](../occupations/recreational-vehicle-service-technicians/record.json) |
+| Occupation | Recycling Coordinators | [Markdown](../occupations/recycling-coordinators/README.md) | [JSON](../occupations/recycling-coordinators/record.json) |
+| Occupation | Recycling and Reclamation Workers | [Markdown](../occupations/recycling-and-reclamation-workers/README.md) | [JSON](../occupations/recycling-and-reclamation-workers/record.json) |
+| Occupation | Refractory Materials Repairers, Except Brickmasons | [Markdown](../occupations/refractory-materials-repairers-except-brickmasons/README.md) | [JSON](../occupations/refractory-materials-repairers-except-brickmasons/record.json) |
+| Occupation | Refuse and Recyclable Material Collectors | [Markdown](../occupations/refuse-and-recyclable-material-collectors/README.md) | [JSON](../occupations/refuse-and-recyclable-material-collectors/record.json) |
+| Occupation | Registered Nurses | [Markdown](../occupations/registered-nurses/README.md) | [JSON](../occupations/registered-nurses/record.json) |
+| Occupation | Regulatory Affairs Managers | [Markdown](../occupations/regulatory-affairs-managers/README.md) | [JSON](../occupations/regulatory-affairs-managers/record.json) |
+| Occupation | Regulatory Affairs Specialists | [Markdown](../occupations/regulatory-affairs-specialists/README.md) | [JSON](../occupations/regulatory-affairs-specialists/record.json) |
+| Occupation | Rehabilitation Counselors | [Markdown](../occupations/rehabilitation-counselors/README.md) | [JSON](../occupations/rehabilitation-counselors/record.json) |
+| Occupation | Reinforcing Iron and Rebar Workers | [Markdown](../occupations/reinforcing-iron-and-rebar-workers/README.md) | [JSON](../occupations/reinforcing-iron-and-rebar-workers/record.json) |
+| Occupation | Religious Workers, All Other | [Markdown](../occupations/religious-workers-all-other/README.md) | [JSON](../occupations/religious-workers-all-other/record.json) |
+| Occupation | Remote Sensing Scientists and Technologists | [Markdown](../occupations/remote-sensing-scientists-and-technologists/README.md) | [JSON](../occupations/remote-sensing-scientists-and-technologists/record.json) |
+| Occupation | Remote Sensing Technicians | [Markdown](../occupations/remote-sensing-technicians/README.md) | [JSON](../occupations/remote-sensing-technicians/record.json) |
+| Occupation | Reservation and Transportation Ticket Agents and Travel Clerks | [Markdown](../occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/README.md) | [JSON](../occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/record.json) |
+| Occupation | Residential Advisors | [Markdown](../occupations/residential-advisors/README.md) | [JSON](../occupations/residential-advisors/record.json) |
+| Occupation | Respiratory Therapists | [Markdown](../occupations/respiratory-therapists/README.md) | [JSON](../occupations/respiratory-therapists/record.json) |
+| Occupation | Retail Loss Prevention Specialists | [Markdown](../occupations/retail-loss-prevention-specialists/README.md) | [JSON](../occupations/retail-loss-prevention-specialists/record.json) |
+| Occupation | Retail Salespersons | [Markdown](../occupations/retail-salespersons/README.md) | [JSON](../occupations/retail-salespersons/record.json) |
+| Occupation | Riggers | [Markdown](../occupations/riggers/README.md) | [JSON](../occupations/riggers/record.json) |
+| Occupation | Robotics Engineers | [Markdown](../occupations/robotics-engineers/README.md) | [JSON](../occupations/robotics-engineers/record.json) |
+| Occupation | Robotics Technicians | [Markdown](../occupations/robotics-technicians/README.md) | [JSON](../occupations/robotics-technicians/record.json) |
+| Occupation | Rock Splitters, Quarry | [Markdown](../occupations/rock-splitters-quarry/README.md) | [JSON](../occupations/rock-splitters-quarry/record.json) |
+| Occupation | Rolling Machine Setters, Operators, and Tenders, Metal and Plastic | [Markdown](../occupations/rolling-machine-setters-operators-and-tenders-metal-and-plastic/README.md) | [JSON](../occupations/rolling-machine-setters-operators-and-tenders-metal-and-plastic/record.json) |
+| Occupation | Roof Bolters, Mining | [Markdown](../occupations/roof-bolters-mining/README.md) | [JSON](../occupations/roof-bolters-mining/record.json) |
+| Occupation | Roofers | [Markdown](../occupations/roofers/README.md) | [JSON](../occupations/roofers/record.json) |
+| Occupation | Rotary Drill Operators, Oil and Gas | [Markdown](../occupations/rotary-drill-operators-oil-and-gas/README.md) | [JSON](../occupations/rotary-drill-operators-oil-and-gas/record.json) |
+| Occupation | Roustabouts, Oil and Gas | [Markdown](../occupations/roustabouts-oil-and-gas/README.md) | [JSON](../occupations/roustabouts-oil-and-gas/record.json) |
+| Occupation | Sailors and Marine Oilers | [Markdown](../occupations/sailors-and-marine-oilers/README.md) | [JSON](../occupations/sailors-and-marine-oilers/record.json) |
+| Occupation | Sales Engineers | [Markdown](../occupations/sales-engineers/README.md) | [JSON](../occupations/sales-engineers/record.json) |
+| Occupation | Sales Managers | [Markdown](../occupations/sales-managers/README.md) | [JSON](../occupations/sales-managers/record.json) |
+| Occupation | Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel | [Markdown](../occupations/sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel/README.md) | [JSON](../occupations/sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel/record.json) |
+| Occupation | Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products | [Markdown](../occupations/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products/README.md) | [JSON](../occupations/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products/record.json) |
+| Occupation | Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products | [Markdown](../occupations/sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products/README.md) | [JSON](../occupations/sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products/record.json) |
+| Occupation | Sales and Related Workers, All Other | [Markdown](../occupations/sales-and-related-workers-all-other/README.md) | [JSON](../occupations/sales-and-related-workers-all-other/record.json) |
+| Occupation | Sawing Machine Setters, Operators, and Tenders, Wood | [Markdown](../occupations/sawing-machine-setters-operators-and-tenders-wood/README.md) | [JSON](../occupations/sawing-machine-setters-operators-and-tenders-wood/record.json) |
+| Occupation | School Bus Monitors | [Markdown](../occupations/school-bus-monitors/README.md) | [JSON](../occupations/school-bus-monitors/record.json) |
+| Occupation | School Psychologists | [Markdown](../occupations/school-psychologists/README.md) | [JSON](../occupations/school-psychologists/record.json) |
+| Occupation | Search Marketing Strategists | [Markdown](../occupations/search-marketing-strategists/README.md) | [JSON](../occupations/search-marketing-strategists/record.json) |
+| Occupation | Secondary School Teachers, Except Special and Career/Technical Education | [Markdown](../occupations/secondary-school-teachers-except-special-and-career-technical-education/README.md) | [JSON](../occupations/secondary-school-teachers-except-special-and-career-technical-education/record.json) |
+| Occupation | Secretaries and Administrative Assistants, Except Legal, Medical, and Executive | [Markdown](../occupations/secretaries-and-administrative-assistants-except-legal-medical-and-executive/README.md) | [JSON](../occupations/secretaries-and-administrative-assistants-except-legal-medical-and-executive/record.json) |
+| Occupation | Securities, Commodities, and Financial Services Sales Agents | [Markdown](../occupations/securities-commodities-and-financial-services-sales-agents/README.md) | [JSON](../occupations/securities-commodities-and-financial-services-sales-agents/record.json) |
+| Occupation | Security Guards | [Markdown](../occupations/security-guards/README.md) | [JSON](../occupations/security-guards/record.json) |
+| Occupation | Security Management Specialists | [Markdown](../occupations/security-management-specialists/README.md) | [JSON](../occupations/security-management-specialists/record.json) |
+| Occupation | Security Managers | [Markdown](../occupations/security-managers/README.md) | [JSON](../occupations/security-managers/record.json) |
+| Occupation | Security and Fire Alarm Systems Installers | [Markdown](../occupations/security-and-fire-alarm-systems-installers/README.md) | [JSON](../occupations/security-and-fire-alarm-systems-installers/record.json) |
+| Occupation | Segmental Pavers | [Markdown](../occupations/segmental-pavers/README.md) | [JSON](../occupations/segmental-pavers/record.json) |
+| Occupation | Self-Enrichment Teachers | [Markdown](../occupations/self-enrichment-teachers/README.md) | [JSON](../occupations/self-enrichment-teachers/record.json) |
+| Occupation | Semiconductor Processing Technicians | [Markdown](../occupations/semiconductor-processing-technicians/README.md) | [JSON](../occupations/semiconductor-processing-technicians/record.json) |
+| Occupation | Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders | [Markdown](../occupations/separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Septic Tank Servicers and Sewer Pipe Cleaners | [Markdown](../occupations/septic-tank-servicers-and-sewer-pipe-cleaners/README.md) | [JSON](../occupations/septic-tank-servicers-and-sewer-pipe-cleaners/record.json) |
+| Occupation | Service Unit Operators, Oil and Gas | [Markdown](../occupations/service-unit-operators-oil-and-gas/README.md) | [JSON](../occupations/service-unit-operators-oil-and-gas/record.json) |
+| Occupation | Set and Exhibit Designers | [Markdown](../occupations/set-and-exhibit-designers/README.md) | [JSON](../occupations/set-and-exhibit-designers/record.json) |
+| Occupation | Sewers, Hand | [Markdown](../occupations/sewers-hand/README.md) | [JSON](../occupations/sewers-hand/record.json) |
+| Occupation | Sewing Machine Operators | [Markdown](../occupations/sewing-machine-operators/README.md) | [JSON](../occupations/sewing-machine-operators/record.json) |
+| Occupation | Shampooers | [Markdown](../occupations/shampooers/README.md) | [JSON](../occupations/shampooers/record.json) |
+| Occupation | Sheet Metal Workers | [Markdown](../occupations/sheet-metal-workers/README.md) | [JSON](../occupations/sheet-metal-workers/record.json) |
+| Occupation | Ship Engineers | [Markdown](../occupations/ship-engineers/README.md) | [JSON](../occupations/ship-engineers/record.json) |
+| Occupation | Shipping, Receiving, and Inventory Clerks | [Markdown](../occupations/shipping-receiving-and-inventory-clerks/README.md) | [JSON](../occupations/shipping-receiving-and-inventory-clerks/record.json) |
+| Occupation | Shoe Machine Operators and Tenders | [Markdown](../occupations/shoe-machine-operators-and-tenders/README.md) | [JSON](../occupations/shoe-machine-operators-and-tenders/record.json) |
+| Occupation | Shoe and Leather Workers and Repairers | [Markdown](../occupations/shoe-and-leather-workers-and-repairers/README.md) | [JSON](../occupations/shoe-and-leather-workers-and-repairers/record.json) |
+| Occupation | Shuttle Drivers and Chauffeurs | [Markdown](../occupations/shuttle-drivers-and-chauffeurs/README.md) | [JSON](../occupations/shuttle-drivers-and-chauffeurs/record.json) |
+| Occupation | Signal and Track Switch Repairers | [Markdown](../occupations/signal-and-track-switch-repairers/README.md) | [JSON](../occupations/signal-and-track-switch-repairers/record.json) |
+| Occupation | Skincare Specialists | [Markdown](../occupations/skincare-specialists/README.md) | [JSON](../occupations/skincare-specialists/record.json) |
+| Occupation | Slaughterers and Meat Packers | [Markdown](../occupations/slaughterers-and-meat-packers/README.md) | [JSON](../occupations/slaughterers-and-meat-packers/record.json) |
+| Occupation | Social Science Research Assistants | [Markdown](../occupations/social-science-research-assistants/README.md) | [JSON](../occupations/social-science-research-assistants/record.json) |
+| Occupation | Social Sciences Teachers, Postsecondary, All Other | [Markdown](../occupations/social-sciences-teachers-postsecondary-all-other/README.md) | [JSON](../occupations/social-sciences-teachers-postsecondary-all-other/record.json) |
+| Occupation | Social Scientists and Related Workers, All Other | [Markdown](../occupations/social-scientists-and-related-workers-all-other/README.md) | [JSON](../occupations/social-scientists-and-related-workers-all-other/record.json) |
+| Occupation | Social Work Teachers, Postsecondary | [Markdown](../occupations/social-work-teachers-postsecondary/README.md) | [JSON](../occupations/social-work-teachers-postsecondary/record.json) |
+| Occupation | Social Workers, All Other | [Markdown](../occupations/social-workers-all-other/README.md) | [JSON](../occupations/social-workers-all-other/record.json) |
+| Occupation | Social and Community Service Managers | [Markdown](../occupations/social-and-community-service-managers/README.md) | [JSON](../occupations/social-and-community-service-managers/record.json) |
+| Occupation | Social and Human Service Assistants | [Markdown](../occupations/social-and-human-service-assistants/README.md) | [JSON](../occupations/social-and-human-service-assistants/record.json) |
+| Occupation | Sociologists | [Markdown](../occupations/sociologists/README.md) | [JSON](../occupations/sociologists/record.json) |
+| Occupation | Sociology Teachers, Postsecondary | [Markdown](../occupations/sociology-teachers-postsecondary/README.md) | [JSON](../occupations/sociology-teachers-postsecondary/record.json) |
+| Occupation | Software Developers | [Markdown](../occupations/software-developers/README.md) | [JSON](../occupations/software-developers/record.json) |
+| Occupation | Software Quality Assurance Analysts and Testers | [Markdown](../occupations/software-quality-assurance-analysts-and-testers/README.md) | [JSON](../occupations/software-quality-assurance-analysts-and-testers/record.json) |
+| Occupation | Soil and Plant Scientists | [Markdown](../occupations/soil-and-plant-scientists/README.md) | [JSON](../occupations/soil-and-plant-scientists/record.json) |
+| Occupation | Solar Energy Installation Managers | [Markdown](../occupations/solar-energy-installation-managers/README.md) | [JSON](../occupations/solar-energy-installation-managers/record.json) |
+| Occupation | Solar Energy Systems Engineers | [Markdown](../occupations/solar-energy-systems-engineers/README.md) | [JSON](../occupations/solar-energy-systems-engineers/record.json) |
+| Occupation | Solar Photovoltaic Installers | [Markdown](../occupations/solar-photovoltaic-installers/README.md) | [JSON](../occupations/solar-photovoltaic-installers/record.json) |
+| Occupation | Solar Sales Representatives and Assessors | [Markdown](../occupations/solar-sales-representatives-and-assessors/README.md) | [JSON](../occupations/solar-sales-representatives-and-assessors/record.json) |
+| Occupation | Solar Thermal Installers and Technicians | [Markdown](../occupations/solar-thermal-installers-and-technicians/README.md) | [JSON](../occupations/solar-thermal-installers-and-technicians/record.json) |
+| Occupation | Sound Engineering Technicians | [Markdown](../occupations/sound-engineering-technicians/README.md) | [JSON](../occupations/sound-engineering-technicians/record.json) |
+| Occupation | Spa Managers | [Markdown](../occupations/spa-managers/README.md) | [JSON](../occupations/spa-managers/record.json) |
+| Occupation | Special Education Teachers, All Other | [Markdown](../occupations/special-education-teachers-all-other/README.md) | [JSON](../occupations/special-education-teachers-all-other/record.json) |
+| Occupation | Special Education Teachers, Elementary School | [Markdown](../occupations/special-education-teachers-elementary-school/README.md) | [JSON](../occupations/special-education-teachers-elementary-school/record.json) |
+| Occupation | Special Education Teachers, Kindergarten | [Markdown](../occupations/special-education-teachers-kindergarten/README.md) | [JSON](../occupations/special-education-teachers-kindergarten/record.json) |
+| Occupation | Special Education Teachers, Middle School | [Markdown](../occupations/special-education-teachers-middle-school/README.md) | [JSON](../occupations/special-education-teachers-middle-school/record.json) |
+| Occupation | Special Education Teachers, Preschool | [Markdown](../occupations/special-education-teachers-preschool/README.md) | [JSON](../occupations/special-education-teachers-preschool/record.json) |
+| Occupation | Special Education Teachers, Secondary School | [Markdown](../occupations/special-education-teachers-secondary-school/README.md) | [JSON](../occupations/special-education-teachers-secondary-school/record.json) |
+| Occupation | Special Effects Artists and Animators | [Markdown](../occupations/special-effects-artists-and-animators/README.md) | [JSON](../occupations/special-effects-artists-and-animators/record.json) |
+| Occupation | Special Forces | [Markdown](../occupations/special-forces/README.md) | [JSON](../occupations/special-forces/record.json) |
+| Occupation | Special Forces Officers | [Markdown](../occupations/special-forces-officers/README.md) | [JSON](../occupations/special-forces-officers/record.json) |
+| Occupation | Speech-Language Pathologists | [Markdown](../occupations/speech-language-pathologists/README.md) | [JSON](../occupations/speech-language-pathologists/record.json) |
+| Occupation | Speech-Language Pathology Assistants | [Markdown](../occupations/speech-language-pathology-assistants/README.md) | [JSON](../occupations/speech-language-pathology-assistants/record.json) |
+| Occupation | Sports Medicine Physicians | [Markdown](../occupations/sports-medicine-physicians/README.md) | [JSON](../occupations/sports-medicine-physicians/record.json) |
+| Occupation | Stationary Engineers and Boiler Operators | [Markdown](../occupations/stationary-engineers-and-boiler-operators/README.md) | [JSON](../occupations/stationary-engineers-and-boiler-operators/record.json) |
+| Occupation | Statistical Assistants | [Markdown](../occupations/statistical-assistants/README.md) | [JSON](../occupations/statistical-assistants/record.json) |
+| Occupation | Statisticians | [Markdown](../occupations/statisticians/README.md) | [JSON](../occupations/statisticians/record.json) |
+| Occupation | Stockers and Order Fillers | [Markdown](../occupations/stockers-and-order-fillers/README.md) | [JSON](../occupations/stockers-and-order-fillers/record.json) |
+| Occupation | Stone Cutters and Carvers, Manufacturing | [Markdown](../occupations/stone-cutters-and-carvers-manufacturing/README.md) | [JSON](../occupations/stone-cutters-and-carvers-manufacturing/record.json) |
+| Occupation | Stonemasons | [Markdown](../occupations/stonemasons/README.md) | [JSON](../occupations/stonemasons/record.json) |
+| Occupation | Structural Iron and Steel Workers | [Markdown](../occupations/structural-iron-and-steel-workers/README.md) | [JSON](../occupations/structural-iron-and-steel-workers/record.json) |
+| Occupation | Structural Metal Fabricators and Fitters | [Markdown](../occupations/structural-metal-fabricators-and-fitters/README.md) | [JSON](../occupations/structural-metal-fabricators-and-fitters/record.json) |
+| Occupation | Substance Abuse and Behavioral Disorder Counselors | [Markdown](../occupations/substance-abuse-and-behavioral-disorder-counselors/README.md) | [JSON](../occupations/substance-abuse-and-behavioral-disorder-counselors/record.json) |
+| Occupation | Substitute Teachers, Short-Term | [Markdown](../occupations/substitute-teachers-short-term/README.md) | [JSON](../occupations/substitute-teachers-short-term/record.json) |
+| Occupation | Subway and Streetcar Operators | [Markdown](../occupations/subway-and-streetcar-operators/README.md) | [JSON](../occupations/subway-and-streetcar-operators/record.json) |
+| Occupation | Supply Chain Managers | [Markdown](../occupations/supply-chain-managers/README.md) | [JSON](../occupations/supply-chain-managers/record.json) |
+| Occupation | Surgeons, All Other | [Markdown](../occupations/surgeons-all-other/README.md) | [JSON](../occupations/surgeons-all-other/record.json) |
+| Occupation | Surgical Assistants | [Markdown](../occupations/surgical-assistants/README.md) | [JSON](../occupations/surgical-assistants/record.json) |
+| Occupation | Surgical Technologists | [Markdown](../occupations/surgical-technologists/README.md) | [JSON](../occupations/surgical-technologists/record.json) |
+| Occupation | Survey Researchers | [Markdown](../occupations/survey-researchers/README.md) | [JSON](../occupations/survey-researchers/record.json) |
+| Occupation | Surveying and Mapping Technicians | [Markdown](../occupations/surveying-and-mapping-technicians/README.md) | [JSON](../occupations/surveying-and-mapping-technicians/record.json) |
+| Occupation | Surveyors | [Markdown](../occupations/surveyors/README.md) | [JSON](../occupations/surveyors/record.json) |
+| Occupation | Sustainability Specialists | [Markdown](../occupations/sustainability-specialists/README.md) | [JSON](../occupations/sustainability-specialists/record.json) |
+| Occupation | Switchboard Operators, Including Answering Service | [Markdown](../occupations/switchboard-operators-including-answering-service/README.md) | [JSON](../occupations/switchboard-operators-including-answering-service/record.json) |
+| Occupation | Tailors, Dressmakers, and Custom Sewers | [Markdown](../occupations/tailors-dressmakers-and-custom-sewers/README.md) | [JSON](../occupations/tailors-dressmakers-and-custom-sewers/record.json) |
+| Occupation | Talent Directors | [Markdown](../occupations/talent-directors/README.md) | [JSON](../occupations/talent-directors/record.json) |
+| Occupation | Tank Car, Truck, and Ship Loaders | [Markdown](../occupations/tank-car-truck-and-ship-loaders/README.md) | [JSON](../occupations/tank-car-truck-and-ship-loaders/record.json) |
+| Occupation | Tapers | [Markdown](../occupations/tapers/README.md) | [JSON](../occupations/tapers/record.json) |
+| Occupation | Tax Examiners and Collectors, and Revenue Agents | [Markdown](../occupations/tax-examiners-and-collectors-and-revenue-agents/README.md) | [JSON](../occupations/tax-examiners-and-collectors-and-revenue-agents/record.json) |
+| Occupation | Tax Preparers | [Markdown](../occupations/tax-preparers/README.md) | [JSON](../occupations/tax-preparers/record.json) |
+| Occupation | Taxi Drivers | [Markdown](../occupations/taxi-drivers/README.md) | [JSON](../occupations/taxi-drivers/record.json) |
+| Occupation | Teachers and Instructors, All Other | [Markdown](../occupations/teachers-and-instructors-all-other/README.md) | [JSON](../occupations/teachers-and-instructors-all-other/record.json) |
+| Occupation | Teaching Assistants, All Other | [Markdown](../occupations/teaching-assistants-all-other/README.md) | [JSON](../occupations/teaching-assistants-all-other/record.json) |
+| Occupation | Teaching Assistants, Postsecondary | [Markdown](../occupations/teaching-assistants-postsecondary/README.md) | [JSON](../occupations/teaching-assistants-postsecondary/record.json) |
+| Occupation | Teaching Assistants, Preschool, Elementary, Middle, and Secondary School, Except Special Education | [Markdown](../occupations/teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education/README.md) | [JSON](../occupations/teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education/record.json) |
+| Occupation | Teaching Assistants, Special Education | [Markdown](../occupations/teaching-assistants-special-education/README.md) | [JSON](../occupations/teaching-assistants-special-education/record.json) |
+| Occupation | Team Assemblers | [Markdown](../occupations/team-assemblers/README.md) | [JSON](../occupations/team-assemblers/record.json) |
+| Occupation | Technical Writers | [Markdown](../occupations/technical-writers/README.md) | [JSON](../occupations/technical-writers/record.json) |
+| Occupation | Telecommunications Engineering Specialists | [Markdown](../occupations/telecommunications-engineering-specialists/README.md) | [JSON](../occupations/telecommunications-engineering-specialists/record.json) |
+| Occupation | Telecommunications Equipment Installers and Repairers, Except Line Installers | [Markdown](../occupations/telecommunications-equipment-installers-and-repairers-except-line-installers/README.md) | [JSON](../occupations/telecommunications-equipment-installers-and-repairers-except-line-installers/record.json) |
+| Occupation | Telecommunications Line Installers and Repairers | [Markdown](../occupations/telecommunications-line-installers-and-repairers/README.md) | [JSON](../occupations/telecommunications-line-installers-and-repairers/record.json) |
+| Occupation | Telemarketers | [Markdown](../occupations/telemarketers/README.md) | [JSON](../occupations/telemarketers/record.json) |
+| Occupation | Telephone Operators | [Markdown](../occupations/telephone-operators/README.md) | [JSON](../occupations/telephone-operators/record.json) |
+| Occupation | Tellers | [Markdown](../occupations/tellers/README.md) | [JSON](../occupations/tellers/record.json) |
+| Occupation | Terrazzo Workers and Finishers | [Markdown](../occupations/terrazzo-workers-and-finishers/README.md) | [JSON](../occupations/terrazzo-workers-and-finishers/record.json) |
+| Occupation | Textile Bleaching and Dyeing Machine Operators and Tenders | [Markdown](../occupations/textile-bleaching-and-dyeing-machine-operators-and-tenders/README.md) | [JSON](../occupations/textile-bleaching-and-dyeing-machine-operators-and-tenders/record.json) |
+| Occupation | Textile Cutting Machine Setters, Operators, and Tenders | [Markdown](../occupations/textile-cutting-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/textile-cutting-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Textile Knitting and Weaving Machine Setters, Operators, and Tenders | [Markdown](../occupations/textile-knitting-and-weaving-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/textile-knitting-and-weaving-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders | [Markdown](../occupations/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Textile, Apparel, and Furnishings Workers, All Other | [Markdown](../occupations/textile-apparel-and-furnishings-workers-all-other/README.md) | [JSON](../occupations/textile-apparel-and-furnishings-workers-all-other/record.json) |
+| Occupation | Therapists, All Other | [Markdown](../occupations/therapists-all-other/README.md) | [JSON](../occupations/therapists-all-other/record.json) |
+| Occupation | Tile and Stone Setters | [Markdown](../occupations/tile-and-stone-setters/README.md) | [JSON](../occupations/tile-and-stone-setters/record.json) |
+| Occupation | Timing Device Assemblers and Adjusters | [Markdown](../occupations/timing-device-assemblers-and-adjusters/README.md) | [JSON](../occupations/timing-device-assemblers-and-adjusters/record.json) |
+| Occupation | Tire Builders | [Markdown](../occupations/tire-builders/README.md) | [JSON](../occupations/tire-builders/record.json) |
+| Occupation | Tire Repairers and Changers | [Markdown](../occupations/tire-repairers-and-changers/README.md) | [JSON](../occupations/tire-repairers-and-changers/record.json) |
+| Occupation | Title Examiners, Abstractors, and Searchers | [Markdown](../occupations/title-examiners-abstractors-and-searchers/README.md) | [JSON](../occupations/title-examiners-abstractors-and-searchers/record.json) |
+| Occupation | Tool Grinders, Filers, and Sharpeners | [Markdown](../occupations/tool-grinders-filers-and-sharpeners/README.md) | [JSON](../occupations/tool-grinders-filers-and-sharpeners/record.json) |
+| Occupation | Tool and Die Makers | [Markdown](../occupations/tool-and-die-makers/README.md) | [JSON](../occupations/tool-and-die-makers/record.json) |
+| Occupation | Tour Guides and Escorts | [Markdown](../occupations/tour-guides-and-escorts/README.md) | [JSON](../occupations/tour-guides-and-escorts/record.json) |
+| Occupation | Traffic Technicians | [Markdown](../occupations/traffic-technicians/README.md) | [JSON](../occupations/traffic-technicians/record.json) |
+| Occupation | Training and Development Managers | [Markdown](../occupations/training-and-development-managers/README.md) | [JSON](../occupations/training-and-development-managers/record.json) |
+| Occupation | Training and Development Specialists | [Markdown](../occupations/training-and-development-specialists/README.md) | [JSON](../occupations/training-and-development-specialists/record.json) |
+| Occupation | Transit and Railroad Police | [Markdown](../occupations/transit-and-railroad-police/README.md) | [JSON](../occupations/transit-and-railroad-police/record.json) |
+| Occupation | Transportation Engineers | [Markdown](../occupations/transportation-engineers/README.md) | [JSON](../occupations/transportation-engineers/record.json) |
+| Occupation | Transportation Inspectors | [Markdown](../occupations/transportation-inspectors/README.md) | [JSON](../occupations/transportation-inspectors/record.json) |
+| Occupation | Transportation Planners | [Markdown](../occupations/transportation-planners/README.md) | [JSON](../occupations/transportation-planners/record.json) |
+| Occupation | Transportation Security Screeners | [Markdown](../occupations/transportation-security-screeners/README.md) | [JSON](../occupations/transportation-security-screeners/record.json) |
+| Occupation | Transportation Vehicle, Equipment and Systems Inspectors, Except Aviation | [Markdown](../occupations/transportation-vehicle-equipment-and-systems-inspectors-except-aviation/README.md) | [JSON](../occupations/transportation-vehicle-equipment-and-systems-inspectors-except-aviation/record.json) |
+| Occupation | Transportation Workers, All Other | [Markdown](../occupations/transportation-workers-all-other/README.md) | [JSON](../occupations/transportation-workers-all-other/record.json) |
+| Occupation | Transportation, Storage, and Distribution Managers | [Markdown](../occupations/transportation-storage-and-distribution-managers/README.md) | [JSON](../occupations/transportation-storage-and-distribution-managers/record.json) |
+| Occupation | Travel Agents | [Markdown](../occupations/travel-agents/README.md) | [JSON](../occupations/travel-agents/record.json) |
+| Occupation | Travel Guides | [Markdown](../occupations/travel-guides/README.md) | [JSON](../occupations/travel-guides/record.json) |
+| Occupation | Treasurers and Controllers | [Markdown](../occupations/treasurers-and-controllers/README.md) | [JSON](../occupations/treasurers-and-controllers/record.json) |
+| Occupation | Tree Trimmers and Pruners | [Markdown](../occupations/tree-trimmers-and-pruners/README.md) | [JSON](../occupations/tree-trimmers-and-pruners/record.json) |
+| Occupation | Tutors | [Markdown](../occupations/tutors/README.md) | [JSON](../occupations/tutors/record.json) |
+| Occupation | Umpires, Referees, and Other Sports Officials | [Markdown](../occupations/umpires-referees-and-other-sports-officials/README.md) | [JSON](../occupations/umpires-referees-and-other-sports-officials/record.json) |
+| Occupation | Underground Mining Machine Operators, All Other | [Markdown](../occupations/underground-mining-machine-operators-all-other/README.md) | [JSON](../occupations/underground-mining-machine-operators-all-other/record.json) |
+| Occupation | Upholsterers | [Markdown](../occupations/upholsterers/README.md) | [JSON](../occupations/upholsterers/record.json) |
+| Occupation | Urban and Regional Planners | [Markdown](../occupations/urban-and-regional-planners/README.md) | [JSON](../occupations/urban-and-regional-planners/record.json) |
+| Occupation | Urologists | [Markdown](../occupations/urologists/README.md) | [JSON](../occupations/urologists/record.json) |
+| Occupation | Ushers, Lobby Attendants, and Ticket Takers | [Markdown](../occupations/ushers-lobby-attendants-and-ticket-takers/README.md) | [JSON](../occupations/ushers-lobby-attendants-and-ticket-takers/record.json) |
+| Occupation | Validation Engineers | [Markdown](../occupations/validation-engineers/README.md) | [JSON](../occupations/validation-engineers/record.json) |
+| Occupation | Veterinarians | [Markdown](../occupations/veterinarians/README.md) | [JSON](../occupations/veterinarians/record.json) |
+| Occupation | Veterinary Assistants and Laboratory Animal Caretakers | [Markdown](../occupations/veterinary-assistants-and-laboratory-animal-caretakers/README.md) | [JSON](../occupations/veterinary-assistants-and-laboratory-animal-caretakers/record.json) |
+| Occupation | Veterinary Technologists and Technicians | [Markdown](../occupations/veterinary-technologists-and-technicians/README.md) | [JSON](../occupations/veterinary-technologists-and-technicians/record.json) |
+| Occupation | Video Game Designers | [Markdown](../occupations/video-game-designers/README.md) | [JSON](../occupations/video-game-designers/record.json) |
+| Occupation | Waiters and Waitresses | [Markdown](../occupations/waiters-and-waitresses/README.md) | [JSON](../occupations/waiters-and-waitresses/record.json) |
+| Occupation | Watch and Clock Repairers | [Markdown](../occupations/watch-and-clock-repairers/README.md) | [JSON](../occupations/watch-and-clock-repairers/record.json) |
+| Occupation | Water Resource Specialists | [Markdown](../occupations/water-resource-specialists/README.md) | [JSON](../occupations/water-resource-specialists/record.json) |
+| Occupation | Water and Wastewater Treatment Plant and System Operators | [Markdown](../occupations/water-and-wastewater-treatment-plant-and-system-operators/README.md) | [JSON](../occupations/water-and-wastewater-treatment-plant-and-system-operators/record.json) |
+| Occupation | Water/Wastewater Engineers | [Markdown](../occupations/water-wastewater-engineers/README.md) | [JSON](../occupations/water-wastewater-engineers/record.json) |
+| Occupation | Weatherization Installers and Technicians | [Markdown](../occupations/weatherization-installers-and-technicians/README.md) | [JSON](../occupations/weatherization-installers-and-technicians/record.json) |
+| Occupation | Web Administrators | [Markdown](../occupations/web-administrators/README.md) | [JSON](../occupations/web-administrators/record.json) |
+| Occupation | Web Developers | [Markdown](../occupations/web-developers/README.md) | [JSON](../occupations/web-developers/record.json) |
 | Occupation | Web and Digital Interface Designers | [Markdown](../occupations/web-and-digital-interface-designers/README.md) | [JSON](../occupations/web-and-digital-interface-designers/record.json) |
+| Occupation | Weighers, Measurers, Checkers, and Samplers, Recordkeeping | [Markdown](../occupations/weighers-measurers-checkers-and-samplers-recordkeeping/README.md) | [JSON](../occupations/weighers-measurers-checkers-and-samplers-recordkeeping/record.json) |
+| Occupation | Welders, Cutters, Solderers, and Brazers | [Markdown](../occupations/welders-cutters-solderers-and-brazers/README.md) | [JSON](../occupations/welders-cutters-solderers-and-brazers/record.json) |
+| Occupation | Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders | [Markdown](../occupations/welding-soldering-and-brazing-machine-setters-operators-and-tenders/README.md) | [JSON](../occupations/welding-soldering-and-brazing-machine-setters-operators-and-tenders/record.json) |
+| Occupation | Wellhead Pumpers | [Markdown](../occupations/wellhead-pumpers/README.md) | [JSON](../occupations/wellhead-pumpers/record.json) |
+| Occupation | Wholesale and Retail Buyers, Except Farm Products | [Markdown](../occupations/wholesale-and-retail-buyers-except-farm-products/README.md) | [JSON](../occupations/wholesale-and-retail-buyers-except-farm-products/record.json) |
+| Occupation | Wind Energy Development Managers | [Markdown](../occupations/wind-energy-development-managers/README.md) | [JSON](../occupations/wind-energy-development-managers/record.json) |
+| Occupation | Wind Energy Engineers | [Markdown](../occupations/wind-energy-engineers/README.md) | [JSON](../occupations/wind-energy-engineers/record.json) |
+| Occupation | Wind Energy Operations Managers | [Markdown](../occupations/wind-energy-operations-managers/README.md) | [JSON](../occupations/wind-energy-operations-managers/record.json) |
+| Occupation | Wind Turbine Service Technicians | [Markdown](../occupations/wind-turbine-service-technicians/README.md) | [JSON](../occupations/wind-turbine-service-technicians/record.json) |
+| Occupation | Woodworkers, All Other | [Markdown](../occupations/woodworkers-all-other/README.md) | [JSON](../occupations/woodworkers-all-other/record.json) |
+| Occupation | Woodworking Machine Setters, Operators, and Tenders, Except Sawing | [Markdown](../occupations/woodworking-machine-setters-operators-and-tenders-except-sawing/README.md) | [JSON](../occupations/woodworking-machine-setters-operators-and-tenders-except-sawing/record.json) |
+| Occupation | Word Processors and Typists | [Markdown](../occupations/word-processors-and-typists/README.md) | [JSON](../occupations/word-processors-and-typists/record.json) |
+| Occupation | Writers and Authors | [Markdown](../occupations/writers-and-authors/README.md) | [JSON](../occupations/writers-and-authors/record.json) |
+| Occupation | Zoologists and Wildlife Biologists | [Markdown](../occupations/zoologists-and-wildlife-biologists/README.md) | [JSON](../occupations/zoologists-and-wildlife-biologists/record.json) |
+| Role | AI Agent Engineer or Developer | [Markdown](../occupations/unresolved/roles/ai-agent-engineer-or-developer/README.md) | [JSON](../occupations/unresolved/roles/ai-agent-engineer-or-developer/record.json) |
+| Role | AI Agent Security Architect | [Markdown](../occupations/unresolved/roles/ai-agent-security-architect/README.md) | [JSON](../occupations/unresolved/roles/ai-agent-security-architect/record.json) |
+| Role | AI Engineer or Applied AI Engineer | [Markdown](../occupations/unresolved/roles/ai-engineer-or-applied-ai-engineer/README.md) | [JSON](../occupations/unresolved/roles/ai-engineer-or-applied-ai-engineer/record.json) |
+| Role | AI Engineer, Engine Reliability | [Markdown](../occupations/unresolved/roles/ai-engineer-engine-reliability/README.md) | [JSON](../occupations/unresolved/roles/ai-engineer-engine-reliability/record.json) |
+| Role | AI Engineer, Model Quality and Performance | [Markdown](../occupations/unresolved/roles/ai-engineer-model-quality-and-performance/README.md) | [JSON](../occupations/unresolved/roles/ai-engineer-model-quality-and-performance/record.json) |
+| Role | AI Evals Engineer | [Markdown](../occupations/unresolved/roles/ai-evals-engineer/README.md) | [JSON](../occupations/unresolved/roles/ai-evals-engineer/record.json) |
+| Role | AI Evaluation/Evals | [Markdown](../occupations/unresolved/roles/ai-evaluation-evals/README.md) | [JSON](../occupations/unresolved/roles/ai-evaluation-evals/record.json) |
+| Role | AI Product Designer | [Markdown](../occupations/unresolved/roles/ai-product-designer/README.md) | [JSON](../occupations/unresolved/roles/ai-product-designer/record.json) |
+| Role | AI Product Manager | [Markdown](../occupations/unresolved/roles/ai-product-manager/README.md) | [JSON](../occupations/unresolved/roles/ai-product-manager/record.json) |
+| Role | AI Security & Control Researcher | [Markdown](../occupations/unresolved/roles/ai-security-control-researcher/README.md) | [JSON](../occupations/unresolved/roles/ai-security-control-researcher/record.json) |
+| Role | AI Security Engineer | [Markdown](../occupations/unresolved/roles/ai-security-engineer/README.md) | [JSON](../occupations/unresolved/roles/ai-security-engineer/record.json) |
+| Role | AI Security Research & Red Team Engineer | [Markdown](../occupations/unresolved/roles/ai-security-research-red-team-engineer/README.md) | [JSON](../occupations/unresolved/roles/ai-security-research-red-team-engineer/record.json) |
+| Role | AI, Developer or Product Evangelist | [Markdown](../occupations/unresolved/roles/ai-developer-or-product-evangelist/README.md) | [JSON](../occupations/unresolved/roles/ai-developer-or-product-evangelist/record.json) |
+| Role | Accessibility Engineer or Specialist | [Markdown](../occupations/unresolved/roles/accessibility-engineer-or-specialist/README.md) | [JSON](../occupations/unresolved/roles/accessibility-engineer-or-specialist/record.json) |
+| Role | Agent Strategist | [Markdown](../occupations/unresolved/roles/agent-strategist/README.md) | [JSON](../occupations/unresolved/roles/agent-strategist/record.json) |
+| Role | Applied Scientist Intern | [Markdown](../occupations/unresolved/roles/applied-scientist-intern/README.md) | [JSON](../occupations/unresolved/roles/applied-scientist-intern/record.json) |
+| Role | Automation or Workflow Engineer | [Markdown](../occupations/unresolved/roles/automation-or-workflow-engineer/README.md) | [JSON](../occupations/unresolved/roles/automation-or-workflow-engineer/record.json) |
+| Role | Backend Engineer, AI Agent Runtime | [Markdown](../occupations/unresolved/roles/backend-engineer-ai-agent-runtime/README.md) | [JSON](../occupations/unresolved/roles/backend-engineer-ai-agent-runtime/record.json) |
+| Role | Backend Software Engineer, AI Observability & Evals Platform | [Markdown](../occupations/unresolved/roles/backend-software-engineer-ai-observability-evals-platform/README.md) | [JSON](../occupations/unresolved/roles/backend-software-engineer-ai-observability-evals-platform/record.json) |
+| Role | Civic Technologist or Digital Service Designer | [Markdown](../occupations/unresolved/roles/civic-technologist-or-digital-service-designer/README.md) | [JSON](../occupations/unresolved/roles/civic-technologist-or-digital-service-designer/record.json) |
+| Role | Content Designer or UX Writer | [Markdown](../occupations/unresolved/roles/content-designer-or-ux-writer/README.md) | [JSON](../occupations/unresolved/roles/content-designer-or-ux-writer/record.json) |
+| Role | Conversation Designer | [Markdown](../occupations/unresolved/roles/conversation-designer/README.md) | [JSON](../occupations/unresolved/roles/conversation-designer/record.json) |
+| Role | Creative Developer or Creative Engineer | [Markdown](../occupations/unresolved/roles/creative-developer-or-creative-engineer/README.md) | [JSON](../occupations/unresolved/roles/creative-developer-or-creative-engineer/record.json) |
+| Role | Creative Director or Art Director | [Markdown](../occupations/unresolved/roles/creative-director-or-art-director/README.md) | [JSON](../occupations/unresolved/roles/creative-director-or-art-director/record.json) |
+| Role | Creative Technologist | [Markdown](../occupations/unresolved/roles/creative-technologist/README.md) | [JSON](../occupations/unresolved/roles/creative-technologist/record.json) |
+| Role | Customer Engineer or Implementation Engineer | [Markdown](../occupations/unresolved/roles/customer-engineer-or-implementation-engineer/README.md) | [JSON](../occupations/unresolved/roles/customer-engineer-or-implementation-engineer/record.json) |
+| Role | Design Engineer | [Markdown](../occupations/unresolved/roles/design-engineer/README.md) | [JSON](../occupations/unresolved/roles/design-engineer/record.json) |
+| Role | Design Manager or Design Lead | [Markdown](../occupations/unresolved/roles/design-manager-or-design-lead/README.md) | [JSON](../occupations/unresolved/roles/design-manager-or-design-lead/record.json) |
+| Role | Design Operations \(DesignOps\) | [Markdown](../occupations/unresolved/roles/design-operations-designops/README.md) | [JSON](../occupations/unresolved/roles/design-operations-designops/record.json) |
+| Role | Design Strategist | [Markdown](../occupations/unresolved/roles/design-strategist/README.md) | [JSON](../occupations/unresolved/roles/design-strategist/record.json) |
+| Role | Design Systems Designer | [Markdown](../occupations/unresolved/roles/design-systems-designer/README.md) | [JSON](../occupations/unresolved/roles/design-systems-designer/record.json) |
+| Role | Design Systems Engineer | [Markdown](../occupations/unresolved/roles/design-systems-engineer/README.md) | [JSON](../occupations/unresolved/roles/design-systems-engineer/record.json) |
+| Role | Design Technologist | [Markdown](../occupations/unresolved/roles/design-technologist/README.md) | [JSON](../occupations/unresolved/roles/design-technologist/record.json) |
+| Role | Design Tooling or Design Infrastructure | [Markdown](../occupations/unresolved/roles/design-tooling-or-design-infrastructure/README.md) | [JSON](../occupations/unresolved/roles/design-tooling-or-design-infrastructure/record.json) |
+| Role | Designer or Design Advocate | [Markdown](../occupations/unresolved/roles/designer-or-design-advocate/README.md) | [JSON](../occupations/unresolved/roles/designer-or-design-advocate/record.json) |
+| Role | Developer Advocate or Developer Relations | [Markdown](../occupations/unresolved/roles/developer-advocate-or-developer-relations/README.md) | [JSON](../occupations/unresolved/roles/developer-advocate-or-developer-relations/record.json) |
+| Role | Digital Experience Engineer or Developer | [Markdown](../occupations/unresolved/roles/digital-experience-engineer-or-developer/README.md) | [JSON](../occupations/unresolved/roles/digital-experience-engineer-or-developer/record.json) |
+| Role | Digital or Creative Producer | [Markdown](../occupations/unresolved/roles/digital-or-creative-producer/README.md) | [JSON](../occupations/unresolved/roles/digital-or-creative-producer/record.json) |
+| Role | Digital, Experience or Technology Consultant | [Markdown](../occupations/unresolved/roles/digital-experience-or-technology-consultant/README.md) | [JSON](../occupations/unresolved/roles/digital-experience-or-technology-consultant/record.json) |
+| Role | Educational Technologist | [Markdown](../occupations/unresolved/roles/educational-technologist/README.md) | [JSON](../occupations/unresolved/roles/educational-technologist/record.json) |
+| Role | Evaluation Data Analyst, Agentic Search | [Markdown](../occupations/unresolved/roles/evaluation-data-analyst-agentic-search/README.md) | [JSON](../occupations/unresolved/roles/evaluation-data-analyst-agentic-search/record.json) |
+| Role | Experience Designer | [Markdown](../occupations/unresolved/roles/experience-designer/README.md) | [JSON](../occupations/unresolved/roles/experience-designer/record.json) |
+| Role | Forward Deployed AI Engineer | [Markdown](../occupations/unresolved/roles/forward-deployed-ai-engineer/README.md) | [JSON](../occupations/unresolved/roles/forward-deployed-ai-engineer/record.json) |
+| Role | Forward Deployed AI Solutions Engineer | [Markdown](../occupations/unresolved/roles/forward-deployed-ai-solutions-engineer/README.md) | [JSON](../occupations/unresolved/roles/forward-deployed-ai-solutions-engineer/record.json) |
+| Role | Forward Deployed Engineer | [Markdown](../occupations/unresolved/roles/forward-deployed-engineer/README.md) | [JSON](../occupations/unresolved/roles/forward-deployed-engineer/record.json) |
+| Role | Front-End Engineer or Developer | [Markdown](../occupations/unresolved/roles/front-end-engineer-or-developer/README.md) | [JSON](../occupations/unresolved/roles/front-end-engineer-or-developer/record.json) |
+| Role | Front-End or UI Platform Engineer | [Markdown](../occupations/unresolved/roles/front-end-or-ui-platform-engineer/README.md) | [JSON](../occupations/unresolved/roles/front-end-or-ui-platform-engineer/record.json) |
+| Role | Frontend Engineer, AI Observability & Evals Platform | [Markdown](../occupations/unresolved/roles/frontend-engineer-ai-observability-evals-platform/README.md) | [JSON](../occupations/unresolved/roles/frontend-engineer-ai-observability-evals-platform/record.json) |
+| Role | Frontend Software Engineer, AI Product | [Markdown](../occupations/unresolved/roles/frontend-software-engineer-ai-product/README.md) | [JSON](../occupations/unresolved/roles/frontend-software-engineer-ai-product/record.json) |
+| Role | Full-Stack AI Engineer | [Markdown](../occupations/unresolved/roles/full-stack-ai-engineer/README.md) | [JSON](../occupations/unresolved/roles/full-stack-ai-engineer/record.json) |
+| Role | Full-Stack Engineer | [Markdown](../occupations/unresolved/roles/full-stack-engineer/README.md) | [JSON](../occupations/unresolved/roles/full-stack-engineer/record.json) |
+| Role | Fullstack Engineer, AI Observability & Evals Platform | [Markdown](../occupations/unresolved/roles/fullstack-engineer-ai-observability-evals-platform/README.md) | [JSON](../occupations/unresolved/roles/fullstack-engineer-ai-observability-evals-platform/record.json) |
+| Role | Game UI/UX Designer or Artist | [Markdown](../occupations/unresolved/roles/game-ui-ux-designer-or-artist/README.md) | [JSON](../occupations/unresolved/roles/game-ui-ux-designer-or-artist/record.json) |
+| Role | Growth Engineer or Marketing Technologist | [Markdown](../occupations/unresolved/roles/growth-engineer-or-marketing-technologist/README.md) | [JSON](../occupations/unresolved/roles/growth-engineer-or-marketing-technologist/record.json) |
+| Role | HCI or Human-AI Interaction Researcher | [Markdown](../occupations/unresolved/roles/hci-or-human-ai-interaction-researcher/README.md) | [JSON](../occupations/unresolved/roles/hci-or-human-ai-interaction-researcher/record.json) |
+| Role | Human Factors Engineer | [Markdown](../occupations/unresolved/roles/human-factors-engineer/README.md) | [JSON](../occupations/unresolved/roles/human-factors-engineer/record.json) |
+| Role | Information Architect | [Markdown](../occupations/unresolved/roles/information-architect/README.md) | [JSON](../occupations/unresolved/roles/information-architect/record.json) |
+| Role | Instructional Designer | [Markdown](../occupations/unresolved/roles/instructional-designer/README.md) | [JSON](../occupations/unresolved/roles/instructional-designer/record.json) |
+| Role | Interaction Designer | [Markdown](../occupations/unresolved/roles/interaction-designer/README.md) | [JSON](../occupations/unresolved/roles/interaction-designer/record.json) |
+| Role | Interaction Engineer or Developer | [Markdown](../occupations/unresolved/roles/interaction-engineer-or-developer/README.md) | [JSON](../occupations/unresolved/roles/interaction-engineer-or-developer/record.json) |
+| Role | LLM or Generative AI Application Developer | [Markdown](../occupations/unresolved/roles/llm-or-generative-ai-application-developer/README.md) | [JSON](../occupations/unresolved/roles/llm-or-generative-ai-application-developer/record.json) |
+| Role | Learning Experience Designer | [Markdown](../occupations/unresolved/roles/learning-experience-designer/README.md) | [JSON](../occupations/unresolved/roles/learning-experience-designer/record.json) |
+| Role | Machine Learning Engineer, Agent Eval Platform | [Markdown](../occupations/unresolved/roles/machine-learning-engineer-agent-eval-platform/README.md) | [JSON](../occupations/unresolved/roles/machine-learning-engineer-agent-eval-platform/record.json) |
+| Role | Machine Learning Engineer, Agentic Evals and Self-Improvement | [Markdown](../occupations/unresolved/roles/machine-learning-engineer-agentic-evals-and-self-improvement/README.md) | [JSON](../occupations/unresolved/roles/machine-learning-engineer-agentic-evals-and-self-improvement/record.json) |
+| Role | Member of Technical Staff, Enterprise Evals Platform | [Markdown](../occupations/unresolved/roles/member-of-technical-staff-enterprise-evals-platform/README.md) | [JSON](../occupations/unresolved/roles/member-of-technical-staff-enterprise-evals-platform/record.json) |
+| Role | Member of Technical Staff, North Modelling \(Evals\) | [Markdown](../occupations/unresolved/roles/member-of-technical-staff-north-modelling-evals/README.md) | [JSON](../occupations/unresolved/roles/member-of-technical-staff-north-modelling-evals/record.json) |
+| Role | Motion or Interactive Designer/Developer | [Markdown](../occupations/unresolved/roles/motion-or-interactive-designer-developer/README.md) | [JSON](../occupations/unresolved/roles/motion-or-interactive-designer-developer/record.json) |
+| Role | No-Code or Low-Code Builder | [Markdown](../occupations/unresolved/roles/no-code-or-low-code-builder/README.md) | [JSON](../occupations/unresolved/roles/no-code-or-low-code-builder/record.json) |
+| Role | Open Source Design Engineer | [Markdown](../occupations/unresolved/roles/open-source-design-engineer/README.md) | [JSON](../occupations/unresolved/roles/open-source-design-engineer/record.json) |
+| Role | Product Data Scientist, Agents | [Markdown](../occupations/unresolved/roles/product-data-scientist-agents/README.md) | [JSON](../occupations/unresolved/roles/product-data-scientist-agents/record.json) |
+| Role | Product Design Intern for AI and Human Agents Platform | [Markdown](../occupations/unresolved/roles/product-design-intern-for-ai-and-human-agents-platform/README.md) | [JSON](../occupations/unresolved/roles/product-design-intern-for-ai-and-human-agents-platform/record.json) |
+| Role | Product Designer | [Markdown](../occupations/unresolved/roles/product-designer/README.md) | [JSON](../occupations/unresolved/roles/product-designer/record.json) |
+| Role | Product Designer, AI Builders | [Markdown](../occupations/unresolved/roles/product-designer-ai-builders/README.md) | [JSON](../occupations/unresolved/roles/product-designer-ai-builders/record.json) |
+| Role | Product Designer, Agent Experience | [Markdown](../occupations/unresolved/roles/product-designer-agent-experience/README.md) | [JSON](../occupations/unresolved/roles/product-designer-agent-experience/record.json) |
+| Role | Product Designer, Agentic Coding | [Markdown](../occupations/unresolved/roles/product-designer-agentic-coding/README.md) | [JSON](../occupations/unresolved/roles/product-designer-agentic-coding/record.json) |
+| Role | Product Engineer | [Markdown](../occupations/unresolved/roles/product-engineer/README.md) | [JSON](../occupations/unresolved/roles/product-engineer/record.json) |
+| Role | Product Manager | [Markdown](../occupations/unresolved/roles/product-manager/README.md) | [JSON](../occupations/unresolved/roles/product-manager/record.json) |
+| Role | Product Manager, Agent Development | [Markdown](../occupations/unresolved/roles/product-manager-agent-development/README.md) | [JSON](../occupations/unresolved/roles/product-manager-agent-development/record.json) |
+| Role | Product Manager, Agents | [Markdown](../occupations/unresolved/roles/product-manager-agents/README.md) | [JSON](../occupations/unresolved/roles/product-manager-agents/record.json) |
+| Role | Project or Program Manager | [Markdown](../occupations/unresolved/roles/project-or-program-manager/README.md) | [JSON](../occupations/unresolved/roles/project-or-program-manager/record.json) |
+| Role | Prompt Engineer | [Markdown](../occupations/unresolved/roles/prompt-engineer/README.md) | [JSON](../occupations/unresolved/roles/prompt-engineer/record.json) |
+| Role | Prototyper or Prototyping Engineer | [Markdown](../occupations/unresolved/roles/prototyper-or-prototyping-engineer/README.md) | [JSON](../occupations/unresolved/roles/prototyper-or-prototyping-engineer/record.json) |
+| Role | Research Engineer Intern, Benchmarking | [Markdown](../occupations/unresolved/roles/research-engineer-intern-benchmarking/README.md) | [JSON](../occupations/unresolved/roles/research-engineer-intern-benchmarking/record.json) |
+| Role | Research Engineer, Benchmarking | [Markdown](../occupations/unresolved/roles/research-engineer-benchmarking/README.md) | [JSON](../occupations/unresolved/roles/research-engineer-benchmarking/record.json) |
+| Role | Research Engineer, Safety | [Markdown](../occupations/unresolved/roles/research-engineer-safety/README.md) | [JSON](../occupations/unresolved/roles/research-engineer-safety/record.json) |
+| Role | Research Engineer, Safety & Alignment | [Markdown](../occupations/unresolved/roles/research-engineer-safety-alignment/README.md) | [JSON](../occupations/unresolved/roles/research-engineer-safety-alignment/record.json) |
+| Role | Researcher, Agent Safety, Oversight and System Mitigations | [Markdown](../occupations/unresolved/roles/researcher-agent-safety-oversight-and-system-mitigations/README.md) | [JSON](../occupations/unresolved/roles/researcher-agent-safety-oversight-and-system-mitigations/record.json) |
+| Role | Researcher, Agent Safety, Training and Evaluations | [Markdown](../occupations/unresolved/roles/researcher-agent-safety-training-and-evaluations/README.md) | [JSON](../occupations/unresolved/roles/researcher-agent-safety-training-and-evaluations/record.json) |
+| Role | Responsible AI Specialist | [Markdown](../occupations/unresolved/roles/responsible-ai-specialist/README.md) | [JSON](../occupations/unresolved/roles/responsible-ai-specialist/record.json) |
+| Role | Security Engineer, Agent Security | [Markdown](../occupations/unresolved/roles/security-engineer-agent-security/README.md) | [JSON](../occupations/unresolved/roles/security-engineer-agent-security/record.json) |
+| Role | Service Designer | [Markdown](../occupations/unresolved/roles/service-designer/README.md) | [JSON](../occupations/unresolved/roles/service-designer/record.json) |
+| Role | Site Reliability Engineer, Agentic Search | [Markdown](../occupations/unresolved/roles/site-reliability-engineer-agentic-search/README.md) | [JSON](../occupations/unresolved/roles/site-reliability-engineer-agentic-search/record.json) |
+| Role | Software Engineer | [Markdown](../occupations/unresolved/roles/software-engineer/README.md) | [JSON](../occupations/unresolved/roles/software-engineer/record.json) |
+| Role | Software Engineer, AI Native UX | [Markdown](../occupations/unresolved/roles/software-engineer-ai-native-ux/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-ai-native-ux/record.json) |
+| Role | Software Engineer, Agent Eval Platform | [Markdown](../occupations/unresolved/roles/software-engineer-agent-eval-platform/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-agent-eval-platform/record.json) |
+| Role | Software Engineer, Agent Infrastructure | [Markdown](../occupations/unresolved/roles/software-engineer-agent-infrastructure/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-agent-infrastructure/record.json) |
+| Role | Software Engineer, Agent Observability | [Markdown](../occupations/unresolved/roles/software-engineer-agent-observability/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-agent-observability/record.json) |
+| Role | Software Engineer, Agent Platform | [Markdown](../occupations/unresolved/roles/software-engineer-agent-platform/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-agent-platform/record.json) |
+| Role | Software Engineer, Enterprise Agent Evals & Efficiency | [Markdown](../occupations/unresolved/roles/software-engineer-enterprise-agent-evals-efficiency/README.md) | [JSON](../occupations/unresolved/roles/software-engineer-enterprise-agent-evals-efficiency/record.json) |
+| Role | Solutions Engineer or Architect | [Markdown](../occupations/unresolved/roles/solutions-engineer-or-architect/README.md) | [JSON](../occupations/unresolved/roles/solutions-engineer-or-architect/record.json) |
+| Role | Technical Artist | [Markdown](../occupations/unresolved/roles/technical-artist/README.md) | [JSON](../occupations/unresolved/roles/technical-artist/record.json) |
+| Role | Technical Program Manager, Agent Safety & Security | [Markdown](../occupations/unresolved/roles/technical-program-manager-agent-safety-security/README.md) | [JSON](../occupations/unresolved/roles/technical-program-manager-agent-safety-security/record.json) |
+| Role | Technical Writer or Documentation Engineer | [Markdown](../occupations/unresolved/roles/technical-writer-or-documentation-engineer/README.md) | [JSON](../occupations/unresolved/roles/technical-writer-or-documentation-engineer/record.json) |
+| Role | UI Designer | [Markdown](../occupations/unresolved/roles/ui-designer/README.md) | [JSON](../occupations/unresolved/roles/ui-designer/record.json) |
+| Role | UI Engineer or UI Developer | [Markdown](../occupations/unresolved/roles/ui-engineer-or-ui-developer/README.md) | [JSON](../occupations/unresolved/roles/ui-engineer-or-ui-developer/record.json) |
+| Role | UI Programmer for games | [Markdown](../occupations/unresolved/roles/ui-programmer-for-games/README.md) | [JSON](../occupations/unresolved/roles/ui-programmer-for-games/record.json) |
+| Role | UX Designer | [Markdown](../occupations/unresolved/roles/ux-designer/README.md) | [JSON](../occupations/unresolved/roles/ux-designer/record.json) |
 | Role | UX Engineer | [Markdown](../occupations/web-and-digital-interface-designers/roles/ux-engineer/README.md) | [JSON](../occupations/web-and-digital-interface-designers/roles/ux-engineer/record.json) |
+| Role | UX or User Researcher | [Markdown](../occupations/unresolved/roles/ux-or-user-researcher/README.md) | [JSON](../occupations/unresolved/roles/ux-or-user-researcher/record.json) |
+| Role | Usability or Experience QA | [Markdown](../occupations/unresolved/roles/usability-or-experience-qa/README.md) | [JSON](../occupations/unresolved/roles/usability-or-experience-qa/record.json) |
+| Role | Visual, Brand or Graphic Designer | [Markdown](../occupations/unresolved/roles/visual-brand-or-graphic-designer/README.md) | [JSON](../occupations/unresolved/roles/visual-brand-or-graphic-designer/record.json) |
+| Role | Web Developer or Web Engineer | [Markdown](../occupations/unresolved/roles/web-developer-or-web-engineer/README.md) | [JSON](../occupations/unresolved/roles/web-developer-or-web-engineer/record.json) |
+| Role | Webflow or CMS Developer | [Markdown](../occupations/unresolved/roles/webflow-or-cms-developer/README.md) | [JSON](../occupations/unresolved/roles/webflow-or-cms-developer/record.json) |
+| Role | XR or Spatial Experience Designer/Developer | [Markdown](../occupations/unresolved/roles/xr-or-spatial-experience-designer-developer/README.md) | [JSON](../occupations/unresolved/roles/xr-or-spatial-experience-designer-developer/record.json) |
+| Skill | Active Learning | [Markdown](../skills/active-learning/README.md) | [JSON](../skills/active-learning/record.json) |
+| Skill | Active Listening | [Markdown](../skills/active-listening/README.md) | [JSON](../skills/active-listening/record.json) |
+| Skill | Complex Problem Solving | [Markdown](../skills/complex-problem-solving/README.md) | [JSON](../skills/complex-problem-solving/record.json) |
+| Skill | Coordination | [Markdown](../skills/coordination/README.md) | [JSON](../skills/coordination/record.json) |
+| Skill | Critical Thinking | [Markdown](../skills/critical-thinking/README.md) | [JSON](../skills/critical-thinking/record.json) |
+| Skill | Equipment Maintenance | [Markdown](../skills/equipment-maintenance/README.md) | [JSON](../skills/equipment-maintenance/record.json) |
+| Skill | Equipment Selection | [Markdown](../skills/equipment-selection/README.md) | [JSON](../skills/equipment-selection/record.json) |
+| Skill | Installation | [Markdown](../skills/installation/README.md) | [JSON](../skills/installation/record.json) |
+| Skill | Instructing | [Markdown](../skills/instructing/README.md) | [JSON](../skills/instructing/record.json) |
+| Skill | Judgment and Decision Making | [Markdown](../skills/judgment-and-decision-making/README.md) | [JSON](../skills/judgment-and-decision-making/record.json) |
+| Skill | Learning Strategies | [Markdown](../skills/learning-strategies/README.md) | [JSON](../skills/learning-strategies/record.json) |
+| Skill | Management of Financial Resources | [Markdown](../skills/management-of-financial-resources/README.md) | [JSON](../skills/management-of-financial-resources/record.json) |
+| Skill | Management of Material Resources | [Markdown](../skills/management-of-material-resources/README.md) | [JSON](../skills/management-of-material-resources/record.json) |
+| Skill | Management of Personnel Resources | [Markdown](../skills/management-of-personnel-resources/README.md) | [JSON](../skills/management-of-personnel-resources/record.json) |
+| Skill | Mathematics | [Markdown](../skills/mathematics/README.md) | [JSON](../skills/mathematics/record.json) |
+| Skill | Monitoring | [Markdown](../skills/monitoring/README.md) | [JSON](../skills/monitoring/record.json) |
+| Skill | Negotiation | [Markdown](../skills/negotiation/README.md) | [JSON](../skills/negotiation/record.json) |
+| Skill | Operation and Control | [Markdown](../skills/operation-and-control/README.md) | [JSON](../skills/operation-and-control/record.json) |
+| Skill | Operations Analysis | [Markdown](../skills/operations-analysis/README.md) | [JSON](../skills/operations-analysis/record.json) |
+| Skill | Operations Monitoring | [Markdown](../skills/operations-monitoring/README.md) | [JSON](../skills/operations-monitoring/record.json) |
+| Skill | Persuasion | [Markdown](../skills/persuasion/README.md) | [JSON](../skills/persuasion/record.json) |
 | Skill | Programming | [Markdown](../skills/programming/README.md) | [JSON](../skills/programming/record.json) |
+| Skill | Quality Control Analysis | [Markdown](../skills/quality-control-analysis/README.md) | [JSON](../skills/quality-control-analysis/record.json) |
+| Skill | Reading Comprehension | [Markdown](../skills/reading-comprehension/README.md) | [JSON](../skills/reading-comprehension/record.json) |
+| Skill | Repairing | [Markdown](../skills/repairing/README.md) | [JSON](../skills/repairing/record.json) |
+| Skill | Science | [Markdown](../skills/science/README.md) | [JSON](../skills/science/record.json) |
+| Skill | Service Orientation | [Markdown](../skills/service-orientation/README.md) | [JSON](../skills/service-orientation/record.json) |
+| Skill | Social Perceptiveness | [Markdown](../skills/social-perceptiveness/README.md) | [JSON](../skills/social-perceptiveness/record.json) |
+| Skill | Speaking | [Markdown](../skills/speaking/README.md) | [JSON](../skills/speaking/record.json) |
+| Skill | Systems Analysis | [Markdown](../skills/systems-analysis/README.md) | [JSON](../skills/systems-analysis/record.json) |
+| Skill | Systems Evaluation | [Markdown](../skills/systems-evaluation/README.md) | [JSON](../skills/systems-evaluation/record.json) |
+| Skill | Technology Design | [Markdown](../skills/technology-design/README.md) | [JSON](../skills/technology-design/record.json) |
+| Skill | Time Management | [Markdown](../skills/time-management/README.md) | [JSON](../skills/time-management/record.json) |
+| Skill | Troubleshooting | [Markdown](../skills/troubleshooting/README.md) | [JSON](../skills/troubleshooting/record.json) |
+| Skill | Writing | [Markdown](../skills/writing/README.md) | [JSON](../skills/writing/record.json) |
+| Knowledge | Administration and Management | [Markdown](../knowledge/administration-and-management/README.md) | [JSON](../knowledge/administration-and-management/record.json) |
+| Knowledge | Administrative | [Markdown](../knowledge/administrative/README.md) | [JSON](../knowledge/administrative/record.json) |
+| Knowledge | Biology | [Markdown](../knowledge/biology/README.md) | [JSON](../knowledge/biology/record.json) |
+| Knowledge | Building and Construction | [Markdown](../knowledge/building-and-construction/README.md) | [JSON](../knowledge/building-and-construction/record.json) |
+| Knowledge | Chemistry | [Markdown](../knowledge/chemistry/README.md) | [JSON](../knowledge/chemistry/record.json) |
+| Knowledge | Communications and Media | [Markdown](../knowledge/communications-and-media/README.md) | [JSON](../knowledge/communications-and-media/record.json) |
 | Knowledge | Computers and Electronics | [Markdown](../knowledge/computers-and-electronics/README.md) | [JSON](../knowledge/computers-and-electronics/record.json) |
+| Knowledge | Customer and Personal Service | [Markdown](../knowledge/customer-and-personal-service/README.md) | [JSON](../knowledge/customer-and-personal-service/record.json) |
+| Knowledge | Design | [Markdown](../knowledge/design/README.md) | [JSON](../knowledge/design/record.json) |
+| Knowledge | Economics and Accounting | [Markdown](../knowledge/economics-and-accounting/README.md) | [JSON](../knowledge/economics-and-accounting/record.json) |
+| Knowledge | Education and Training | [Markdown](../knowledge/education-and-training/README.md) | [JSON](../knowledge/education-and-training/record.json) |
+| Knowledge | Engineering and Technology | [Markdown](../knowledge/engineering-and-technology/README.md) | [JSON](../knowledge/engineering-and-technology/record.json) |
+| Knowledge | English Language | [Markdown](../knowledge/english-language/README.md) | [JSON](../knowledge/english-language/record.json) |
+| Knowledge | Fine Arts | [Markdown](../knowledge/fine-arts/README.md) | [JSON](../knowledge/fine-arts/record.json) |
+| Knowledge | Food Production | [Markdown](../knowledge/food-production/README.md) | [JSON](../knowledge/food-production/record.json) |
+| Knowledge | Foreign Language | [Markdown](../knowledge/foreign-language/README.md) | [JSON](../knowledge/foreign-language/record.json) |
+| Knowledge | Geography | [Markdown](../knowledge/geography/README.md) | [JSON](../knowledge/geography/record.json) |
+| Knowledge | History and Archeology | [Markdown](../knowledge/history-and-archeology/README.md) | [JSON](../knowledge/history-and-archeology/record.json) |
+| Knowledge | Law and Government | [Markdown](../knowledge/law-and-government/README.md) | [JSON](../knowledge/law-and-government/record.json) |
+| Knowledge | Mathematics | [Markdown](../knowledge/knowledge-mathematics/README.md) | [JSON](../knowledge/knowledge-mathematics/record.json) |
+| Knowledge | Mechanical | [Markdown](../knowledge/mechanical/README.md) | [JSON](../knowledge/mechanical/record.json) |
+| Knowledge | Medicine and Dentistry | [Markdown](../knowledge/medicine-and-dentistry/README.md) | [JSON](../knowledge/medicine-and-dentistry/record.json) |
+| Knowledge | Personnel and Human Resources | [Markdown](../knowledge/personnel-and-human-resources/README.md) | [JSON](../knowledge/personnel-and-human-resources/record.json) |
+| Knowledge | Philosophy and Theology | [Markdown](../knowledge/philosophy-and-theology/README.md) | [JSON](../knowledge/philosophy-and-theology/record.json) |
+| Knowledge | Physics | [Markdown](../knowledge/physics/README.md) | [JSON](../knowledge/physics/record.json) |
+| Knowledge | Production and Processing | [Markdown](../knowledge/production-and-processing/README.md) | [JSON](../knowledge/production-and-processing/record.json) |
+| Knowledge | Psychology | [Markdown](../knowledge/psychology/README.md) | [JSON](../knowledge/psychology/record.json) |
+| Knowledge | Public Safety and Security | [Markdown](../knowledge/public-safety-and-security/README.md) | [JSON](../knowledge/public-safety-and-security/record.json) |
+| Knowledge | Sales and Marketing | [Markdown](../knowledge/sales-and-marketing/README.md) | [JSON](../knowledge/sales-and-marketing/record.json) |
+| Knowledge | Sociology and Anthropology | [Markdown](../knowledge/sociology-and-anthropology/README.md) | [JSON](../knowledge/sociology-and-anthropology/record.json) |
+| Knowledge | Telecommunications | [Markdown](../knowledge/telecommunications/README.md) | [JSON](../knowledge/telecommunications/record.json) |
+| Knowledge | Therapy and Counseling | [Markdown](../knowledge/therapy-and-counseling/README.md) | [JSON](../knowledge/therapy-and-counseling/record.json) |
+| Knowledge | Transportation | [Markdown](../knowledge/transportation/README.md) | [JSON](../knowledge/transportation/record.json) |
+| Ability | Arm-Hand Steadiness | [Markdown](../abilities/arm-hand-steadiness/README.md) | [JSON](../abilities/arm-hand-steadiness/record.json) |
+| Ability | Auditory Attention | [Markdown](../abilities/auditory-attention/README.md) | [JSON](../abilities/auditory-attention/record.json) |
+| Ability | Category Flexibility | [Markdown](../abilities/category-flexibility/README.md) | [JSON](../abilities/category-flexibility/record.json) |
+| Ability | Control Precision | [Markdown](../abilities/control-precision/README.md) | [JSON](../abilities/control-precision/record.json) |
+| Ability | Deductive Reasoning | [Markdown](../abilities/deductive-reasoning/README.md) | [JSON](../abilities/deductive-reasoning/record.json) |
+| Ability | Depth Perception | [Markdown](../abilities/depth-perception/README.md) | [JSON](../abilities/depth-perception/record.json) |
+| Ability | Dynamic Flexibility | [Markdown](../abilities/dynamic-flexibility/README.md) | [JSON](../abilities/dynamic-flexibility/record.json) |
+| Ability | Dynamic Strength | [Markdown](../abilities/dynamic-strength/README.md) | [JSON](../abilities/dynamic-strength/record.json) |
+| Ability | Explosive Strength | [Markdown](../abilities/explosive-strength/README.md) | [JSON](../abilities/explosive-strength/record.json) |
+| Ability | Extent Flexibility | [Markdown](../abilities/extent-flexibility/README.md) | [JSON](../abilities/extent-flexibility/record.json) |
+| Ability | Far Vision | [Markdown](../abilities/far-vision/README.md) | [JSON](../abilities/far-vision/record.json) |
+| Ability | Finger Dexterity | [Markdown](../abilities/finger-dexterity/README.md) | [JSON](../abilities/finger-dexterity/record.json) |
+| Ability | Flexibility of Closure | [Markdown](../abilities/flexibility-of-closure/README.md) | [JSON](../abilities/flexibility-of-closure/record.json) |
+| Ability | Fluency of Ideas | [Markdown](../abilities/fluency-of-ideas/README.md) | [JSON](../abilities/fluency-of-ideas/record.json) |
+| Ability | Glare Sensitivity | [Markdown](../abilities/glare-sensitivity/README.md) | [JSON](../abilities/glare-sensitivity/record.json) |
+| Ability | Gross Body Coordination | [Markdown](../abilities/gross-body-coordination/README.md) | [JSON](../abilities/gross-body-coordination/record.json) |
+| Ability | Gross Body Equilibrium | [Markdown](../abilities/gross-body-equilibrium/README.md) | [JSON](../abilities/gross-body-equilibrium/record.json) |
+| Ability | Hearing Sensitivity | [Markdown](../abilities/hearing-sensitivity/README.md) | [JSON](../abilities/hearing-sensitivity/record.json) |
+| Ability | Inductive Reasoning | [Markdown](../abilities/inductive-reasoning/README.md) | [JSON](../abilities/inductive-reasoning/record.json) |
+| Ability | Information Ordering | [Markdown](../abilities/information-ordering/README.md) | [JSON](../abilities/information-ordering/record.json) |
+| Ability | Manual Dexterity | [Markdown](../abilities/manual-dexterity/README.md) | [JSON](../abilities/manual-dexterity/record.json) |
+| Ability | Mathematical Reasoning | [Markdown](../abilities/mathematical-reasoning/README.md) | [JSON](../abilities/mathematical-reasoning/record.json) |
+| Ability | Memorization | [Markdown](../abilities/memorization/README.md) | [JSON](../abilities/memorization/record.json) |
+| Ability | Multilimb Coordination | [Markdown](../abilities/multilimb-coordination/README.md) | [JSON](../abilities/multilimb-coordination/record.json) |
+| Ability | Near Vision | [Markdown](../abilities/near-vision/README.md) | [JSON](../abilities/near-vision/record.json) |
+| Ability | Night Vision | [Markdown](../abilities/night-vision/README.md) | [JSON](../abilities/night-vision/record.json) |
+| Ability | Number Facility | [Markdown](../abilities/number-facility/README.md) | [JSON](../abilities/number-facility/record.json) |
+| Ability | Oral Expression | [Markdown](../abilities/oral-expression/README.md) | [JSON](../abilities/oral-expression/record.json) |
+| Ability | Originality | [Markdown](../abilities/originality/README.md) | [JSON](../abilities/originality/record.json) |
+| Ability | Perceptual Speed | [Markdown](../abilities/perceptual-speed/README.md) | [JSON](../abilities/perceptual-speed/record.json) |
+| Ability | Peripheral Vision | [Markdown](../abilities/peripheral-vision/README.md) | [JSON](../abilities/peripheral-vision/record.json) |
+| Ability | Problem Sensitivity | [Markdown](../abilities/problem-sensitivity/README.md) | [JSON](../abilities/problem-sensitivity/record.json) |
+| Ability | Rate Control | [Markdown](../abilities/rate-control/README.md) | [JSON](../abilities/rate-control/record.json) |
+| Ability | Reaction Time | [Markdown](../abilities/reaction-time/README.md) | [JSON](../abilities/reaction-time/record.json) |
+| Ability | Response Orientation | [Markdown](../abilities/response-orientation/README.md) | [JSON](../abilities/response-orientation/record.json) |
+| Ability | Selective Attention | [Markdown](../abilities/selective-attention/README.md) | [JSON](../abilities/selective-attention/record.json) |
+| Ability | Sound Localization | [Markdown](../abilities/sound-localization/README.md) | [JSON](../abilities/sound-localization/record.json) |
+| Ability | Spatial Orientation | [Markdown](../abilities/spatial-orientation/README.md) | [JSON](../abilities/spatial-orientation/record.json) |
+| Ability | Speech Clarity | [Markdown](../abilities/speech-clarity/README.md) | [JSON](../abilities/speech-clarity/record.json) |
+| Ability | Speech Recognition | [Markdown](../abilities/speech-recognition/README.md) | [JSON](../abilities/speech-recognition/record.json) |
+| Ability | Speed of Closure | [Markdown](../abilities/speed-of-closure/README.md) | [JSON](../abilities/speed-of-closure/record.json) |
+| Ability | Speed of Limb Movement | [Markdown](../abilities/speed-of-limb-movement/README.md) | [JSON](../abilities/speed-of-limb-movement/record.json) |
+| Ability | Stamina | [Markdown](../abilities/stamina/README.md) | [JSON](../abilities/stamina/record.json) |
+| Ability | Static Strength | [Markdown](../abilities/static-strength/README.md) | [JSON](../abilities/static-strength/record.json) |
+| Ability | Time Sharing | [Markdown](../abilities/time-sharing/README.md) | [JSON](../abilities/time-sharing/record.json) |
+| Ability | Trunk Strength | [Markdown](../abilities/trunk-strength/README.md) | [JSON](../abilities/trunk-strength/record.json) |
+| Ability | Visual Color Discrimination | [Markdown](../abilities/visual-color-discrimination/README.md) | [JSON](../abilities/visual-color-discrimination/record.json) |
+| Ability | Visualization | [Markdown](../abilities/visualization/README.md) | [JSON](../abilities/visualization/record.json) |
+| Ability | Wrist-Finger Speed | [Markdown](../abilities/wrist-finger-speed/README.md) | [JSON](../abilities/wrist-finger-speed/record.json) |
+| Ability | Written Comprehension | [Markdown](../abilities/ability-written-comprehension/README.md) | [JSON](../abilities/ability-written-comprehension/record.json) |
 | Ability | Written Comprehension | [Markdown](../abilities/written-comprehension/README.md) | [JSON](../abilities/written-comprehension/record.json) |
+| Ability | Written Expression | [Markdown](../abilities/written-expression/README.md) | [JSON](../abilities/written-expression/record.json) |
 | Technology | Python | [Markdown](../technologies/python/README.md) | [JSON](../technologies/python/record.json) |
 | Experience type | Internship | [Markdown](../experience-types/internship/README.md) | [JSON](../experience-types/internship/record.json) |
 | Degree | Bachelor of Science | [Markdown](../degrees/bachelor-of-science/README.md) | [JSON](../degrees/bachelor-of-science/record.json) |

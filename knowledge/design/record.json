@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "knowledge",
+  "entity_id": "design",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Design",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.3.c"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of design techniques, tools, and principles involved in production of precision technical plans, blueprints, drawings, and models.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.3.c"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.3.c",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.C.3.c"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

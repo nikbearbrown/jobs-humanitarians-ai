@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "knowledge",
+  "entity_id": "food-production",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Food Production",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.2.b"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of techniques and equipment for planting, growing, and harvesting food products (both plant and animal) for consumption, including storage/handling techniques.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.2.b"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.2.b",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.C.2.b"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

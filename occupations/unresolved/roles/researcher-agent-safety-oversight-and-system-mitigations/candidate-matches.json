@@ -1,0 +1,35 @@
+{
+  "input_title": "Researcher, Agent Safety, Oversight and System Mitigations",
+  "track_memberships": [
+    {
+      "group": "agentic-systems",
+      "track": "engineering-and-reliability"
+    }
+  ],
+  "match_status": "candidate_only",
+  "occupation_candidates": [
+    {
+      "code": "15-1212.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Information Security Analysts",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1212.00",
+      "occupation_id": "information-security-analysts"
+    },
+    {
+      "code": "15-1299.05",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Information Security Engineers",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1299.05",
+      "occupation_id": "information-security-engineers"
+    },
+    {
+      "code": "15-1221.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Computer and Information Research Scientists",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1221.00",
+      "occupation_id": "computer-and-information-research-scientists"
+    }
+  ],
+  "onet_exact_title_evidence": [],
+  "occupation_parent": null
+}

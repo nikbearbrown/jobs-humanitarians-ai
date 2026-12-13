@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "skill",
+  "entity_id": "critical-thinking",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Critical Thinking",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.A.2.a"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Using logic and reasoning to identify the strengths and weaknesses of alternative solutions, conclusions, or approaches to problems.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.A.2.a"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.A.2.a",
+        "category": "essential_skill"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.A.2.a"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

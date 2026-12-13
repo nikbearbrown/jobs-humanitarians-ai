@@ -1,0 +1,11 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001582961",
+  "associations": [
+    [
+      "DigitalOcean Holdings, Inc.",
+      "DOCN",
+      "NYSE"
+    ]
+  ]
+}

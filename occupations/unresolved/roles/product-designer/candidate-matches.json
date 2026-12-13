@@ -1,0 +1,65 @@
+{
+  "input_title": "Product Designer",
+  "track_memberships": [
+    {
+      "group": "design-engineering",
+      "track": "creative"
+    },
+    {
+      "group": "agentic-systems",
+      "track": "human-centered"
+    }
+  ],
+  "match_status": "exact_title_multiple_occupations",
+  "occupation_candidates": [
+    {
+      "code": "27-1021.00",
+      "evidence_kind": "exact_normalized_title",
+      "occupation_title": "Commercial and Industrial Designers",
+      "occupation_url": "https://www.onetonline.org/link/summary/27-1021.00",
+      "occupation_id": "commercial-and-industrial-designers"
+    },
+    {
+      "code": "27-1022.00",
+      "evidence_kind": "exact_normalized_title",
+      "occupation_title": "Fashion Designers",
+      "occupation_url": "https://www.onetonline.org/link/summary/27-1022.00",
+      "occupation_id": "fashion-designers"
+    },
+    {
+      "code": "15-1255.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Web and Digital Interface Designers",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1255.00",
+      "occupation_id": "web-and-digital-interface-designers"
+    },
+    {
+      "code": "27-1024.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Graphic Designers",
+      "occupation_url": "https://www.onetonline.org/link/summary/27-1024.00",
+      "occupation_id": "graphic-designers"
+    }
+  ],
+  "onet_exact_title_evidence": [
+    {
+      "code": "27-1021.00",
+      "match_basis": "listed_job_title",
+      "matched_title": "Product Designer",
+      "source_file": "onet-job-titles.csv"
+    },
+    {
+      "code": "27-1022.00",
+      "match_basis": "listed_job_title",
+      "matched_title": "Product Designer",
+      "source_file": "onet-job-titles.csv"
+    },
+    {
+      "code": "27-1021.00",
+      "match_basis": "reported_title",
+      "matched_title": "Product Designer",
+      "source_file": "onet-reported-titles.csv"
+    }
+  ],
+  "occupation_parent": null
+}

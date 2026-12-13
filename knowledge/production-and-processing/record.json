@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "knowledge",
+  "entity_id": "production-and-processing",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Production and Processing",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.2.a"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of raw materials, production processes, quality control, costs, and other techniques for maximizing the effective manufacture and distribution of goods.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.C.2.a"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.2.a",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.C.2.a"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

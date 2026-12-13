@@ -1,0 +1,35 @@
+{
+  "input_title": "Educational Technologist",
+  "track_memberships": [
+    {
+      "group": "design-engineering",
+      "track": "creative"
+    }
+  ],
+  "match_status": "exact_title_one_occupation",
+  "occupation_candidates": [
+    {
+      "code": "25-9031.00",
+      "evidence_kind": "exact_normalized_title",
+      "occupation_title": "Instructional Coordinators",
+      "occupation_url": "https://www.onetonline.org/link/summary/25-9031.00",
+      "occupation_id": "instructional-coordinators"
+    },
+    {
+      "code": "13-1151.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Training and Development Specialists",
+      "occupation_url": "https://www.onetonline.org/link/summary/13-1151.00",
+      "occupation_id": "training-and-development-specialists"
+    }
+  ],
+  "onet_exact_title_evidence": [
+    {
+      "code": "25-9031.00",
+      "match_basis": "listed_job_title",
+      "matched_title": "Educational Technologist",
+      "source_file": "onet-job-titles.csv"
+    }
+  ],
+  "occupation_parent": null
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "role",
+  "entity_id": "digital-or-creative-producer",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Digital or Creative Producer",
+    "evidence": [
+      {
+        "source_id": "hai-course-track-titles",
+        "locator": "Maintainer-provided six-track title list: Digital or Creative Producer"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  "description": {
+    "value": "Candidate title for career and posting search. An occupation parent has not been assigned.",
+    "evidence": [
+      {
+        "source_id": "hai-course-track-titles",
+        "locator": "Maintainer-provided six-track title list: Digital or Creative Producer"
+      }
+    ],
+    "review_status": "candidate"
+  },
+  "facts": {
+    "mapping_basis": {
+      "value": "Unresolved. Exact-title evidence is a search clue; context matches require review of actual duties.",
+      "evidence": [
+        {
+          "source_id": "hai-course-track-titles",
+          "locator": "Maintainer-provided six-track title list: Digital or Creative Producer"
+        }
+      ],
+      "review_status": "candidate"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "This is a title candidate, not a job opening, a reviewed role definition or a separate SOC classification."
+  ]
+}

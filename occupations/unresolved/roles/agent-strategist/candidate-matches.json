@@ -1,0 +1,35 @@
+{
+  "input_title": "Agent Strategist",
+  "track_memberships": [
+    {
+      "group": "agentic-systems",
+      "track": "human-centered"
+    }
+  ],
+  "match_status": "candidate_only",
+  "occupation_candidates": [
+    {
+      "code": "15-1299.09",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Information Technology Project Managers",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1299.09",
+      "occupation_id": "information-technology-project-managers"
+    },
+    {
+      "code": "13-1082.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Project Management Specialists",
+      "occupation_url": "https://www.onetonline.org/link/summary/13-1082.00",
+      "occupation_id": "project-management-specialists"
+    },
+    {
+      "code": "11-3021.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Computer and Information Systems Managers",
+      "occupation_url": "https://www.onetonline.org/link/summary/11-3021.00",
+      "occupation_id": "computer-and-information-systems-managers"
+    }
+  ],
+  "onet_exact_title_evidence": [],
+  "occupation_parent": null
+}

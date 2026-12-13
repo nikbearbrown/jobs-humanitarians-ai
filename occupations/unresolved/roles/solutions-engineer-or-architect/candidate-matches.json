@@ -1,0 +1,35 @@
+{
+  "input_title": "Solutions Engineer or Architect",
+  "track_memberships": [
+    {
+      "group": "design-engineering",
+      "track": "engineer"
+    }
+  ],
+  "match_status": "candidate_only",
+  "occupation_candidates": [
+    {
+      "code": "15-1299.08",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Computer Systems Engineers/Architects",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1299.08",
+      "occupation_id": "computer-systems-engineers-architects"
+    },
+    {
+      "code": "15-1211.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Computer Systems Analysts",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1211.00",
+      "occupation_id": "computer-systems-analysts"
+    },
+    {
+      "code": "41-9031.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Sales Engineers",
+      "occupation_url": "https://www.onetonline.org/link/summary/41-9031.00",
+      "occupation_id": "sales-engineers"
+    }
+  ],
+  "onet_exact_title_evidence": [],
+  "occupation_parent": null
+}

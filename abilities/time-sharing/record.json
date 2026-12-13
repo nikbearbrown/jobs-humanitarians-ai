@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "ability",
+  "entity_id": "time-sharing",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Time Sharing",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.g.2"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to shift back and forth between two or more activities or sources of information (such as speech, sounds, touch, or other sources).",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.g.2"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.1.g.2",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 1.A.1.g.2"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

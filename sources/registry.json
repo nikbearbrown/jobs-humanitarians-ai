@@ -180,5 +180,33 @@
     "source_type": "primary_source",
     "checked_on": "2026-12-12",
     "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "onet-31": {
+    "title": "O*NET 31.0 Database (text release)",
+    "url": "https://www.onetcenter.org/dl_files/database/db_31_0_text.zip",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "O*NET 31.0 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; reformatted and joined. See https://www.onetcenter.org/license_db.html for exceptions and required attribution."
+  },
+  "sec-ticker-exchange": {
+    "title": "SEC EDGAR CIK, ticker and exchange associations",
+    "url": "https://www.sec.gov/files/company_tickers_exchange.json",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Factual registry identifiers only. Not a list of operating employers."
+  },
+  "massrobotics-resident-directory": {
+    "title": "MassRobotics resident startup directory",
+    "url": "https://www.massrobotics.org/startups/massrobotics-resident-startups/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Names and publisher-listed website links; no description or image copied."
+  },
+  "hai-course-track-titles": {
+    "title": "Design Engineering and Agentic AI course-track title crosswalk",
+    "url": "https://github.com/nikbearbrown/design-engineering",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-12",
+    "reuse": "Course title candidates from the maintainer-provided six-track list; not postings or reviewed occupational assignments."
   }
 }

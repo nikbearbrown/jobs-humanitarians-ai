@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "ability",
+  "entity_id": "response-orientation",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Response Orientation",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.2.b.3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to choose quickly between two or more movements in response to two or more different signals (lights, sounds, pictures). It includes the speed with which the correct response is started with the hand, foot, or other body part.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.2.b.3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.2.b.3",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 1.A.2.b.3"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

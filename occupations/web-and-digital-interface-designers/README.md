@@ -13,6 +13,16 @@ Design and evaluate interfaces and websites, with attention to navigation, usabi
 
 - [UX Engineer](roles/ux-engineer/README.md)
 
+## O*NET 31.0 evidence
+
+- **Reported titles (10):** UI Developer \(User Interface Developer\), UX Developer \(User Experience Developer\), UX Engineer \(User Experience Engineer\), Web Administration Coordinator \(Web Admin Coordinator\), Web Architect, Web Content Developer, Web Content Specialist, Web Design Specialist
+- **Alternate title observations:** 47
+- **Related occupation links:** 20
+- **Skill, knowledge and ability rating rows:** 240
+- **Software example rows:** 236
+
+Open the [complete evidence JSON](onet-evidence.json) and [field definitions](../../docs/reference-expansion.md). Titles do not by themselves establish a role’s parent; ratings are occupation-level, not job or individual scores.
+
 ## Interpretation notes
 
 - An occupational category, not a posting. Reported titles can map differently when the actual duties differ.

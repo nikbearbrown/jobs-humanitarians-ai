@@ -339,7 +339,10 @@
                   "minLength": 1
                 },
                 "category": {
-                  "const": "transferable_skill"
+                  "enum": [
+                    "essential_skill",
+                    "transferable_skill"
+                  ]
                 }
               },
               "required": [

@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "skill",
+  "entity_id": "judgment-and-decision-making",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Judgment and Decision Making",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.B.4.e"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Considering the relative costs and benefits of potential actions to choose the most appropriate one.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.B.4.e"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.B.4.e",
+        "category": "transferable_skill"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.B.4.e"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

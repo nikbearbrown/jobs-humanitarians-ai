@@ -1,0 +1,34 @@
+{
+  "input_title": "Human Factors Engineer",
+  "track_memberships": [
+    {
+      "group": "design-engineering",
+      "track": "creative"
+    }
+  ],
+  "match_status": "exact_title_one_occupation",
+  "occupation_candidates": [
+    {
+      "code": "17-2112.01",
+      "evidence_kind": "exact_normalized_title",
+      "occupation_title": "Human Factors Engineers and Ergonomists",
+      "occupation_url": "https://www.onetonline.org/link/summary/17-2112.01",
+      "occupation_id": "human-factors-engineers-and-ergonomists"
+    }
+  ],
+  "onet_exact_title_evidence": [
+    {
+      "code": "17-2112.01",
+      "match_basis": "listed_job_title",
+      "matched_title": "Human Factors Engineer",
+      "source_file": "onet-job-titles.csv"
+    },
+    {
+      "code": "17-2112.01",
+      "match_basis": "reported_title",
+      "matched_title": "Human Factors Engineer",
+      "source_file": "onet-reported-titles.csv"
+    }
+  ],
+  "occupation_parent": null
+}

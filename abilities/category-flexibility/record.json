@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "ability",
+  "entity_id": "category-flexibility",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Category Flexibility",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.b.7"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to generate or use different sets of rules for combining or grouping things in different ways.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.b.7"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.1.b.7",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 1.A.1.b.7"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001091587",
+  "associations": [
+    [
+      "ABB LTD",
+      "ABLZF",
+      "OTC"
+    ],
+    [
+      "ABB LTD",
+      "ABBNY",
+      "OTC"
+    ]
+  ]
+}

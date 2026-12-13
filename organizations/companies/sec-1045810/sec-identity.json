@@ -1,0 +1,11 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001045810",
+  "associations": [
+    [
+      "NVIDIA CORP",
+      "NVDA",
+      "Nasdaq"
+    ]
+  ]
+}

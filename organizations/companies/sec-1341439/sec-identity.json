@@ -1,0 +1,16 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001341439",
+  "associations": [
+    [
+      "ORACLE CORP",
+      "ORCL",
+      "NYSE"
+    ],
+    [
+      "ORACLE CORP",
+      "ORCL-PD",
+      "NYSE"
+    ]
+  ]
+}

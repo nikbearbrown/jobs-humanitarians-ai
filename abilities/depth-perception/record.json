@@ -1,0 +1,46 @@
+{
+  "schema_version": "0.1.0",
+  "record_type": "ability",
+  "entity_id": "depth-perception",
+  "visibility": "internal",
+  "display_name": {
+    "value": "Depth Perception",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.4.a.6"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to judge which of several objects is closer or farther away from you, or to judge the distance between you and an object.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.4.a.6"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.4.a.6",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 1.A.4.a.6"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  },
+  "relations": [],
+  "notes": [
+    "Occupation-level ratings are not measures of individual proficiency."
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001326801",
+  "associations": [
+    [
+      "Meta Platforms, Inc.",
+      "META",
+      "Nasdaq"
+    ],
+    [
+      "Meta Platforms, Inc.",
+      "METAM",
+      "Nasdaq"
+    ]
+  ]
+}

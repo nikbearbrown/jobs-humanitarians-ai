@@ -1,0 +1,26 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0001652044",
+  "associations": [
+    [
+      "Alphabet Inc.",
+      "GOOGL",
+      "Nasdaq"
+    ],
+    [
+      "Alphabet Inc.",
+      "GOOG",
+      "Nasdaq"
+    ],
+    [
+      "Alphabet Inc.",
+      "GOOGM",
+      "Nasdaq"
+    ],
+    [
+      "Alphabet Inc.",
+      "GOOGN",
+      "Nasdaq"
+    ]
+  ]
+}

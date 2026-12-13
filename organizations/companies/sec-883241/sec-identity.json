@@ -1,0 +1,11 @@
+{
+  "source_id": "sec-ticker-exchange",
+  "cik": "0000883241",
+  "associations": [
+    [
+      "SYNOPSYS INC",
+      "SNPS",
+      "Nasdaq"
+    ]
+  ]
+}

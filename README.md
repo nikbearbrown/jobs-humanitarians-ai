@@ -15,7 +15,7 @@ Private reference data and generated profiles for the [Humanitarians Jobs MCP se
 | Experience types | [experience-types](experience-types/) describes experience, not anybody's personal history |
 | Evidence and checks | [sources](sources/), [schemas](schemas/), [manifests](manifests/) |
 
-The starter examples cover every listed family. Each page is generated from its JSON and the evidence registry; no bulk imports have been run. No live jobs, private résumés, or raw encyclopedia dumps are committed.
+The starter examples cover every listed family. Each page is generated from its JSON and the evidence registry; the bulk expansion uses official source data. No live jobs, private résumés, or raw encyclopedia dumps are committed.
 
 ## Build and check
 
@@ -27,3 +27,7 @@ python3 -m unittest discover -s tests
 ```
 
 See the [data model](docs/data-model.md) and [copyable organization templates](templates/organization/).
+
+## Bulk reference data
+
+See the [reference expansion](docs/reference-expansion.md) for the O*NET occupation, capability and title data, unresolved role candidates, and company research leads.

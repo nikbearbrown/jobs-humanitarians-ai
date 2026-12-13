@@ -106,6 +106,33 @@ def render(folder,row,sources,index,found):
         for fid,data in sorted(inbound):
             target,_,title=index[fid]
             lines.append(f"- [{md(title)}]({os.path.relpath(target/'README.md',folder)})")
+    evidence_file=folder/"onet-evidence.json"
+    candidate_file=folder/"candidate-matches.json"
+    if evidence_file.is_file():
+        evidence=read(evidence_file)
+        if evidence["occupation_code"]!=row["facts"]["classification"]["value"]["code"]:
+            raise ValueError(f"Wrong occupation evidence: {folder}")
+        lines.extend(["","## O*NET 31.0 evidence","",
+                      f"- **Reported titles ({len(evidence['reported_titles'])}):** " +
+                      (", ".join(md(x[1]) for x in evidence["reported_titles"][:8]) or "None in this release"),
+                      f"- **Alternate title observations:** {len(evidence['alternate_titles'])}",
+                      f"- **Related occupation links:** {len(evidence['related_occupations'])}",
+                      f"- **Skill, knowledge and ability rating rows:** {len(evidence['ratings'])}",
+                      f"- **Software example rows:** {len(evidence['software_examples'])}","",
+                      "Open the [complete evidence JSON](onet-evidence.json) and [field definitions](../../docs/reference-expansion.md). Titles do not by themselves establish a role’s parent; ratings are occupation-level, not job or individual scores."])
+    if candidate_file.is_file():
+        candidates=read(candidate_file)
+        if candidates["occupation_parent"] is not None:
+            raise ValueError(f"Unreviewed role parent: {folder}")
+        lines.extend(["","## Occupation candidates",""])
+        for c in candidates["occupation_candidates"]:
+            target,kind,title=index[c["occupation_id"]]
+            if kind!="occupation": raise ValueError(f"Wrong candidate target: {c}")
+            link=os.path.relpath(target/"README.md",folder)
+            lines.append(f"- [{md(title)}]({link}) ({c['code']}; {md(c['evidence_kind'].replace('_',' '))})")
+        if not candidates["occupation_candidates"]:
+            lines.append("No occupation candidate identified in this pass.")
+        lines.extend(["","[Match evidence JSON](candidate-matches.json). These links are suggestions, not a parent assignment."])
     if row["notes"]:
         lines.extend(["","## Interpretation notes",""]+["- "+md(x) for x in row["notes"]])
     lines.extend(["","## Evidence",""])

@@ -1,0 +1,35 @@
+{
+  "input_title": "LLM or Generative AI Application Developer",
+  "track_memberships": [
+    {
+      "group": "design-engineering",
+      "track": "engineer"
+    }
+  ],
+  "match_status": "candidate_only",
+  "occupation_candidates": [
+    {
+      "code": "15-1252.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Software Developers",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1252.00",
+      "occupation_id": "software-developers"
+    },
+    {
+      "code": "15-1299.08",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Computer Systems Engineers/Architects",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1299.08",
+      "occupation_id": "computer-systems-engineers-architects"
+    },
+    {
+      "code": "15-1254.00",
+      "evidence_kind": "course_context_candidate",
+      "occupation_title": "Web Developers",
+      "occupation_url": "https://www.onetonline.org/link/summary/15-1254.00",
+      "occupation_id": "web-developers"
+    }
+  ],
+  "onet_exact_title_evidence": [],
+  "occupation_parent": null
+}

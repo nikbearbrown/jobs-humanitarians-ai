@@ -1,5 +1,6 @@
 """Validate split organization JSON and produce deterministic private Markdown."""
 import argparse
+from functools import lru_cache
 import json
 import re
 import sys
@@ -16,10 +17,14 @@ ROUTES = {"official_careers_page": "Official careers page", "verified_board": "V
 def read(path):
     return json.loads(path.read_text(encoding="utf-8"))
 
-def validate(shape, record):
+@lru_cache(maxsize=12)
+def _validator(shape):
     schema = read(ROOT / "schemas" / f"{shape}.schema.json")
     Draft202012Validator.check_schema(schema)
-    Draft202012Validator(schema, format_checker=FormatChecker()).validate(record)
+    return Draft202012Validator(schema, format_checker=FormatChecker())
+
+def validate(shape, record):
+    _validator(shape).validate(record)
 
 def check_evidence(node, sources):
     if isinstance(node, list):
@@ -112,7 +117,18 @@ def render(record, sources):
     for (s, loc), num in used.items():
         item = sources[s]
         lines.append(f"[^{num}]: [{md(item['title'])}](<{item['url']}>), {md(loc)}. Checked {item['checked_on']}.")
-    return "\n".join(lines) + "\n"
+    content = "\n".join(lines) + "\n"
+    if record["organization_type"]=="company":
+        identity_path = ROOT / "organizations/companies" / record["organization_id"] / "sec-identity.json"
+        if identity_path.is_file():
+            identity = read(identity_path)
+            if record["organization_id"] != "sec-" + str(int(identity["cik"])):
+                raise ValueError(f"Wrong SEC identity: {identity_path}")
+            pairs = ", ".join(md(ticker + " (" + str(exchange or "exchange not supplied") + ")") for _,ticker,exchange in identity["associations"])
+            content += ("\n## SEC filing identity\n\n"
+                        f"- **CIK:** {identity['cik']}\n- **Reported ticker/exchange associations:** {pairs}\n"
+                        "- [Identity JSON](sec-identity.json)\n")
+    return content
 
 def collect(root=ROOT):
     sources = read(root / "sources/registry.json")
