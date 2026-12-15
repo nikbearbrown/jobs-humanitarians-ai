@@ -1,0 +1,72 @@
+{
+  "ror": {
+    "mit-hst": [
+      "https://ror.org/00jjeh629",
+      "Harvard-MIT Health Sciences and Technology",
+      "https://hst.mit.edu/",
+      "Official site names the Harvard-MIT program; ROR uses the longer Division name and the same dedicated host."
+    ],
+    "boston-dynamics": [
+      "https://ror.org/0488ezv32",
+      "Boston Dynamics: About",
+      "https://bostondynamics.com/about/",
+      "ROR adds a country qualifier to the same organization name; the official domain agrees."
+    ],
+    "us-bureau-of-labor-statistics": [
+      "https://ror.org/03z2d7y96",
+      "U.S. Bureau of Labor Statistics: About Us",
+      "https://www.bls.gov/about-bls/home.htm",
+      "Official site uses the U.S. prefix; the ROR shorter name and official homepage agree."
+    ],
+    "mit-jwafs": [
+      "https://ror.org/04abbsj83",
+      "MIT: Abdul Latif Jameel Water and Food Systems Lab",
+      "https://jwafs.mit.edu/",
+      "Official site names the same lab and explains J-WAFS; the registry label omits the parenthetical acronym."
+    ],
+    "draper": [
+      "https://ror.org/04378d909",
+      "Draper: About Us",
+      "https://www.draper.com/about",
+      "Official site uses Draper and the full Charles Stark Draper Laboratory name; the ROR homepage also agrees."
+    ],
+    "allen-institute-for-ai": [
+      "https://ror.org/05w520734",
+      "Ai2: About us",
+      "https://allenai.org/about",
+      "Official site identifies Ai2 as Allen Institute for AI; ROR names that same entity, not its namesake Allen Institute."
+    ],
+    "bu-ctsi": [
+      "https://ror.org/04hs54263",
+      "Boston University Clinical & Translational Science Institute",
+      "https://www.bu.edu/ctsi/",
+      "Boston University prefixes the registry label; the exact dedicated institute URL agrees."
+    ],
+    "mit-isn": [
+      "https://ror.org/01t9bgr30",
+      "MIT Institute for Soldier Nanotechnologies",
+      "https://isn.mit.edu/",
+      "Official site uses ISN for the full institute name; ROR omits the acronym and uses the same host."
+    ],
+    "ragon": [
+      "https://ror.org/053r20n13",
+      "Ragon Institute",
+      "https://ragoninstitute.org/",
+      "Official site and ROR identify the same joint institute under short and expanded partner names; no partner ID is used."
+    ],
+    "tufts-circle": [
+      "https://ror.org/04z7vxy66",
+      "Tufts University: CIRCLE",
+      "https://circle.tufts.edu/",
+      "The Tufts center's official site confirms the CIRCLE expansion; ROR omits the acronym and uses the same dedicated host."
+    ]
+  },
+  "ipeds": {
+    "umass-boston": [
+      "166638",
+      "University of Massachusetts Boston",
+      "https://www.umb.edu/",
+      "Official campus name and UMass Boston branding use the same campus website, not a UMass system or Amherst website."
+    ]
+  }
+}

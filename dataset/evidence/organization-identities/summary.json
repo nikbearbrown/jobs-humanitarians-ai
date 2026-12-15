@@ -1,0 +1,52 @@
+{
+  "organizations_reviewed": 884,
+  "organizations_linked": 41,
+  "published_claims": 49,
+  "by_scheme": {
+    "ror": {
+      "matched": 41,
+      "not_established": 843
+    },
+    "ipeds": {
+      "out_of_scope": 876,
+      "matched": 8
+    }
+  },
+  "matched_by_organization_type": {
+    "academic_unit": {
+      "ror": 1
+    },
+    "company": {
+      "ror": 1
+    },
+    "government_agency": {
+      "ror": 1
+    },
+    "healthcare_organization": {
+      "ror": 9
+    },
+    "lab": {
+      "ror": 5
+    },
+    "nonprofit": {
+      "ror": 1
+    },
+    "research_institute": {
+      "ror": 15
+    },
+    "university": {
+      "ror": 8,
+      "ipeds": 8
+    }
+  },
+  "sources": {
+    "ror": {
+      "archive_sha256": "7a7bf58d5ac18436ed98daf5da906913761d54869edf86d405e51966609dd133",
+      "release": "v2.15-2026-10-20"
+    },
+    "ipeds": {
+      "archive_sha256": "d98425c123d7c0e872aec6e83960dfb501884818bf17385c340790f3d1f28345",
+      "release": "HD2024"
+    }
+  }
+}

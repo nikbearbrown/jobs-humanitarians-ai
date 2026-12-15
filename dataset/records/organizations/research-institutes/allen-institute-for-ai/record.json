@@ -199,7 +199,24 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/05w520734",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/05w520734; checked names and exact official website"
+        },
+        {
+          "source_id": "org-id-check-allen-institute-for-ai",
+          "locator": "Official site identifies Ai2 as Allen Institute for AI; ROR names that same entity, not its namesake Allen Institute."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -221,6 +238,6 @@
     "subtype_details.host_organization_id": "not_researched",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

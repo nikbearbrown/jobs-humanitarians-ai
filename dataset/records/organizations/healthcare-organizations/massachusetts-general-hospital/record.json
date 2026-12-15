@@ -173,7 +173,20 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/002pd6e78",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/002pd6e78; matching name or alias and exact official website"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
@@ -193,7 +206,7 @@
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched",
+    "external_ids": "populated",
     "subtype_details.provider_kind": "populated"
   }
 }

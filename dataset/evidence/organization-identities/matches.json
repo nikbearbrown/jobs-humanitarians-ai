@@ -1,0 +1,503 @@
+[
+  {
+    "organization_id": "allen-institute-for-ai",
+    "record_path": "organizations/research-institutes/allen-institute-for-ai/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05w520734",
+    "source_name": "Allen Institute for Artificial Intelligence",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/05w520734; checked names and exact official website",
+    "registry_record_url": "https://ror.org/05w520734",
+    "corroborating_official_url": "https://allenai.org/about"
+  },
+  {
+    "organization_id": "beth-israel-deaconess-medical-center",
+    "record_path": "organizations/healthcare-organizations/beth-israel-deaconess-medical-center/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04drvxt59",
+    "source_name": "Beth Israel Deaconess Medical Center",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04drvxt59; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04drvxt59"
+  },
+  {
+    "organization_id": "boston-childrens-hospital",
+    "record_path": "organizations/healthcare-organizations/boston-childrens-hospital/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/00dvg7y05",
+    "source_name": "Boston Children's Hospital",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/00dvg7y05; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/00dvg7y05"
+  },
+  {
+    "organization_id": "boston-college",
+    "record_path": "organizations/universities/boston-college/record.json",
+    "scheme": "ipeds",
+    "identifier": "164924",
+    "source_name": "Boston College",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 164924: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=164924"
+  },
+  {
+    "organization_id": "boston-college",
+    "record_path": "organizations/universities/boston-college/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/02n2fzt79",
+    "source_name": "Boston College",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/02n2fzt79; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/02n2fzt79"
+  },
+  {
+    "organization_id": "boston-dynamics",
+    "record_path": "organizations/companies/boston-dynamics/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/0488ezv32",
+    "source_name": "Boston Dynamics (United States)",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/0488ezv32; checked names and exact official website",
+    "registry_record_url": "https://ror.org/0488ezv32",
+    "corroborating_official_url": "https://bostondynamics.com/about/"
+  },
+  {
+    "organization_id": "boston-university",
+    "record_path": "organizations/universities/boston-university/record.json",
+    "scheme": "ipeds",
+    "identifier": "164988",
+    "source_name": "Boston University",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 164988: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=164988"
+  },
+  {
+    "organization_id": "boston-university",
+    "record_path": "organizations/universities/boston-university/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05qwgg493",
+    "source_name": "Boston University",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05qwgg493; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05qwgg493"
+  },
+  {
+    "organization_id": "brandeis-university",
+    "record_path": "organizations/universities/brandeis-university/record.json",
+    "scheme": "ipeds",
+    "identifier": "165015",
+    "source_name": "Brandeis University",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 165015: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=165015"
+  },
+  {
+    "organization_id": "brandeis-university",
+    "record_path": "organizations/universities/brandeis-university/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05abbep66",
+    "source_name": "Brandeis University",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05abbep66; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05abbep66"
+  },
+  {
+    "organization_id": "brigham-and-womens-hospital",
+    "record_path": "organizations/healthcare-organizations/brigham-and-womens-hospital/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04b6nzv94",
+    "source_name": "Brigham and Women's Hospital",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04b6nzv94; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04b6nzv94"
+  },
+  {
+    "organization_id": "broad",
+    "record_path": "organizations/research-institutes/broad/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05a0ya142",
+    "source_name": "Broad Institute",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05a0ya142; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05a0ya142"
+  },
+  {
+    "organization_id": "bu-ctsi",
+    "record_path": "organizations/research-institutes/bu-ctsi/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04hs54263",
+    "source_name": "Clinical and Translational Science Institute",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/04hs54263; checked names and exact official website",
+    "registry_record_url": "https://ror.org/04hs54263",
+    "corroborating_official_url": "https://www.bu.edu/ctsi/"
+  },
+  {
+    "organization_id": "dana-farber-cancer-institute",
+    "record_path": "organizations/healthcare-organizations/dana-farber-cancer-institute/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/02jzgtq86",
+    "source_name": "Dana-Farber Cancer Institute",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/02jzgtq86; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/02jzgtq86"
+  },
+  {
+    "organization_id": "draper",
+    "record_path": "organizations/nonprofits/draper/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04378d909",
+    "source_name": "Draper Laboratory",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/04378d909; checked names and exact official website",
+    "registry_record_url": "https://ror.org/04378d909",
+    "corroborating_official_url": "https://www.draper.com/about"
+  },
+  {
+    "organization_id": "forsyth",
+    "record_path": "organizations/research-institutes/forsyth/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05tr9gt18",
+    "source_name": "The Forsyth Institute",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05tr9gt18; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05tr9gt18"
+  },
+  {
+    "organization_id": "harvard-university",
+    "record_path": "organizations/universities/harvard-university/record.json",
+    "scheme": "ipeds",
+    "identifier": "166027",
+    "source_name": "Harvard University",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 166027: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=166027"
+  },
+  {
+    "organization_id": "harvard-university",
+    "record_path": "organizations/universities/harvard-university/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/03vek6s52",
+    "source_name": "Harvard University",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/03vek6s52; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/03vek6s52"
+  },
+  {
+    "organization_id": "hebrew-seniorlife",
+    "record_path": "organizations/healthcare-organizations/hebrew-seniorlife/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/02vptss42",
+    "source_name": "Hebrew SeniorLife",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/02vptss42; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/02vptss42"
+  },
+  {
+    "organization_id": "joslin-diabetes-center",
+    "record_path": "organizations/healthcare-organizations/joslin-diabetes-center/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/0280a3n32",
+    "source_name": "Joslin Diabetes Center",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/0280a3n32; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/0280a3n32"
+  },
+  {
+    "organization_id": "lincoln-institute",
+    "record_path": "organizations/research-institutes/lincoln-institute/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04k5gs878",
+    "source_name": "Lincoln Institute of Land Policy",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04k5gs878; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04k5gs878"
+  },
+  {
+    "organization_id": "mass-eye-and-ear",
+    "record_path": "organizations/healthcare-organizations/mass-eye-and-ear/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04g3dn724",
+    "source_name": "Massachusetts Eye and Ear Infirmary",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04g3dn724; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04g3dn724"
+  },
+  {
+    "organization_id": "mass-general-brigham",
+    "record_path": "organizations/healthcare-organizations/mass-general-brigham/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04py2rh25",
+    "source_name": "Mass General Brigham",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04py2rh25; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04py2rh25"
+  },
+  {
+    "organization_id": "massachusetts-general-hospital",
+    "record_path": "organizations/healthcare-organizations/massachusetts-general-hospital/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/002pd6e78",
+    "source_name": "Massachusetts General Hospital",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/002pd6e78; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/002pd6e78"
+  },
+  {
+    "organization_id": "massbudget",
+    "record_path": "organizations/research-institutes/massbudget/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/02qvc4v06",
+    "source_name": "Massachusetts Budget and Policy Center",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/02qvc4v06; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/02qvc4v06"
+  },
+  {
+    "organization_id": "massinc",
+    "record_path": "organizations/research-institutes/massinc/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/014y8kr12",
+    "source_name": "Massachusetts Institute for a New Commonwealth",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/014y8kr12; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/014y8kr12"
+  },
+  {
+    "organization_id": "mgh-csb",
+    "record_path": "organizations/research-institutes/mgh-csb/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05r3dyn47",
+    "source_name": "Center for Systems Biology",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05r3dyn47; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05r3dyn47"
+  },
+  {
+    "organization_id": "mit",
+    "record_path": "organizations/universities/mit/record.json",
+    "scheme": "ipeds",
+    "identifier": "166683",
+    "source_name": "Massachusetts Institute of Technology",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 166683: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=166683"
+  },
+  {
+    "organization_id": "mit",
+    "record_path": "organizations/universities/mit/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/042nb2s44",
+    "source_name": "Massachusetts Institute of Technology",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/042nb2s44; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/042nb2s44"
+  },
+  {
+    "organization_id": "mit-csail",
+    "record_path": "organizations/labs/mit-csail/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/01e85r662",
+    "source_name": "MIT Computer Science and Artificial Intelligence Laboratory",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/01e85r662; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/01e85r662"
+  },
+  {
+    "organization_id": "mit-hst",
+    "record_path": "organizations/academic-units/mit-hst/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/00jjeh629",
+    "source_name": "Harvard–MIT Division of Health Sciences and Technology",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/00jjeh629; checked names and exact official website",
+    "registry_record_url": "https://ror.org/00jjeh629",
+    "corroborating_official_url": "https://hst.mit.edu/"
+  },
+  {
+    "organization_id": "mit-ibm-lab",
+    "record_path": "organizations/labs/mit-ibm-lab/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/02thp0973",
+    "source_name": "MIT-IBM Computing Research Lab",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/02thp0973; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/02thp0973"
+  },
+  {
+    "organization_id": "mit-isn",
+    "record_path": "organizations/research-institutes/mit-isn/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/01t9bgr30",
+    "source_name": "Institute for Soldier Nanotechnologies",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/01t9bgr30; checked names and exact official website",
+    "registry_record_url": "https://ror.org/01t9bgr30",
+    "corroborating_official_url": "https://isn.mit.edu/"
+  },
+  {
+    "organization_id": "mit-jwafs",
+    "record_path": "organizations/labs/mit-jwafs/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04abbsj83",
+    "source_name": "Abdul Latif Jameel Water and Food Systems Lab",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/04abbsj83; checked names and exact official website",
+    "registry_record_url": "https://ror.org/04abbsj83",
+    "corroborating_official_url": "https://jwafs.mit.edu/"
+  },
+  {
+    "organization_id": "mit-lincoln-lab",
+    "record_path": "organizations/labs/mit-lincoln-lab/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/022z6jk58",
+    "source_name": "MIT Lincoln Laboratory",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/022z6jk58; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/022z6jk58"
+  },
+  {
+    "organization_id": "mit-mcgovern",
+    "record_path": "organizations/research-institutes/mit-mcgovern/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05ymca674",
+    "source_name": "McGovern Institute for Brain Research",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05ymca674; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05ymca674"
+  },
+  {
+    "organization_id": "mit-media-lab",
+    "record_path": "organizations/labs/mit-media-lab/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/0253jyq40",
+    "source_name": "MIT Media Lab",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/0253jyq40; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/0253jyq40"
+  },
+  {
+    "organization_id": "nber",
+    "record_path": "organizations/research-institutes/nber/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04grmx538",
+    "source_name": "National Bureau of Economic Research",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04grmx538; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04grmx538"
+  },
+  {
+    "organization_id": "northeastern-university",
+    "record_path": "organizations/universities/northeastern-university/record.json",
+    "scheme": "ipeds",
+    "identifier": "167358",
+    "source_name": "Northeastern University",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 167358: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=167358"
+  },
+  {
+    "organization_id": "northeastern-university",
+    "record_path": "organizations/universities/northeastern-university/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04t5xt781",
+    "source_name": "Northeastern University",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04t5xt781; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04t5xt781"
+  },
+  {
+    "organization_id": "ragon",
+    "record_path": "organizations/research-institutes/ragon/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/053r20n13",
+    "source_name": "Ragon Institute of MGH, MIT and Harvard",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/053r20n13; checked names and exact official website",
+    "registry_record_url": "https://ror.org/053r20n13",
+    "corroborating_official_url": "https://ragoninstitute.org/"
+  },
+  {
+    "organization_id": "tufts-circle",
+    "record_path": "organizations/research-institutes/tufts-circle/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04z7vxy66",
+    "source_name": "Center for Information and Research on Civic Learning and Engagement",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/04z7vxy66; checked names and exact official website",
+    "registry_record_url": "https://ror.org/04z7vxy66",
+    "corroborating_official_url": "https://circle.tufts.edu/"
+  },
+  {
+    "organization_id": "tufts-university",
+    "record_path": "organizations/universities/tufts-university/record.json",
+    "scheme": "ipeds",
+    "identifier": "168148",
+    "source_name": "Tufts University",
+    "basis": "exact_institution_name_and_site",
+    "locator": "HD2024.csv UNITID 168148: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=168148"
+  },
+  {
+    "organization_id": "tufts-university",
+    "record_path": "organizations/universities/tufts-university/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/05wvpxv85",
+    "source_name": "Tufts University",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/05wvpxv85; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/05wvpxv85"
+  },
+  {
+    "organization_id": "umass-boston",
+    "record_path": "organizations/universities/umass-boston/record.json",
+    "scheme": "ipeds",
+    "identifier": "166638",
+    "source_name": "University of Massachusetts-Boston",
+    "basis": "checked_campus_name_variant_and_exact_site",
+    "locator": "HD2024.csv UNITID 166638: active degree-granting institution and matching website",
+    "registry_record_url": "https://nces.ed.gov/collegenavigator/?id=166638",
+    "corroborating_official_url": "https://www.umb.edu/"
+  },
+  {
+    "organization_id": "umass-boston",
+    "record_path": "organizations/universities/umass-boston/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04ydmy275",
+    "source_name": "University of Massachusetts Boston",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04ydmy275; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04ydmy275"
+  },
+  {
+    "organization_id": "us-bureau-of-labor-statistics",
+    "record_path": "organizations/government-agencies/us-bureau-of-labor-statistics/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/03z2d7y96",
+    "source_name": "Bureau of Labor Statistics",
+    "basis": "checked_name_variant_and_exact_site",
+    "locator": "ROR v2.15: https://ror.org/03z2d7y96; checked names and exact official website",
+    "registry_record_url": "https://ror.org/03z2d7y96",
+    "corroborating_official_url": "https://www.bls.gov/about-bls/home.htm"
+  },
+  {
+    "organization_id": "whitehead",
+    "record_path": "organizations/research-institutes/whitehead/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04vqm6w82",
+    "source_name": "Whitehead Institute for Biomedical Research",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04vqm6w82; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04vqm6w82"
+  },
+  {
+    "organization_id": "wyss",
+    "record_path": "organizations/research-institutes/wyss/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/008cfmj78",
+    "source_name": "Wyss Institute for Biologically Inspired Engineering",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/008cfmj78; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/008cfmj78"
+  }
+]

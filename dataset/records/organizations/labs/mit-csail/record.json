@@ -208,7 +208,20 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/01e85r662",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/01e85r662; matching name or alias and exact official website"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -230,6 +243,6 @@
     "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

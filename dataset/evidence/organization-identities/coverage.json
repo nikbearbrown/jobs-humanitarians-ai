@@ -1,0 +1,3538 @@
+{
+  "allen-institute-for-ai": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "bc-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-boisi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-carroll": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-carroll-bls": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-carroll-mo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-center-on-aging-work": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-chrij": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-clough": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-computer-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-corcoran": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-early-childhood-policy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-economics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-eesc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-engineering": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-isr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-math": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-political-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-psychology-neuroscience": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-rappaport": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-schiller": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-sociology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-wealth-philanthropy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bc-weston-observatory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-adamopoulos-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-alkalay-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-balk-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-banks-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-battelli-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-benitez-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-benson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-bernard-lee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-collier-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-fehnel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-freedman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-gerszten-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-heng-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-hide-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-jiang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-kahn-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-kaur-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-kim-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-kirby-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-lee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-liang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-mantzoros-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-marcantonio-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-meissner-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-nazarian-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-parsons-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-rosen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-rutkove-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-saper-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-scammell-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-schermerhorn-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-shahawy-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-simon-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-snyder-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-stephenson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-strom-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-sun-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-tenen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-tsokos-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-vanderhorst-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-yeh-mind-body-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "beth-israel-deaconess-medical-center-zeidel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-childrens-hospital": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "boston-college": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "boston-dynamics": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "boston-fed-neppc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-global-forum": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-municipal-research-bureau": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "boston-university-airway-protection-research-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-alysandratos-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-bilingual-learning-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-development-experience-and-motor-recovery-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-diet-quality-and-healthy-aging-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-eating-patterns-metabolism-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-fetterman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-gouon-evans-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-herriges-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-language-acquisition-visual-attention-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-lex-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-performance-recovery-optimization-pro-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-rehabilitation-linc-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-rubenstein-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-sustainable-built-environment-lab-sbl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-vanuytsel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boston-university-wilson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-biochemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-computer-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-crown": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-gordon-center": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-mathematics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-mrsec": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-psychology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-rosenstiel": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-swartz": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brandeis-university": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "brandeis-volen": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brigham-and-womens-hospital": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "broad": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "bu-anatneuro": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-astronomy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-bdc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-biochemcellbio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-bme": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-camed": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-cas": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-cds": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-ceid": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-cfd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-cise": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-crem": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-ctsi": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "bu-dental": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-ece": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-eng": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-gdp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-gms": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-igs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-me": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-mechanobiology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-mse": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-neidl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-neurophotonics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-pardee": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-photonics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-ppb": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom-is": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom-mo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom-mppl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom-otm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-questrom-si": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sargent": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-se": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-biostatistics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-chs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-envhealth": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-epi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-globalhealth": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-sph-hlpm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-ssw": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-vim": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bu-wheelock": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "burning-glass-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-immunology-virology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-alan-engelman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-alec-kimmelman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-andrew-aguirre-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-andrew-hantel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-andrew-lane-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-benjamin-ebert-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-bradley-bernstein-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-bruce-spiegelman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-charlotta-lindvall-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-christina-dieli-conwright-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-dana-h-gabuzda-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-david-barbie-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-david-liu-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-david-pellman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-david-williams-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-desiree-azizoddin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-dipanjan-chowdhury-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-edward-chouchani-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-eliezer-van-allen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-emily-heikamp-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-eric-fischer-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-eric-smith-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-erin-parry-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-evanna-mills-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-fay-nicolson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-gabriel-griffin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-geoffrey-shapiro-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-giada-bianchi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-haribabu-arthanari-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-himisha-beltran-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-irene-ghobrial-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jaime-l-schneider-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-james-decaprio-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jean-zhao-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jennifer-brown-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jennifer-ligibel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jose-cancelas-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-joseph-mancias-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-judith-agudo-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-jun-qi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kai-wucherpfennig-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-katherine-janeway-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kathleen-burns-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-katie-greenzang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-keith-ligon-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kent-mouw-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kevin-haigis-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kimberly-stegmaier-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kira-bona-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-kornelia-polyak-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-lachelle-d-weeks-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-lew-cantley-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-lindsay-frazier-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-loren-walensky-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-margaret-a-shipp-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-mariella-filbin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-marios-giannakis-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-matthew-davids-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-matthew-meyerson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-matthew-oser-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-megan-insco-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-michael-j-eck-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-mohammad-rashidian-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-murakami-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-myles-brown-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-nika-danial-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-nilay-sethi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-pamela-silver-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-peter-sicinski-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-pietro-genovese-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-r-coleman-lindsley-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rameen-beroukhim-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-ramesh-shivdasani-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rani-george-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-ravindra-uppaluri-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-riaz-gillani-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rinath-jeselsohn-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rizwan-haq-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rizwan-romee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-rosalind-segal-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-ruben-carrasco-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-ryan-collins-genomics-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-sara-buhrlage-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-sarah-hill-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-scott-armstrong-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-srinivas-viswanathan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-srivatsan-raghavan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-stephanie-dougan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-stephen-blacklow-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-suneet-agarwal-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-sylvan-baca-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-todd-golub-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-toni-k-choueiri-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-vijay-sankaran-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-wayne-a-marasco-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-william-freed-pastor-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-william-hahn-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-william-kaelin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-william-m-shih-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-william-sellers-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-wolpin-nowak-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-xin-gu-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-yana-pikman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-cancer-institute-zuzana-tothova-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dana-farber-data-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "draper": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "forsyth": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-arlotta-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-blair-economics-lab-be-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-camargo-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-chen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-child-centered-ai-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-cmsa": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-digital-reskilling-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-eps": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-fishman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-franklin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gaab-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-government": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-government-performance-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-cgbc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-grg": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-healthy-places": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-just-city": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-maps": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-real": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gsd-vibe": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gse": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gse-creative-computing": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gse-developing-child": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-gse-digital-thriving": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-ai-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-am": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-bgie": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-bigs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-em": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-finance": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-gm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-lish": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-marketing": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-nom": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-ob": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-strategy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hbs-tom": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-a2j": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-clje": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-clp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-iemi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-iglp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-olin": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-petrie-flom": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hls-ylab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-bcmp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-bioethics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-cellbio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-dbmi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-genetics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-ghsm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-hcp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-hmni": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-immunology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-microbiology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-neurobiology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-primarycare": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hms-sysbio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-biostatistics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-environmental-health": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-epidemiology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-ghp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-hpm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-iid": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-molecular-metabolism": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-nutrition": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-hsph-sbs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-iop": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-jchs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-kempner": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-lee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-math": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-mckinley-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-mrsec": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-radcliffe": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-ramanathan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-rubin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-salata": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-scrb": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-applied-math": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-applied-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-bioengineering": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-cs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-ece": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-ese": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-seas-msme": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-segel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-the-people-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "harvard-university-aizenberg-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-balskus-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-bellono-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-jacobsen-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-kahne-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-khalil-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-lee-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-liu-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-mason-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-park-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-richard-liu-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-shair-research-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-shakhnovich-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-thompson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-whipple-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-woo-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-university-xu-research-lab-topoxu-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-wagers-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-whited-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "harvard-zon-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hebrew-seniorlife": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "hks-ash": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-belfer": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-bloomberg-cities": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-carr-ryan": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-cid": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-cpl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-growth-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-mrcbg": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-public-interest-tech-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-taubman": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hks-wiener": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hsl-marcus": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "joslin-diabetes-center": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "lincoln-institute": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mass-eye-and-ear": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-abudayyeh-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-albers-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-allan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-allegretti-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-anthony-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-artzi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bankova-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bar-peled-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-barrett-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bennett-alzheimers-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bhattacharyya-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-biotranslation-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bo-xia-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-bod-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-borges-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-boyce-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-brain-modulation-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-brastianos-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-butovsky-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-cash-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-chitnis-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-christiani-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-cuenca-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-cynthia-morton-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-dettmer-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-diaz-cuadros-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-dougan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-drug-use-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-edlow-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-eichler-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-elia-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-fanning-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-feany-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-gazzaniga-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-genital-tract-biology-research-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-gerber-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-gopal-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hamed-khalili-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-haobo-li-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hata-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-henske-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hero-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hwang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hyman-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-hyun-sik-yang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-image-guided-neurosurgery-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-inspire-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-jan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-jia-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-john-hanna-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-kahle-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-kean-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-khurana-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-kim-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-kozberg-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laboratory-for-bio-micro-devices": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laboratory-for-neuroimaging-of-coma-and-consciousness": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laboratory-for-sleep-and-digital-health": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laboratory-for-surgical-and-metabolic-research": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laboratory-of-ang-cui-phd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-lai-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-laidlaw-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-langenau-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-lee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-li-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-li-tdr-lab-guoping-li-phd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-lin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mahmood-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mandinova-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-manguso-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mansour-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mapping-engineering-neural-dynamics-mend-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-medoff-lung-immunology-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mempel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-mentzer-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-miyamoto-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-morris-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-napadow-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-nehs-neurometabolism-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-neural-prosthetic-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-neurorehabilitation-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-neuroscience-statistics-research-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-ogino-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-oh-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-orefice-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-ott-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-pourquie-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-psychiatry-neuroimaging-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-rahimi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-rajagopal-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-rao-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-rezende-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-riella-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-ruvkun-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-sadreyev-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-sampson-lab-for-kidney-genomics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-scott-rodig-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-sen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-sengupta-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-serrano-pozo-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-shin-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-solt-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-soumya-raychauduhuri-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-stern-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-stott-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-surgical-imaging-and-mechatronics-sim-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-surgical-planning-laboratory-spl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-tesfaigzi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-amit-choudhary-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-clinical-neuroscience-laboratory-of-sex-differences-in-the-brain": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-developmental-risk-and-cultural-resilience-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-dwyer-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-galloway-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-hollenhorst-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-kleinstiver-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-laboratory-for-emotion-and-social-neuroscience": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-manoach-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-petti-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-the-wei-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-tokuda-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-translational-neuro-oncology-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-van-galen-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-vazquez-garcia-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-venkatesh-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-vesela-kovacheva-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-villani-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-walt-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-wein-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-wesemann-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-wheeler-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-general-brigham-xavier-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mass-taxpayers-foundation": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-anderson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-bouma-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-carlson-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-castro-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-evans-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-garris-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-hasan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-higgins-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-hulsmans-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-hwang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-im-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-lee-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-miller-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-nadkarni-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-nahrendorf-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-redmond-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-tearney-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-tsao-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-vakoc-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-weissleder-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-wu-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massachusetts-general-hospital-yun-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "massbudget": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "massinc": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "massrobotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mgh-cgm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mgh-csb": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mgh-research-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mgh-wellman": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "mit-aeroastro": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-anthropology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-arch-design-intelligence": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-arch-self-assembly-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-arch-urban-risk-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-bcs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-be": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cbmm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cci": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-ccse": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cctr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cee": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-ceepr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cehs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-chakraborty-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cis": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cisr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cmsw": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cre": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-cs3": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-csail": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-d-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dcm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-deshpande": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dmse": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dusp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dusp-civic-data-design": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dusp-colab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dusp-data-feminism": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-dusp-political-economy-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-eaps": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-economics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-edgerton": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-eecs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-gabrieli-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-global-languages": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-haystack": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-history": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-hst": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-ibm-lab": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-imes": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-ipc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-isn": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-iwer": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-jones-lab-at-mit": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-jwafs": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-jwel": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-kuo-sharper": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-laboratory-for-multiscale-regenerative-technologies": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-lcau": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-lewis-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-lincoln-lab": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-linguistics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-literature": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-lmp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-math": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-mcgovern": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-meche": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-affective-computing": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-biomechatronics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-camera-culture": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-city-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-conformable-decoders": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-constructive-communication": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-critical-matter": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-cyborg-psychology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-fluid-interfaces": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-future-sketches": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-lifelong-kindergarten": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-molecular-machines": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-multisensory-intelligence": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-nano-cybernetic-biotrek": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-opera-of-the-future": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-personal-robots": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-responsive-environments": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-sculpting-evolution": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-signal-kinetics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-social-algorithms": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-space-enabled": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-tangible-media": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-media-lab-viral-communications": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-mrl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-mta": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-mtl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-nrl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-orc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-philosophy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-picower": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-polisci": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sap": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-school-of-engineering": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-school-of-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-scsb": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-shass": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-applied-economics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-behavioral-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-climate-policy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-cryptoeconomics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-gcfp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-gem": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-it": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-leadership": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-ties": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sloan-wos": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-ssrc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-stone-center": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-sts": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mit-trust-center": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "nber": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-applied-psych": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-barnett": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-bouve": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-burnes": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-chew": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-chphr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-coe": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-cos": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-csd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-cssh": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-cyber": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-dmsb": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-dukakis": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-economics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-icbh": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-ifm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-insi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-khoury": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-kostas": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-mes": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-nanosi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-nursing": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-pharm-sci": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-policyschool": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-polisci": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-psychology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-pt": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-public-health": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-qmsi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-roux": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-sccj": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-socant": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-ssehri": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "northeastern-university-act-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-altin-yavuzarslan-engineered-living-systems-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-aramaki-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-autonomy-and-intelligence-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-barecka-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-belonging-and-social-identities-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-biointeractive-design-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-booth-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-bowen-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-civic-a-i-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-climate-dynamics-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-collaborative-social-systems-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-conceptual-organization-reasoning-and-education-laboratory-core-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-copos-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-cram-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-dai-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-day-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-developmental-neuropsychobiology-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-dmas-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-dong-theoretical-and-computational-chemistry-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-earth-surface-systems-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-ebong-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-geisinger-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-generative-ai-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-grabowski-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-helping-hands-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-hughes-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-interact-animal-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-ionescu-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-kar-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-kimbro-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-knowledge-discovery-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-kwon-lab-for-low-vision-and-brain-research": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-laboratory-for-movement-neuroscience": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-language-acquisition-and-brain-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-language-and-mind-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-lazer-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-lee-parsons-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-lewis-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-lopez-research-group-computational-photochemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-makowski-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-manetsch-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-marine-evolutionary-genomics-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-mattos-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-mhealth-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-mig-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-mind-lab-music-imaging-and-neural-dynamics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-name-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-net-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-neurai-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-northeastern-university-public-evaluation-lab-nu-pel": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-okeke-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-ondrechen-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-peltier-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-pfas-project-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-physical-activity-brain-behavior-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-plasticity-in-neurodevelopment-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-quantum-matter-and-correlated-electron-theory-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-reality-design-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-reid-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-reproduce-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-ries-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-saavedra-laboratory-of-host-microbe-interactions": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-sayre-photocatalysis-research-group": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-sherbo-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-simbiosys-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-slavov-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-social-development-and-wellbeing-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-social-urban-networks-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-socio-ecological-dynamics-plant-ecology-and-the-science-policy-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-sociotechnical-equity-and-agency-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-sustainability-science-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-synergetic-media-learning-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-technology-equity-and-accessibility-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-the-moore-bone-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-the-northeastern-university-systems-security-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-tian-research-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-ubiquitous-computing-for-health-and-well-being-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-vahabikashi-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-venkatachalam-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-vision-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-voice-of-women-voxx-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-water-resources-ecohydrology-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-weng-laboratory": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "northeastern-university-williams-laboratory-for-single-molecule-biophysics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "pioneer-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ragon": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "ragon-institute-of-mass-general-brigham-mit-and-harvard-dang-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ragon-institute-of-mass-general-brigham-mit-and-harvard-ghebremichael-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ragon-institute-of-mass-general-brigham-mit-and-harvard-liu-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ragon-institute-of-mass-general-brigham-mit-and-harvard-ringel-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-allen-center": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-anthropology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-as": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-bme": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cbe": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cee": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cellag": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cierp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cilg": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-circle": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-commhealth": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-conservation-medicine": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-cspa": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-css": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-dental": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-dental-bcts": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-dmcb": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-ece": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-economics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-ecs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-engineering": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-epcshd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-epsilon": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-feinstein": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-fletcher": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-friedman": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-gdae": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-gsbs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-hitachi": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-hnrca": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-ibgc": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-icdo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-immunology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-leir": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-math": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-mbm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-me": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-medicine": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-neuroscience": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-phcm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-polisci": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-psychology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-sociology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-tisch": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-university": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "tufts-university-climate-policy-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-university-shared-waters-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-vet": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-vet-cp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-vet-idgh": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tufts-wpf": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston": {
+    "ror": "matched",
+    "ipeds": "matched"
+  },
+  "umass-boston-ai-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-biochemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-biology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-cgs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-computer-science": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-cpct": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-cpdd": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-cpm": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-csp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-csr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-cwppp": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-engineering": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-gaston": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-gerontology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-green-chemistry": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-mathematics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-mccormack": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-physics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-school-for-environment": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "umass-boston-ssl": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "us-bureau-of-labor-statistics": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "whitehead": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "whitehead-institute-for-biomedical-research-jain-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "whitehead-institute-for-biomedical-research-li-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "whitehead-institute-for-biomedical-research-page-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "whitehead-institute-for-biomedical-research-sullivan-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "wyss": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  }
+}

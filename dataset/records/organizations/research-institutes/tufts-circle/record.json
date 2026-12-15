@@ -184,7 +184,24 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/04z7vxy66",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/04z7vxy66; checked names and exact official website"
+        },
+        {
+          "source_id": "org-id-check-tufts-circle",
+          "locator": "The Tufts center's official site confirms the CIRCLE expansion; ROR omits the acronym and uses the same dedicated host."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
@@ -206,6 +223,6 @@
     "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

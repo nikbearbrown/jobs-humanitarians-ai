@@ -189,7 +189,24 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/00jjeh629",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/00jjeh629; checked names and exact official website"
+        },
+        {
+          "source_id": "org-id-check-mit-hst",
+          "locator": "Official site names the Harvard-MIT program; ROR uses the longer Division name and the same dedicated host."
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
@@ -210,7 +227,7 @@
     "legal_employer_ids": "not_researched",
     "subtype_details.host_organization_id": "populated",
     "aliases": "not_researched",
-    "external_ids": "not_researched",
+    "external_ids": "populated",
     "subtype_details.unit_kind": "populated"
   }
 }

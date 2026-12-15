@@ -48,7 +48,8 @@
       "not_researched": 202
     },
     "external_ids": {
-      "not_researched": 202
+      "not_researched": 201,
+      "populated": 1
     },
     "focus_areas": {
       "not_researched": 202
@@ -200,7 +201,7 @@
       "not_researched": 1
     },
     "external_ids": {
-      "not_researched": 1
+      "populated": 1
     },
     "focus_areas": {
       "populated": 1
@@ -452,7 +453,7 @@
       "not_researched": 1
     },
     "external_ids": {
-      "not_researched": 1
+      "populated": 1
     },
     "focus_areas": {
       "not_researched": 1
@@ -517,7 +518,7 @@
       "not_researched": 9
     },
     "external_ids": {
-      "not_researched": 9
+      "populated": 9
     },
     "focus_areas": {
       "not_researched": 9
@@ -622,7 +623,8 @@
       "not_researched": 511
     },
     "external_ids": {
-      "not_researched": 511
+      "not_researched": 506,
+      "populated": 5
     },
     "focus_areas": {
       "not_researched": 511
@@ -730,7 +732,8 @@
       "not_researched": 2
     },
     "external_ids": {
-      "not_researched": 2
+      "populated": 1,
+      "not_researched": 1
     },
     "focus_areas": {
       "not_researched": 1,
@@ -868,7 +871,8 @@
       "not_researched": 150
     },
     "external_ids": {
-      "not_researched": 150
+      "populated": 15,
+      "not_researched": 135
     },
     "focus_areas": {
       "not_researched": 150
@@ -1053,7 +1057,7 @@
       "not_researched": 8
     },
     "external_ids": {
-      "not_researched": 8
+      "populated": 8
     },
     "focus_areas": {
       "not_researched": 8

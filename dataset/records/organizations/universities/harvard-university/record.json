@@ -179,7 +179,32 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "ipeds",
+      "identifier": "166027",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "ipeds-hd2024",
+          "locator": "HD2024.csv UNITID 166027: active degree-granting institution and matching website"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "scheme": "ror",
+      "identifier": "https://ror.org/03vek6s52",
+      "jurisdiction": null,
+      "evidence": [
+        {
+          "source_id": "ror-v2-15",
+          "locator": "ROR v2.15: https://ror.org/03vek6s52; matching name or alias and exact official website"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
@@ -201,6 +226,6 @@
     "subtype_details.institution_type": "not_researched",
     "subtype_details.accreditation": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }
