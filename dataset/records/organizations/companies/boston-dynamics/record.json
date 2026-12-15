@@ -1,0 +1,252 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "boston-dynamics",
+  "organization_type": "company",
+  "visibility": "public",
+  "display_name": {
+    "value": "Boston Dynamics",
+    "evidence": [
+      {
+        "source_id": "bd-about",
+        "locator": "Organization name"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A robotics company that designs and develops mobile robots.",
+    "evidence": [
+      {
+        "source_id": "bd-about",
+        "locator": "Company overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "website_url": {
+    "value": "https://bostondynamics.com/",
+    "evidence": [
+      {
+        "source_id": "bd-about",
+        "locator": "Organization website"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": null,
+      "region": null,
+      "country_code": null
+    },
+    "evidence": [],
+    "review_status": null
+  },
+  "office_areas": [
+    {
+      "value": {
+        "city": "Waltham",
+        "region": "Massachusetts",
+        "country_code": "US"
+      },
+      "evidence": [
+        {
+          "source_id": "bd-faq",
+          "locator": "Where Boston Dynamics robots are designed"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "focus_areas": {
+    "value": [
+      "Mobile robotics"
+    ],
+    "evidence": [
+      {
+        "source_id": "bd-about",
+        "locator": "Company overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://bostondynamics.com/careers/",
+      "scope": "The organization's own career page. This profile does not store individual listings.",
+      "evidence": [
+        {
+          "source_id": "bd-careers",
+          "locator": "Grow your career at Boston Dynamics"
+        }
+      ],
+      "review_status": "source_checked",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": null,
+      "verified_on": null,
+      "verification_status": null,
+      "geography_scope": []
+    }
+  ],
+  "legal_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "ticker": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "exchange": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "website_url": "populated",
+    "headquarters_area": "not_researched",
+    "office_areas": "populated",
+    "focus_areas": "populated",
+    "recruiting_routes": "populated",
+    "legal_name": "not_researched",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.ticker": "not_researched",
+    "subtype_details.exchange": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

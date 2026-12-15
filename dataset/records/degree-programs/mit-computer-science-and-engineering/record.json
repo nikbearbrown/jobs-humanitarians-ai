@@ -1,0 +1,203 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "degree_program",
+  "entity_id": "mit-computer-science-and-engineering",
+  "visibility": "public",
+  "display_name": {
+    "value": "MIT Computer Science and Engineering (Course 6-3)",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science in Computer Science and Engineering (Course 6-3)"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An MIT undergraduate program covering software, computer systems and theoretical computer science.",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science in Computer Science and Engineering (Course 6-3)"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "program_code": {
+      "value": "6-3",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart heading"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "catalog_version": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cip_code": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "delivery_mode": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "admissions_prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "duration": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "accreditation": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "program_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_claims": [],
+    "catalog_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "mit",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "MIT Course 6-3 degree chart"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "awards",
+      "target_id": "bachelor-of-science",
+      "evidence": [
+        {
+          "source_id": "mit-eecs",
+          "locator": "Course 6-3 award"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    {
+      "predicate": "includes_course",
+      "target_id": "mit-6-1020",
+      "evidence": [
+        {
+          "source_id": "mit-six-three",
+          "locator": "Degree chart: 6.1020 Software Construction"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.program_code": "populated",
+    "facts.catalog_version": "not_researched",
+    "facts.cip_code": "not_researched",
+    "facts.delivery_mode": "not_researched",
+    "facts.admissions_prerequisites": "not_researched",
+    "facts.duration": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.accreditation": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.program_status": "not_researched",
+    "facts.capability_claims": "not_researched",
+    "facts.catalog_url": "not_researched",
+    "relations": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

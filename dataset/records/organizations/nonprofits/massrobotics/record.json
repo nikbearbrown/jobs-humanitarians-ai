@@ -1,0 +1,243 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "massrobotics",
+  "organization_type": "nonprofit",
+  "visibility": "public",
+  "display_name": {
+    "value": "MassRobotics",
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Organization home page"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An independent robotics innovation hub based in Boston.",
+    "evidence": [
+      {
+        "source_id": "mass-about",
+        "locator": "Opening summary"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "website_url": {
+    "value": "https://www.massrobotics.org/",
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Organization home page"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": "Boston",
+      "region": "Massachusetts",
+      "country_code": "US"
+    },
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Headquarters and geographic reach"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "office_areas": [],
+  "focus_areas": {
+    "value": [
+      "Robotics",
+      "Physical AI"
+    ],
+    "evidence": [
+      {
+        "source_id": "mass-home",
+        "locator": "Mission and technology areas"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.massrobotics.org/massrobotics-resident-startups/",
+      "scope": "Lists jobs with resident companies. Confirm the employer on the original listing; this is not MassRobotics’ own careers page.",
+      "evidence": [
+        {
+          "source_id": "mass-jobs",
+          "locator": "Resident listings introduction and disclaimer"
+        }
+      ],
+      "review_status": "source_checked",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": null,
+      "verified_on": null,
+      "verification_status": null,
+      "geography_scope": []
+    }
+  ],
+  "legal_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "registration_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tax_classification": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "website_url": "populated",
+    "headquarters_area": "populated",
+    "office_areas": "not_researched",
+    "focus_areas": "populated",
+    "recruiting_routes": "populated",
+    "legal_name": "not_researched",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.registration_id": "not_researched",
+    "subtype_details.tax_classification": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "degree_program",
+  "entity_id": null,
+  "visibility": "public",
+  "display_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "program_code": {
+      "value": null,
+      "evidence": [],
+      "review_status": null
+    },
+    "catalog_version": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cip_code": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "delivery_mode": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "admissions_prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "duration": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "accreditation": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "program_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_claims": [],
+    "catalog_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "not_researched",
+    "description": "not_researched",
+    "facts.program_code": "not_researched",
+    "facts.catalog_version": "not_researched",
+    "facts.cip_code": "not_researched",
+    "facts.delivery_mode": "not_researched",
+    "facts.admissions_prerequisites": "not_researched",
+    "facts.duration": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.accreditation": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.program_status": "not_researched",
+    "facts.capability_claims": "not_researched",
+    "facts.catalog_url": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

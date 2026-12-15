@@ -1,0 +1,120 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "role",
+  "entity_id": "agricultural-equipment-design-engineer",
+  "visibility": "public",
+  "display_name": {
+    "value": "Agricultural Equipment Design Engineer",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Job Titles.txt: 17-2021.00 | Agricultural Equipment Design Engineer"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "mapping_basis": {
+      "value": "O*NET 31.0 lists this title under 17-2021.00 and under no other occupation. The placement is a documented example, not a universal assignment.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 17-2021.00 | Agricultural Equipment Design Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "example_tasks": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "deliverables": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "tools": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "work_settings": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_requirements": [],
+    "qualification_requirements": [],
+    "adjacent_titles": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [
+    {
+      "predicate": "role_of",
+      "target_id": "agricultural-engineers",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Job Titles.txt: 17-2021.00 | Agricultural Equipment Design Engineer"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "unknown",
+    "facts.mapping_basis": "populated",
+    "facts.example_tasks": "not_researched",
+    "facts.deliverables": "not_researched",
+    "facts.tools": "not_researched",
+    "facts.work_settings": "not_researched",
+    "facts.capability_requirements": "not_researched",
+    "facts.qualification_requirements": "not_researched",
+    "facts.adjacent_titles": "not_researched",
+    "relations": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

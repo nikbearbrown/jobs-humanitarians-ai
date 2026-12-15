@@ -1,0 +1,97 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "technology",
+  "entity_id": "python",
+  "visibility": "public",
+  "display_name": {
+    "value": "Python",
+    "evidence": [
+      {
+        "source_id": "python-faq",
+        "locator": "What is Python?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A general-purpose programming language with an interactive interpreter.",
+    "evidence": [
+      {
+        "source_id": "python-faq",
+        "locator": "What is Python?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "technology_kind": {
+      "value": "programming_language",
+      "evidence": [
+        {
+          "source_id": "python-faq",
+          "locator": "What is Python?"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "vendor_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "lifecycle_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "common_use_cases": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "related_skills": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.technology_kind": "populated",
+    "facts.vendor_id": "not_researched",
+    "facts.lifecycle_status": "not_researched",
+    "facts.common_use_cases": "not_researched",
+    "facts.related_skills": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

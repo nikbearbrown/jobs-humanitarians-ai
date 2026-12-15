@@ -1,0 +1,88 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "degree",
+  "entity_id": "bachelor-of-science",
+  "visibility": "public",
+  "display_name": {
+    "value": "Bachelor of Science",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science programs, including Course 6-3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A bachelor’s degree award type, distinct from an institution’s specific program or admission requirements.",
+    "evidence": [
+      {
+        "source_id": "mit-eecs",
+        "locator": "Bachelor of Science programs, including Course 6-3"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "award_level": {
+      "value": "bachelors",
+      "evidence": [
+        {
+          "source_id": "mit-eecs",
+          "locator": "Course 6-3 award heading"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "typical_duration": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "accreditation": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "outcomes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.award_level": "populated",
+    "facts.typical_duration": "not_researched",
+    "facts.accreditation": "not_researched",
+    "facts.outcomes": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

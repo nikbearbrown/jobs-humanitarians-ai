@@ -1,0 +1,950 @@
+{
+  "ability": {
+    "aliases": {
+      "not_researched": 52
+    },
+    "description": {
+      "populated": 52
+    },
+    "display_name": {
+      "populated": 52
+    },
+    "external_ids": {
+      "not_researched": 52
+    },
+    "facts.descriptor": {
+      "populated": 52
+    },
+    "facts.evidence_examples": {
+      "not_researched": 52
+    },
+    "facts.learning_routes": {
+      "not_researched": 52
+    },
+    "facts.measurement_note": {
+      "not_researched": 52
+    },
+    "facts.task_contexts": {
+      "not_researched": 52
+    },
+    "relations": {
+      "unknown": 52
+    }
+  },
+  "certificate": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.admissions_prerequisites": {
+      "not_researched": 1
+    },
+    "facts.capability_claims": {
+      "not_researched": 1
+    },
+    "facts.catalog_url": {
+      "not_researched": 1
+    },
+    "facts.catalog_version": {
+      "not_researched": 1
+    },
+    "facts.certificate_kind": {
+      "populated": 1
+    },
+    "facts.cost": {
+      "not_researched": 1
+    },
+    "facts.duration": {
+      "not_researched": 1
+    },
+    "facts.eligibility": {
+      "not_researched": 1
+    },
+    "relations": {
+      "populated": 1
+    }
+  },
+  "certification": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.cost": {
+      "not_researched": 1
+    },
+    "facts.eligibility": {
+      "not_researched": 1
+    },
+    "facts.exam_code": {
+      "populated": 1
+    },
+    "facts.issuer_name": {
+      "populated": 1
+    },
+    "facts.issuer_organization_id": {
+      "not_researched": 1
+    },
+    "facts.official_url": {
+      "not_researched": 1
+    },
+    "facts.renewal": {
+      "not_researched": 1
+    },
+    "facts.scope": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "company": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "business_stage": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "employee_count": {
+      "not_researched": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "focus_areas": {
+      "populated": 1
+    },
+    "founded_on": {
+      "not_researched": 1
+    },
+    "headquarters_area": {
+      "not_researched": 1
+    },
+    "industry": {
+      "not_researched": 1
+    },
+    "legal_employer_ids": {
+      "not_researched": 1
+    },
+    "legal_jurisdiction": {
+      "not_researched": 1
+    },
+    "legal_name": {
+      "not_researched": 1
+    },
+    "locations": {
+      "not_researched": 1
+    },
+    "office_areas": {
+      "populated": 1
+    },
+    "ownership": {
+      "not_researched": 1
+    },
+    "recruiting_routes": {
+      "populated": 1
+    },
+    "sponsorship_policy": {
+      "not_researched": 1
+    },
+    "subtype_details.exchange": {
+      "not_researched": 1
+    },
+    "subtype_details.ticker": {
+      "not_researched": 1
+    },
+    "website_url": {
+      "populated": 1
+    }
+  },
+  "course": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.capability_claims": {
+      "not_researched": 1
+    },
+    "facts.catalog_url": {
+      "not_researched": 1
+    },
+    "facts.catalog_version": {
+      "not_researched": 1
+    },
+    "facts.course_code": {
+      "populated": 1
+    },
+    "facts.credits": {
+      "populated": 1
+    },
+    "facts.delivery_mode": {
+      "not_researched": 1
+    },
+    "facts.prerequisites": {
+      "not_researched": 1
+    },
+    "facts.syllabus_url": {
+      "not_researched": 1
+    },
+    "relations": {
+      "populated": 1
+    }
+  },
+  "degree": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.accreditation": {
+      "not_researched": 1
+    },
+    "facts.award_level": {
+      "populated": 1
+    },
+    "facts.outcomes": {
+      "not_researched": 1
+    },
+    "facts.typical_duration": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "degree-program": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.accreditation": {
+      "not_researched": 1
+    },
+    "facts.admissions_prerequisites": {
+      "not_researched": 1
+    },
+    "facts.capability_claims": {
+      "not_researched": 1
+    },
+    "facts.catalog_url": {
+      "not_researched": 1
+    },
+    "facts.catalog_version": {
+      "not_researched": 1
+    },
+    "facts.cip_code": {
+      "not_researched": 1
+    },
+    "facts.cost": {
+      "not_researched": 1
+    },
+    "facts.delivery_mode": {
+      "not_researched": 1
+    },
+    "facts.duration": {
+      "not_researched": 1
+    },
+    "facts.eligibility": {
+      "not_researched": 1
+    },
+    "facts.program_code": {
+      "populated": 1
+    },
+    "facts.program_status": {
+      "not_researched": 1
+    },
+    "relations": {
+      "populated": 1
+    }
+  },
+  "discipline": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.education_paths": {
+      "not_researched": 1
+    },
+    "facts.field_kind": {
+      "populated": 1
+    },
+    "facts.scope": {
+      "populated": 1
+    },
+    "facts.specialties": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "experience-type": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.capabilities": {
+      "not_researched": 1
+    },
+    "facts.contexts": {
+      "not_researched": 1
+    },
+    "facts.evidence_examples": {
+      "not_researched": 1
+    },
+    "facts.experience_kind": {
+      "populated": 1
+    },
+    "facts.outputs": {
+      "not_researched": 1
+    },
+    "facts.substitutes_for": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "government-agency": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "business_stage": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "employee_count": {
+      "not_researched": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "focus_areas": {
+      "not_researched": 1
+    },
+    "founded_on": {
+      "not_researched": 1
+    },
+    "headquarters_area": {
+      "not_researched": 1
+    },
+    "industry": {
+      "not_researched": 1
+    },
+    "legal_employer_ids": {
+      "not_researched": 1
+    },
+    "legal_jurisdiction": {
+      "not_researched": 1
+    },
+    "legal_name": {
+      "not_researched": 1
+    },
+    "locations": {
+      "not_researched": 1
+    },
+    "office_areas": {
+      "not_researched": 1
+    },
+    "ownership": {
+      "not_researched": 1
+    },
+    "recruiting_routes": {
+      "not_researched": 1
+    },
+    "sponsorship_policy": {
+      "not_researched": 1
+    },
+    "subtype_details.government_level": {
+      "not_researched": 1
+    },
+    "subtype_details.statutory_mandate": {
+      "not_researched": 1
+    },
+    "website_url": {
+      "populated": 1
+    }
+  },
+  "knowledge": {
+    "aliases": {
+      "not_researched": 33
+    },
+    "description": {
+      "populated": 33
+    },
+    "display_name": {
+      "populated": 33
+    },
+    "external_ids": {
+      "not_researched": 33
+    },
+    "facts.concepts": {
+      "not_researched": 33
+    },
+    "facts.descriptor": {
+      "populated": 33
+    },
+    "facts.evidence_examples": {
+      "not_researched": 33
+    },
+    "facts.knowing_vs_doing": {
+      "not_researched": 33
+    },
+    "facts.learning_routes": {
+      "not_researched": 33
+    },
+    "facts.prerequisites": {
+      "not_researched": 33
+    },
+    "facts.scope": {
+      "not_researched": 33
+    },
+    "relations": {
+      "unknown": 33
+    }
+  },
+  "lab": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "business_stage": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "employee_count": {
+      "not_researched": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "focus_areas": {
+      "not_researched": 1
+    },
+    "founded_on": {
+      "not_researched": 1
+    },
+    "headquarters_area": {
+      "not_researched": 1
+    },
+    "industry": {
+      "not_researched": 1
+    },
+    "legal_employer_ids": {
+      "not_researched": 1
+    },
+    "legal_jurisdiction": {
+      "not_researched": 1
+    },
+    "legal_name": {
+      "not_researched": 1
+    },
+    "locations": {
+      "not_researched": 1
+    },
+    "office_areas": {
+      "not_researched": 1
+    },
+    "ownership": {
+      "not_researched": 1
+    },
+    "recruiting_routes": {
+      "not_researched": 1
+    },
+    "sponsorship_policy": {
+      "not_researched": 1
+    },
+    "subtype_details.host_organization_id": {
+      "not_researched": 1
+    },
+    "subtype_details.research_areas": {
+      "not_researched": 1
+    },
+    "website_url": {
+      "populated": 1
+    }
+  },
+  "license": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.cost": {
+      "not_researched": 1
+    },
+    "facts.eligibility": {
+      "not_researched": 1
+    },
+    "facts.experience_substitution": {
+      "not_researched": 1
+    },
+    "facts.jurisdiction": {
+      "populated": 1
+    },
+    "facts.official_url": {
+      "not_researched": 1
+    },
+    "facts.regulator_name": {
+      "populated": 1
+    },
+    "facts.regulator_organization_id": {
+      "not_researched": 1
+    },
+    "facts.renewal": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "nonprofit": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "business_stage": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "employee_count": {
+      "not_researched": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "focus_areas": {
+      "populated": 1
+    },
+    "founded_on": {
+      "not_researched": 1
+    },
+    "headquarters_area": {
+      "populated": 1
+    },
+    "industry": {
+      "not_researched": 1
+    },
+    "legal_employer_ids": {
+      "not_researched": 1
+    },
+    "legal_jurisdiction": {
+      "not_researched": 1
+    },
+    "legal_name": {
+      "not_researched": 1
+    },
+    "locations": {
+      "not_researched": 1
+    },
+    "office_areas": {
+      "not_researched": 1
+    },
+    "ownership": {
+      "not_researched": 1
+    },
+    "recruiting_routes": {
+      "populated": 1
+    },
+    "sponsorship_policy": {
+      "not_researched": 1
+    },
+    "subtype_details.registration_id": {
+      "not_researched": 1
+    },
+    "subtype_details.tax_classification": {
+      "not_researched": 1
+    },
+    "website_url": {
+      "populated": 1
+    }
+  },
+  "nonprofit-extension": {
+    "beneficiaries": {
+      "unknown": 1
+    },
+    "jurisdiction": {
+      "not_researched": 1
+    },
+    "mission": {
+      "populated": 1
+    },
+    "programs": {
+      "populated": 1
+    },
+    "registration_status": {
+      "not_researched": 1
+    }
+  },
+  "occupation": {
+    "aliases": {
+      "not_researched": 1016
+    },
+    "description": {
+      "populated": 1016
+    },
+    "display_name": {
+      "populated": 1016
+    },
+    "external_ids": {
+      "not_researched": 1016
+    },
+    "facts.capability_requirements": {
+      "not_researched": 1016
+    },
+    "facts.classification": {
+      "populated": 1016
+    },
+    "facts.deliverables": {
+      "not_researched": 1016
+    },
+    "facts.qualification_requirements": {
+      "not_researched": 1016
+    },
+    "facts.ratings_ref": {
+      "not_researched": 106,
+      "unknown": 910
+    },
+    "facts.tasks": {
+      "not_researched": 1016
+    },
+    "facts.tools": {
+      "not_researched": 1016
+    },
+    "facts.typical_entry_education": {
+      "not_researched": 1016
+    },
+    "facts.typical_experience": {
+      "not_researched": 1016
+    },
+    "facts.work_settings": {
+      "not_researched": 1016
+    },
+    "relations": {
+      "unknown": 1016
+    }
+  },
+  "research-institute": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "business_stage": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "employee_count": {
+      "not_researched": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "focus_areas": {
+      "not_researched": 1
+    },
+    "founded_on": {
+      "not_researched": 1
+    },
+    "headquarters_area": {
+      "not_researched": 1
+    },
+    "industry": {
+      "not_researched": 1
+    },
+    "legal_employer_ids": {
+      "not_researched": 1
+    },
+    "legal_jurisdiction": {
+      "not_researched": 1
+    },
+    "legal_name": {
+      "not_researched": 1
+    },
+    "locations": {
+      "not_researched": 1
+    },
+    "office_areas": {
+      "populated": 1
+    },
+    "ownership": {
+      "not_researched": 1
+    },
+    "recruiting_routes": {
+      "not_researched": 1
+    },
+    "sponsorship_policy": {
+      "not_researched": 1
+    },
+    "subtype_details.host_organization_id": {
+      "not_researched": 1
+    },
+    "subtype_details.research_areas": {
+      "not_researched": 1
+    },
+    "website_url": {
+      "populated": 1
+    }
+  },
+  "role": {
+    "aliases": {
+      "not_researched": 2
+    },
+    "description": {
+      "populated": 1,
+      "unknown": 1
+    },
+    "display_name": {
+      "populated": 2
+    },
+    "external_ids": {
+      "not_researched": 2
+    },
+    "facts.adjacent_titles": {
+      "not_researched": 2
+    },
+    "facts.capability_requirements": {
+      "not_researched": 2
+    },
+    "facts.deliverables": {
+      "not_researched": 2
+    },
+    "facts.example_tasks": {
+      "not_researched": 2
+    },
+    "facts.mapping_basis": {
+      "populated": 2
+    },
+    "facts.qualification_requirements": {
+      "not_researched": 2
+    },
+    "facts.tools": {
+      "not_researched": 2
+    },
+    "facts.work_settings": {
+      "not_researched": 2
+    },
+    "relations": {
+      "populated": 2
+    }
+  },
+  "skill": {
+    "aliases": {
+      "not_researched": 35
+    },
+    "description": {
+      "populated": 35
+    },
+    "display_name": {
+      "populated": 35
+    },
+    "external_ids": {
+      "not_researched": 35
+    },
+    "facts.agentic_assistance": {
+      "not_researched": 35
+    },
+    "facts.descriptor": {
+      "populated": 35
+    },
+    "facts.evidence_examples": {
+      "not_researched": 35
+    },
+    "facts.how_used": {
+      "not_researched": 35
+    },
+    "facts.learning_routes": {
+      "not_researched": 35
+    },
+    "facts.prerequisites": {
+      "not_researched": 35
+    },
+    "facts.techniques": {
+      "not_researched": 35
+    },
+    "relations": {
+      "unknown": 35
+    }
+  },
+  "technology": {
+    "aliases": {
+      "not_researched": 1
+    },
+    "description": {
+      "populated": 1
+    },
+    "display_name": {
+      "populated": 1
+    },
+    "external_ids": {
+      "not_researched": 1
+    },
+    "facts.common_use_cases": {
+      "not_researched": 1
+    },
+    "facts.lifecycle_status": {
+      "not_researched": 1
+    },
+    "facts.related_skills": {
+      "not_researched": 1
+    },
+    "facts.technology_kind": {
+      "populated": 1
+    },
+    "facts.vendor_id": {
+      "not_researched": 1
+    },
+    "relations": {
+      "unknown": 1
+    }
+  },
+  "university": {
+    "aliases": {
+      "not_researched": 2
+    },
+    "business_stage": {
+      "not_researched": 2
+    },
+    "description": {
+      "populated": 2
+    },
+    "display_name": {
+      "populated": 2
+    },
+    "employee_count": {
+      "not_researched": 2
+    },
+    "external_ids": {
+      "not_researched": 2
+    },
+    "focus_areas": {
+      "not_researched": 2
+    },
+    "founded_on": {
+      "not_researched": 2
+    },
+    "headquarters_area": {
+      "not_researched": 2
+    },
+    "industry": {
+      "not_researched": 2
+    },
+    "legal_employer_ids": {
+      "not_researched": 2
+    },
+    "legal_jurisdiction": {
+      "not_researched": 2
+    },
+    "legal_name": {
+      "not_researched": 2
+    },
+    "locations": {
+      "not_researched": 2
+    },
+    "office_areas": {
+      "not_researched": 1,
+      "populated": 1
+    },
+    "ownership": {
+      "not_researched": 2
+    },
+    "recruiting_routes": {
+      "not_researched": 2
+    },
+    "sponsorship_policy": {
+      "not_researched": 2
+    },
+    "subtype_details.accreditation": {
+      "not_researched": 2
+    },
+    "subtype_details.institution_type": {
+      "not_researched": 2
+    },
+    "website_url": {
+      "populated": 2
+    }
+  }
+}

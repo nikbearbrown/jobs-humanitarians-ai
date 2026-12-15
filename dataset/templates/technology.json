@@ -1,0 +1,82 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "technology",
+  "entity_id": null,
+  "visibility": "public",
+  "display_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "technology_kind": {
+      "value": null,
+      "evidence": [],
+      "review_status": null
+    },
+    "vendor_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "lifecycle_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "common_use_cases": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "related_skills": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "not_researched",
+    "description": "not_researched",
+    "facts.technology_kind": "not_researched",
+    "facts.vendor_id": "not_researched",
+    "facts.lifecycle_status": "not_researched",
+    "facts.common_use_cases": "not_researched",
+    "facts.related_skills": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

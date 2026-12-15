@@ -1,0 +1,105 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "course",
+  "entity_id": null,
+  "visibility": "public",
+  "display_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "course_code": {
+      "value": null,
+      "evidence": [],
+      "review_status": null
+    },
+    "credits": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null
+    },
+    "catalog_version": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "syllabus_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "catalog_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "capability_claims": [],
+    "delivery_mode": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "not_researched",
+    "description": "not_researched",
+    "facts.course_code": "not_researched",
+    "facts.credits": "not_researched",
+    "facts.catalog_version": "not_researched",
+    "facts.syllabus_url": "not_researched",
+    "facts.catalog_url": "not_researched",
+    "facts.prerequisites": "not_researched",
+    "facts.capability_claims": "not_researched",
+    "facts.delivery_mode": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

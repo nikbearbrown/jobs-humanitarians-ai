@@ -1,0 +1,70 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "discipline",
+  "entity_id": null,
+  "visibility": "public",
+  "display_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "facts": {
+    "field_kind": {
+      "value": null,
+      "evidence": [],
+      "review_status": null
+    },
+    "scope": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "specialties": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "education_paths": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "not_researched",
+    "description": "not_researched",
+    "facts.field_kind": "not_researched",
+    "facts.scope": "not_researched",
+    "facts.specialties": "not_researched",
+    "facts.education_paths": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

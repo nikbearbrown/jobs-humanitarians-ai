@@ -1,0 +1,130 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "certification",
+  "entity_id": "aws-certified-cloud-practitioner",
+  "visibility": "public",
+  "display_name": {
+    "value": "AWS Certified Cloud Practitioner",
+    "evidence": [
+      {
+        "source_id": "aws-cloud-exam",
+        "locator": "CLF-C02 exam guide introduction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An AWS certification covering foundational knowledge of the AWS Cloud.",
+    "evidence": [
+      {
+        "source_id": "aws-cloud-exam",
+        "locator": "CLF-C02 exam guide introduction"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "issuer_name": {
+      "value": "Amazon Web Services",
+      "evidence": [
+        {
+          "source_id": "aws-cloud-exam",
+          "locator": "AWS Certification exam guide"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "exam_code": {
+      "value": "CLF-C02",
+      "evidence": [
+        {
+          "source_id": "aws-cloud-exam",
+          "locator": "Exam guide heading"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "issuer_organization_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "renewal": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "scope": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "official_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.issuer_name": "populated",
+    "facts.exam_code": "populated",
+    "facts.issuer_organization_id": "not_researched",
+    "facts.renewal": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.scope": "not_researched",
+    "facts.official_url": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

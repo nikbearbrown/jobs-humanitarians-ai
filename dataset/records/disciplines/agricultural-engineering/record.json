@@ -1,0 +1,90 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "discipline",
+  "entity_id": "agricultural-engineering",
+  "visibility": "public",
+  "display_name": {
+    "value": "Agricultural Engineering",
+    "evidence": [
+      {
+        "source_id": "bls-agricultural-engineers",
+        "locator": "What Agricultural Engineers Do"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The branch of engineering that applies design and technology to agriculture. Its scope includes farm machinery, agricultural buildings, environmental systems, and ways to handle farm products after harvest.",
+    "evidence": [
+      {
+        "source_id": "bls-agricultural-engineers",
+        "locator": "What Agricultural Engineers Do and Duties"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "field_kind": {
+      "value": "engineering_discipline",
+      "evidence": [
+        {
+          "source_id": "bls-agricultural-engineers",
+          "locator": "What Agricultural Engineers Do"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "scope": {
+      "value": "Design and improvement of equipment, physical facilities, and environmental systems used in agriculture.",
+      "evidence": [
+        {
+          "source_id": "bls-agricultural-engineers",
+          "locator": "Duties"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "specialties": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "education_paths": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.field_kind": "populated",
+    "facts.scope": "populated",
+    "facts.specialties": "not_researched",
+    "facts.education_paths": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

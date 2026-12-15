@@ -1,0 +1,133 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "certificate",
+  "entity_id": "northeastern-data-analytics-engineering",
+  "visibility": "public",
+  "display_name": {
+    "value": "Northeastern Data Analytics Engineering Graduate Certificate (Boston)",
+    "evidence": [
+      {
+        "source_id": "neu-analytics-certificate",
+        "locator": "Program overview for the Boston offering"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "An academic graduate certificate focused on methods for drawing useful information from large datasets.",
+    "evidence": [
+      {
+        "source_id": "neu-analytics-certificate",
+        "locator": "Program overview for the Boston offering"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "certificate_kind": {
+      "value": "academic_graduate_certificate",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Program and award title"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "duration": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "catalog_version": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "admissions_prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "capability_claims": [],
+    "catalog_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [
+    {
+      "predicate": "offered_by",
+      "target_id": "northeastern-university",
+      "evidence": [
+        {
+          "source_id": "neu-analytics-certificate",
+          "locator": "Northeastern University Academic Catalog, Boston offering"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.certificate_kind": "populated",
+    "facts.duration": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.catalog_version": "not_researched",
+    "facts.admissions_prerequisites": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.capability_claims": "not_researched",
+    "facts.catalog_url": "not_researched",
+    "relations": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

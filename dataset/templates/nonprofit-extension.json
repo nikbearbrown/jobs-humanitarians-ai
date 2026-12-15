@@ -1,0 +1,33 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "nonprofit_extension",
+  "organization_id": null,
+  "mission": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "beneficiaries": {
+    "value": [],
+    "evidence": [],
+    "review_status": null
+  },
+  "programs": [],
+  "jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "registration_status": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "value_status": {
+    "mission": "not_researched",
+    "beneficiaries": "not_researched",
+    "programs": "not_researched",
+    "jurisdiction": "not_researched",
+    "registration_status": "not_researched"
+  }
+}

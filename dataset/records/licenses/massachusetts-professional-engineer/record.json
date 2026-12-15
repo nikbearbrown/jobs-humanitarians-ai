@@ -1,0 +1,130 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "license",
+  "entity_id": "massachusetts-professional-engineer",
+  "visibility": "public",
+  "display_name": {
+    "value": "Massachusetts Professional Engineer License",
+    "evidence": [
+      {
+        "source_id": "ma-pe-license",
+        "locator": "Professional engineer license application information"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A professional license administered by the Massachusetts board. Consult the board for current rules and application details.",
+    "evidence": [
+      {
+        "source_id": "ma-pe-license",
+        "locator": "Professional engineer license application information"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "regulator_name": {
+      "value": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
+      "evidence": [
+        {
+          "source_id": "ma-pe-board",
+          "locator": "Board heading"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "jurisdiction": {
+      "value": "Massachusetts, United States",
+      "evidence": [
+        {
+          "source_id": "ma-pe-license",
+          "locator": "Massachusetts application and board name"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "regulator_organization_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "renewal": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "experience_substitution": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "official_url": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.regulator_name": "populated",
+    "facts.jurisdiction": "populated",
+    "facts.regulator_organization_id": "not_researched",
+    "facts.renewal": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.experience_substitution": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.official_url": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

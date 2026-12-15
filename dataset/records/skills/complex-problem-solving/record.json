@@ -1,0 +1,134 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "skill",
+  "entity_id": "complex-problem-solving",
+  "visibility": "public",
+  "display_name": {
+    "value": "Complex Problem Solving",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.B.2.i"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Identifying complex problems and reviewing related information to develop and evaluate options and implement solutions.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 2.B.2.i"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.B.2.i",
+        "category": "transferable_skill"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 2.B.2.i"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "how_used": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "techniques": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "learning_routes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "evidence_examples": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "agentic_assistance": {
+      "value": {
+        "task_scope": null,
+        "agent_can_assist": null,
+        "assumptions": [],
+        "conditions": [],
+        "human_review": null,
+        "confidence": null,
+        "validation_method": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.descriptor": "populated",
+    "facts.how_used": "not_researched",
+    "facts.techniques": "not_researched",
+    "facts.prerequisites": "not_researched",
+    "facts.learning_routes": "not_researched",
+    "facts.evidence_examples": "not_researched",
+    "facts.agentic_assistance": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

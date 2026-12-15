@@ -1,0 +1,125 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "knowledge",
+  "entity_id": "computers-and-electronics",
+  "visibility": "public",
+  "display_name": {
+    "value": "Computers and Electronics",
+    "evidence": [
+      {
+        "source_id": "onet-computers",
+        "locator": "Knowledge descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of electronic components, computing hardware, software and programming concepts.",
+    "evidence": [
+      {
+        "source_id": "onet-computers",
+        "locator": "Knowledge descriptor definition"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "2.C.3.a",
+        "category": "knowledge"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-computers",
+          "locator": "Descriptor heading and element code"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "scope": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "concepts": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "knowing_vs_doing": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "learning_routes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "evidence_examples": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.descriptor": "populated",
+    "facts.scope": "not_researched",
+    "facts.concepts": "not_researched",
+    "facts.knowing_vs_doing": "not_researched",
+    "facts.prerequisites": "not_researched",
+    "facts.learning_routes": "not_researched",
+    "facts.evidence_examples": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

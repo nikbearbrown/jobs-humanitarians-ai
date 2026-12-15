@@ -1,0 +1,101 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "ability",
+  "entity_id": "selective-attention",
+  "visibility": "public",
+  "display_name": {
+    "value": "Selective Attention",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.g.1"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "The ability to concentrate on a task over a period of time without being distracted.",
+    "evidence": [
+      {
+        "source_id": "onet-31",
+        "locator": "Content Model Reference.txt: 1.A.1.g.1"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": "O*NET",
+        "code": "1.A.1.g.1",
+        "category": "ability"
+      },
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Content Model Reference.txt: 1.A.1.g.1"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "measurement_note": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "evidence_examples": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "task_contexts": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "learning_routes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.descriptor": "populated",
+    "facts.measurement_note": "not_researched",
+    "facts.evidence_examples": "not_researched",
+    "facts.task_contexts": "not_researched",
+    "facts.learning_routes": "not_researched",
+    "relations": "unknown",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

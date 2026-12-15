@@ -1,6 +1,8 @@
 # Humanitarians AI Jobs Map Data
 
-Private reference data and generated profiles for the [Humanitarians Jobs MCP server](https://github.com/nikbearbrown/humanitarians-jobs-mcp). The server code and API contract stay in that repo.
+Reference data and generated profiles for the [Humanitarians Jobs MCP server](https://github.com/nikbearbrown/humanitarians-jobs-mcp). The server code and API contract stay in that repo.
+
+**[Public Jobs MCP research dataset](dataset/README.md)**: source-checked JSON, bulk JSONL, complete templates, and instructions for suggesting sources. The dataset is separate from the legacy examples and does not deploy the server.
 
 **[Browse all 20 examples, with Markdown and JSON side by side](docs/examples.md).**
 
