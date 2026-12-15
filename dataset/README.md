@@ -19,6 +19,10 @@ For each field, **populated** means this snapshot contains source-checked eviden
 
 The [O*NET 31.0 occupation pass](onet-occupation-pass.md) adds task statements and links to per-occupation skill, knowledge, ability, education and experience evidence. Use its [index](evidence/onet-31.0/index.json) for source tables and coverage.
 
+## AI exposure evidence
+
+The [AI exposure pass](ai-exposure-pass.md) links observed Claude task use and independent Microsoft SOC-group applicability. The measures stay separate.
+
 ## Work lexicon crosswalk
 
 The [Work Lexicon pass](work-lexicon-pass.md) adds checked links to canonical lexicon IDs and profiles from primary sources. The [crosswalk JSONL](evidence/work-lexicon/crosswalk.jsonl) is separate from unverified candidates.

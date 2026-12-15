@@ -1,0 +1,773 @@
+{"soc_2018_code":"11-1011","source_title":"Chief Executives","ai_applicability_score":0.155502898114603}
+{"soc_2018_code":"11-1021","source_title":"General and Operations Managers","ai_applicability_score":0.10984321957888558}
+{"soc_2018_code":"11-1031","source_title":"Legislators","ai_applicability_score":0.2689786690737696}
+{"soc_2018_code":"11-2011","source_title":"Advertising and Promotions Managers","ai_applicability_score":0.18852546057281167}
+{"soc_2018_code":"11-2021","source_title":"Marketing Managers","ai_applicability_score":0.18916981579887202}
+{"soc_2018_code":"11-2022","source_title":"Sales Managers","ai_applicability_score":0.16417528214337473}
+{"soc_2018_code":"11-2032","source_title":"Public Relations Managers","ai_applicability_score":0.22206799650077003}
+{"soc_2018_code":"11-2033","source_title":"Fundraising Managers","ai_applicability_score":0.14303645451729352}
+{"soc_2018_code":"11-3012","source_title":"Administrative Services Managers","ai_applicability_score":0.08705142014997105}
+{"soc_2018_code":"11-3013","source_title":"Facilities Managers","ai_applicability_score":0.061712782287566006}
+{"soc_2018_code":"11-3021","source_title":"Computer and Information Systems Managers","ai_applicability_score":0.15189351438864812}
+{"soc_2018_code":"11-3031","source_title":"Financial Managers","ai_applicability_score":0.1488033543322555}
+{"soc_2018_code":"11-3051","source_title":"Industrial Production Managers","ai_applicability_score":0.12029110451447905}
+{"soc_2018_code":"11-3061","source_title":"Purchasing Managers","ai_applicability_score":0.10549537848614099}
+{"soc_2018_code":"11-3071","source_title":"Transportation, Storage, and Distribution Managers","ai_applicability_score":0.20525444802186177}
+{"soc_2018_code":"11-3111","source_title":"Compensation and Benefits Managers","ai_applicability_score":0.14130631227633425}
+{"soc_2018_code":"11-3121","source_title":"Human Resources Managers","ai_applicability_score":0.1370417874755325}
+{"soc_2018_code":"11-3131","source_title":"Training and Development Managers","ai_applicability_score":0.19292813370862955}
+{"soc_2018_code":"11-9013","source_title":"Farmers, Ranchers, and Other Agricultural Managers","ai_applicability_score":0.07604159982061662}
+{"soc_2018_code":"11-9021","source_title":"Construction Managers","ai_applicability_score":0.14500595967490937}
+{"soc_2018_code":"11-9031","source_title":"Education and Childcare Administrators, Preschool and Daycare","ai_applicability_score":0.12508531440252063}
+{"soc_2018_code":"11-9032","source_title":"Education Administrators, Kindergarten through Secondary","ai_applicability_score":0.13548082189503377}
+{"soc_2018_code":"11-9033","source_title":"Education Administrators, Postsecondary","ai_applicability_score":0.09634999565068926}
+{"soc_2018_code":"11-9041","source_title":"Architectural and Engineering Managers","ai_applicability_score":0.16339043628436287}
+{"soc_2018_code":"11-9051","source_title":"Food Service Managers","ai_applicability_score":0.09101982336672747}
+{"soc_2018_code":"11-9071","source_title":"Gambling Managers","ai_applicability_score":0.1853735682141986}
+{"soc_2018_code":"11-9072","source_title":"Entertainment and Recreation Managers, Except Gambling","ai_applicability_score":0.2533459109310163}
+{"soc_2018_code":"11-9081","source_title":"Lodging Managers","ai_applicability_score":0.18340282980745007}
+{"soc_2018_code":"11-9111","source_title":"Medical and Health Services Managers","ai_applicability_score":0.1632890896536952}
+{"soc_2018_code":"11-9121","source_title":"Natural Sciences Managers","ai_applicability_score":0.11243881723160944}
+{"soc_2018_code":"11-9131","source_title":"Postmasters and Mail Superintendents","ai_applicability_score":0.10914518134764502}
+{"soc_2018_code":"11-9141","source_title":"Property, Real Estate, and Community Association Managers","ai_applicability_score":0.13933787633680647}
+{"soc_2018_code":"11-9151","source_title":"Social and Community Service Managers","ai_applicability_score":0.15581519514118683}
+{"soc_2018_code":"11-9161","source_title":"Emergency Management Directors","ai_applicability_score":0.19817963250213722}
+{"soc_2018_code":"11-9171","source_title":"Funeral Home Managers","ai_applicability_score":0.16619576662374655}
+{"soc_2018_code":"11-9179","source_title":"Personal Service Managers, All Other","ai_applicability_score":0.14628815032662135}
+{"soc_2018_code":"11-9199","source_title":"Managers, All Other","ai_applicability_score":0.145778869882199}
+{"soc_2018_code":"13-1011","source_title":"Agents and Business Managers of Artists, Performers, and Athletes","ai_applicability_score":0.2688759857688543}
+{"soc_2018_code":"13-1031","source_title":"Claims Adjusters, Examiners, and Investigators","ai_applicability_score":0.20705341216179363}
+{"soc_2018_code":"13-1032","source_title":"Insurance Appraisers, Auto Damage","ai_applicability_score":0.27175246858277213}
+{"soc_2018_code":"13-1041","source_title":"Compliance Officers","ai_applicability_score":0.19911368668287543}
+{"soc_2018_code":"13-1051","source_title":"Cost Estimators","ai_applicability_score":0.2547360531717686}
+{"soc_2018_code":"13-1071","source_title":"Human Resources Specialists","ai_applicability_score":0.20071633929525207}
+{"soc_2018_code":"13-1074","source_title":"Farm Labor Contractors","ai_applicability_score":0.040497190142520706}
+{"soc_2018_code":"13-1075","source_title":"Labor Relations Specialists","ai_applicability_score":0.06725931200231547}
+{"soc_2018_code":"13-1081","source_title":"Logisticians","ai_applicability_score":0.1623173857191718}
+{"soc_2018_code":"13-1082","source_title":"Project Management Specialists","ai_applicability_score":0.18239804188080316}
+{"soc_2018_code":"13-1111","source_title":"Management Analysts","ai_applicability_score":0.35289230378646685}
+{"soc_2018_code":"13-1121","source_title":"Meeting, Convention, and Event Planners","ai_applicability_score":0.14650793273798485}
+{"soc_2018_code":"13-1131","source_title":"Fundraisers","ai_applicability_score":0.12250115480807566}
+{"soc_2018_code":"13-1141","source_title":"Compensation, Benefits, and Job Analysis Specialists","ai_applicability_score":0.16715323314454286}
+{"soc_2018_code":"13-1151","source_title":"Training and Development Specialists","ai_applicability_score":0.241747642458221}
+{"soc_2018_code":"13-1161","source_title":"Market Research Analysts and Marketing Specialists","ai_applicability_score":0.3497337016289346}
+{"soc_2018_code":"13-1199","source_title":"Business Operations Specialists, All Other","ai_applicability_score":0.21852126165586172}
+{"soc_2018_code":"13-2011","source_title":"Accountants and Auditors","ai_applicability_score":0.19459559510931465}
+{"soc_2018_code":"13-2031","source_title":"Budget Analysts","ai_applicability_score":0.2340858486198604}
+{"soc_2018_code":"13-2041","source_title":"Credit Analysts","ai_applicability_score":0.1616323362699462}
+{"soc_2018_code":"13-2051","source_title":"Financial and Investment Analysts","ai_applicability_score":0.2783547531305114}
+{"soc_2018_code":"13-2052","source_title":"Personal Financial Advisors","ai_applicability_score":0.3552253488700088}
+{"soc_2018_code":"13-2053","source_title":"Insurance Underwriters","ai_applicability_score":0.16095517646128082}
+{"soc_2018_code":"13-2054","source_title":"Financial Risk Specialists","ai_applicability_score":0.24116082389095245}
+{"soc_2018_code":"13-2061","source_title":"Financial Examiners","ai_applicability_score":0.13921320532771203}
+{"soc_2018_code":"13-2071","source_title":"Credit Counselors","ai_applicability_score":0.28850171786366574}
+{"soc_2018_code":"13-2072","source_title":"Loan Officers","ai_applicability_score":0.24707584534219934}
+{"soc_2018_code":"13-2081","source_title":"Tax Examiners and Collectors, and Revenue Agents","ai_applicability_score":0.33992502659325374}
+{"soc_2018_code":"13-2082","source_title":"Tax Preparers","ai_applicability_score":0.31160150232666545}
+{"soc_2018_code":"13-2099","source_title":"Financial Specialists, All Other","ai_applicability_score":0.24584331921272928}
+{"soc_2018_code":"15-1211","source_title":"Computer Systems Analysts","ai_applicability_score":0.3126242495751441}
+{"soc_2018_code":"15-1212","source_title":"Information Security Analysts","ai_applicability_score":0.22196112717977742}
+{"soc_2018_code":"15-1221","source_title":"Computer and Information Research Scientists","ai_applicability_score":0.16925897236942583}
+{"soc_2018_code":"15-1231","source_title":"Computer Network Support Specialists","ai_applicability_score":0.3021365326556254}
+{"soc_2018_code":"15-1232","source_title":"Computer User Support Specialists","ai_applicability_score":0.3338895909418416}
+{"soc_2018_code":"15-1241","source_title":"Computer Network Architects","ai_applicability_score":0.2519702133697844}
+{"soc_2018_code":"15-1242","source_title":"Database Administrators","ai_applicability_score":0.29739595967353566}
+{"soc_2018_code":"15-1243","source_title":"Database Architects","ai_applicability_score":0.31196565455544734}
+{"soc_2018_code":"15-1244","source_title":"Network and Computer Systems Administrators","ai_applicability_score":0.2525255513865505}
+{"soc_2018_code":"15-1251","source_title":"Computer Programmers","ai_applicability_score":0.31003178815648613}
+{"soc_2018_code":"15-1252","source_title":"Software Developers","ai_applicability_score":0.2781568192011152}
+{"soc_2018_code":"15-1253","source_title":"Software Quality Assurance Analysts and Testers","ai_applicability_score":0.3277339225342325}
+{"soc_2018_code":"15-1254","source_title":"Web Developers","ai_applicability_score":0.3531275801205572}
+{"soc_2018_code":"15-1255","source_title":"Web and Digital Interface Designers","ai_applicability_score":0.2940247387286297}
+{"soc_2018_code":"15-1299","source_title":"Computer Occupations, All Other","ai_applicability_score":0.29778584910303174}
+{"soc_2018_code":"15-2011","source_title":"Actuaries","ai_applicability_score":0.15814779887083347}
+{"soc_2018_code":"15-2021","source_title":"Mathematicians","ai_applicability_score":0.3861702756791553}
+{"soc_2018_code":"15-2031","source_title":"Operations Research Analysts","ai_applicability_score":0.3074955646855726}
+{"soc_2018_code":"15-2041","source_title":"Statisticians","ai_applicability_score":0.3150171176175566}
+{"soc_2018_code":"15-2051","source_title":"Data Scientists","ai_applicability_score":0.35716327602190434}
+{"soc_2018_code":"15-2099","source_title":"Mathematical Science Occupations, All Other","ai_applicability_score":0.33584301782659165}
+{"soc_2018_code":"17-1011","source_title":"Architects, Except Landscape and Naval","ai_applicability_score":0.17491672042783615}
+{"soc_2018_code":"17-1012","source_title":"Landscape Architects","ai_applicability_score":0.21842262767705717}
+{"soc_2018_code":"17-1021","source_title":"Cartographers and Photogrammetrists","ai_applicability_score":0.17612806465281522}
+{"soc_2018_code":"17-1022","source_title":"Surveyors","ai_applicability_score":0.14947640650634483}
+{"soc_2018_code":"17-2011","source_title":"Aerospace Engineers","ai_applicability_score":0.19553063564042197}
+{"soc_2018_code":"17-2021","source_title":"Agricultural Engineers","ai_applicability_score":0.15279206194247272}
+{"soc_2018_code":"17-2031","source_title":"Bioengineers and Biomedical Engineers","ai_applicability_score":0.2982329801834177}
+{"soc_2018_code":"17-2041","source_title":"Chemical Engineers","ai_applicability_score":0.17189725389078442}
+{"soc_2018_code":"17-2051","source_title":"Civil Engineers","ai_applicability_score":0.20538238639198114}
+{"soc_2018_code":"17-2061","source_title":"Computer Hardware Engineers","ai_applicability_score":0.31479746616934073}
+{"soc_2018_code":"17-2071","source_title":"Electrical Engineers","ai_applicability_score":0.11016834010953472}
+{"soc_2018_code":"17-2072","source_title":"Electronics Engineers, Except Computer","ai_applicability_score":0.273936294540746}
+{"soc_2018_code":"17-2081","source_title":"Environmental Engineers","ai_applicability_score":0.2082842689802057}
+{"soc_2018_code":"17-2111","source_title":"Health and Safety Engineers, Except Mining Safety Engineers and Inspectors","ai_applicability_score":0.23982327646444057}
+{"soc_2018_code":"17-2112","source_title":"Industrial Engineers","ai_applicability_score":0.2532982187319553}
+{"soc_2018_code":"17-2121","source_title":"Marine Engineers and Naval Architects","ai_applicability_score":0.19993231155684768}
+{"soc_2018_code":"17-2131","source_title":"Materials Engineers","ai_applicability_score":0.17943213481570539}
+{"soc_2018_code":"17-2141","source_title":"Mechanical Engineers","ai_applicability_score":0.25726650216502944}
+{"soc_2018_code":"17-2151","source_title":"Mining and Geological Engineers, Including Mining Safety Engineers","ai_applicability_score":0.22501670080102887}
+{"soc_2018_code":"17-2161","source_title":"Nuclear Engineers","ai_applicability_score":0.2094834120659253}
+{"soc_2018_code":"17-2171","source_title":"Petroleum Engineers","ai_applicability_score":0.2003085701939542}
+{"soc_2018_code":"17-2199","source_title":"Engineers, All Other","ai_applicability_score":0.21127710657439736}
+{"soc_2018_code":"17-3011","source_title":"Architectural and Civil Drafters","ai_applicability_score":0.22205271381746328}
+{"soc_2018_code":"17-3012","source_title":"Electrical and Electronics Drafters","ai_applicability_score":0.30841211212950026}
+{"soc_2018_code":"17-3013","source_title":"Mechanical Drafters","ai_applicability_score":0.1728369642039824}
+{"soc_2018_code":"17-3021","source_title":"Aerospace Engineering and Operations Technologists and Technicians","ai_applicability_score":0.22780438821508914}
+{"soc_2018_code":"17-3022","source_title":"Civil Engineering Technologists and Technicians","ai_applicability_score":0.19941992737490533}
+{"soc_2018_code":"17-3023","source_title":"Electrical and Electronic Engineering Technologists and Technicians","ai_applicability_score":0.20280119461380974}
+{"soc_2018_code":"17-3024","source_title":"Electro-Mechanical and Mechatronics Technologists and Technicians","ai_applicability_score":0.16821547962419203}
+{"soc_2018_code":"17-3025","source_title":"Environmental Engineering Technologists and Technicians","ai_applicability_score":0.1801749677294792}
+{"soc_2018_code":"17-3026","source_title":"Industrial Engineering Technologists and Technicians","ai_applicability_score":0.17358366148146623}
+{"soc_2018_code":"17-3027","source_title":"Mechanical Engineering Technologists and Technicians","ai_applicability_score":0.22508751084312686}
+{"soc_2018_code":"17-3028","source_title":"Calibration Technologists and Technicians","ai_applicability_score":0.262448180846388}
+{"soc_2018_code":"17-3029","source_title":"Engineering Technologists and Technicians, Except Drafters, All Other","ai_applicability_score":0.20419052720041778}
+{"soc_2018_code":"17-3031","source_title":"Surveying and Mapping Technicians","ai_applicability_score":0.21763639679475374}
+{"soc_2018_code":"19-1011","source_title":"Animal Scientists","ai_applicability_score":0.26195305277407877}
+{"soc_2018_code":"19-1012","source_title":"Food Scientists and Technologists","ai_applicability_score":0.2590045143638015}
+{"soc_2018_code":"19-1013","source_title":"Soil and Plant Scientists","ai_applicability_score":0.18214110929231758}
+{"soc_2018_code":"19-1021","source_title":"Biochemists and Biophysicists","ai_applicability_score":0.2514789498016125}
+{"soc_2018_code":"19-1022","source_title":"Microbiologists","ai_applicability_score":0.17652889421572443}
+{"soc_2018_code":"19-1023","source_title":"Zoologists and Wildlife Biologists","ai_applicability_score":0.21204155473338915}
+{"soc_2018_code":"19-1029","source_title":"Biological Scientists, All Other","ai_applicability_score":0.2403715887208747}
+{"soc_2018_code":"19-1031","source_title":"Conservation Scientists","ai_applicability_score":0.15526627489667028}
+{"soc_2018_code":"19-1032","source_title":"Foresters","ai_applicability_score":0.06963320152134447}
+{"soc_2018_code":"19-1041","source_title":"Epidemiologists","ai_applicability_score":0.17709020329727643}
+{"soc_2018_code":"19-1042","source_title":"Medical Scientists, Except Epidemiologists","ai_applicability_score":0.19235214012049923}
+{"soc_2018_code":"19-2011","source_title":"Astronomers","ai_applicability_score":0.2810275603968572}
+{"soc_2018_code":"19-2012","source_title":"Physicists","ai_applicability_score":0.2345505725076676}
+{"soc_2018_code":"19-2021","source_title":"Atmospheric and Space Scientists","ai_applicability_score":0.3214338446559302}
+{"soc_2018_code":"19-2031","source_title":"Chemists","ai_applicability_score":0.2375148330185006}
+{"soc_2018_code":"19-2032","source_title":"Materials Scientists","ai_applicability_score":0.24547988982383645}
+{"soc_2018_code":"19-2041","source_title":"Environmental Scientists and Specialists, Including Health","ai_applicability_score":0.17192997157932216}
+{"soc_2018_code":"19-2042","source_title":"Geoscientists, Except Hydrologists and Geographers","ai_applicability_score":0.17373819901361862}
+{"soc_2018_code":"19-2043","source_title":"Hydrologists","ai_applicability_score":0.18048011194822802}
+{"soc_2018_code":"19-2099","source_title":"Physical Scientists, All Other","ai_applicability_score":0.16995252347154827}
+{"soc_2018_code":"19-3011","source_title":"Economists","ai_applicability_score":0.3277389094051159}
+{"soc_2018_code":"19-3022","source_title":"Survey Researchers","ai_applicability_score":0.13114542197098306}
+{"soc_2018_code":"19-3032","source_title":"Industrial-Organizational Psychologists","ai_applicability_score":0.2574277995504501}
+{"soc_2018_code":"19-3033","source_title":"Clinical and Counseling Psychologists","ai_applicability_score":0.21139365489709533}
+{"soc_2018_code":"19-3034","source_title":"School Psychologists","ai_applicability_score":0.2227325440563945}
+{"soc_2018_code":"19-3039","source_title":"Psychologists, All Other","ai_applicability_score":0.19438931688628058}
+{"soc_2018_code":"19-3041","source_title":"Sociologists","ai_applicability_score":0.2862931919168603}
+{"soc_2018_code":"19-3051","source_title":"Urban and Regional Planners","ai_applicability_score":0.3298075491547521}
+{"soc_2018_code":"19-3091","source_title":"Anthropologists and Archeologists","ai_applicability_score":0.19817212013959096}
+{"soc_2018_code":"19-3092","source_title":"Geographers","ai_applicability_score":0.35240442876829564}
+{"soc_2018_code":"19-3093","source_title":"Historians","ai_applicability_score":0.46212633543518045}
+{"soc_2018_code":"19-3094","source_title":"Political Scientists","ai_applicability_score":0.3910323240387942}
+{"soc_2018_code":"19-3099","source_title":"Social Scientists and Related Workers, All Other","ai_applicability_score":0.3293075794929735}
+{"soc_2018_code":"19-4012","source_title":"Agricultural Technicians","ai_applicability_score":0.12741893395361942}
+{"soc_2018_code":"19-4013","source_title":"Food Science Technicians","ai_applicability_score":0.09310443761304298}
+{"soc_2018_code":"19-4021","source_title":"Biological Technicians","ai_applicability_score":0.09129871610783104}
+{"soc_2018_code":"19-4031","source_title":"Chemical Technicians","ai_applicability_score":0.1397871985751076}
+{"soc_2018_code":"19-4042","source_title":"Environmental Science and Protection Technicians, Including Health","ai_applicability_score":0.15413416355031198}
+{"soc_2018_code":"19-4043","source_title":"Geological Technicians, Except Hydrologic Technicians","ai_applicability_score":0.1266905853753022}
+{"soc_2018_code":"19-4044","source_title":"Hydrologic Technicians","ai_applicability_score":0.23422405892664402}
+{"soc_2018_code":"19-4051","source_title":"Nuclear Technicians","ai_applicability_score":0.15082471054252614}
+{"soc_2018_code":"19-4061","source_title":"Social Science Research Assistants","ai_applicability_score":0.2043513220531972}
+{"soc_2018_code":"19-4071","source_title":"Forest and Conservation Technicians","ai_applicability_score":0.031687771372358786}
+{"soc_2018_code":"19-4092","source_title":"Forensic Science Technicians","ai_applicability_score":0.18119974935555616}
+{"soc_2018_code":"19-4099","source_title":"Life, Physical, and Social Science Technicians, All Other","ai_applicability_score":0.16353393404198527}
+{"soc_2018_code":"19-5011","source_title":"Occupational Health and Safety Specialists","ai_applicability_score":0.14595721472235057}
+{"soc_2018_code":"19-5012","source_title":"Occupational Health and Safety Technicians","ai_applicability_score":0.09887178548206212}
+{"soc_2018_code":"21-1012","source_title":"Educational, Guidance, and Career Counselors and Advisors","ai_applicability_score":0.3250921100448616}
+{"soc_2018_code":"21-1013","source_title":"Marriage and Family Therapists","ai_applicability_score":0.23077946819286144}
+{"soc_2018_code":"21-1015","source_title":"Rehabilitation Counselors","ai_applicability_score":0.23229410191392375}
+{"soc_2018_code":"21-1021","source_title":"Child, Family, and School Social Workers","ai_applicability_score":0.33366780707966304}
+{"soc_2018_code":"21-1022","source_title":"Healthcare Social Workers","ai_applicability_score":0.18873386766801115}
+{"soc_2018_code":"21-1023","source_title":"Mental Health and Substance Abuse Social Workers","ai_applicability_score":0.1456733222083868}
+{"soc_2018_code":"21-1091","source_title":"Health Education Specialists","ai_applicability_score":0.16598424814837093}
+{"soc_2018_code":"21-1092","source_title":"Probation Officers and Correctional Treatment Specialists","ai_applicability_score":0.288475143716106}
+{"soc_2018_code":"21-1093","source_title":"Social and Human Service Assistants","ai_applicability_score":0.25544443362266633}
+{"soc_2018_code":"21-1094","source_title":"Community Health Workers","ai_applicability_score":0.2967326836058023}
+{"soc_2018_code":"21-2011","source_title":"Clergy","ai_applicability_score":0.27997075419040296}
+{"soc_2018_code":"21-2021","source_title":"Directors, Religious Activities and Education","ai_applicability_score":0.21833346798555037}
+{"soc_2018_code":"23-1011","source_title":"Lawyers","ai_applicability_score":0.18025464594517981}
+{"soc_2018_code":"23-1012","source_title":"Judicial Law Clerks","ai_applicability_score":0.07385649952515447}
+{"soc_2018_code":"23-1021","source_title":"Administrative Law Judges, Adjudicators, and Hearing Officers","ai_applicability_score":0.14048584624318178}
+{"soc_2018_code":"23-1022","source_title":"Arbitrators, Mediators, and Conciliators","ai_applicability_score":0.11159263023295556}
+{"soc_2018_code":"23-1023","source_title":"Judges, Magistrate Judges, and Magistrates","ai_applicability_score":0.07632906331741095}
+{"soc_2018_code":"23-2011","source_title":"Paralegals and Legal Assistants","ai_applicability_score":0.05712267912117036}
+{"soc_2018_code":"23-2093","source_title":"Title Examiners, Abstractors, and Searchers","ai_applicability_score":0.06741061972084898}
+{"soc_2018_code":"25-1011","source_title":"Business Teachers, Postsecondary","ai_applicability_score":0.36701166402853935}
+{"soc_2018_code":"25-1021","source_title":"Computer Science Teachers, Postsecondary","ai_applicability_score":0.3302953145053312}
+{"soc_2018_code":"25-1022","source_title":"Mathematical Science Teachers, Postsecondary","ai_applicability_score":0.29640779763688824}
+{"soc_2018_code":"25-1031","source_title":"Architecture Teachers, Postsecondary","ai_applicability_score":0.3287433475625998}
+{"soc_2018_code":"25-1032","source_title":"Engineering Teachers, Postsecondary","ai_applicability_score":0.33095916954899196}
+{"soc_2018_code":"25-1041","source_title":"Agricultural Sciences Teachers, Postsecondary","ai_applicability_score":0.33070791388037923}
+{"soc_2018_code":"25-1042","source_title":"Biological Science Teachers, Postsecondary","ai_applicability_score":0.2669757716127077}
+{"soc_2018_code":"25-1043","source_title":"Forestry and Conservation Science Teachers, Postsecondary","ai_applicability_score":0.3234309373558784}
+{"soc_2018_code":"25-1051","source_title":"Atmospheric, Earth, Marine, and Space Sciences Teachers, Postsecondary","ai_applicability_score":0.29708068260791926}
+{"soc_2018_code":"25-1052","source_title":"Chemistry Teachers, Postsecondary","ai_applicability_score":0.2498892436038045}
+{"soc_2018_code":"25-1053","source_title":"Environmental Science Teachers, Postsecondary","ai_applicability_score":0.30519869597338456}
+{"soc_2018_code":"25-1054","source_title":"Physics Teachers, Postsecondary","ai_applicability_score":0.3062445114667975}
+{"soc_2018_code":"25-1061","source_title":"Anthropology and Archeology Teachers, Postsecondary","ai_applicability_score":0.3233716944436661}
+{"soc_2018_code":"25-1062","source_title":"Area, Ethnic, and Cultural Studies Teachers, Postsecondary","ai_applicability_score":0.3313190806789059}
+{"soc_2018_code":"25-1063","source_title":"Economics Teachers, Postsecondary","ai_applicability_score":0.34909924320378616}
+{"soc_2018_code":"25-1064","source_title":"Geography Teachers, Postsecondary","ai_applicability_score":0.32159288974833083}
+{"soc_2018_code":"25-1065","source_title":"Political Science Teachers, Postsecondary","ai_applicability_score":0.33937780517601224}
+{"soc_2018_code":"25-1066","source_title":"Psychology Teachers, Postsecondary","ai_applicability_score":0.3097842042208806}
+{"soc_2018_code":"25-1067","source_title":"Sociology Teachers, Postsecondary","ai_applicability_score":0.3270457233546691}
+{"soc_2018_code":"25-1071","source_title":"Health Specialties Teachers, Postsecondary","ai_applicability_score":0.31482174749738323}
+{"soc_2018_code":"25-1072","source_title":"Nursing Instructors and Teachers, Postsecondary","ai_applicability_score":0.29614374065594806}
+{"soc_2018_code":"25-1081","source_title":"Education Teachers, Postsecondary","ai_applicability_score":0.3297197587906338}
+{"soc_2018_code":"25-1082","source_title":"Library Science Teachers, Postsecondary","ai_applicability_score":0.3408541762308504}
+{"soc_2018_code":"25-1111","source_title":"Criminal Justice and Law Enforcement Teachers, Postsecondary","ai_applicability_score":0.3337128843085055}
+{"soc_2018_code":"25-1112","source_title":"Law Teachers, Postsecondary","ai_applicability_score":0.325553108575961}
+{"soc_2018_code":"25-1113","source_title":"Social Work Teachers, Postsecondary","ai_applicability_score":0.32573438020844436}
+{"soc_2018_code":"25-1121","source_title":"Art, Drama, and Music Teachers, Postsecondary","ai_applicability_score":0.3251805121202225}
+{"soc_2018_code":"25-1122","source_title":"Communications Teachers, Postsecondary","ai_applicability_score":0.31716425656070585}
+{"soc_2018_code":"25-1123","source_title":"English Language and Literature Teachers, Postsecondary","ai_applicability_score":0.3304457925328315}
+{"soc_2018_code":"25-1124","source_title":"Foreign Language and Literature Teachers, Postsecondary","ai_applicability_score":0.3334252112561148}
+{"soc_2018_code":"25-1125","source_title":"History Teachers, Postsecondary","ai_applicability_score":0.33238667052273113}
+{"soc_2018_code":"25-1126","source_title":"Philosophy and Religion Teachers, Postsecondary","ai_applicability_score":0.33820121544263343}
+{"soc_2018_code":"25-1192","source_title":"Family and Consumer Sciences Teachers, Postsecondary","ai_applicability_score":0.3218966482964592}
+{"soc_2018_code":"25-1193","source_title":"Recreation and Fitness Studies Teachers, Postsecondary","ai_applicability_score":0.322142668485851}
+{"soc_2018_code":"25-1194","source_title":"Career/Technical Education Teachers, Postsecondary","ai_applicability_score":0.18633156061525064}
+{"soc_2018_code":"25-2011","source_title":"Preschool Teachers, Except Special Education","ai_applicability_score":0.1588004303609343}
+{"soc_2018_code":"25-2012","source_title":"Kindergarten Teachers, Except Special Education","ai_applicability_score":0.1987051961706306}
+{"soc_2018_code":"25-2021","source_title":"Elementary School Teachers, Except Special Education","ai_applicability_score":0.18879567693345028}
+{"soc_2018_code":"25-2022","source_title":"Middle School Teachers, Except Special and Career/Technical Education","ai_applicability_score":0.17664637000643119}
+{"soc_2018_code":"25-2023","source_title":"Career/Technical Education Teachers, Middle School","ai_applicability_score":0.17995597849569608}
+{"soc_2018_code":"25-2031","source_title":"Secondary School Teachers, Except Special and Career/Technical Education","ai_applicability_score":0.1763900570139484}
+{"soc_2018_code":"25-2032","source_title":"Career/Technical Education Teachers, Secondary School","ai_applicability_score":0.1802530046933172}
+{"soc_2018_code":"25-2051","source_title":"Special Education Teachers, Preschool","ai_applicability_score":0.17263994828294252}
+{"soc_2018_code":"25-2057","source_title":"Special Education Teachers, Middle School","ai_applicability_score":0.1665787511103967}
+{"soc_2018_code":"25-2058","source_title":"Special Education Teachers, Secondary School","ai_applicability_score":0.19824184110876591}
+{"soc_2018_code":"25-2059","source_title":"Special Education Teachers, All Other","ai_applicability_score":0.19458607491987287}
+{"soc_2018_code":"25-3011","source_title":"Adult Basic Education, Adult Secondary Education, and English as a Second Language Instructors","ai_applicability_score":0.1704823680824817}
+{"soc_2018_code":"25-3021","source_title":"Self-Enrichment Teachers","ai_applicability_score":0.20483269041415783}
+{"soc_2018_code":"25-3031","source_title":"Substitute Teachers, Short-Term","ai_applicability_score":0.22909713875801438}
+{"soc_2018_code":"25-3041","source_title":"Tutors","ai_applicability_score":0.29163897687352386}
+{"soc_2018_code":"25-4011","source_title":"Archivists","ai_applicability_score":0.2759823519997492}
+{"soc_2018_code":"25-4012","source_title":"Curators","ai_applicability_score":0.24805345561131448}
+{"soc_2018_code":"25-4013","source_title":"Museum Technicians and Conservators","ai_applicability_score":0.1925996161524171}
+{"soc_2018_code":"25-4022","source_title":"Librarians and Media Collections Specialists","ai_applicability_score":0.25429923319962655}
+{"soc_2018_code":"25-4031","source_title":"Library Technicians","ai_applicability_score":0.2560661085136595}
+{"soc_2018_code":"25-9021","source_title":"Farm and Home Management Educators","ai_applicability_score":0.3244137233984866}
+{"soc_2018_code":"25-9031","source_title":"Instructional Coordinators","ai_applicability_score":0.3137530525869644}
+{"soc_2018_code":"25-9044","source_title":"Teaching Assistants, Postsecondary","ai_applicability_score":0.21475145785209865}
+{"soc_2018_code":"27-1011","source_title":"Art Directors","ai_applicability_score":0.24281901607324397}
+{"soc_2018_code":"27-1012","source_title":"Craft Artists","ai_applicability_score":0.19804178860361538}
+{"soc_2018_code":"27-1013","source_title":"Fine Artists, Including Painters, Sculptors, and Illustrators","ai_applicability_score":0.18265913408453066}
+{"soc_2018_code":"27-1014","source_title":"Special Effects Artists and Animators","ai_applicability_score":0.13138071661982476}
+{"soc_2018_code":"27-1021","source_title":"Commercial and Industrial Designers","ai_applicability_score":0.20896089453522876}
+{"soc_2018_code":"27-1022","source_title":"Fashion Designers","ai_applicability_score":0.2709395823849275}
+{"soc_2018_code":"27-1023","source_title":"Floral Designers","ai_applicability_score":0.1701865623370429}
+{"soc_2018_code":"27-1024","source_title":"Graphic Designers","ai_applicability_score":0.22820014739410188}
+{"soc_2018_code":"27-1025","source_title":"Interior Designers","ai_applicability_score":0.20665794873886234}
+{"soc_2018_code":"27-1026","source_title":"Merchandise Displayers and Window Trimmers","ai_applicability_score":0.16894918757541824}
+{"soc_2018_code":"27-1027","source_title":"Set and Exhibit Designers","ai_applicability_score":0.2402709112473996}
+{"soc_2018_code":"27-2011","source_title":"Actors","ai_applicability_score":0.1308745576876522}
+{"soc_2018_code":"27-2012","source_title":"Producers and Directors","ai_applicability_score":0.16735186555931048}
+{"soc_2018_code":"27-2021","source_title":"Athletes and Sports Competitors","ai_applicability_score":0.22170351945623562}
+{"soc_2018_code":"27-2022","source_title":"Coaches and Scouts","ai_applicability_score":0.16944716004958688}
+{"soc_2018_code":"27-2023","source_title":"Umpires, Referees, and Other Sports Officials","ai_applicability_score":0.08707104524958936}
+{"soc_2018_code":"27-2031","source_title":"Dancers","ai_applicability_score":0.08840996692925135}
+{"soc_2018_code":"27-2032","source_title":"Choreographers","ai_applicability_score":0.15736673695937986}
+{"soc_2018_code":"27-2041","source_title":"Music Directors and Composers","ai_applicability_score":0.1365966167965151}
+{"soc_2018_code":"27-2042","source_title":"Musicians and Singers","ai_applicability_score":0.08496208308058154}
+{"soc_2018_code":"27-2091","source_title":"Disc Jockeys, Except Radio","ai_applicability_score":0.2525459106795057}
+{"soc_2018_code":"27-3011","source_title":"Broadcast Announcers and Radio Disc Jockeys","ai_applicability_score":0.4092803575369506}
+{"soc_2018_code":"27-3023","source_title":"News Analysts, Reporters, and Journalists","ai_applicability_score":0.3826814614615561}
+{"soc_2018_code":"27-3031","source_title":"Public Relations Specialists","ai_applicability_score":0.3652853004130527}
+{"soc_2018_code":"27-3041","source_title":"Editors","ai_applicability_score":0.3674755296093486}
+{"soc_2018_code":"27-3042","source_title":"Technical Writers","ai_applicability_score":0.37297698699915877}
+{"soc_2018_code":"27-3043","source_title":"Writers and Authors","ai_applicability_score":0.4543481790911307}
+{"soc_2018_code":"27-3091","source_title":"Interpreters and Translators","ai_applicability_score":0.4921989654086071}
+{"soc_2018_code":"27-3092","source_title":"Court Reporters and Simultaneous Captioners","ai_applicability_score":0.2022046764211565}
+{"soc_2018_code":"27-4011","source_title":"Audio and Video Technicians","ai_applicability_score":0.1719186796565603}
+{"soc_2018_code":"27-4012","source_title":"Broadcast Technicians","ai_applicability_score":0.14022984071327635}
+{"soc_2018_code":"27-4014","source_title":"Sound Engineering Technicians","ai_applicability_score":0.07238097288181083}
+{"soc_2018_code":"27-4015","source_title":"Lighting Technicians","ai_applicability_score":0.2071192447089028}
+{"soc_2018_code":"27-4021","source_title":"Photographers","ai_applicability_score":0.2462594665201454}
+{"soc_2018_code":"27-4031","source_title":"Camera Operators, Television, Video, and Film","ai_applicability_score":0.20496164025930885}
+{"soc_2018_code":"27-4032","source_title":"Film and Video Editors","ai_applicability_score":0.11577191947851198}
+{"soc_2018_code":"29-1011","source_title":"Chiropractors","ai_applicability_score":0.11126862425472273}
+{"soc_2018_code":"29-1021","source_title":"Dentists, General","ai_applicability_score":0.04562205033905345}
+{"soc_2018_code":"29-1022","source_title":"Oral and Maxillofacial Surgeons","ai_applicability_score":0.026061889306944117}
+{"soc_2018_code":"29-1023","source_title":"Orthodontists","ai_applicability_score":0.17948476792262943}
+{"soc_2018_code":"29-1024","source_title":"Prosthodontists","ai_applicability_score":0.01512044495080086}
+{"soc_2018_code":"29-1031","source_title":"Dietitians and Nutritionists","ai_applicability_score":0.22128225536885732}
+{"soc_2018_code":"29-1041","source_title":"Optometrists","ai_applicability_score":0.06634255711393648}
+{"soc_2018_code":"29-1051","source_title":"Pharmacists","ai_applicability_score":0.2783170865260939}
+{"soc_2018_code":"29-1071","source_title":"Physician Assistants","ai_applicability_score":0.05109176634809853}
+{"soc_2018_code":"29-1081","source_title":"Podiatrists","ai_applicability_score":0.1440694525880412}
+{"soc_2018_code":"29-1122","source_title":"Occupational Therapists","ai_applicability_score":0.10629217812479613}
+{"soc_2018_code":"29-1123","source_title":"Physical Therapists","ai_applicability_score":0.17222951632213812}
+{"soc_2018_code":"29-1124","source_title":"Radiation Therapists","ai_applicability_score":0.08796634150324097}
+{"soc_2018_code":"29-1125","source_title":"Recreational Therapists","ai_applicability_score":0.06524824135181612}
+{"soc_2018_code":"29-1126","source_title":"Respiratory Therapists","ai_applicability_score":0.05440693464826362}
+{"soc_2018_code":"29-1127","source_title":"Speech-Language Pathologists","ai_applicability_score":0.13790243672418953}
+{"soc_2018_code":"29-1128","source_title":"Exercise Physiologists","ai_applicability_score":0.12273805815927578}
+{"soc_2018_code":"29-1129","source_title":"Therapists, All Other","ai_applicability_score":0.09694443014206268}
+{"soc_2018_code":"29-1131","source_title":"Veterinarians","ai_applicability_score":0.1554157827156154}
+{"soc_2018_code":"29-1141","source_title":"Registered Nurses","ai_applicability_score":0.12178488798791938}
+{"soc_2018_code":"29-1151","source_title":"Nurse Anesthetists","ai_applicability_score":0.07512828669875583}
+{"soc_2018_code":"29-1161","source_title":"Nurse Midwives","ai_applicability_score":0.12522827187718522}
+{"soc_2018_code":"29-1171","source_title":"Nurse Practitioners","ai_applicability_score":0.14269391336665666}
+{"soc_2018_code":"29-1181","source_title":"Audiologists","ai_applicability_score":0.1486045121320545}
+{"soc_2018_code":"29-1211","source_title":"Anesthesiologists","ai_applicability_score":0.03636659578414024}
+{"soc_2018_code":"29-1212","source_title":"Cardiologists","ai_applicability_score":0.1378106161797468}
+{"soc_2018_code":"29-1213","source_title":"Dermatologists","ai_applicability_score":0.11344979801852603}
+{"soc_2018_code":"29-1214","source_title":"Emergency Medicine Physicians","ai_applicability_score":0.0766430563615361}
+{"soc_2018_code":"29-1215","source_title":"Family Medicine Physicians","ai_applicability_score":0.16535273902198305}
+{"soc_2018_code":"29-1216","source_title":"General Internal Medicine Physicians","ai_applicability_score":0.16286264346723617}
+{"soc_2018_code":"29-1217","source_title":"Neurologists","ai_applicability_score":0.1286642336585428}
+{"soc_2018_code":"29-1218","source_title":"Obstetricians and Gynecologists","ai_applicability_score":0.1561006783558151}
+{"soc_2018_code":"29-1221","source_title":"Pediatricians, General","ai_applicability_score":0.14490882368553987}
+{"soc_2018_code":"29-1222","source_title":"Physicians, Pathologists","ai_applicability_score":0.12352632454548217}
+{"soc_2018_code":"29-1223","source_title":"Psychiatrists","ai_applicability_score":0.16680026255134964}
+{"soc_2018_code":"29-1224","source_title":"Radiologists","ai_applicability_score":0.14157946421498968}
+{"soc_2018_code":"29-1229","source_title":"Physicians, All Other","ai_applicability_score":0.11280712331485664}
+{"soc_2018_code":"29-1241","source_title":"Ophthalmologists, Except Pediatric","ai_applicability_score":0.08842284509182088}
+{"soc_2018_code":"29-1242","source_title":"Orthopedic Surgeons, Except Pediatric","ai_applicability_score":0.08449510005221278}
+{"soc_2018_code":"29-1243","source_title":"Pediatric Surgeons","ai_applicability_score":0.11450113994926435}
+{"soc_2018_code":"29-1291","source_title":"Acupuncturists","ai_applicability_score":0.055361517286983006}
+{"soc_2018_code":"29-1292","source_title":"Dental Hygienists","ai_applicability_score":0.05748366965756829}
+{"soc_2018_code":"29-1299","source_title":"Healthcare Diagnosing or Treating Practitioners, All Other","ai_applicability_score":0.13356441218665138}
+{"soc_2018_code":"29-2031","source_title":"Cardiovascular Technologists and Technicians","ai_applicability_score":0.08901673403903307}
+{"soc_2018_code":"29-2032","source_title":"Diagnostic Medical Sonographers","ai_applicability_score":0.07480584083403313}
+{"soc_2018_code":"29-2033","source_title":"Nuclear Medicine Technologists","ai_applicability_score":0.08713347500805108}
+{"soc_2018_code":"29-2034","source_title":"Radiologic Technologists and Technicians","ai_applicability_score":0.10339647762088905}
+{"soc_2018_code":"29-2035","source_title":"Magnetic Resonance Imaging Technologists","ai_applicability_score":0.07890916171817505}
+{"soc_2018_code":"29-2036","source_title":"Medical Dosimetrists","ai_applicability_score":0.1640258450711516}
+{"soc_2018_code":"29-2042","source_title":"Emergency Medical Technicians","ai_applicability_score":0.07800200664064766}
+{"soc_2018_code":"29-2043","source_title":"Paramedics","ai_applicability_score":0.07702698084542665}
+{"soc_2018_code":"29-2051","source_title":"Dietetic Technicians","ai_applicability_score":0.12475038038270025}
+{"soc_2018_code":"29-2052","source_title":"Pharmacy Technicians","ai_applicability_score":0.19273144303959322}
+{"soc_2018_code":"29-2053","source_title":"Psychiatric Technicians","ai_applicability_score":0.0623078443703132}
+{"soc_2018_code":"29-2055","source_title":"Surgical Technologists","ai_applicability_score":0.02931406637877338}
+{"soc_2018_code":"29-2056","source_title":"Veterinary Technologists and Technicians","ai_applicability_score":0.07019480513057587}
+{"soc_2018_code":"29-2057","source_title":"Ophthalmic Medical Technicians","ai_applicability_score":0.007084170878657434}
+{"soc_2018_code":"29-2061","source_title":"Licensed Practical and Licensed Vocational Nurses","ai_applicability_score":0.03412201100847655}
+{"soc_2018_code":"29-2072","source_title":"Medical Records Specialists","ai_applicability_score":0.26437576455139833}
+{"soc_2018_code":"29-2081","source_title":"Opticians, Dispensing","ai_applicability_score":0.13607398843868698}
+{"soc_2018_code":"29-2091","source_title":"Orthotists and Prosthetists","ai_applicability_score":0.050721716689311615}
+{"soc_2018_code":"29-2092","source_title":"Hearing Aid Specialists","ai_applicability_score":0.09538352506738518}
+{"soc_2018_code":"29-2099","source_title":"Health Technologists and Technicians, All Other","ai_applicability_score":0.09654788603170662}
+{"soc_2018_code":"29-9021","source_title":"Health Information Technologists and Medical Registrars","ai_applicability_score":0.3068721759277703}
+{"soc_2018_code":"29-9091","source_title":"Athletic Trainers","ai_applicability_score":0.11068220555713515}
+{"soc_2018_code":"29-9092","source_title":"Genetic Counselors","ai_applicability_score":0.3112487327282943}
+{"soc_2018_code":"29-9093","source_title":"Surgical Assistants","ai_applicability_score":0.011798704972877277}
+{"soc_2018_code":"29-9099","source_title":"Healthcare Practitioners and Technical Workers, All Other","ai_applicability_score":0.13946923886339052}
+{"soc_2018_code":"31-1131","source_title":"Nursing Assistants","ai_applicability_score":0.02865845786341554}
+{"soc_2018_code":"31-1132","source_title":"Orderlies","ai_applicability_score":0.0}
+{"soc_2018_code":"31-1133","source_title":"Psychiatric Aides","ai_applicability_score":0.06759238722708691}
+{"soc_2018_code":"31-2011","source_title":"Occupational Therapy Assistants","ai_applicability_score":0.08638723315427897}
+{"soc_2018_code":"31-2012","source_title":"Occupational Therapy Aides","ai_applicability_score":0.0463403751626936}
+{"soc_2018_code":"31-2021","source_title":"Physical Therapist Assistants","ai_applicability_score":0.043589140673391744}
+{"soc_2018_code":"31-2022","source_title":"Physical Therapist Aides","ai_applicability_score":0.03762436895449374}
+{"soc_2018_code":"31-9011","source_title":"Massage Therapists","ai_applicability_score":0.011894316154816257}
+{"soc_2018_code":"31-9091","source_title":"Dental Assistants","ai_applicability_score":0.05538541089290987}
+{"soc_2018_code":"31-9092","source_title":"Medical Assistants","ai_applicability_score":0.06936684253090358}
+{"soc_2018_code":"31-9093","source_title":"Medical Equipment Preparers","ai_applicability_score":0.021047358413119797}
+{"soc_2018_code":"31-9094","source_title":"Medical Transcriptionists","ai_applicability_score":0.08437182388197008}
+{"soc_2018_code":"31-9095","source_title":"Pharmacy Aides","ai_applicability_score":0.08900144809566787}
+{"soc_2018_code":"31-9096","source_title":"Veterinary Assistants and Laboratory Animal Caretakers","ai_applicability_score":0.03449743653568194}
+{"soc_2018_code":"31-9097","source_title":"Phlebotomists","ai_applicability_score":0.022273176119386333}
+{"soc_2018_code":"31-9099","source_title":"Healthcare Support Workers, All Other","ai_applicability_score":0.05386165634315408}
+{"soc_2018_code":"33-1011","source_title":"First-Line Supervisors of Correctional Officers","ai_applicability_score":0.12375314576365637}
+{"soc_2018_code":"33-1012","source_title":"First-Line Supervisors of Police and Detectives","ai_applicability_score":0.08268797365364916}
+{"soc_2018_code":"33-1021","source_title":"First-Line Supervisors of Firefighting and Prevention Workers","ai_applicability_score":0.00881473418743835}
+{"soc_2018_code":"33-1091","source_title":"First-Line Supervisors of Security Workers","ai_applicability_score":0.08388117129863228}
+{"soc_2018_code":"33-2011","source_title":"Firefighters","ai_applicability_score":0.07040006207298728}
+{"soc_2018_code":"33-2021","source_title":"Fire Inspectors and Investigators","ai_applicability_score":0.11288066310109134}
+{"soc_2018_code":"33-2022","source_title":"Forest Fire Inspectors and Prevention Specialists","ai_applicability_score":0.048720705983750806}
+{"soc_2018_code":"33-3011","source_title":"Bailiffs","ai_applicability_score":0.2091533830588072}
+{"soc_2018_code":"33-3012","source_title":"Correctional Officers and Jailers","ai_applicability_score":0.1077570256669502}
+{"soc_2018_code":"33-3021","source_title":"Detectives and Criminal Investigators","ai_applicability_score":0.14547978763049327}
+{"soc_2018_code":"33-3031","source_title":"Fish and Game Wardens","ai_applicability_score":0.12513132534455984}
+{"soc_2018_code":"33-3041","source_title":"Parking Enforcement Workers","ai_applicability_score":0.15312569455254846}
+{"soc_2018_code":"33-3051","source_title":"Police and Sheriff's Patrol Officers","ai_applicability_score":0.14340876064744668}
+{"soc_2018_code":"33-3052","source_title":"Transit and Railroad Police","ai_applicability_score":0.08554071524658399}
+{"soc_2018_code":"33-9011","source_title":"Animal Control Workers","ai_applicability_score":0.2034714370385781}
+{"soc_2018_code":"33-9021","source_title":"Private Detectives and Investigators","ai_applicability_score":0.17185695598444217}
+{"soc_2018_code":"33-9031","source_title":"Gambling Surveillance Officers and Gambling Investigators","ai_applicability_score":0.15649333707417346}
+{"soc_2018_code":"33-9032","source_title":"Security Guards","ai_applicability_score":0.1390132209328652}
+{"soc_2018_code":"33-9091","source_title":"Crossing Guards and Flaggers","ai_applicability_score":0.18874329647795152}
+{"soc_2018_code":"33-9092","source_title":"Lifeguards, Ski Patrol, and Other Recreational Protective Service Workers","ai_applicability_score":0.033616349434604675}
+{"soc_2018_code":"33-9093","source_title":"Transportation Security Screeners","ai_applicability_score":0.21141244644042398}
+{"soc_2018_code":"33-9094","source_title":"School Bus Monitors","ai_applicability_score":0.27468439117644905}
+{"soc_2018_code":"33-9099","source_title":"Protective Service Workers, All Other","ai_applicability_score":0.050518878162374825}
+{"soc_2018_code":"35-1011","source_title":"Chefs and Head Cooks","ai_applicability_score":0.15122957110470828}
+{"soc_2018_code":"35-1012","source_title":"First-Line Supervisors of Food Preparation and Serving Workers","ai_applicability_score":0.11669102551118234}
+{"soc_2018_code":"35-2011","source_title":"Cooks, Fast Food","ai_applicability_score":0.19112757614108203}
+{"soc_2018_code":"35-2012","source_title":"Cooks, Institution and Cafeteria","ai_applicability_score":0.07204160944656524}
+{"soc_2018_code":"35-2013","source_title":"Cooks, Private Household","ai_applicability_score":0.26035524768488}
+{"soc_2018_code":"35-2014","source_title":"Cooks, Restaurant","ai_applicability_score":0.17249634309828463}
+{"soc_2018_code":"35-2015","source_title":"Cooks, Short Order","ai_applicability_score":0.14188318165315575}
+{"soc_2018_code":"35-2021","source_title":"Food Preparation Workers","ai_applicability_score":0.13682859394722605}
+{"soc_2018_code":"35-3011","source_title":"Bartenders","ai_applicability_score":0.17834916442477397}
+{"soc_2018_code":"35-3023","source_title":"Fast Food and Counter Workers","ai_applicability_score":0.16378734453074872}
+{"soc_2018_code":"35-3031","source_title":"Waiters and Waitresses","ai_applicability_score":0.26106700321404414}
+{"soc_2018_code":"35-3041","source_title":"Food Servers, Nonrestaurant","ai_applicability_score":0.11742299185603315}
+{"soc_2018_code":"35-9011","source_title":"Dining Room and Cafeteria Attendants and Bartender Helpers","ai_applicability_score":0.061160615081720715}
+{"soc_2018_code":"35-9021","source_title":"Dishwashers","ai_applicability_score":0.01759048774289797}
+{"soc_2018_code":"35-9031","source_title":"Hosts and Hostesses, Restaurant, Lounge, and Coffee Shop","ai_applicability_score":0.3049908903590614}
+{"soc_2018_code":"37-1011","source_title":"First-Line Supervisors of Housekeeping and Janitorial Workers","ai_applicability_score":0.15810501848793432}
+{"soc_2018_code":"37-1012","source_title":"First-Line Supervisors of Landscaping, Lawn Service, and Groundskeeping Workers","ai_applicability_score":0.11433467251151569}
+{"soc_2018_code":"37-2011","source_title":"Janitors and Cleaners, Except Maids and Housekeeping Cleaners","ai_applicability_score":0.10755307276648694}
+{"soc_2018_code":"37-2012","source_title":"Maids and Housekeeping Cleaners","ai_applicability_score":0.008116294981522772}
+{"soc_2018_code":"37-2021","source_title":"Pest Control Workers","ai_applicability_score":0.11516054696666098}
+{"soc_2018_code":"37-3011","source_title":"Landscaping and Groundskeeping Workers","ai_applicability_score":0.0427478188261251}
+{"soc_2018_code":"37-3012","source_title":"Pesticide Handlers, Sprayers, and Applicators, Vegetation","ai_applicability_score":0.08210038369504884}
+{"soc_2018_code":"37-3013","source_title":"Tree Trimmers and Pruners","ai_applicability_score":0.03007783768525113}
+{"soc_2018_code":"39-1013","source_title":"First-Line Supervisors of Gambling Services Workers","ai_applicability_score":0.25953992498350387}
+{"soc_2018_code":"39-1014","source_title":"First-Line Supervisors of Entertainment and Recreation Workers, Except Gambling Services","ai_applicability_score":0.2513820123807927}
+{"soc_2018_code":"39-1022","source_title":"First-Line Supervisors of Personal Service Workers","ai_applicability_score":0.29082144370019963}
+{"soc_2018_code":"39-2011","source_title":"Animal Trainers","ai_applicability_score":0.057671717445600006}
+{"soc_2018_code":"39-2021","source_title":"Animal Caretakers","ai_applicability_score":0.24931755307673276}
+{"soc_2018_code":"39-3011","source_title":"Gambling Dealers","ai_applicability_score":0.28521873392825714}
+{"soc_2018_code":"39-3012","source_title":"Gambling and Sports Book Writers and Runners","ai_applicability_score":0.24865004473618885}
+{"soc_2018_code":"39-3021","source_title":"Motion Picture Projectionists","ai_applicability_score":0.05209343680130222}
+{"soc_2018_code":"39-3031","source_title":"Ushers, Lobby Attendants, and Ticket Takers","ai_applicability_score":0.22106507567500414}
+{"soc_2018_code":"39-3091","source_title":"Amusement and Recreation Attendants","ai_applicability_score":0.2874185553152174}
+{"soc_2018_code":"39-3092","source_title":"Costume Attendants","ai_applicability_score":0.10034534397900617}
+{"soc_2018_code":"39-3093","source_title":"Locker Room, Coatroom, and Dressing Room Attendants","ai_applicability_score":0.18058895636852326}
+{"soc_2018_code":"39-4011","source_title":"Embalmers","ai_applicability_score":0.02582954354043265}
+{"soc_2018_code":"39-4012","source_title":"Crematory Operators","ai_applicability_score":0.12747435091054293}
+{"soc_2018_code":"39-4021","source_title":"Funeral Attendants","ai_applicability_score":0.1811041006027866}
+{"soc_2018_code":"39-4031","source_title":"Morticians, Undertakers, and Funeral Arrangers","ai_applicability_score":0.10979646883354005}
+{"soc_2018_code":"39-5011","source_title":"Barbers","ai_applicability_score":0.09479941292251343}
+{"soc_2018_code":"39-5012","source_title":"Hairdressers, Hairstylists, and Cosmetologists","ai_applicability_score":0.06872100265653511}
+{"soc_2018_code":"39-5091","source_title":"Makeup Artists, Theatrical and Performance","ai_applicability_score":0.13297499103619098}
+{"soc_2018_code":"39-5092","source_title":"Manicurists and Pedicurists","ai_applicability_score":0.03724695054613814}
+{"soc_2018_code":"39-5093","source_title":"Shampooers","ai_applicability_score":0.09174923892634806}
+{"soc_2018_code":"39-5094","source_title":"Skincare Specialists","ai_applicability_score":0.08353728547619599}
+{"soc_2018_code":"39-6011","source_title":"Baggage Porters and Bellhops","ai_applicability_score":0.19559749725801945}
+{"soc_2018_code":"39-6012","source_title":"Concierges","ai_applicability_score":0.3719693167084712}
+{"soc_2018_code":"39-9011","source_title":"Childcare Workers","ai_applicability_score":0.1603879086287594}
+{"soc_2018_code":"39-9031","source_title":"Exercise Trainers and Group Fitness Instructors","ai_applicability_score":0.11538071196601382}
+{"soc_2018_code":"39-9032","source_title":"Recreation Workers","ai_applicability_score":0.19007785934236987}
+{"soc_2018_code":"39-9041","source_title":"Residential Advisors","ai_applicability_score":0.14416920079676096}
+{"soc_2018_code":"41-1011","source_title":"First-Line Supervisors of Retail Sales Workers","ai_applicability_score":0.1300948369812961}
+{"soc_2018_code":"41-1012","source_title":"First-Line Supervisors of Non-Retail Sales Workers","ai_applicability_score":0.16945014464185437}
+{"soc_2018_code":"41-2011","source_title":"Cashiers","ai_applicability_score":0.2978434241004641}
+{"soc_2018_code":"41-2012","source_title":"Gambling Change Persons and Booth Cashiers","ai_applicability_score":0.14307836296391357}
+{"soc_2018_code":"41-2021","source_title":"Counter and Rental Clerks","ai_applicability_score":0.3437905899053236}
+{"soc_2018_code":"41-2022","source_title":"Parts Salespersons","ai_applicability_score":0.24369374276063566}
+{"soc_2018_code":"41-2031","source_title":"Retail Salespersons","ai_applicability_score":0.29869120703853463}
+{"soc_2018_code":"41-3011","source_title":"Advertising Sales Agents","ai_applicability_score":0.3529731324010231}
+{"soc_2018_code":"41-3021","source_title":"Insurance Sales Agents","ai_applicability_score":0.22776308703539797}
+{"soc_2018_code":"41-3031","source_title":"Securities, Commodities, and Financial Services Sales Agents","ai_applicability_score":0.23181860673386223}
+{"soc_2018_code":"41-3041","source_title":"Travel Agents","ai_applicability_score":0.23690251086891043}
+{"soc_2018_code":"41-3091","source_title":"Sales Representatives of Services, Except Advertising, Insurance, Financial Services, and Travel","ai_applicability_score":0.44874460304688923}
+{"soc_2018_code":"41-4011","source_title":"Sales Representatives, Wholesale and Manufacturing, Technical and Scientific Products","ai_applicability_score":0.3134713144823269}
+{"soc_2018_code":"41-4012","source_title":"Sales Representatives, Wholesale and Manufacturing, Except Technical and Scientific Products","ai_applicability_score":0.3048737548708499}
+{"soc_2018_code":"41-9011","source_title":"Demonstrators and Product Promoters","ai_applicability_score":0.30897079954832607}
+{"soc_2018_code":"41-9012","source_title":"Models","ai_applicability_score":0.33746972101288325}
+{"soc_2018_code":"41-9021","source_title":"Real Estate Brokers","ai_applicability_score":0.24943346374919845}
+{"soc_2018_code":"41-9022","source_title":"Real Estate Sales Agents","ai_applicability_score":0.26484880883736867}
+{"soc_2018_code":"41-9031","source_title":"Sales Engineers","ai_applicability_score":0.2969975710894167}
+{"soc_2018_code":"41-9041","source_title":"Telemarketers","ai_applicability_score":0.4044798809856477}
+{"soc_2018_code":"41-9091","source_title":"Door-to-Door Sales Workers, News and Street Vendors, and Related Workers","ai_applicability_score":0.256586305574647}
+{"soc_2018_code":"43-1011","source_title":"First-Line Supervisors of Office and Administrative Support Workers","ai_applicability_score":0.2454826825805608}
+{"soc_2018_code":"43-2011","source_title":"Switchboard Operators, Including Answering Service","ai_applicability_score":0.29787166807045284}
+{"soc_2018_code":"43-2021","source_title":"Telephone Operators","ai_applicability_score":0.3421045851367955}
+{"soc_2018_code":"43-3011","source_title":"Bill and Account Collectors","ai_applicability_score":0.2331840213670421}
+{"soc_2018_code":"43-3021","source_title":"Billing and Posting Clerks","ai_applicability_score":0.222905543026863}
+{"soc_2018_code":"43-3031","source_title":"Bookkeeping, Accounting, and Auditing Clerks","ai_applicability_score":0.24411733015577086}
+{"soc_2018_code":"43-3041","source_title":"Gambling Cage Workers","ai_applicability_score":0.21830307495943585}
+{"soc_2018_code":"43-3051","source_title":"Payroll and Timekeeping Clerks","ai_applicability_score":0.21831860902913588}
+{"soc_2018_code":"43-3061","source_title":"Procurement Clerks","ai_applicability_score":0.2564595585017837}
+{"soc_2018_code":"43-3071","source_title":"Tellers","ai_applicability_score":0.24976126967730383}
+{"soc_2018_code":"43-4011","source_title":"Brokerage Clerks","ai_applicability_score":0.3497407825185754}
+{"soc_2018_code":"43-4021","source_title":"Correspondence Clerks","ai_applicability_score":0.2845523532569407}
+{"soc_2018_code":"43-4031","source_title":"Court, Municipal, and License Clerks","ai_applicability_score":0.24789159320729887}
+{"soc_2018_code":"43-4041","source_title":"Credit Authorizers, Checkers, and Clerks","ai_applicability_score":0.18484492467816283}
+{"soc_2018_code":"43-4051","source_title":"Customer Service Representatives","ai_applicability_score":0.4078036834419938}
+{"soc_2018_code":"43-4061","source_title":"Eligibility Interviewers, Government Programs","ai_applicability_score":0.28320007878098535}
+{"soc_2018_code":"43-4071","source_title":"File Clerks","ai_applicability_score":0.25045785561747164}
+{"soc_2018_code":"43-4081","source_title":"Hotel, Motel, and Resort Desk Clerks","ai_applicability_score":0.2356340939682361}
+{"soc_2018_code":"43-4111","source_title":"Interviewers, Except Eligibility and Loan","ai_applicability_score":0.23244158540883728}
+{"soc_2018_code":"43-4121","source_title":"Library Assistants, Clerical","ai_applicability_score":0.14953549087339035}
+{"soc_2018_code":"43-4131","source_title":"Loan Interviewers and Clerks","ai_applicability_score":0.2830210248927774}
+{"soc_2018_code":"43-4141","source_title":"New Accounts Clerks","ai_applicability_score":0.30569292217987176}
+{"soc_2018_code":"43-4151","source_title":"Order Clerks","ai_applicability_score":0.32069059666340394}
+{"soc_2018_code":"43-4161","source_title":"Human Resources Assistants, Except Payroll and Timekeeping","ai_applicability_score":0.21702936539807455}
+{"soc_2018_code":"43-4171","source_title":"Receptionists and Information Clerks","ai_applicability_score":0.24059462872820742}
+{"soc_2018_code":"43-4181","source_title":"Reservation and Transportation Ticket Agents and Travel Clerks","ai_applicability_score":0.3312201787699775}
+{"soc_2018_code":"43-5011","source_title":"Cargo and Freight Agents","ai_applicability_score":0.20960369730561007}
+{"soc_2018_code":"43-5021","source_title":"Couriers and Messengers","ai_applicability_score":0.1254205354195634}
+{"soc_2018_code":"43-5031","source_title":"Public Safety Telecommunicators","ai_applicability_score":0.3459271759254976}
+{"soc_2018_code":"43-5032","source_title":"Dispatchers, Except Police, Fire, and Ambulance","ai_applicability_score":0.23169246848195102}
+{"soc_2018_code":"43-5041","source_title":"Meter Readers, Utilities","ai_applicability_score":0.23020085410725}
+{"soc_2018_code":"43-5051","source_title":"Postal Service Clerks","ai_applicability_score":0.21884113333305993}
+{"soc_2018_code":"43-5052","source_title":"Postal Service Mail Carriers","ai_applicability_score":0.12278876934436556}
+{"soc_2018_code":"43-5053","source_title":"Postal Service Mail Sorters, Processors, and Processing Machine Operators","ai_applicability_score":0.05950780309663656}
+{"soc_2018_code":"43-5061","source_title":"Production, Planning, and Expediting Clerks","ai_applicability_score":0.2583568563737871}
+{"soc_2018_code":"43-5071","source_title":"Shipping, Receiving, and Inventory Clerks","ai_applicability_score":0.18386228227595536}
+{"soc_2018_code":"43-5111","source_title":"Weighers, Measurers, Checkers, and Samplers, Recordkeeping","ai_applicability_score":0.0890664498841473}
+{"soc_2018_code":"43-6011","source_title":"Executive Secretaries and Executive Administrative Assistants","ai_applicability_score":0.2611336180998788}
+{"soc_2018_code":"43-6012","source_title":"Legal Secretaries and Administrative Assistants","ai_applicability_score":0.20681684789327787}
+{"soc_2018_code":"43-6013","source_title":"Medical Secretaries and Administrative Assistants","ai_applicability_score":0.18189024455873737}
+{"soc_2018_code":"43-6014","source_title":"Secretaries and Administrative Assistants, Except Legal, Medical, and Executive","ai_applicability_score":0.25648083544027434}
+{"soc_2018_code":"43-9021","source_title":"Data Entry Keyers","ai_applicability_score":0.3150328710866901}
+{"soc_2018_code":"43-9022","source_title":"Word Processors and Typists","ai_applicability_score":0.2647822550496732}
+{"soc_2018_code":"43-9031","source_title":"Desktop Publishers","ai_applicability_score":0.3107367491781907}
+{"soc_2018_code":"43-9041","source_title":"Insurance Claims and Policy Processing Clerks","ai_applicability_score":0.30694512312618194}
+{"soc_2018_code":"43-9051","source_title":"Mail Clerks and Mail Machine Operators, Except Postal Service","ai_applicability_score":0.08334545293035636}
+{"soc_2018_code":"43-9061","source_title":"Office Clerks, General","ai_applicability_score":0.24181021634606037}
+{"soc_2018_code":"43-9071","source_title":"Office Machine Operators, Except Computer","ai_applicability_score":0.16170739845031207}
+{"soc_2018_code":"43-9081","source_title":"Proofreaders and Copy Markers","ai_applicability_score":0.3690176328235297}
+{"soc_2018_code":"43-9111","source_title":"Statistical Assistants","ai_applicability_score":0.31798857955552856}
+{"soc_2018_code":"45-1011","source_title":"First-Line Supervisors of Farming, Fishing, and Forestry Workers","ai_applicability_score":0.054783400532149376}
+{"soc_2018_code":"45-2011","source_title":"Agricultural Inspectors","ai_applicability_score":0.089366721512358}
+{"soc_2018_code":"45-2021","source_title":"Animal Breeders","ai_applicability_score":0.16939534502704165}
+{"soc_2018_code":"45-2041","source_title":"Graders and Sorters, Agricultural Products","ai_applicability_score":0.038503005164054804}
+{"soc_2018_code":"45-2091","source_title":"Agricultural Equipment Operators","ai_applicability_score":0.08057417692005138}
+{"soc_2018_code":"45-2092","source_title":"Farmworkers and Laborers, Crop, Nursery, and Greenhouse","ai_applicability_score":0.04784828081415787}
+{"soc_2018_code":"45-2093","source_title":"Farmworkers, Farm, Ranch, and Aquacultural Animals","ai_applicability_score":0.14394672694618063}
+{"soc_2018_code":"45-3031","source_title":"Fishing and hunting workers","ai_applicability_score":0.06462523921176413}
+{"soc_2018_code":"45-4011","source_title":"Forest and Conservation Workers","ai_applicability_score":0.07352254227763409}
+{"soc_2018_code":"45-4021","source_title":"Fallers","ai_applicability_score":0.07491913787905316}
+{"soc_2018_code":"45-4022","source_title":"Logging Equipment Operators","ai_applicability_score":0.005233483310556889}
+{"soc_2018_code":"45-4023","source_title":"Log Graders and Scalers","ai_applicability_score":0.060815427882983504}
+{"soc_2018_code":"47-1011","source_title":"First-Line Supervisors of Construction Trades and Extraction Workers","ai_applicability_score":0.11020765108512873}
+{"soc_2018_code":"47-2011","source_title":"Boilermakers","ai_applicability_score":0.04110405623206537}
+{"soc_2018_code":"47-2021","source_title":"Brickmasons and Blockmasons","ai_applicability_score":0.09810674769418859}
+{"soc_2018_code":"47-2022","source_title":"Stonemasons","ai_applicability_score":0.03025972486600194}
+{"soc_2018_code":"47-2031","source_title":"Carpenters","ai_applicability_score":0.05573789887245831}
+{"soc_2018_code":"47-2041","source_title":"Carpet Installers","ai_applicability_score":0.06331892238581542}
+{"soc_2018_code":"47-2042","source_title":"Floor Layers, Except Carpet, Wood, and Hard Tiles","ai_applicability_score":0.03557037560499728}
+{"soc_2018_code":"47-2043","source_title":"Floor Sanders and Finishers","ai_applicability_score":0.0}
+{"soc_2018_code":"47-2044","source_title":"Tile and Stone Setters","ai_applicability_score":0.0724300003329326}
+{"soc_2018_code":"47-2051","source_title":"Cement Masons and Concrete Finishers","ai_applicability_score":0.015180992540788887}
+{"soc_2018_code":"47-2053","source_title":"Terrazzo Workers and Finishers","ai_applicability_score":0.07682999098192209}
+{"soc_2018_code":"47-2061","source_title":"Construction Laborers","ai_applicability_score":0.030072808760993032}
+{"soc_2018_code":"47-2071","source_title":"Paving, Surfacing, and Tamping Equipment Operators","ai_applicability_score":0.006875434612810638}
+{"soc_2018_code":"47-2072","source_title":"Pile Driver Operators","ai_applicability_score":0.0}
+{"soc_2018_code":"47-2073","source_title":"Operating Engineers and Other Construction Equipment Operators","ai_applicability_score":0.09775787528854832}
+{"soc_2018_code":"47-2081","source_title":"Drywall and Ceiling Tile Installers","ai_applicability_score":0.042472918524605247}
+{"soc_2018_code":"47-2082","source_title":"Tapers","ai_applicability_score":0.05015068682058871}
+{"soc_2018_code":"47-2111","source_title":"Electricians","ai_applicability_score":0.15093007129493036}
+{"soc_2018_code":"47-2121","source_title":"Glaziers","ai_applicability_score":0.05309261511565369}
+{"soc_2018_code":"47-2131","source_title":"Insulation Workers, Floor, Ceiling, and Wall","ai_applicability_score":0.07436156916817502}
+{"soc_2018_code":"47-2132","source_title":"Insulation Workers, Mechanical","ai_applicability_score":0.13957335923518568}
+{"soc_2018_code":"47-2141","source_title":"Painters, Construction and Maintenance","ai_applicability_score":0.09285656353627914}
+{"soc_2018_code":"47-2142","source_title":"Paperhangers","ai_applicability_score":0.07248920741341995}
+{"soc_2018_code":"47-2151","source_title":"Pipelayers","ai_applicability_score":0.04172395339223521}
+{"soc_2018_code":"47-2152","source_title":"Plumbers, Pipefitters, and Steamfitters","ai_applicability_score":0.07431707751346756}
+{"soc_2018_code":"47-2161","source_title":"Plasterers and Stucco Masons","ai_applicability_score":0.10029365698032056}
+{"soc_2018_code":"47-2171","source_title":"Reinforcing Iron and Rebar Workers","ai_applicability_score":0.05510986624882566}
+{"soc_2018_code":"47-2181","source_title":"Roofers","ai_applicability_score":0.009102999903467524}
+{"soc_2018_code":"47-2211","source_title":"Sheet Metal Workers","ai_applicability_score":0.06376636398148267}
+{"soc_2018_code":"47-2221","source_title":"Structural Iron and Steel Workers","ai_applicability_score":0.029651336947634152}
+{"soc_2018_code":"47-2231","source_title":"Solar Photovoltaic Installers","ai_applicability_score":0.16019424925389486}
+{"soc_2018_code":"47-3011","source_title":"Helpers--Brickmasons, Blockmasons, Stonemasons, and Tile and Marble Setters","ai_applicability_score":0.06954730454227864}
+{"soc_2018_code":"47-3012","source_title":"Helpers--Carpenters","ai_applicability_score":0.030190733760135043}
+{"soc_2018_code":"47-3013","source_title":"Helpers--Electricians","ai_applicability_score":0.0626998142929469}
+{"soc_2018_code":"47-3014","source_title":"Helpers--Painters, Paperhangers, Plasterers, and Stucco Masons","ai_applicability_score":0.02727653200137184}
+{"soc_2018_code":"47-3015","source_title":"Helpers--Pipelayers, Plumbers, Pipefitters, and Steamfitters","ai_applicability_score":0.06030237351810518}
+{"soc_2018_code":"47-3016","source_title":"Helpers--Roofers","ai_applicability_score":0.010366999563014354}
+{"soc_2018_code":"47-4011","source_title":"Construction and Building Inspectors","ai_applicability_score":0.1175029238868945}
+{"soc_2018_code":"47-4021","source_title":"Elevator and Escalator Installers and Repairers","ai_applicability_score":0.0606422258533255}
+{"soc_2018_code":"47-4031","source_title":"Fence Erectors","ai_applicability_score":0.05826094700853034}
+{"soc_2018_code":"47-4041","source_title":"Hazardous Materials Removal Workers","ai_applicability_score":0.021558983678320678}
+{"soc_2018_code":"47-4051","source_title":"Highway Maintenance Workers","ai_applicability_score":0.0213537884039159}
+{"soc_2018_code":"47-4061","source_title":"Rail-Track Laying and Maintenance Equipment Operators","ai_applicability_score":0.0}
+{"soc_2018_code":"47-4071","source_title":"Septic Tank Servicers and Sewer Pipe Cleaners","ai_applicability_score":0.08681614024885542}
+{"soc_2018_code":"47-5011","source_title":"Derrick Operators, Oil and Gas","ai_applicability_score":0.05178197212294497}
+{"soc_2018_code":"47-5012","source_title":"Rotary Drill Operators, Oil and Gas","ai_applicability_score":0.056992564363953994}
+{"soc_2018_code":"47-5013","source_title":"Service Unit Operators, Oil and Gas","ai_applicability_score":0.059232697704578674}
+{"soc_2018_code":"47-5022","source_title":"Excavating and Loading Machine and Dragline Operators, Surface Mining","ai_applicability_score":0.09713897495072515}
+{"soc_2018_code":"47-5023","source_title":"Earth Drillers, Except Oil and Gas","ai_applicability_score":0.04640814846754143}
+{"soc_2018_code":"47-5032","source_title":"Explosives Workers, Ordnance Handling Experts, and Blasters","ai_applicability_score":0.03386206176281378}
+{"soc_2018_code":"47-5041","source_title":"Continuous Mining Machine Operators","ai_applicability_score":0.04397853787716935}
+{"soc_2018_code":"47-5043","source_title":"Roof Bolters, Mining","ai_applicability_score":0.04960160367179702}
+{"soc_2018_code":"47-5044","source_title":"Loading and Moving Machine Operators, Underground Mining","ai_applicability_score":0.04800691750435342}
+{"soc_2018_code":"47-5051","source_title":"Rock Splitters, Quarry","ai_applicability_score":0.02942341265601075}
+{"soc_2018_code":"47-5071","source_title":"Roustabouts, Oil and Gas","ai_applicability_score":0.008689887772560594}
+{"soc_2018_code":"47-5081","source_title":"Helpers--Extraction Workers","ai_applicability_score":0.028073713239585626}
+{"soc_2018_code":"49-1011","source_title":"First-Line Supervisors of Mechanics, Installers, and Repairers","ai_applicability_score":0.12612640460164426}
+{"soc_2018_code":"49-2011","source_title":"Computer, Automated Teller, and Office Machine Repairers","ai_applicability_score":0.15919618757563442}
+{"soc_2018_code":"49-2021","source_title":"Radio, Cellular, and Tower Equipment Installers and Repairers","ai_applicability_score":0.11860063104315482}
+{"soc_2018_code":"49-2022","source_title":"Telecommunications Equipment Installers and Repairers, Except Line Installers","ai_applicability_score":0.18032101917117377}
+{"soc_2018_code":"49-2091","source_title":"Avionics Technicians","ai_applicability_score":0.1404533169551093}
+{"soc_2018_code":"49-2092","source_title":"Electric Motor, Power Tool, and Related Repairers","ai_applicability_score":0.10434986226198437}
+{"soc_2018_code":"49-2093","source_title":"Electrical and Electronics Installers and Repairers, Transportation Equipment","ai_applicability_score":0.12185191946746499}
+{"soc_2018_code":"49-2094","source_title":"Electrical and Electronics Repairers, Commercial and Industrial Equipment","ai_applicability_score":0.20623177253495814}
+{"soc_2018_code":"49-2095","source_title":"Electrical and Electronics Repairers, Powerhouse, Substation, and Relay","ai_applicability_score":0.1685790361708563}
+{"soc_2018_code":"49-2096","source_title":"Electronic Equipment Installers and Repairers, Motor Vehicles","ai_applicability_score":0.10360758548125208}
+{"soc_2018_code":"49-2097","source_title":"Audiovisual Equipment Installers and Repairers","ai_applicability_score":0.12389597197994737}
+{"soc_2018_code":"49-2098","source_title":"Security and Fire Alarm Systems Installers","ai_applicability_score":0.16263993775680374}
+{"soc_2018_code":"49-3011","source_title":"Aircraft Mechanics and Service Technicians","ai_applicability_score":0.062077767156548766}
+{"soc_2018_code":"49-3021","source_title":"Automotive Body and Related Repairers","ai_applicability_score":0.08734160528062769}
+{"soc_2018_code":"49-3022","source_title":"Automotive Glass Installers and Repairers","ai_applicability_score":0.02538924409188402}
+{"soc_2018_code":"49-3023","source_title":"Automotive Service Technicians and Mechanics","ai_applicability_score":0.12431944380283913}
+{"soc_2018_code":"49-3031","source_title":"Bus and Truck Mechanics and Diesel Engine Specialists","ai_applicability_score":0.0993443910257489}
+{"soc_2018_code":"49-3041","source_title":"Farm Equipment Mechanics and Service Technicians","ai_applicability_score":0.11936738715578968}
+{"soc_2018_code":"49-3042","source_title":"Mobile Heavy Equipment Mechanics, Except Engines","ai_applicability_score":0.07721258285402338}
+{"soc_2018_code":"49-3043","source_title":"Rail Car Repairers","ai_applicability_score":0.043248179716530416}
+{"soc_2018_code":"49-3051","source_title":"Motorboat Mechanics and Service Technicians","ai_applicability_score":0.06959278878240854}
+{"soc_2018_code":"49-3052","source_title":"Motorcycle Mechanics","ai_applicability_score":0.06429777768978785}
+{"soc_2018_code":"49-3053","source_title":"Outdoor Power Equipment and Other Small Engine Mechanics","ai_applicability_score":0.04115013676013367}
+{"soc_2018_code":"49-3091","source_title":"Bicycle Repairers","ai_applicability_score":0.12242980842650766}
+{"soc_2018_code":"49-3092","source_title":"Recreational Vehicle Service Technicians","ai_applicability_score":0.15840385913600952}
+{"soc_2018_code":"49-3093","source_title":"Tire Repairers and Changers","ai_applicability_score":0.02341557404547901}
+{"soc_2018_code":"49-9011","source_title":"Mechanical Door Repairers","ai_applicability_score":0.07932645439779445}
+{"soc_2018_code":"49-9012","source_title":"Control and Valve Installers and Repairers, Except Mechanical Door","ai_applicability_score":0.14948569964310934}
+{"soc_2018_code":"49-9021","source_title":"Heating, Air Conditioning, and Refrigeration Mechanics and Installers","ai_applicability_score":0.11711343789425932}
+{"soc_2018_code":"49-9031","source_title":"Home Appliance Repairers","ai_applicability_score":0.12237769769460098}
+{"soc_2018_code":"49-9041","source_title":"Industrial Machinery Mechanics","ai_applicability_score":0.10350199317756668}
+{"soc_2018_code":"49-9043","source_title":"Maintenance Workers, Machinery","ai_applicability_score":0.09805679855790171}
+{"soc_2018_code":"49-9044","source_title":"Millwrights","ai_applicability_score":0.06296047417373524}
+{"soc_2018_code":"49-9045","source_title":"Refractory Materials Repairers, Except Brickmasons","ai_applicability_score":0.09234153871351017}
+{"soc_2018_code":"49-9051","source_title":"Electrical Power-Line Installers and Repairers","ai_applicability_score":0.11164870632624739}
+{"soc_2018_code":"49-9052","source_title":"Telecommunications Line Installers and Repairers","ai_applicability_score":0.16578123603260483}
+{"soc_2018_code":"49-9061","source_title":"Camera and Photographic Equipment Repairers","ai_applicability_score":0.16812679028876182}
+{"soc_2018_code":"49-9062","source_title":"Medical Equipment Repairers","ai_applicability_score":0.15507427037337093}
+{"soc_2018_code":"49-9063","source_title":"Musical Instrument Repairers and Tuners","ai_applicability_score":0.1372495286134321}
+{"soc_2018_code":"49-9064","source_title":"Watch and Clock Repairers","ai_applicability_score":0.07974221083595878}
+{"soc_2018_code":"49-9071","source_title":"Maintenance and Repair Workers, General","ai_applicability_score":0.07596027995300961}
+{"soc_2018_code":"49-9081","source_title":"Wind Turbine Service Technicians","ai_applicability_score":0.12513338770482954}
+{"soc_2018_code":"49-9091","source_title":"Coin, Vending, and Amusement Machine Servicers and Repairers","ai_applicability_score":0.08328847097209224}
+{"soc_2018_code":"49-9092","source_title":"Commercial Divers","ai_applicability_score":0.08372654873016848}
+{"soc_2018_code":"49-9094","source_title":"Locksmiths and Safe Repairers","ai_applicability_score":0.04301897688538447}
+{"soc_2018_code":"49-9095","source_title":"Manufactured Building and Mobile Home Installers","ai_applicability_score":0.12119641038263532}
+{"soc_2018_code":"49-9096","source_title":"Riggers","ai_applicability_score":0.1763014878054277}
+{"soc_2018_code":"49-9097","source_title":"Signal and Track Switch Repairers","ai_applicability_score":0.07335277116312701}
+{"soc_2018_code":"49-9098","source_title":"Helpers--Installation, Maintenance, and Repair Workers","ai_applicability_score":0.06251133442943597}
+{"soc_2018_code":"49-9099","source_title":"Installation, Maintenance, and Repair Workers, All Other","ai_applicability_score":0.12122897645321279}
+{"soc_2018_code":"51-1011","source_title":"First-Line Supervisors of Production and Operating Workers","ai_applicability_score":0.25019444396288815}
+{"soc_2018_code":"51-2011","source_title":"Aircraft Structure, Surfaces, Rigging, and Systems Assemblers","ai_applicability_score":0.05373628447885607}
+{"soc_2018_code":"51-2021","source_title":"Coil Winders, Tapers, and Finishers","ai_applicability_score":0.0745450301641336}
+{"soc_2018_code":"51-2031","source_title":"Engine and Other Machine Assemblers","ai_applicability_score":0.11731615012893695}
+{"soc_2018_code":"51-2041","source_title":"Structural Metal Fabricators and Fitters","ai_applicability_score":0.044783409892754526}
+{"soc_2018_code":"51-2051","source_title":"Fiberglass Laminators and Fabricators","ai_applicability_score":0.060885164602415026}
+{"soc_2018_code":"51-2061","source_title":"Timing Device Assemblers and Adjusters","ai_applicability_score":0.029078854665437512}
+{"soc_2018_code":"51-3011","source_title":"Bakers","ai_applicability_score":0.09054184843832462}
+{"soc_2018_code":"51-3021","source_title":"Butchers and Meat Cutters","ai_applicability_score":0.19430902493163654}
+{"soc_2018_code":"51-3022","source_title":"Meat, Poultry, and Fish Cutters and Trimmers","ai_applicability_score":0.1769994252897913}
+{"soc_2018_code":"51-3023","source_title":"Slaughterers and Meat Packers","ai_applicability_score":0.10491209560631853}
+{"soc_2018_code":"51-3091","source_title":"Food and Tobacco Roasting, Baking, and Drying Machine Operators and Tenders","ai_applicability_score":0.06392860671827247}
+{"soc_2018_code":"51-3092","source_title":"Food Batchmakers","ai_applicability_score":0.07307398833113297}
+{"soc_2018_code":"51-3093","source_title":"Food Cooking Machine Operators and Tenders","ai_applicability_score":0.0926290853267721}
+{"soc_2018_code":"51-4021","source_title":"Extruding and Drawing Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.14375618683378769}
+{"soc_2018_code":"51-4022","source_title":"Forging Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.1153043803595023}
+{"soc_2018_code":"51-4023","source_title":"Rolling Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.10775236438751681}
+{"soc_2018_code":"51-4031","source_title":"Cutting, Punching, and Press Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.08091224092923416}
+{"soc_2018_code":"51-4032","source_title":"Drilling and Boring Machine Tool Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.09477541210712714}
+{"soc_2018_code":"51-4033","source_title":"Grinding, Lapping, Polishing, and Buffing Machine Tool Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.10453541264066891}
+{"soc_2018_code":"51-4034","source_title":"Lathe and Turning Machine Tool Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.14555167009896658}
+{"soc_2018_code":"51-4035","source_title":"Milling and Planing Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.1251284759656447}
+{"soc_2018_code":"51-4041","source_title":"Machinists","ai_applicability_score":0.15730865691492793}
+{"soc_2018_code":"51-4051","source_title":"Metal-Refining Furnace Operators and Tenders","ai_applicability_score":0.07505226640924506}
+{"soc_2018_code":"51-4052","source_title":"Pourers and Casters, Metal","ai_applicability_score":0.06351850226168242}
+{"soc_2018_code":"51-4061","source_title":"Model Makers, Metal and Plastic","ai_applicability_score":0.06835238123674443}
+{"soc_2018_code":"51-4062","source_title":"Patternmakers, Metal and Plastic","ai_applicability_score":0.14252850051600596}
+{"soc_2018_code":"51-4071","source_title":"Foundry Mold and Coremakers","ai_applicability_score":0.0}
+{"soc_2018_code":"51-4072","source_title":"Molding, Coremaking, and Casting Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.07050282527977364}
+{"soc_2018_code":"51-4081","source_title":"Multiple Machine Tool Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.13650066817320824}
+{"soc_2018_code":"51-4111","source_title":"Tool and Die Makers","ai_applicability_score":0.08620949895403147}
+{"soc_2018_code":"51-4121","source_title":"Welders, Cutters, Solderers, and Brazers","ai_applicability_score":0.07485377407592794}
+{"soc_2018_code":"51-4122","source_title":"Welding, Soldering, and Brazing Machine Setters, Operators, and Tenders","ai_applicability_score":0.07993716845917326}
+{"soc_2018_code":"51-4191","source_title":"Heat Treating Equipment Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.13789238011981458}
+{"soc_2018_code":"51-4192","source_title":"Layout Workers, Metal and Plastic","ai_applicability_score":0.07287194288582152}
+{"soc_2018_code":"51-4193","source_title":"Plating Machine Setters, Operators, and Tenders, Metal and Plastic","ai_applicability_score":0.08049295277233179}
+{"soc_2018_code":"51-4194","source_title":"Tool Grinders, Filers, and Sharpeners","ai_applicability_score":0.09636704570671024}
+{"soc_2018_code":"51-5111","source_title":"Prepress Technicians and Workers","ai_applicability_score":0.1331718166569082}
+{"soc_2018_code":"51-5112","source_title":"Printing Press Operators","ai_applicability_score":0.11704849142485182}
+{"soc_2018_code":"51-5113","source_title":"Print Binding and Finishing Workers","ai_applicability_score":0.04164004807566006}
+{"soc_2018_code":"51-6011","source_title":"Laundry and Dry-Cleaning Workers","ai_applicability_score":0.04460238616493181}
+{"soc_2018_code":"51-6021","source_title":"Pressers, Textile, Garment, and Related Materials","ai_applicability_score":0.05421297539758848}
+{"soc_2018_code":"51-6031","source_title":"Sewing Machine Operators","ai_applicability_score":0.04059497732897021}
+{"soc_2018_code":"51-6041","source_title":"Shoe and Leather Workers and Repairers","ai_applicability_score":0.04687526626994123}
+{"soc_2018_code":"51-6042","source_title":"Shoe Machine Operators and Tenders","ai_applicability_score":0.04956968925269976}
+{"soc_2018_code":"51-6051","source_title":"Sewers, Hand","ai_applicability_score":0.07369399630672933}
+{"soc_2018_code":"51-6052","source_title":"Tailors, Dressmakers, and Custom Sewers","ai_applicability_score":0.04755970366120081}
+{"soc_2018_code":"51-6061","source_title":"Textile Bleaching and Dyeing Machine Operators and Tenders","ai_applicability_score":0.10444538128352407}
+{"soc_2018_code":"51-6062","source_title":"Textile Cutting Machine Setters, Operators, and Tenders","ai_applicability_score":0.1125743953801398}
+{"soc_2018_code":"51-6063","source_title":"Textile Knitting and Weaving Machine Setters, Operators, and Tenders","ai_applicability_score":0.09138490753825364}
+{"soc_2018_code":"51-6064","source_title":"Textile Winding, Twisting, and Drawing Out Machine Setters, Operators, and Tenders","ai_applicability_score":0.05506755737290524}
+{"soc_2018_code":"51-6091","source_title":"Extruding and Forming Machine Setters, Operators, and Tenders, Synthetic and Glass Fibers","ai_applicability_score":0.04411009378463611}
+{"soc_2018_code":"51-6092","source_title":"Fabric and Apparel Patternmakers","ai_applicability_score":0.08856245542882521}
+{"soc_2018_code":"51-6093","source_title":"Upholsterers","ai_applicability_score":0.08219784637820152}
+{"soc_2018_code":"51-7011","source_title":"Cabinetmakers and Bench Carpenters","ai_applicability_score":0.11685203273516254}
+{"soc_2018_code":"51-7021","source_title":"Furniture Finishers","ai_applicability_score":0.07934731666857275}
+{"soc_2018_code":"51-7031","source_title":"Model Makers, Wood","ai_applicability_score":0.13834371077907376}
+{"soc_2018_code":"51-7032","source_title":"Patternmakers, Wood","ai_applicability_score":0.12271637761891964}
+{"soc_2018_code":"51-7041","source_title":"Sawing Machine Setters, Operators, and Tenders, Wood","ai_applicability_score":0.10891064297828398}
+{"soc_2018_code":"51-7042","source_title":"Woodworking Machine Setters, Operators, and Tenders, Except Sawing","ai_applicability_score":0.1263206960311226}
+{"soc_2018_code":"51-8011","source_title":"Nuclear Power Reactor Operators","ai_applicability_score":0.07639461008782768}
+{"soc_2018_code":"51-8012","source_title":"Power Distributors and Dispatchers","ai_applicability_score":0.14566656875022668}
+{"soc_2018_code":"51-8013","source_title":"Power Plant Operators","ai_applicability_score":0.0655066316400932}
+{"soc_2018_code":"51-8021","source_title":"Stationary Engineers and Boiler Operators","ai_applicability_score":0.09380937909360595}
+{"soc_2018_code":"51-8031","source_title":"Water and Wastewater Treatment Plant and System Operators","ai_applicability_score":0.0}
+{"soc_2018_code":"51-8091","source_title":"Chemical Plant and System Operators","ai_applicability_score":0.046133434157994466}
+{"soc_2018_code":"51-8092","source_title":"Gas Plant Operators","ai_applicability_score":0.10194774055956404}
+{"soc_2018_code":"51-8093","source_title":"Petroleum Pump System Operators, Refinery Operators, and Gaugers","ai_applicability_score":0.059146599772052805}
+{"soc_2018_code":"51-8099","source_title":"Plant and System Operators, All Other","ai_applicability_score":0.02637506699890347}
+{"soc_2018_code":"51-9011","source_title":"Chemical Equipment Operators and Tenders","ai_applicability_score":0.08950689325739927}
+{"soc_2018_code":"51-9012","source_title":"Separating, Filtering, Clarifying, Precipitating, and Still Machine Setters, Operators, and Tenders","ai_applicability_score":0.1028406614003804}
+{"soc_2018_code":"51-9021","source_title":"Crushing, Grinding, and Polishing Machine Setters, Operators, and Tenders","ai_applicability_score":0.05069057254181715}
+{"soc_2018_code":"51-9022","source_title":"Grinding and Polishing Workers, Hand","ai_applicability_score":0.08445191842187973}
+{"soc_2018_code":"51-9023","source_title":"Mixing and Blending Machine Setters, Operators, and Tenders","ai_applicability_score":0.07824783416111356}
+{"soc_2018_code":"51-9031","source_title":"Cutters and Trimmers, Hand","ai_applicability_score":0.0533873861416691}
+{"soc_2018_code":"51-9032","source_title":"Cutting and Slicing Machine Setters, Operators, and Tenders","ai_applicability_score":0.08497790858650175}
+{"soc_2018_code":"51-9041","source_title":"Extruding, Forming, Pressing, and Compacting Machine Setters, Operators, and Tenders","ai_applicability_score":0.07665590132528649}
+{"soc_2018_code":"51-9051","source_title":"Furnace, Kiln, Oven, Drier, and Kettle Operators and Tenders","ai_applicability_score":0.12156389964219627}
+{"soc_2018_code":"51-9061","source_title":"Inspectors, Testers, Sorters, Samplers, and Weighers","ai_applicability_score":0.09298818715107249}
+{"soc_2018_code":"51-9071","source_title":"Jewelers and Precious Stone and Metal Workers","ai_applicability_score":0.1134031031726403}
+{"soc_2018_code":"51-9081","source_title":"Dental Laboratory Technicians","ai_applicability_score":0.04017907894988323}
+{"soc_2018_code":"51-9082","source_title":"Medical Appliance Technicians","ai_applicability_score":0.03777009650762049}
+{"soc_2018_code":"51-9083","source_title":"Ophthalmic Laboratory Technicians","ai_applicability_score":0.06196186193371751}
+{"soc_2018_code":"51-9111","source_title":"Packaging and Filling Machine Operators and Tenders","ai_applicability_score":0.020053129326026643}
+{"soc_2018_code":"51-9123","source_title":"Painting, Coating, and Decorating Workers","ai_applicability_score":0.08713701922111884}
+{"soc_2018_code":"51-9124","source_title":"Coating, Painting, and Spraying Machine Setters, Operators, and Tenders","ai_applicability_score":0.05118615715098629}
+{"soc_2018_code":"51-9141","source_title":"Semiconductor Processing Technicians","ai_applicability_score":0.08959412351155084}
+{"soc_2018_code":"51-9151","source_title":"Photographic Process Workers and Processing Machine Operators","ai_applicability_score":0.1079238060437965}
+{"soc_2018_code":"51-9161","source_title":"Computer Numerically Controlled Tool Operators","ai_applicability_score":0.20535780593503392}
+{"soc_2018_code":"51-9162","source_title":"Computer Numerically Controlled Tool Programmers","ai_applicability_score":0.4193714904838428}
+{"soc_2018_code":"51-9191","source_title":"Adhesive Bonding Machine Operators and Tenders","ai_applicability_score":0.11616610599521793}
+{"soc_2018_code":"51-9192","source_title":"Cleaning, Washing, and Metal Pickling Equipment Operators and Tenders","ai_applicability_score":0.053246649330657383}
+{"soc_2018_code":"51-9193","source_title":"Cooling and Freezing Equipment Operators and Tenders","ai_applicability_score":0.11039222779987634}
+{"soc_2018_code":"51-9194","source_title":"Etchers and Engravers","ai_applicability_score":0.08150716592803763}
+{"soc_2018_code":"51-9195","source_title":"Molders, Shapers, and Casters, Except Metal and Plastic","ai_applicability_score":0.09271559239213881}
+{"soc_2018_code":"51-9196","source_title":"Paper Goods Machine Setters, Operators, and Tenders","ai_applicability_score":0.09088825729113043}
+{"soc_2018_code":"51-9197","source_title":"Tire Builders","ai_applicability_score":0.011765050502153065}
+{"soc_2018_code":"51-9198","source_title":"Helpers--Production Workers","ai_applicability_score":0.021475905400428694}
+{"soc_2018_code":"53-1041","source_title":"Aircraft Cargo Handling Supervisors","ai_applicability_score":0.07750387965596725}
+{"soc_2018_code":"53-2011","source_title":"Airline Pilots, Copilots, and Flight Engineers","ai_applicability_score":0.09949449364676712}
+{"soc_2018_code":"53-2012","source_title":"Commercial Pilots","ai_applicability_score":0.1567735216069628}
+{"soc_2018_code":"53-2021","source_title":"Air Traffic Controllers","ai_applicability_score":0.17082060649578884}
+{"soc_2018_code":"53-2022","source_title":"Airfield Operations Specialists","ai_applicability_score":0.1919735146011439}
+{"soc_2018_code":"53-2031","source_title":"Flight Attendants","ai_applicability_score":0.2386125523145448}
+{"soc_2018_code":"53-3011","source_title":"Ambulance Drivers and Attendants, Except Emergency Medical Technicians","ai_applicability_score":0.04733102629254131}
+{"soc_2018_code":"53-3031","source_title":"Driver/Sales Workers","ai_applicability_score":0.06988632174751365}
+{"soc_2018_code":"53-3032","source_title":"Heavy and Tractor-Trailer Truck Drivers","ai_applicability_score":0.13797202006115283}
+{"soc_2018_code":"53-3033","source_title":"Light Truck Drivers","ai_applicability_score":0.11915845948778994}
+{"soc_2018_code":"53-3051","source_title":"Bus Drivers, School","ai_applicability_score":0.14226027523756102}
+{"soc_2018_code":"53-3052","source_title":"Bus Drivers, Transit and Intercity","ai_applicability_score":0.18771537944334285}
+{"soc_2018_code":"53-3053","source_title":"Shuttle Drivers and Chauffeurs","ai_applicability_score":0.13120835360201594}
+{"soc_2018_code":"53-3054","source_title":"Taxi Drivers","ai_applicability_score":0.16022475458434482}
+{"soc_2018_code":"53-4011","source_title":"Locomotive Engineers","ai_applicability_score":0.11107086259199123}
+{"soc_2018_code":"53-4013","source_title":"Rail Yard Engineers, Dinkey Operators, and Hostlers","ai_applicability_score":0.13460737085080504}
+{"soc_2018_code":"53-4022","source_title":"Railroad Brake, Signal, and Switch Operators and Locomotive Firers","ai_applicability_score":0.03200302020953639}
+{"soc_2018_code":"53-4031","source_title":"Railroad Conductors and Yardmasters","ai_applicability_score":0.15505953670244627}
+{"soc_2018_code":"53-4041","source_title":"Subway and Streetcar Operators","ai_applicability_score":0.12597964796557265}
+{"soc_2018_code":"53-5011","source_title":"Sailors and Marine Oilers","ai_applicability_score":0.062445832863737595}
+{"soc_2018_code":"53-5021","source_title":"Captains, Mates, and Pilots of Water Vessels","ai_applicability_score":0.13051336541721714}
+{"soc_2018_code":"53-5022","source_title":"Motorboat Operators","ai_applicability_score":0.0029317534993333486}
+{"soc_2018_code":"53-5031","source_title":"Ship Engineers","ai_applicability_score":0.024947533741018123}
+{"soc_2018_code":"53-6011","source_title":"Bridge and Lock Tenders","ai_applicability_score":0.0}
+{"soc_2018_code":"53-6021","source_title":"Parking Attendants","ai_applicability_score":0.13749818125495236}
+{"soc_2018_code":"53-6031","source_title":"Automotive and Watercraft Service Attendants","ai_applicability_score":0.044187205186551996}
+{"soc_2018_code":"53-6032","source_title":"Aircraft Service Attendants","ai_applicability_score":0.07816068432645197}
+{"soc_2018_code":"53-6041","source_title":"Traffic Technicians","ai_applicability_score":0.121142827110583}
+{"soc_2018_code":"53-6051","source_title":"Transportation Inspectors","ai_applicability_score":0.13355204107276616}
+{"soc_2018_code":"53-6061","source_title":"Passenger Attendants","ai_applicability_score":0.3761776673002051}
+{"soc_2018_code":"53-7011","source_title":"Conveyor Operators and Tenders","ai_applicability_score":0.0520867528463955}
+{"soc_2018_code":"53-7021","source_title":"Crane and Tower Operators","ai_applicability_score":0.07141351724899542}
+{"soc_2018_code":"53-7031","source_title":"Dredge Operators","ai_applicability_score":0.0}
+{"soc_2018_code":"53-7041","source_title":"Hoist and Winch Operators","ai_applicability_score":0.06829769270637466}
+{"soc_2018_code":"53-7051","source_title":"Industrial Truck and Tractor Operators","ai_applicability_score":0.01309585788106658}
+{"soc_2018_code":"53-7061","source_title":"Cleaners of Vehicles and Equipment","ai_applicability_score":0.03875246813904561}
+{"soc_2018_code":"53-7062","source_title":"Laborers and Freight, Stock, and Material Movers, Hand","ai_applicability_score":0.05387316572670256}
+{"soc_2018_code":"53-7063","source_title":"Machine Feeders and Offbearers","ai_applicability_score":0.019375993236474022}
+{"soc_2018_code":"53-7064","source_title":"Packers and Packagers, Hand","ai_applicability_score":0.06972382391305965}
+{"soc_2018_code":"53-7065","source_title":"Stockers and Order Fillers","ai_applicability_score":0.11013713515022744}
+{"soc_2018_code":"53-7071","source_title":"Gas Compressor and Gas Pumping Station Operators","ai_applicability_score":0.00992259324256851}
+{"soc_2018_code":"53-7072","source_title":"Pump Operators, Except Wellhead Pumpers","ai_applicability_score":0.14688719651765708}
+{"soc_2018_code":"53-7073","source_title":"Wellhead Pumpers","ai_applicability_score":0.0825313626565368}
+{"soc_2018_code":"53-7081","source_title":"Refuse and Recyclable Material Collectors","ai_applicability_score":0.03527273796041175}
+{"soc_2018_code":"53-7121","source_title":"Tank Car, Truck, and Ship Loaders","ai_applicability_score":0.07991824525021723}
