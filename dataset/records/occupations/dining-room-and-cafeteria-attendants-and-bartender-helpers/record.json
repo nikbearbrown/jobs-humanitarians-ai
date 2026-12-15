@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Run cash registers.",
+        "Serve ice water, coffee, rolls, or butter to patrons.",
+        "Scrape and stack dirty dishes and carry dishes and other tableware to kitchens for cleaning.",
+        "Wipe tables or seats with dampened cloths or replace dirty tablecloths.",
+        "Set tables with clean linens, condiments, or other supplies.",
+        "Greet and seat customers.",
+        "Clean up spilled food or drink or broken dishes and remove empty bottles and trash.",
+        "Maintain adequate supplies of items, such as clean linens, silverware, glassware, dishes, or trays.",
+        "Locate items requested by customers.",
+        "Fill beverage or ice dispensers.",
+        "Carry food, dishes, trays, or silverware from kitchens or supply departments to serving counters.",
+        "Perform serving, cleaning, or stocking duties in establishments, such as cafeterias or dining rooms, to facilitate customer service.",
+        "Carry trays from food counters to tables for cafeteria patrons.",
+        "Stock cabinets or serving areas with condiments and refill condiment containers.",
+        "Serve food to customers when waiters or waitresses need assistance.",
+        "Clean and polish counters, shelves, walls, furniture, or equipment in food service areas or other areas of restaurants and mop or vacuum floors.",
+        "Replenish supplies of food or equipment at steam tables or service bars.",
+        "Wash glasses or other serving equipment at bars.",
+        "Carry linens to or from laundry areas.",
+        "Garnish foods and position them on tables to make them visible and accessible.",
+        "Mix and prepare flavors for mixed drinks.",
+        "Slice and pit fruit used to garnish drinks.",
+        "Stock refrigerating units with wines or bottled beer or replace empty beer kegs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 74.01% selected “High School Diploma or the equivalent (such as a GED)” (n=20, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 35-9011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-9011.00",
+        "locator": "evidence/onet-31.0/occupations/35-9011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Answer inquiries pertaining to hotel policies and services, and resolve occupants' complaints.",
+        "Participate in financial activities, such as the setting of room rates, the establishment of budgets, and the allocation of funds to departments.",
+        "Confer and cooperate with other managers to ensure coordination of hotel activities.",
+        "Greet and register guests.",
+        "Monitor the revenue activity of the hotel or facility.",
+        "Manage and maintain temporary or permanent lodging facilities.",
+        "Train staff members.",
+        "Observe and monitor staff performance to ensure efficient operations and adherence to facility's policies and procedures.",
+        "Coordinate front-office activities of hotels or motels, and resolve problems.",
+        "Inspect guest rooms, public areas, and grounds for cleanliness and appearance.",
+        "Assign duties to workers, and schedule shifts.",
+        "Receive and process advance registration payments, mail letters of confirmation, or return checks when registrations cannot be accepted.",
+        "Interview and hire applicants.",
+        "Purchase supplies, and arrange for outside services, such as deliveries, laundry, maintenance and repair, and trash collection.",
+        "Collect payments and record data pertaining to funds and expenditures.",
+        "Develop and implement policies and procedures for the operation of a department or establishment.",
+        "Prepare required paperwork pertaining to departmental functions.",
+        "Show, rent, or assign accommodations.",
+        "Perform marketing and public relations activities.",
+        "Organize and coordinate the work of staff and convention personnel for meetings to be held at a particular facility.",
+        "Provide assistance to staff members by inspecting rooms, setting tables, or doing laundry.",
+        "Arrange telephone answering services, deliver mail and packages, or answer questions regarding locations for eating and entertainment.",
+        "Meet with clients to schedule and plan details of conventions, banquets, receptions and other functions.",
+        "Book tickets for guests for local tours and attractions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9081.00",
+        "locator": "evidence/onet-31.0/occupations/11-9081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide customer service by greeting and assisting customers and responding to customer inquiries and complaints.",
+        "Direct and supervise employees engaged in sales, inventory-taking, reconciling cash receipts, or in performing services for customers.",
+        "Examine merchandise to ensure that it is correctly priced and displayed and that it functions as advertised.",
+        "Monitor sales activities to ensure that customers receive satisfactory service and quality goods.",
+        "Instruct staff on how to handle difficult and complicated sales.",
+        "Assign employees to specific duties.",
+        "Keep records of purchases, sales, and requisitions.",
+        "Perform work activities of subordinates, such as cleaning and organizing shelves and displays and selling merchandise.",
+        "Plan and prepare work schedules and keep records of employees' work schedules and time cards.",
+        "Review inventory and sales records to prepare reports for management and budget departments.",
+        "Inventory stock and reorder when inventory drops to a specified level.",
+        "Establish and implement policies, goals, objectives, and procedures for the department.",
+        "Examine products purchased for resale or received for storage to assess the condition of each product or item.",
+        "Enforce safety, health, and security rules.",
+        "Estimate consumer demand and determine the types and amounts of goods to be sold.",
+        "Confer with company officials to develop methods and procedures to increase sales, expand markets, and promote business.",
+        "Formulate pricing policies for merchandise, according to profitability requirements.",
+        "Hire, train, and evaluate personnel in sales or marketing establishments, promoting or firing workers when appropriate.",
+        "Plan and coordinate advertising campaigns and sales promotions and prepare merchandise displays and advertising copy.",
+        "Establish credit policies and operating procedures.",
+        "Plan budgets and authorize payments and merchandise returns."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 51.67% selected “High School Diploma or the equivalent (such as a GED)” (n=30, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 41-1011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-1011.00",
+        "locator": "evidence/onet-31.0/occupations/41-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

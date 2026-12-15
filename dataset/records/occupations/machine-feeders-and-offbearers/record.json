@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect materials and products for defects, and to ensure conformance to specifications.",
+        "Record production and operational data, such as amount of materials processed.",
+        "Push dual control buttons and move controls to start, stop, or adjust machinery and equipment.",
+        "Weigh or measure materials or products to ensure conformance to specifications.",
+        "Identify and mark materials, products, and samples, following instructions.",
+        "Clean and maintain machinery, equipment, and work areas to ensure proper functioning and safe working conditions.",
+        "Load materials and products into machines and equipment, or onto conveyors, using hand tools and moving devices.",
+        "Transfer materials and products to and from machinery and equipment, using industrial trucks or hand trucks.",
+        "Fasten, package, or stack materials and products, using hand tools and fastening equipment.",
+        "Remove materials and products from machines and equipment, and place them in boxes, trucks or conveyors, using hand tools and moving devices.",
+        "Shovel or scoop materials into containers, machines, or equipment for processing, storage, or transport.",
+        "Open and close gates of belt and pneumatic conveyors on machines that are fed directly from preceding machines.",
+        "Add chemicals, solutions, or ingredients to machines or equipment as required by the manufacturing process."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-7063.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +102,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 72.98% selected “High School Diploma or the equivalent (such as a GED)” (n=40, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-7063.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-7063.00",
+        "locator": "evidence/onet-31.0/occupations/53-7063.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-7063.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct art therapy sessions, providing guided self-expression experiences to help clients recover from, or cope with, cognitive, emotional, or physical impairments.",
+        "Talk with clients during art or other therapy sessions to build rapport, acknowledge their progress, or reflect upon their reactions to the artistic process.",
+        "Write treatment plans, case summaries, or progress or other reports related to individual clients or client groups.",
+        "Assess client needs or disorders, using drawing, painting, sculpting, or other artistic processes.",
+        "Design art therapy sessions or programs to meet client's goals or objectives.",
+        "Observe and document client reactions, progress, or other outcomes related to art therapy.",
+        "Develop individualized treatment plans that incorporate studio art therapy, counseling, or psychotherapy techniques.",
+        "Establish goals or objectives for art therapy sessions in consultation with clients or site administrators.",
+        "Select or prepare artistic media or related equipment or devices to accomplish therapy session objectives.",
+        "Communicate client assessment findings and recommendations in oral, written, audio, video, or other forms.",
+        "Customize art therapy programs for specific client populations, such as those in schools, nursing homes, wellness centers, prisons, shelters, or hospitals.",
+        "Confer with other professionals on client's treatment team to develop, coordinate, or integrate treatment plans.",
+        "Recommend or purchase needed art supplies or equipment.",
+        "Interpret the artistic creations of clients to assess their functioning, needs, or progress.",
+        "Gather client information from sources such as case documentation, client observation, or interviews of client or family members.",
+        "Review research or literature in art therapy, psychology, or related disciplines.",
+        "Analyze or synthesize client data to draw conclusions or make recommendations for art therapy.",
+        "Analyze data to determine the effectiveness of treatments or therapy approaches.",
+        "Instruct individuals or groups in the use of art media, such as paint, clay, or yarn.",
+        "Supervise staff, volunteers, practicum students, or interns.",
+        "Conduct information sharing sessions, such as in-service workshops for other professionals, potential client groups, or the general community.",
+        "Photograph or videotape client artwork for inclusion in client records or for promotional purposes.",
+        "Teach art therapy techniques or processes to artists, interns, volunteers, or others.",
+        "Coordinate art showcases to display artwork produced by clients.",
+        "Coordinate field trips for client groups to museums or other public displays of art."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1129.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1129.01",
+        "locator": "evidence/onet-31.0/occupations/29-1129.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1129.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

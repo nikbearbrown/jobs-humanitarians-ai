@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Observe yard traffic to determine tracks available to accommodate inbound and outbound traffic.",
+        "Receive instructions from dispatchers regarding trains' routes, timetables, and cargoes.",
+        "Direct and instruct workers engaged in yard activities, such as switching tracks, coupling and uncoupling cars, and routing inbound and outbound traffic.",
+        "Signal engineers to begin train runs, stop trains, or change speed, using telecommunications equipment or hand signals.",
+        "Direct engineers to move cars to fit planned train configurations, combining or separating cars to make up or break up trains.",
+        "Confirm routes and destination information for freight cars.",
+        "Arrange for the removal of defective cars from trains at stations or stops.",
+        "Review schedules, switching orders, way bills, and shipping records to obtain cargo loading and unloading information and to plan work.",
+        "Receive information regarding train or rail problems from dispatchers or from electronic monitoring devices.",
+        "Operate controls to activate track switches and traffic signals.",
+        "Keep records of the contents and destination of each train car, and make sure that cars are added or removed at proper points on routes.",
+        "Confer with engineers regarding train routes, timetables, and cargoes, and to discuss alternative routes when there are rail defects or obstructions.",
+        "Inspect freight cars for compliance with sealing procedures, and record car numbers and seal numbers.",
+        "Supervise and coordinate crew activities to transport freight and passengers and to provide boarding, porter, maid, and meal services to passengers.",
+        "Supervise workers in the inspection and maintenance of mechanical equipment to ensure efficient and safe train operation.",
+        "Inspect each car periodically during runs.",
+        "Instruct workers to set warning signals in front and at rear of trains during emergency stops.",
+        "Verify accuracy of timekeeping instruments with engineers to ensure trains depart on time.",
+        "Document and prepare reports of accidents, unscheduled stops, or delays.",
+        "Record departure and arrival times, messages, tickets and revenue collected, and passenger accommodations and destinations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 85.64% selected “High School Diploma or the equivalent (such as a GED)” (n=24, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-4031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +125,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.79% selected “None” (n=24, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 53-4031.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-4031.00",
+        "locator": "evidence/onet-31.0/occupations/53-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

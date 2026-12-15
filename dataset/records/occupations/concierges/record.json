@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide information about local features, such as shopping, dining, nightlife, or recreational destinations.",
+        "Make reservations for patrons, such as for dinner, spa treatments, or golf tee times, and obtain tickets to special events.",
+        "Provide directions to guests.",
+        "Order flowers for guests.",
+        "Make travel arrangements for sightseeing or other tours.",
+        "Pick up and deliver items or run errands for guests.",
+        "Plan special events, parties, or meetings, which may include booking musicians or celebrities.",
+        "Book airline or train tickets, reserve rental cars, or arrange shuttle service for guests.",
+        "Arrange childcare services for guests.",
+        "Carry out unusual requests, such as searching for hard-to-find items or arranging for exotic services, such as hot-air balloon rides.",
+        "Assist guests with special needs by providing equipment such as wheelchairs.",
+        "Receive, store, or deliver luggage or mail.",
+        "Perform office duties on a temporary basis when needed.",
+        "Arrange for the replacement of items lost by travelers.",
+        "Provide business services for guests, such as sending or receiving faxes or shipping packages.",
+        "Arrange for interpreters or translators when patrons require such services.",
+        "Provide food and beverage services to guests.",
+        "Clean and tidy hotel lounge."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-6012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-6012.00",
+        "locator": "evidence/onet-31.0/occupations/39-6012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-6012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

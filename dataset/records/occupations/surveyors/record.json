@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Direct or conduct surveys to establish legal boundaries for properties, based on legal deeds and titles.",
+        "Prepare and maintain sketches, maps, reports, and legal descriptions of surveys to describe, certify, and assume liability for work performed.",
+        "Write descriptions of property boundary surveys for use in deeds, leases, or other legal documents.",
+        "Verify the accuracy of survey data, including measurements and calculations conducted at survey sites.",
+        "Search legal records, survey records, and land titles to obtain information about property boundaries in areas to be surveyed.",
+        "Record the results of surveys, including the shape, contour, location, elevation, and dimensions of land or land features.",
+        "Prepare, or supervise preparation of, all data, charts, plots, maps, records, and documents related to surveys.",
+        "Compute geodetic measurements and interpret survey data to determine positions, shapes, and elevations of geomorphic and topographic features.",
+        "Calculate heights, depths, relative positions, property lines, and other characteristics of terrain.",
+        "Plan and conduct ground surveys designed to establish baselines, elevations, and other geodetic measurements.",
+        "Establish fixed points for use in making maps, using geodetic and engineering instruments.",
+        "Determine longitudes and latitudes of important features and boundaries in survey areas, using theodolites, transits, levels, and satellite-based global positioning systems (GPS).",
+        "Train assistants and helpers, and direct their work in such activities as performing surveys or drafting maps.",
+        "Coordinate findings with the work of engineering and architectural personnel, clients, and others concerned with projects.",
+        "Analyze survey objectives and specifications to prepare survey proposals or to direct others in survey proposal preparation.",
+        "Testify as an expert witness in court cases on land survey issues, such as property boundaries.",
+        "Adjust surveying instruments to maintain their accuracy.",
+        "Develop criteria for survey methods and procedures.",
+        "Survey bodies of water to determine navigable channels and to secure data for construction of breakwaters, piers, and other marine structures.",
+        "Direct aerial surveys of specified geographical areas.",
+        "Conduct research in surveying and mapping methods, using knowledge of photogrammetric map compilation and electronic data processing.",
+        "Locate and mark sites selected for geophysical prospecting activities, such as efforts to locate petroleum or other mineral products.",
+        "Determine specifications for equipment to be used for aerial photography, as well as altitudes from which to photograph terrain.",
+        "Develop criteria for the design and modification of survey instruments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-1022.00",
+        "locator": "evidence/onet-31.0/occupations/17-1022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

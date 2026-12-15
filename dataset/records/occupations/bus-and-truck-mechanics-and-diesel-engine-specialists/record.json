@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Use handtools, such as screwdrivers, pliers, wrenches, pressure gauges, or precision instruments, as well as power tools, such as pneumatic wrenches, lathes, welding equipment, or jacks and hoists.",
+        "Inspect brake systems, steering mechanisms, wheel bearings, and other important parts to ensure that they are in proper operating condition.",
+        "Raise trucks, buses, and heavy parts or equipment using hydraulic jacks or hoists.",
+        "Adjust and reline brakes, align wheels, tighten bolts and screws, and reassemble equipment.",
+        "Attach test instruments to equipment, and read dials and gauges to diagnose malfunctions.",
+        "Perform routine maintenance such as changing oil, checking batteries, and lubricating equipment and machinery.",
+        "Examine and adjust protective guards, loose bolts, and specified safety devices.",
+        "Inspect, test, and listen to defective equipment to diagnose malfunctions, using test instruments such as handheld computers, motor analyzers, chassis charts, or pressure gauges.",
+        "Rewire ignition systems, lights, and instrument panels.",
+        "Test drive trucks and buses to diagnose malfunctions or to ensure that they are working properly.",
+        "Diagnose and repair vehicle heating and cooling systems.",
+        "Inspect, repair, and maintain automotive and mechanical equipment and machinery, such as pumps and compressors.",
+        "Inspect and verify dimensions and clearances of parts to ensure conformance to factory specifications.",
+        "Disassemble and overhaul internal combustion engines, pumps, generators, transmissions, clutches, and differential units.",
+        "Adjust or repair computer controlled exhaust emissions devices.",
+        "Rebuild gas or diesel engines.",
+        "Specialize in repairing and maintaining parts of the engine, such as fuel injection systems.",
+        "Recondition and replace parts, pistons, bearings, gears, and valves.",
+        "Install or repair accessories.",
+        "Repair or adjust seats, doors, or windows.",
+        "Dismount, mount, and repair or replace tires.",
+        "Align front ends and suspension systems.",
+        "Maintain or repair vehicles with alternative fuel systems, including biodiesel, hybrid, or compressed natural gas vehicles.",
+        "Measure vehicle emissions to determine whether they are within acceptable limits.",
+        "Follow green operational practices involving conservation of water or energy or reduction of solid waste.",
+        "Operate valve-grinding machines to grind and reset valves."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-3031.00",
+        "locator": "evidence/onet-31.0/occupations/49-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

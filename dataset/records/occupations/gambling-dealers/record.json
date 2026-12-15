@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Pay winnings or collect losing bets as established by the rules and procedures of a specific game.",
+        "Greet customers and make them feel welcome.",
+        "Exchange paper currency for playing chips or coin money.",
+        "Check to ensure that all players have placed bets before play begins.",
+        "Inspect cards and equipment to be used in games to ensure that they are in good condition.",
+        "Deal cards to house hands, and compare these with players' hands to determine winners, as in black jack.",
+        "Stand behind a gaming table and deal the appropriate number of cards to each player.",
+        "Apply rule variations to card games such as poker, in which players bet on the value of their hands.",
+        "Receive, verify, and record patrons' cash wagers.",
+        "Conduct gambling games, such as dice, roulette, cards, or keno, following all applicable rules and regulations.",
+        "Work as part of a team of dealers in games, such as baccarat or craps.",
+        "Start and control games and gaming equipment, and announce winning numbers or colors.",
+        "Compute amounts of players' wins or losses, or scan winning tickets presented by patrons to calculate the amount of money won.",
+        "Open and close cash floats and game tables.",
+        "Answer questions about game rules and casino policies.",
+        "Refer patrons to gaming cashiers to collect winnings.",
+        "Supervise staff and monitor gambling tables to ensure security of the game.",
+        "Seat patrons at gaming tables.",
+        "Train new dealers.",
+        "Prepare collection reports for submission to supervisors.",
+        "Participate in games for gambling establishments to provide the minimum complement of players at a table."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.02% selected “High School Diploma or the equivalent (such as a GED)” (n=32, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 39-3011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-3011.00",
+        "locator": "evidence/onet-31.0/occupations/39-3011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Organize and string together raw footage into a continuous whole according to scripts or the instructions of directors and producers.",
+        "Edit films and videotapes to insert music, dialogue, and sound effects, to arrange films into sequences, and to correct errors, using editing equipment.",
+        "Select and combine the most effective shots of each scene to form a logical and smoothly running story.",
+        "Review footage sequence by sequence to become familiar with it before assembling it into a final product.",
+        "Set up and operate computer editing systems, electronic titling systems, video switching equipment, and digital video effects units to produce a final product.",
+        "Trim film segments to specified lengths and reassemble segments in sequences that present stories with maximum effect.",
+        "Cut shot sequences to different angles at specific points in scenes, making each individual cut as fluid and seamless as possible.",
+        "Review assembled films or edited videotapes on screens or monitors to determine if corrections are necessary.",
+        "Verify key numbers and time codes on materials.",
+        "Manipulate plot, score, sound, and graphics to make the parts into a continuous whole, working closely with people in audio, visual, music, optical, or special effects departments.",
+        "Program computerized graphic effects.",
+        "Study scripts to become familiar with production concepts and requirements.",
+        "Supervise and coordinate activities of workers engaged in film editing, assembling, and recording activities.",
+        "Determine the specific audio and visual effects and music necessary to complete films.",
+        "Mark frames where a particular shot or piece of sound is to begin or end.",
+        "Record needed sounds or obtain them from sound effects libraries.",
+        "Conduct film screenings for directors and members of production staffs.",
+        "Discuss the sound requirements of pictures with sound effects editors.",
+        "Piece sounds together to develop film soundtracks.",
+        "Confer with producers and directors concerning layout or editing approaches needed to increase dramatic or entertainment value of productions.",
+        "Develop post-production models for films.",
+        "Collaborate with music editors to select appropriate passages of music and develop production scores."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-4032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.1% selected “Bachelor's Degree” (n=19, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-4032.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-4032.00",
+        "locator": "evidence/onet-31.0/occupations/27-4032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-4032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

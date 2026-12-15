@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify security system weaknesses, using penetration tests.",
+        "Coordinate monitoring of networks or systems for security breaches or intrusions.",
+        "Assess the quality of security controls, using performance indicators.",
+        "Train staff on, and oversee the use of, information security standards, policies, and best practices.",
+        "Scan networks, using vulnerability assessment tools to identify vulnerabilities.",
+        "Develop response and recovery strategies for security breaches.",
+        "Conduct investigations of information security breaches to identify vulnerabilities and evaluate the damage.",
+        "Develop or install software, such as firewalls and data encryption programs, to protect sensitive information.",
+        "Oversee development of plans to safeguard computer files against accidental or unauthorized modification, destruction, or disclosure or to meet emergency data processing needs.",
+        "Identify or implement solutions to information security problems.",
+        "Develop information security standards and best practices.",
+        "Recommend information security enhancements to management.",
+        "Oversee performance of risk assessment or execution of system tests to ensure the functioning of data processing activities or security measures.",
+        "Coordinate vulnerability assessments or analysis of information security systems.",
+        "Review security assessments for computing environments or check for compliance with cybersecurity standards and regulations.",
+        "Troubleshoot security and network problems.",
+        "Coordinate documentation of computer security or emergency measure policies, procedures, or tests.",
+        "Develop or implement software tools to assist in the detection, prevention, and analysis of security threats.",
+        "Write reports regarding investigations of information security breaches or network evaluations.",
+        "Provide technical support to computer users for installation and use of security products."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.05",
+        "locator": "evidence/onet-31.0/occupations/15-1299.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

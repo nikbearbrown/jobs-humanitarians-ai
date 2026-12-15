@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide emergency medical instructions to callers.",
+        "Question callers to determine their locations and the nature of their problems to determine type of response needed.",
+        "Determine response requirements and relative priorities of situations, and dispatch units in accordance with established procedures.",
+        "Receive incoming telephone or alarm system calls regarding emergency and non-emergency police and fire service, emergency ambulance service, information, and after-hours calls for departments within a city.",
+        "Relay information and messages to and from emergency sites, to law enforcement agencies, and to all other individuals or groups requiring notification.",
+        "Record details of calls, dispatches, and messages.",
+        "Monitor various radio frequencies, such as those used by public works departments, school security, and civil defense, to stay apprised of developing situations.",
+        "Read and effectively interpret small-scale maps and information from a computer screen to determine locations and provide directions.",
+        "Maintain access to, and security of, highly sensitive materials.",
+        "Enter, update, and retrieve information from teletype networks and computerized data systems regarding such things as wanted persons, stolen property, vehicle registration, and stolen vehicles.",
+        "Scan status charts and computer screens, and contact emergency response field units to determine emergency units available for dispatch.",
+        "Answer routine inquiries, and refer calls not requiring dispatches to appropriate departments and agencies.",
+        "Learn material and pass required tests for certification.",
+        "Observe alarm registers and scan maps to determine whether a specific emergency is in the dispatch service area.",
+        "Maintain files of information relating to emergency calls, such as personnel rosters and emergency call-out and pager files.",
+        "Test and adjust communication and alarm systems, and report malfunctions to maintenance units.",
+        "Operate and maintain mobile dispatch vehicles and equipment.",
+        "Monitor alarm systems to detect emergencies, such as fires and illegal entry into establishments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-5031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-5031.00",
+        "locator": "evidence/onet-31.0/occupations/43-5031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-5031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

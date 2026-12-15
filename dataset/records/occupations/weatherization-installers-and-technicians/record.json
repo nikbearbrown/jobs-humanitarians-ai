@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Test combustible appliances, such as gas appliances.",
+        "Determine amount of air leakage in buildings, using a blower door machine.",
+        "Test and diagnose air flow systems, using furnace efficiency analysis equipment.",
+        "Install and seal air ducts, combustion air openings, or ventilation openings to improve heating and cooling efficiency.",
+        "Inspect buildings to identify required weatherization measures, including repair work, modification, or replacement.",
+        "Recommend weatherization techniques to clients in accordance with needs and applicable energy regulations, codes, policies, or statutes.",
+        "Apply insulation materials, such as loose, blanket, board, and foam insulation to attics, crawl spaces, basements, or walls.",
+        "Make minor repairs using basic hand or power tools and materials, such as glass, lumber, and drywall.",
+        "Prepare cost estimates or specifications for rehabilitation or weatherization services.",
+        "Contact residents or building owners to schedule appointments.",
+        "Wrap air ducts and water lines with insulating materials, such as duct wrap and pipe insulation.",
+        "Prepare and apply weather-stripping, glazing, caulking, or door sweeps to reduce energy losses.",
+        "Clean and maintain tools and equipment.",
+        "Apply spackling, compounding, or other materials to repair holes in walls.",
+        "Explain recommendations, policies, procedures, requirements, or other related information to residents or building owners.",
+        "Maintain activity logs, financial transaction logs, or other records of weatherization work performed.",
+        "Explain energy conservation measures, such as the use of low flow showerheads and energy-efficient lighting.",
+        "Prepare or assist in the preparation of bids, contracts, or written reports related to weatherization work.",
+        "Install storm windows or storm doors and verify proper fit.",
+        "Wrap water heaters with water heater blankets."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4099.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60.87% selected “High School Diploma or the equivalent (such as a GED)” (n=23, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-4099.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4099.03",
+        "locator": "evidence/onet-31.0/occupations/47-4099.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4099.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan or direct the maintenance, filing, safekeeping, or computerization of all municipal documents.",
+        "Examine legal documents submitted to courts for adherence to laws or court procedures.",
+        "Record case dispositions, court orders, or arrangements made for payment of court fees.",
+        "Answer inquiries from the general public regarding judicial procedures, court appearances, trial dates, adjournments, outstanding warrants, summonses, subpoenas, witness fees, or payment of fines.",
+        "Perform general office duties, such as taking or transcribing dictation, typing or proofreading correspondence, distributing or filing official forms, or scheduling appointments.",
+        "Question applicants to obtain required information, such as name, address, or age, and record data on prescribed forms.",
+        "Instruct parties about timing of court appearances.",
+        "Perform administrative tasks, such as answering telephone calls, filing court documents, or maintaining office supplies or equipment.",
+        "Respond to requests for information from the public, other municipalities, state officials, or state and federal legislative offices.",
+        "Coordinate or maintain office tracking systems for correspondence or follow-up actions.",
+        "Research information in the municipal archives upon request of public officials or private citizens.",
+        "Prepare documents recording the outcomes of court proceedings.",
+        "Evaluate information on applications to verify completeness and accuracy and to determine whether applicants are qualified to obtain desired licenses.",
+        "Prepare ordinances, resolutions, or proclamations so that they can be executed, recorded, archived, or distributed.",
+        "Issue various permits and licenses, such as marriage, fishing, hunting, and dog licenses, and collect appropriate fees.",
+        "Issue public notification of all official activities or meetings.",
+        "Code information on license applications for entry into computers.",
+        "Record and maintain all vital and fiscal records and accounts.",
+        "Prepare dockets or calendars of cases to be called.",
+        "Prepare and issue orders of the court, such as probation orders, release documentation, sentencing information, or summonses.",
+        "Prepare meeting agendas or packets of related information.",
+        "Record and edit the minutes of meetings and distribute to appropriate officials or staff members.",
+        "Train other workers or coordinate their work, as necessary.",
+        "Answer questions or provide advice to the public regarding licensing policies, procedures, or regulations.",
+        "Perform contract administration duties, assisting with bid openings or the awarding of contracts.",
+        "Perform record checks on past or current licensees, as required by investigations.",
+        "Perform budgeting duties, such as assisting in budget preparation, expenditure review, or budget administration.",
+        "Verify the authenticity of documents, such as foreign identification or immigration documents.",
+        "Search files and contact witnesses, attorneys, or litigants to obtain information for the court."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4031.00",
+        "locator": "evidence/onet-31.0/occupations/43-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

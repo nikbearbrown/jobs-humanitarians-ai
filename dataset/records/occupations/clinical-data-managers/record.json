@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design and validate clinical databases, including designing or testing logic checks.",
+        "Process clinical data, including receipt, entry, verification, or filing of information.",
+        "Generate data queries, based on validation checks or errors and omissions identified during data entry, to resolve identified problems.",
+        "Develop project-specific data management plans that address areas such as coding, reporting, or transfer of data, database locks, and work flow processes.",
+        "Monitor work productivity or quality to ensure compliance with standard operating procedures.",
+        "Prepare appropriate formatting to data sets as requested.",
+        "Design forms for receiving, processing, or tracking data.",
+        "Prepare data analysis listings and activity, performance, or progress reports.",
+        "Confer with end users to define or implement clinical system requirements such as data release formats, delivery schedules, and testing protocols.",
+        "Perform quality control audits to ensure accuracy, completeness, or proper usage of clinical systems and data.",
+        "Analyze clinical data using appropriate statistical tools.",
+        "Evaluate processes and technologies, and suggest revisions to increase productivity and efficiency.",
+        "Develop technical specifications for data management programming and communicate needs to information technology staff.",
+        "Write work instruction manuals, data capture guidelines, or standard operating procedures.",
+        "Track the flow of work forms, including in-house data flow or electronic forms transfer.",
+        "Supervise the work of data management project staff.",
+        "Contribute to the compilation, organization, and production of protocols, clinical study reports, regulatory submissions, or other controlled documentation.",
+        "Read technical literature and participate in continuing education or professional associations to maintain awareness of current database technology and best practices.",
+        "Train staff on technical procedures or software program usage.",
+        "Develop or select specific software programs for various research scenarios.",
+        "Provide support and information to functional areas such as marketing, clinical monitoring, and medical affairs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 85% selected “Bachelor's Degree” (n=20, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-2051.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2051.02",
+        "locator": "evidence/onet-31.0/occupations/15-2051.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

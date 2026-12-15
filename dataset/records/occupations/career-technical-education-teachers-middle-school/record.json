@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Instruct students individually and in groups, using various teaching methods, such as lectures, discussions, and demonstrations.",
+        "Prepare materials and classrooms for class activities.",
+        "Establish and enforce rules for behavior and procedures for maintaining order among students.",
+        "Adapt teaching methods and instructional materials to meet students' varying needs and interests.",
+        "Use computers, audio-visual aids, and other equipment and materials to supplement presentations.",
+        "Instruct and monitor students in the use and care of equipment and materials to prevent injuries and damage.",
+        "Establish clear objectives for all lessons, units, and projects, and communicate those objectives to students.",
+        "Observe and evaluate students' performance, behavior, social development, and physical health.",
+        "Assign and grade class work and homework.",
+        "Maintain accurate and complete student records as required by laws, district policies, and administrative regulations.",
+        "Guide and counsel students with adjustments, academic problems, or special academic interests.",
+        "Prepare students for later educational experiences by encouraging them to explore learning opportunities and to persevere with challenging tasks.",
+        "Plan and conduct activities for a balanced program of instruction, demonstration, and work time that provides students with opportunities to observe, question, and investigate.",
+        "Meet with parents and guardians to discuss their children's progress and to determine priorities for their children and their resource needs.",
+        "Enforce all administration policies and rules governing students.",
+        "Prepare, administer, and grade tests and assignments to evaluate students' progress.",
+        "Confer with parents or guardians, other teachers, counselors, and administrators to resolve students' behavioral and academic problems.",
+        "Prepare and implement remedial programs for students requiring extra help.",
+        "Meet with other professionals to discuss individual students' needs and progress.",
+        "Prepare for assigned classes and show written evidence of preparation upon request of immediate supervisors.",
+        "Plan and supervise class projects, field trips, visits by guest speakers or other experiential activities, and guide students in learning from those activities.",
+        "Prepare reports on students and activities as required by administration.",
+        "Provide students with disabilities with assistive devices, supportive technology, and assistance accessing facilities, such as restrooms.",
+        "Prepare objectives and outlines for courses of study, following curriculum guidelines or requirements of states and schools.",
+        "Select, store, order, issue, inventory, and maintain classroom equipment, materials, and supplies.",
+        "Collaborate with other teachers and administrators in the development, evaluation, and revision of middle school programs.",
+        "Confer with other staff members to plan and schedule lessons promoting learning, following approved curricula.",
+        "Attend professional meetings, educational conferences, and teacher training workshops to maintain and improve professional competence.",
+        "Attend staff meetings and serve on committees, as required.",
+        "Sponsor extracurricular activities, such as clubs, student organizations, and academic contests.",
+        "Perform administrative duties, such as school library assistance, hall and cafeteria monitoring, and bus loading and unloading."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-2023.00",
+        "locator": "evidence/onet-31.0/occupations/25-2023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

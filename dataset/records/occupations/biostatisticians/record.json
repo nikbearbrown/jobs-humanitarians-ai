@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Draw conclusions or make predictions, based on data summaries or statistical analyses.",
+        "Analyze clinical or survey data, using statistical approaches such as longitudinal analysis, mixed-effect modeling, logistic regression analyses, and model-building techniques.",
+        "Write detailed analysis plans and descriptions of analyses and findings for research protocols or reports.",
+        "Calculate sample size requirements for clinical studies.",
+        "Read current literature, attend meetings or conferences, and talk with colleagues to keep abreast of methodological or conceptual developments in fields such as biostatistics, pharmacology, life sciences, and social sciences.",
+        "Design research studies in collaboration with physicians, life scientists, or other professionals.",
+        "Prepare tables and graphs to present clinical data or results.",
+        "Write program code to analyze data with statistical analysis software.",
+        "Provide biostatistical consultation to clients or colleagues.",
+        "Review clinical or other medical research protocols and recommend appropriate statistical analyses.",
+        "Develop or implement data analysis algorithms.",
+        "Determine project plans, timelines, or technical objectives for statistical aspects of biological research studies.",
+        "Prepare statistical data for inclusion in reports to data monitoring committees, federal regulatory agencies, managers, or clients.",
+        "Plan or direct research studies related to life sciences.",
+        "Prepare articles for publication or presentation at professional conferences.",
+        "Monitor clinical trials or experiments to ensure adherence to established procedures or to verify the quality of data collected.",
+        "Write research proposals or grant applications for submission to external bodies.",
+        "Design or maintain databases of biological data.",
+        "Collect data through surveys or experimentation.",
+        "Apply research or simulation results to extend biological theory or recommend new research projects.",
+        "Develop or use mathematical models to track changes in biological phenomena, such as the spread of infectious diseases.",
+        "Assign work to biostatistical assistants or programmers.",
+        "Analyze archival data, such as birth, death, and disease records.",
+        "Design surveys to assess health issues.",
+        "Teach graduate or continuing education courses or seminars in biostatistics."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2041.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 58.33% selected “Master's Degree” (n=24, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-2041.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2041.01",
+        "locator": "evidence/onet-31.0/occupations/15-2041.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2041.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

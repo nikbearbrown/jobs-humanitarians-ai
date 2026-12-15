@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Communicate scientific or technical information to the public, organizations, or internal audiences through oral briefings, written documents, workshops, conferences, training sessions, or public hearings.",
+        "Monitor effects of pollution or land degradation and recommend means of prevention or control.",
+        "Collect, synthesize, analyze, manage, and report environmental data, such as pollution emission measurements, atmospheric monitoring measurements, meteorological or mineralogical information, or soil or water samples.",
+        "Review and implement environmental technical standards, guidelines, policies, and formal regulations that meet all appropriate requirements.",
+        "Provide scientific or technical guidance, support, coordination, or oversight to governmental agencies, environmental programs, industry, or the public.",
+        "Process and review environmental permits, licenses, or related materials.",
+        "Conduct environmental audits or inspections or investigations of violations.",
+        "Provide advice on proper standards and regulations or the development of policies, strategies, or codes of practice for environmental management.",
+        "Prepare charts or graphs from data samples, providing summary information on the environmental relevance of the data.",
+        "Research sources of pollution to determine their effects on the environment and to develop theories or methods of pollution abatement or control.",
+        "Supervise or train students, environmental technologists, technicians, or other related staff.",
+        "Monitor environmental impacts of development activities.",
+        "Evaluate violations or problems discovered during inspections to determine appropriate regulatory actions or to provide advice on the development and prosecution of regulatory cases.",
+        "Analyze data to determine validity, quality, and scientific significance and to interpret correlations between human activities and environmental effects.",
+        "Investigate and report on accidents affecting the environment.",
+        "Develop the technical portions of legal documents, administrative orders, or consent decrees.",
+        "Design or direct studies to obtain technical environmental information about planned projects.",
+        "Determine data collection methods to be employed in research projects or surveys.",
+        "Conduct applied research on environmental topics, such as waste control or treatment or pollution abatement methods.",
+        "Develop programs designed to obtain the most productive, non-damaging use of land.",
+        "Plan or develop research models, using knowledge of mathematical and statistical concepts.",
+        "Develop methods to minimize the impact of production processes on the environment, based on the study and assessment of industrial production, environmental legislation, and physical, biological, and social environments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2041.00",
+        "locator": "evidence/onet-31.0/occupations/19-2041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

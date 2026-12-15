@@ -39,9 +39,48 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Present purchase offers to sellers for consideration.",
+        "Act as an intermediary in negotiations between buyers and sellers, generally representing one or the other.",
+        "Confer with escrow companies, lenders, home inspectors, and pest control operators to ensure that terms and conditions of purchase agreements are met before closing dates.",
+        "Advise clients on market conditions, prices, mortgages, legal requirements, and related matters.",
+        "Prepare documents such as representation contracts, purchase agreements, closing statements, deeds, and leases.",
+        "Compare a property with similar properties that have recently sold to determine its competitive market price.",
+        "Coordinate appointments to show homes to prospective buyers.",
+        "Generate lists of properties that are compatible with buyers' needs and financial resources.",
+        "Interview clients to determine what kinds of properties they are seeking.",
+        "Promote sales of properties through advertisements, open houses, and participation in multiple listing services.",
+        "Accompany buyers during visits to and inspections of property, advising them on the suitability and value of the homes they are visiting.",
+        "Advise sellers on how to make homes more appealing to potential buyers.",
+        "Coordinate property closings, overseeing signing of documents and disbursement of funds.",
+        "Review property listings, trade journals, and relevant literature, and attend conventions, seminars, and staff and association meetings, to remain knowledgeable about real estate markets.",
+        "Answer clients' questions regarding construction work, financing, maintenance, repairs, and appraisals.",
+        "Display commercial, industrial, agricultural, and residential properties to clients and explain their features.",
+        "Contact property owners and advertise services to solicit property sales listings.",
+        "Contact previous clients for prospecting of referral business.",
+        "Develop networks of attorneys, mortgage lenders, and contractors to whom clients may be referred.",
+        "Arrange for title searches to determine whether clients have clear property titles.",
+        "Inspect condition of premises, and arrange for necessary maintenance or notify owners of maintenance needs.",
+        "Evaluate mortgage options to help clients obtain financing at the best prevailing rates and terms.",
+        "Review plans for new construction with clients, enumerating and recommending available options and features.",
+        "Appraise properties to determine loan values.",
+        "Investigate clients' financial and credit status to determine eligibility for financing.",
+        "Secure construction or purchase financing with own firm or mortgage company.",
+        "Locate and appraise undeveloped areas for building sites, based on evaluations of area market conditions.",
+        "Conduct seminars and training sessions for sales agents to improve sales techniques.",
+        "Arrange meetings between buyers and sellers when details of transactions need to be negotiated.",
+        "Rent or lease properties on behalf of clients.",
+        "Visit properties to assess them before showing them to clients.",
+        "Contact utility companies for service hookups to clients' property.",
+        "Solicit and compile listings of available rental properties."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +133,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 91.3% selected “None” (n=23, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 41-9022.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +152,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-9022.00",
+        "locator": "evidence/onet-31.0/occupations/41-9022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +180,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

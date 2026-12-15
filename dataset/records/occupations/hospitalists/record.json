@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Diagnose, treat, or provide continuous care to hospital inpatients.",
+        "Prescribe medications or treatment regimens to hospital inpatients.",
+        "Order or interpret the results of tests such as laboratory tests and radiographs (x-rays).",
+        "Admit patients for hospital stays.",
+        "Conduct discharge planning and discharge patients.",
+        "Write patient discharge summaries and send them to primary care physicians.",
+        "Refer patients to medical specialists, social services, or other professionals as appropriate.",
+        "Direct, coordinate, or supervise the patient care activities of nursing or support staff.",
+        "Attend inpatient consultations in areas of specialty.",
+        "Communicate with patients' primary care physicians upon admission, when treatment plans change, or at discharge to maintain continuity and quality of care.",
+        "Participate in continuing education activities to maintain or enhance knowledge and skills.",
+        "Direct or support quality improvement projects or safety programs.",
+        "Direct the operations of short stay or specialty units.",
+        "Train or supervise medical students, residents, or other health professionals."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1229.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1229.02",
+        "locator": "evidence/onet-31.0/occupations/29-1229.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1229.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Present the results of mathematical modeling and data analysis to management or other end users.",
+        "Define data requirements, and gather and validate information, applying judgment and statistical tests.",
+        "Perform validation and testing of models to ensure adequacy, and reformulate models, as necessary.",
+        "Prepare management reports defining and evaluating problems and recommending solutions.",
+        "Collaborate with others in the organization to ensure successful implementation of chosen problem solutions.",
+        "Formulate mathematical or simulation models of problems, relating constants and variables, restrictions, alternatives, conflicting objectives, and their numerical parameters.",
+        "Observe the current system in operation, and gather and analyze information about each of the component problems, using a variety of sources.",
+        "Analyze information obtained from management to conceptualize and define operational problems.",
+        "Study and analyze information about alternative courses of action to determine which plan will offer the best outcomes.",
+        "Collaborate with senior managers and decision makers to identify and solve a variety of problems and to clarify management objectives.",
+        "Specify manipulative or computational methods to be applied to models.",
+        "Design, conduct, and evaluate experimental operational models in cases where models cannot be developed from existing data.",
+        "Develop and apply time and cost networks to plan, control, and review large projects.",
+        "Break systems into their components, assign numerical values to each component, and examine the mathematical relationships between them.",
+        "Educate staff in the use of mathematical models.",
+        "Develop business methods and procedures, including accounting systems, file systems, office systems, logistics systems, and production schedules.",
+        "Review research literature."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2031.00",
+        "locator": "evidence/onet-31.0/occupations/15-2031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze, manipulate, or process large sets of data using statistical software.",
+        "Create graphs, charts, or other visualizations to convey the results of data analysis using specialized software.",
+        "Test, validate, and reformulate models to ensure accurate prediction of outcomes of interest.",
+        "Deliver oral or written presentations of the results of mathematical modeling and data analysis to management or other end users.",
+        "Recommend data-driven solutions to key stakeholders.",
+        "Identify business problems or management objectives that can be addressed through data analysis.",
+        "Compare models using statistical performance metrics, such as loss functions or proportion of explained variance.",
+        "Clean and manipulate raw data using statistical software.",
+        "Identify solutions to business problems, such as budgeting, staffing, and marketing decisions, using the results of data analysis.",
+        "Apply feature selection algorithms to models predicting outcomes of interest, such as sales, attrition, and healthcare use.",
+        "Identify relationships and trends or any factors that could affect the results of research.",
+        "Write new functions or applications in programming languages to conduct analyses.",
+        "Read scientific articles, conference papers, or other sources of research to identify emerging analytic trends and technologies.",
+        "Propose solutions in engineering, the sciences, and other fields using mathematical theories and techniques.",
+        "Apply sampling techniques to determine groups to be surveyed or use complete enumeration methods.",
+        "Design surveys, opinion polls, or other instruments to collect data."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2051.00",
+        "locator": "evidence/onet-31.0/occupations/15-2051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

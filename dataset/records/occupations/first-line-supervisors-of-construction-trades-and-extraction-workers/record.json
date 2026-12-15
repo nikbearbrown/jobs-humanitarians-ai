@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect work progress, equipment, or construction sites to verify safety or to ensure that specifications are met.",
+        "Read specifications, such as blueprints, to determine construction requirements or to plan procedures.",
+        "Supervise, coordinate, or schedule the activities of construction or extractive workers.",
+        "Assign work to employees, based on material or worker requirements of specific jobs.",
+        "Coordinate work activities with other construction project activities.",
+        "Estimate material or worker requirements to complete jobs.",
+        "Analyze worker or production problems and recommend solutions, such as improving production methods or implementing motivational plans.",
+        "Order or requisition materials or supplies.",
+        "Train workers in construction methods, operation of equipment, safety procedures, or company policies.",
+        "Locate, measure, and mark site locations or placement of structures or equipment, using measuring and marking equipment.",
+        "Confer with managerial or technical personnel, other departments, or contractors to resolve problems or to coordinate activities.",
+        "Arrange for repairs of equipment or machinery.",
+        "Provide assistance to workers engaged in construction or extraction activities, using hand tools or other equipment.",
+        "Record information, such as personnel, production, or operational data on specified forms or reports.",
+        "Suggest or initiate personnel actions, such as promotions, transfers, or hires."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-1011.00",
+        "locator": "evidence/onet-31.0/occupations/47-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Grade or level trench bases, using tamping machines or hand tools.",
+        "Dig trenches to desired or required depths, by hand or using trenching tools.",
+        "Cut pipes to required lengths.",
+        "Install or use instruments such as lasers, grade rods, or transit levels.",
+        "Cover pipes with earth or other materials.",
+        "Connect pipe pieces and seal joints, using welding equipment, cement, or glue.",
+        "Install or repair sanitary or stormwater sewer structures or pipe systems.",
+        "Check slopes for conformance to requirements, using levels or lasers.",
+        "Align and position pipes to prepare them for welding or sealing.",
+        "Lay out pipe routes, following written instructions or blueprints and coordinating layouts with supervisors.",
+        "Tap and drill holes into pipes to introduce auxiliary lines or devices.",
+        "Operate mechanized equipment, such as pickup trucks, rollers, tandem dump trucks, front-end loaders, or backhoes.",
+        "Train or supervise others in laying pipe.",
+        "Locate existing pipes needing repair or replacement, using magnetic or radio indicators."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2151.00",
+        "locator": "evidence/onet-31.0/occupations/47-2151.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

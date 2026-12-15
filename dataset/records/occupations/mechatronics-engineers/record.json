@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Create mechanical design documents for parts, assemblies, or finished products.",
+        "Design advanced precision equipment for accurate or controlled applications.",
+        "Design engineering systems for the automation of industrial tasks.",
+        "Implement or test design solutions.",
+        "Maintain technical project files.",
+        "Identify materials appropriate for mechatronic system designs.",
+        "Research, select, or apply sensors, communication technologies, or control devices for motion control, position sensing, pressure sensing, or electronic communication.",
+        "Apply mechatronic or automated solutions to the transfer of materials, components, or finished goods.",
+        "Provide consultation or training on topics such as mechatronics or automated control.",
+        "Oversee the work of contractors in accordance with project requirements.",
+        "Publish engineering reports documenting design details or qualification test results.",
+        "Upgrade the design of existing devices by adding mechatronic elements.",
+        "Create mechanical models to simulate mechatronic design concepts.",
+        "Analyze existing development or manufacturing procedures and suggest improvements.",
+        "Determine the feasibility, costs, or performance benefits of new mechatronic equipment.",
+        "Develop electronic, mechanical, or computerized processes to perform tasks in dangerous situations, such as underwater exploration or extraterrestrial mining.",
+        "Monitor or calibrate automated systems, industrial control systems, or system components to maximize efficiency of production.",
+        "Create embedded software design programs.",
+        "Design advanced electronic control systems for mechanical systems.",
+        "Design self-monitoring mechanical systems, such as gear systems that monitor loading or condition of systems to detect and prevent failures.",
+        "Design or develop automated control systems for environmental applications, such as waste processing, air quality, or water quality systems.",
+        "Design, develop, or implement control circuits or algorithms for electromechanical or pneumatic devices or systems.",
+        "Design mechatronics components for computer-controlled products, such as cameras, video recorders, automobiles, or airplanes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2199.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 66.14% selected “Bachelor's Degree” (n=18, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2199.05; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2199.05",
+        "locator": "evidence/onet-31.0/occupations/17-2199.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2199.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

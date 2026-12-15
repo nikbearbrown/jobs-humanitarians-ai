@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Hire, supervise, or evaluate engineers, technicians, researchers, or other staff.",
+        "Design or coordinate successive phases of problem analysis, solution proposals, or testing.",
+        "Plan or direct research, development, or production activities.",
+        "Review project activities and prepare and review research, testing, or operational reports.",
+        "Confer with scientists, engineers, regulators, or others to plan or review projects or to provide technical assistance.",
+        "Develop client relationships and communicate with clients to explain proposals, present research findings, establish specifications, or discuss project status.",
+        "Determine scientific or technical goals within broad outlines provided by top management and make detailed plans to accomplish these goals.",
+        "Prepare project proposals.",
+        "Develop or implement policies, standards, or procedures for the architectural, scientific, or technical work performed to ensure regulatory compliance or operations enhancement.",
+        "Recruit personnel or oversee the development or maintenance of staff competence.",
+        "Prepare and administer budgets, approve and review expenditures, and prepare financial reports.",
+        "Conduct own research in field of expertise.",
+        "Develop innovative technology or train staff for its implementation.",
+        "Make presentations at professional meetings to further knowledge in the field.",
+        "Provide for stewardship of plant or animal resources or habitats, studying land use, monitoring animal populations, or providing shelter, resources, or medical treatment for animals.",
+        "Advise or assist in obtaining patents or meeting other legal requirements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9121.00",
+        "locator": "evidence/onet-31.0/occupations/11-9121.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

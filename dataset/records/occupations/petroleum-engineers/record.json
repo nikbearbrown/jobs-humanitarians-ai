@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Specify and supervise well modification and stimulation programs to maximize oil and gas recovery.",
+        "Monitor production rates, and plan rework processes to improve production.",
+        "Maintain records of drilling and production operations.",
+        "Analyze data to recommend placement of wells and supplementary processes to enhance production.",
+        "Assist engineering and other personnel to solve operating problems.",
+        "Direct and monitor the completion and evaluation of wells, well testing, or well surveys.",
+        "Develop plans for oil and gas field drilling, and for product recovery and treatment.",
+        "Assess costs and estimate the production capabilities and economic value of oil and gas wells, to evaluate the economic viability of potential drilling sites.",
+        "Confer with scientific, engineering, and technical personnel to resolve design, research, and testing problems.",
+        "Interpret drilling and testing information for personnel.",
+        "Coordinate activities of workers engaged in research, planning, and development.",
+        "Write technical reports for engineering and management personnel.",
+        "Evaluate findings to develop, design, or test equipment or processes.",
+        "Test machinery and equipment to ensure that it is safe and conforms to performance specifications.",
+        "Assign work to staff to obtain maximum utilization of personnel.",
+        "Simulate reservoir performance for different recovery techniques, using computer models.",
+        "Design and implement environmental controls on oil and gas operations.",
+        "Supervise the removal of drilling equipment, the removal of any waste, and the safe return of land to structural stability when wells or pockets are exhausted.",
+        "Inspect oil and gas wells to determine that installations are completed.",
+        "Coordinate the installation, maintenance, and operation of mining and oil field equipment.",
+        "Take samples to assess the amount and quality of oil, the depth at which resources lie, and the equipment needed to properly extract them.",
+        "Design or modify mining and oil field machinery and tools, applying engineering principles.",
+        "Conduct engineering research experiments to improve or modify mining and oil machinery and operations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2171.00",
+        "locator": "evidence/onet-31.0/occupations/17-2171.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

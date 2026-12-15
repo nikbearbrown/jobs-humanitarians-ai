@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct an initial assessment of an athlete's injury or illness to provide emergency or continued care and to determine whether they should be referred to physicians for definitive diagnosis and treatment.",
+        "Assess and report the progress of recovering athletes to coaches or physicians.",
+        "Care for athletic injuries, using physical therapy equipment, techniques, or medication.",
+        "Evaluate athletes' readiness to play and provide participation clearances when necessary and warranted.",
+        "Perform general administrative tasks, such as keeping records or writing reports.",
+        "Clean and sanitize athletic training rooms.",
+        "Instruct coaches, athletes, parents, medical personnel, or community members in the care and prevention of athletic injuries.",
+        "Apply protective or injury preventive devices, such as tape, bandages, or braces, to body parts, such as ankles, fingers, or wrists.",
+        "Collaborate with physicians to develop and implement comprehensive rehabilitation programs for athletic injuries.",
+        "Travel with athletic teams to be available at sporting events.",
+        "Plan or implement comprehensive athletic injury or illness prevention programs.",
+        "Inspect playing fields to locate any items that could injure players.",
+        "Advise athletes on the proper use of equipment.",
+        "Confer with coaches to select protective equipment.",
+        "Develop training programs or routines designed to improve athletic performance.",
+        "Massage body parts to relieve soreness, strains, or bruises.",
+        "Accompany injured athletes to hospitals.",
+        "Lead stretching exercises for team members prior to games or practices.",
+        "Conduct research or provide instruction on subject matter related to athletic training or sports medicine.",
+        "Recommend special diets to improve athletes' health, increase their stamina, or alter their weight.",
+        "File athlete insurance claims and communicate with insurance providers.",
+        "Teach sports medicine courses to athletic training students.",
+        "Perform team support duties, such as running errands, maintaining equipment, or stocking supplies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-9091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.33% selected “Master's Degree” (n=19, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-9091.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-9091.00",
+        "locator": "evidence/onet-31.0/occupations/29-9091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-9091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

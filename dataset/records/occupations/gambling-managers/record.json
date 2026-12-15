@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Resolve customer complaints regarding problems, such as payout errors.",
+        "Remove suspected cheaters, such as card counters or other players who may have systems that shift the odds of winning to their favor.",
+        "Track supplies of money to tables and perform any required paperwork.",
+        "Explain and interpret house rules, such as game rules or betting limits.",
+        "Prepare work schedules and station arrangements and keep attendance records.",
+        "Monitor staffing levels to ensure that games and tables are adequately staffed for each shift, arranging for staff rotations and breaks and locating substitute employees as necessary.",
+        "Maintain familiarity with all games used at a facility, as well as strategies or tricks employed in those games.",
+        "Train new workers or evaluate their performance.",
+        "Market or promote the casino to bring in business.",
+        "Interview and hire workers.",
+        "Direct the distribution of complimentary hotel rooms, meals, or other discounts or free items given to players, based on their length of play and betting totals.",
+        "Establish policies on issues, such as the type of gambling offered and the odds, the extension of credit, or the serving of food and beverages.",
+        "Circulate among gaming tables to ensure that operations are conducted properly, that dealers follow house rules, or that players are not cheating.",
+        "Set and maintain a bank and table limit for each game.",
+        "Direct the compilation of summary sheets that show wager amounts and payoffs for races or events.",
+        "Review operational expenses, budget estimates, betting accounts, or collection reports for accuracy.",
+        "Record, collect, or pay off bets, issuing receipts as necessary.",
+        "Notify board attendants of table vacancies so that waiting patrons can play.",
+        "Monitor credit extended to players."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.51% selected “High School Diploma or the equivalent (such as a GED)” (n=27, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9071.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9071.00",
+        "locator": "evidence/onet-31.0/occupations/11-9071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

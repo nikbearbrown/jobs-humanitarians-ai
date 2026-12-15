@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify and prioritize energy-saving measures.",
+        "Prepare audit reports containing energy analysis results or recommendations for energy cost savings.",
+        "Identify any health or safety issues related to planned weatherization projects.",
+        "Identify opportunities to improve the operation, maintenance, or energy efficiency of building or process systems.",
+        "Calculate potential for energy savings.",
+        "Inspect or evaluate building envelopes, mechanical systems, electrical systems, or process systems to determine the energy consumption of each system.",
+        "Analyze technical feasibility of energy-saving measures, using knowledge of engineering, energy production, energy use, construction, maintenance, system operation, or process systems.",
+        "Examine commercial sites to determine the feasibility of installing equipment that allows building management systems to reduce electricity consumption during peak demand periods.",
+        "Recommend energy-efficient technologies or alternate energy sources.",
+        "Collect and analyze field data related to energy usage.",
+        "Measure energy usage with devices such as data loggers, universal data recorders, light meters, sling psychrometers, psychrometric charts, flue gas analyzers, amp probes, watt meters, volt meters, thermometers, or utility meters.",
+        "Educate customers on energy efficiency or answer questions on topics such as the costs of running household appliances or the selection of energy-efficient appliances.",
+        "Perform tests such as blower-door tests to locate air leaks.",
+        "Prepare job specification sheets for home energy improvements, such as attic insulation, window retrofits, or heating system upgrades.",
+        "Inspect newly installed energy-efficient equipment to ensure that it was installed properly and is performing according to specifications.",
+        "Analyze energy bills, including utility rates or tariffs, to gather historical energy usage data.",
+        "Quantify energy consumption to establish baselines for energy use or need.",
+        "Determine patterns of building use to show annual or monthly needs for heating, cooling, lighting, or other energy needs.",
+        "Compare existing energy consumption levels to normative data.",
+        "Oversee installation of equipment such as water heater wraps, pipe insulation, weatherstripping, door sweeps, or low-flow showerheads to improve energy efficiency.",
+        "Verify income eligibility of participants in publicly financed weatherization programs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4011.01",
+        "locator": "evidence/onet-31.0/occupations/47-4011.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

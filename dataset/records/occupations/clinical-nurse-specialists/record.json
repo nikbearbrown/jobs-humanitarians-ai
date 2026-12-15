@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide specialized direct and indirect care to inpatients and outpatients within a designated specialty, such as obstetrics, neurology, oncology, or neonatal care.",
+        "Collaborate with other health care professionals and service providers to ensure optimal patient care.",
+        "Read current literature, talk with colleagues, or participate in professional organizations or conferences to keep abreast of developments in nursing.",
+        "Develop, implement, or evaluate standards of nursing practice in specialty area, such as pediatrics, acute care, and geriatrics.",
+        "Maintain departmental policies, procedures, objectives, or infection control standards.",
+        "Instruct nursing staff in areas such as the assessment, development, implementation, and evaluation of disability, illness, management, technology, or resources.",
+        "Develop and maintain departmental policies, procedures, objectives, or patient care standards, based on evidence-based practice guidelines or expert opinion.",
+        "Evaluate the quality and effectiveness of nursing practice or organizational systems.",
+        "Observe, interview, and assess patients to identify care needs.",
+        "Provide coaching and mentoring to other caregivers to help facilitate their professional growth and development.",
+        "Monitor or evaluate medical conditions of patients in collaboration with other health care professionals.",
+        "Provide direct care by performing comprehensive health assessments, developing differential diagnoses, conducting specialized tests, or prescribing medications or treatments.",
+        "Design evaluation programs regarding the quality and effectiveness of nursing practice or organizational systems.",
+        "Provide consultation to other health care providers in areas such as patient discharge, patient care, or clinical procedures.",
+        "Identify training needs or conduct training sessions for nursing students or medical staff.",
+        "Coordinate or conduct educational programs or in-service training sessions on topics such as clinical procedures.",
+        "Make clinical recommendations to physicians, other health care providers, insurance companies, patients, or health care organizations.",
+        "Design patient education programs that include information required to make informed health care and treatment decisions.",
+        "Participate in clinical research projects, such as by reviewing protocols, reviewing patient records, monitoring compliance, and meeting with regulatory authorities.",
+        "Develop or assist others in development of care and treatment plans.",
+        "Direct or supervise nursing care staff in the provision of patient therapy.",
+        "Develop nursing service philosophies, goals, policies, priorities, or procedures.",
+        "Lead nursing department implementation of, or compliance with, regulatory or accreditation processes.",
+        "Present clients with information required to make informed health care and treatment decisions.",
+        "Chair nursing departments or committees.",
+        "Plan, evaluate, or modify treatment programs, based on information gathered by observing and interviewing patients or by analyzing patient records.",
+        "Teach patient education programs that include information required to make informed health care and treatment decisions.",
+        "Write nursing orders.",
+        "Perform discharge planning for patients.",
+        "Prepare reports to document patients' care activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1141.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +119,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 85.71% selected “Master's Degree” (n=21, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1141.04; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1141.04",
+        "locator": "evidence/onet-31.0/occupations/29-1141.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1141.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

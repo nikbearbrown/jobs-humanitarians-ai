@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Investigate employment practices or alleged violations of laws to document and correct discriminatory factors.",
+        "Prepare reports related to investigations of equal opportunity complaints.",
+        "Interview persons involved in equal opportunity complaints to verify case information.",
+        "Study equal opportunity complaints to clarify issues.",
+        "Interpret civil rights laws and equal opportunity regulations for individuals or employers.",
+        "Meet with persons involved in equal opportunity complaints to arbitrate and settle disputes.",
+        "Develop guidelines for nondiscriminatory employment practices.",
+        "Monitor the implementation and impact of guidelines for nondiscriminatory employment practices.",
+        "Coordinate, monitor, or revise complaint procedures to ensure timely processing and review of complaints.",
+        "Provide information, technical assistance, or training to supervisors, managers, or employees on topics such as employee supervision, hiring, grievance procedures, or staff development.",
+        "Conduct surveys and evaluate findings to determine if systematic discrimination exists.",
+        "Prepare reports of selection, survey, or other statistics and recommendations for corrective action.",
+        "Meet with job search committees or coordinators to explain the role of the equal opportunity coordinator, to provide resources for advertising, or to explain expectations for future contacts.",
+        "Counsel newly hired members of minority or disadvantaged groups, informing them about details of civil rights laws.",
+        "Review company contracts to determine actions required to meet governmental equal opportunity provisions.",
+        "Verify that all job descriptions are submitted for review and approval and that descriptions meet regulatory standards.",
+        "Consult with community representatives to develop technical assistance agreements in accordance with governmental regulations.",
+        "Participate in the recruitment of employees through job fairs, career days, or advertising plans."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1041.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.76% selected “Bachelor's Degree” (n=33, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1041.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1041.03",
+        "locator": "evidence/onet-31.0/occupations/13-1041.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1041.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

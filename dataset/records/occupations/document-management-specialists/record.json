@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Assist in determining document management policies to facilitate efficient, legal, and secure access to electronic content.",
+        "Assist in the development of document or content classification taxonomies to facilitate information capture, search, and retrieval.",
+        "Implement electronic document processing, retrieval, and distribution systems in collaboration with other information technology specialists.",
+        "Identify and classify documents or other electronic content according to characteristics such as security level, function, and metadata.",
+        "Develop, document, or maintain standards, best practices, or system usage procedures.",
+        "Assist in the assessment, acquisition, or deployment of new electronic document management systems.",
+        "Administer document and system access rights and revision control to ensure security of system and integrity of master documents.",
+        "Prepare and record changes to official documents and confirm changes with legal and compliance management staff, including enterprise-wide records management staff.",
+        "Write, review, or execute plans for testing new or established document management systems.",
+        "Monitor regulatory activity to maintain compliance with records and document management laws.",
+        "Retrieve electronic assets from repository for distribution to users, collecting and returning to repository, if necessary.",
+        "Keep abreast of developments in document management technologies and techniques by reviewing current literature, talking with colleagues, participating in educational programs, attending meetings or workshops, or participating in professional organizations or conferences.",
+        "Conduct needs assessments to identify document management requirements of departments or end users.",
+        "Develop or configure document management system features, such as user interfaces, access profiles, and document workflow procedures.",
+        "Document technical functions and specifications for new or proposed content management systems.",
+        "Exercise security surveillance over document processing, reproduction, distribution, storage, or archiving.",
+        "Consult with end users regarding problems in accessing electronic content.",
+        "Propose recommendations for improving content management system capabilities.",
+        "Operate data capture technology to import digitized documents into document management system.",
+        "Prepare support documentation and training materials for end users of document management systems.",
+        "Search electronic sources, such as databases or repositories, or manual sources for information.",
+        "Implement scanning or other automated data entry procedures, using imaging devices and document imaging software.",
+        "Analyze, interpret, or disseminate system performance data."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60% selected “Bachelor's Degree” (n=20, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-1299.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.03",
+        "locator": "evidence/onet-31.0/occupations/15-1299.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Record work activities performed.",
+        "Clean work site after completion of job.",
+        "Measure area dimensions requiring treatment, calculate fumigant requirements, and estimate cost for service.",
+        "Spray or dust chemical solutions, powders, or gases into rooms, onto clothing, furnishings, or wood, or over marshlands, ditches, or catch basins.",
+        "Recommend treatment and prevention methods for pest problems to clients.",
+        "Inspect premises to identify infestation source and extent of damage to property, wall, or roof porosity and access to infested locations.",
+        "Drive truck equipped with power spraying equipment.",
+        "Direct, or assist other workers in, treatment or extermination processes to eliminate or control rodents, insects, or weeds.",
+        "Study preliminary reports or diagrams of infested area and determine treatment type required to eliminate and prevent recurrence of infestation.",
+        "Cut or bore openings in building or surrounding concrete, access infested areas, insert nozzle, and inject pesticide to impregnate ground.",
+        "Post warning signs and lock building doors to secure area to be fumigated.",
+        "Set mechanical traps, or place poisonous paste or bait in sewers, burrows, or ditches.",
+        "Clean and remove blockages from infested areas to facilitate spraying procedures and provide drainage, using brooms, mops, shovels, or rakes.",
+        "Position and fasten edges of tarpaulins over building, and tape vents to ensure air-tight environment and to check for leaks."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 37-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "37-2021.00",
+        "locator": "evidence/onet-31.0/occupations/37-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 37-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

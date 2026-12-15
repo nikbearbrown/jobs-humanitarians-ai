@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide transcripts of proceedings upon request of judges, lawyers, or the public.",
+        "Record symbols on computer storage media and use computer aided transcription to translate and display them as text.",
+        "Record verbatim proceedings of courts, legislative assemblies, committee meetings, and other proceedings, using computerized recording equipment, electronic stenograph machines, or stenomasks.",
+        "Record depositions and other proceedings for attorneys.",
+        "Ask speakers to clarify inaudible statements.",
+        "Proofread transcripts for correct spelling of words.",
+        "File a legible transcript of records of a court case with the court clerk's office.",
+        "Transcribe recorded proceedings in accordance with established formats.",
+        "Take notes in shorthand or use a stenotype or shorthand machine that prints letters on a paper tape.",
+        "File and store shorthand notes of court session.",
+        "Respond to requests during court sessions to read portions of the proceedings already recorded.",
+        "Swear in witnesses.",
+        "Log and store exhibits from court proceedings.",
+        "File exhibits.",
+        "Verify accuracy of transcripts by checking copies against original records of proceedings and accuracy of rulings by checking with judges."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3092.00",
+        "locator": "evidence/onet-31.0/occupations/27-3092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

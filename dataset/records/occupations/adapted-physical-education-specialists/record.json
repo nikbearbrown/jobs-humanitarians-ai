@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide adapted physical education services to students with intellectual disabilities, autism, traumatic brain injury, orthopedic impairments, or other disabling condition.",
+        "Provide students positive feedback to encourage them and help them develop an appreciation for physical education.",
+        "Provide individual or small groups of students with adapted physical education instruction that meets desired physical needs or goals.",
+        "Instruct students, using adapted physical education techniques, to improve physical fitness, gross motor skills, perceptual motor skills, or sports and game achievement.",
+        "Write reports to summarize student performance, social growth, or physical development.",
+        "Evaluate the motor needs of individual students to determine their need for adapted physical education services.",
+        "Establish and maintain standards of behavior to create safe, orderly, and effective environments for learning.",
+        "Collaborate with other educational personnel to provide inclusive activities or programs for children with disabilities.",
+        "Adapt instructional techniques to the age and skill levels of students.",
+        "Assist in screening or placement of students in adapted physical education programs.",
+        "Maintain thorough student records to document attendance, participation, or progress, ensuring confidentiality of all records.",
+        "Prepare lesson plans in accordance with individualized education plans (IEPs) and the functional abilities or needs of students.",
+        "Assess students' physical progress or needs.",
+        "Write or modify individualized education plans (IEPs) for students with intellectual or physical disabilities.",
+        "Discuss with education professionals the physical abilities or disabilities of students and the accommodations required to enhance their school performance.",
+        "Communicate behavioral observations and student progress reports to students, parents, teachers, or administrators.",
+        "Attend in-service training, workshops, or meetings to keep abreast of current practices or trends in adapted physical education.",
+        "Review adapted physical education programs or practices to ensure compliance with government or other regulations.",
+        "Request or order physical education equipment, following standard procedures.",
+        "Maintain inventory of instructional equipment, materials, or aids."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-2059.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-2059.01",
+        "locator": "evidence/onet-31.0/occupations/25-2059.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-2059.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

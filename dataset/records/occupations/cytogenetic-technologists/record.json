@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Arrange and attach chromosomes in numbered pairs on karyotype charts, using standard genetics laboratory practices and nomenclature, to identify normal or abnormal chromosomes.",
+        "Analyze chromosomes found in biological specimens to aid diagnoses and treatments for genetic diseases such as congenital disabilities, fertility problems, and hematological disorders.",
+        "Prepare biological specimens such as amniotic fluids, bone marrow, tumors, chorionic villi, and blood, for chromosome examinations.",
+        "Harvest cell cultures using substances such as mitotic arrestants, cell releasing agents, and cell fixatives.",
+        "Examine chromosomes found in biological specimens to detect abnormalities.",
+        "Prepare slides of cell cultures following standard procedures.",
+        "Input details of specimen processing, analysis, and technical issues into logs or laboratory information systems (LIS).",
+        "Apply prepared specimen and control to appropriate grid, run instrumentation, and produce analyzable results.",
+        "Evaluate appropriateness of received specimens for requested tests.",
+        "Summarize test results and report to appropriate authorities.",
+        "Count numbers of chromosomes and identify the structural abnormalities by viewing culture slides through microscopes, light microscopes, or photomicroscopes.",
+        "Describe chromosome, FISH and aCGH analysis results in International System of Cytogenetic Nomenclature (ISCN) language.",
+        "Input details of specimens into logs or computer systems.",
+        "Extract, measure, dilute as appropriate, label, and prepare DNA for array analysis.",
+        "Select appropriate culturing system or procedure based on specimen type and reason for referral.",
+        "Select or prepare specimens and media for cell cultures using aseptic techniques, knowledge of medium components, or cell nutritional requirements.",
+        "Select banding methods to permit identification of chromosome pairs.",
+        "Develop, implement, and monitor quality control and quality assurance programs to ensure accurate and precise test performance and reports.",
+        "Stain slides to make chromosomes visible for microscopy.",
+        "Create chromosome images using computer imaging systems.",
+        "Determine optimal time sequences and methods for manual or robotic cell harvests.",
+        "Archive case documentation and study materials as required by regulations and laws.",
+        "Select appropriate methods of preparation and storage of media to maintain potential of hydrogen (pH), sterility, or ability to support growth.",
+        "Maintain laboratory equipment such as photomicroscopes, inverted microscopes, and standard darkroom equipment.",
+        "Communicate to responsible parties unacceptable specimens and suggest remediation for future submissions.",
+        "Identify appropriate methods of specimen collection, preservation, or transport.",
+        "Supervise subordinate laboratory staff.",
+        "Develop and implement training programs for trainees, medical students, resident physicians or post-doctoral fellows.",
+        "Recognize and report abnormalities in the color, size, shape, composition, or pattern of cells.",
+        "Communicate test results or technical information to patients, physicians, family members, or researchers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +130,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65% selected “None” (n=20, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 29-2011.01; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2011.01",
+        "locator": "evidence/onet-31.0/occupations/29-2011.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

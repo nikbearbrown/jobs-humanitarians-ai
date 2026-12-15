@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect repairs to transportation vehicles or equipment to ensure that repair work was performed properly.",
+        "Inspect vehicles or equipment to ensure compliance with rules, standards, or regulations.",
+        "Investigate complaints regarding safety violations.",
+        "Inspect vehicles or other equipment for evidence of abuse, damage, or mechanical malfunction.",
+        "Issue notices and recommend corrective actions when infractions or problems are found.",
+        "Conduct vehicle or transportation equipment tests, using diagnostic equipment.",
+        "Conduct remote inspections of motor vehicles, using handheld controllers and remotely directed vehicle inspection devices.",
+        "Attach onboard diagnostics (OBD) scanner cables to vehicles to conduct emissions inspections.",
+        "Investigate incidents or violations, such as delays, accidents, and equipment failures.",
+        "Prepare reports on investigations or inspections and actions taken.",
+        "Examine carrier operating rules, employee qualification guidelines, or carrier training and testing programs for compliance with regulations or safety standards.",
+        "Conduct visual inspections of emission control equipment and smoke emitted from gasoline or diesel vehicles.",
+        "Negotiate with authorities, such as local government officials, to eliminate hazards along transportation routes.",
+        "Identify modifications to engines, fuel systems, emissions control equipment, or other vehicle systems to determine the impact of modifications on inspection procedures or conclusions.",
+        "Review commercial vehicle logs, shipping papers, or driver and equipment records to detect any problems or to ensure compliance with regulations.",
+        "Identify emissions testing procedures and standards appropriate for the age and technology of vehicles.",
+        "Compare emissions findings with applicable emissions standards.",
+        "Investigate and make recommendations on carrier requests for waiver of federal standards.",
+        "Perform low-pressure fuel evaluative tests (LPFET) to test for harmful emissions from vehicles without onboard diagnostics (OBD) equipment.",
+        "Evaluate new methods of packaging, testing, shipping, or transporting hazardous materials to ensure adequate public safety protection."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-6051.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.78% selected “High School Diploma or the equivalent (such as a GED)” (n=19, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-6051.07; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-6051.07",
+        "locator": "evidence/onet-31.0/occupations/53-6051.07.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-6051.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

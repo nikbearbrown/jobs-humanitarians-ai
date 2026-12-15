@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Write descriptions of the property being appraised.",
+        "Determine the appropriate type of valuation to make, such as fair market, replacement, or liquidation, based on the needs of the property owner.",
+        "Document physical characteristics of property such as measurements, quality, and design.",
+        "Calculate the value of property based on comparisons to recent sales, estimated cost to reproduce, and anticipated property income streams.",
+        "Locate and record data on sales of comparable property using specialized software, internet searches, or personal records.",
+        "Write and submit appraisal reports for property, such as jewelry, art, antiques, collectibles, and equipment.",
+        "Inspect personal or business property.",
+        "Create and maintain a database of completed appraisals.",
+        "Take photographs of property.",
+        "Verify that property matches legal descriptions or certifications.",
+        "Update appraisals when property has been improved, damaged, or has otherwise changed.",
+        "Testify in court as to the value of a piece of tangible property.",
+        "Forecast the value of property.",
+        "Recommend loan amounts based on the value of property being used as collateral."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2022.00",
+        "locator": "evidence/onet-31.0/occupations/13-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

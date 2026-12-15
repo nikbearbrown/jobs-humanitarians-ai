@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze and interpret statistical data to identify significant differences in relationships among sources of information.",
+        "Evaluate the statistical methods and procedures used to obtain data to ensure validity, applicability, efficiency, and accuracy.",
+        "Report results of statistical analyses, including information in the form of graphs, charts, and tables.",
+        "Determine whether statistical methods are appropriate, based on user needs or research questions of interest.",
+        "Prepare data for processing by organizing information, checking for inaccuracies, and adjusting and weighting the raw data.",
+        "Develop and test experimental designs, sampling techniques, and analytical methods.",
+        "Identify relationships and trends in data, as well as any factors that could affect the results of research.",
+        "Present statistical and nonstatistical results, using charts, bullets, and graphs, in meetings or conferences to audiences such as clients, peers, and students.",
+        "Design research projects that apply valid scientific techniques, and use information obtained from baselines or historical data to structure uncompromised and efficient analyses.",
+        "Adapt statistical methods to solve specific problems in many fields, such as economics, biology, and engineering.",
+        "Evaluate sources of information to determine any limitations, in terms of reliability or usability.",
+        "Process large amounts of data for statistical modeling and graphic analysis, using computers.",
+        "Develop software applications or programming for statistical modeling and graphic analysis.",
+        "Report results of statistical analyses in peer-reviewed papers and technical manuals.",
+        "Plan data collection methods for specific projects, and determine the types and sizes of sample groups to be used.",
+        "Apply sampling techniques, or use complete enumeration bases to determine and define groups to be surveyed.",
+        "Examine theories, such as those of probability and inference, to discover mathematical bases for new or improved methods of obtaining and evaluating numerical data.",
+        "Supervise and provide instructions for workers collecting and tabulating data.",
+        "Prepare and structure data warehouses for storing data."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.9% selected “Master's Degree” (n=21, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-2041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2041.00",
+        "locator": "evidence/onet-31.0/occupations/15-2041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

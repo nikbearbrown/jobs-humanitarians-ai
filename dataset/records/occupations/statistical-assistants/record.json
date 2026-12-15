@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Compute and analyze data, using statistical formulas and computers or calculators.",
+        "File data and related information, and maintain and update databases.",
+        "Compile reports, charts, or graphs that describe and interpret findings of analyses.",
+        "Check source data to verify completeness and accuracy.",
+        "Participate in the publication of data or information.",
+        "Compile statistics from source materials, such as production or sales records, quality-control or test records, time sheets, or survey sheets.",
+        "Enter data into computers for use in analyses or reports.",
+        "Discuss data presentation requirements with clients.",
+        "Write code for statistical applications.",
+        "Select statistical tests for analyzing data.",
+        "Present results of statistical analyses to stakeholders.",
+        "Check survey responses for errors, such as the use of pens instead of pencils, and set aside response forms that cannot be used.",
+        "Organize paperwork, such as survey forms or reports, for distribution or analysis.",
+        "Code data prior to computer entry, using lists of codes.",
+        "Send out surveys.",
+        "Interview people and keep track of their responses."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-9111.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-9111.00",
+        "locator": "evidence/onet-31.0/occupations/43-9111.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-9111.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

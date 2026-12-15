@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Consult with clients after sales or contract signings to resolve problems and provide ongoing support.",
+        "Answer customers' questions about services, prices, availability, or credit terms.",
+        "Develop sales presentations or proposals to explain service specifications.",
+        "Create forms or agreements to complete sales.",
+        "Contact prospective or existing customers to discuss how services can meet their needs.",
+        "Negotiate prices or terms of sales or service agreements.",
+        "Quote prices, credit terms, contract terms, or fulfillment dates for services.",
+        "Maintain customer records using automated systems.",
+        "Identify prospective customers using business directories, leads from clients, or information from conferences or trade shows.",
+        "Inform customers of contracts or other information pertaining to purchased services.",
+        "Emphasize or recommend service features based on knowledge of customers' needs and vendor capabilities and limitations.",
+        "Distribute promotional materials at meetings, conferences, or trade shows.",
+        "Monitor market conditions, innovations, and competitors' services, prices, and sales.",
+        "Compute and compare costs of services.",
+        "Attend sales or trade meetings or read related publications to obtain information about market conditions, business trends, regulations, or industry developments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-3091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-3091.00",
+        "locator": "evidence/onet-31.0/occupations/41-3091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-3091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

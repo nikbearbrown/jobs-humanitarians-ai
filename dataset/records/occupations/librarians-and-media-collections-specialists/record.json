@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Search standard reference materials, including online sources and the Internet, to answer patrons' reference questions.",
+        "Analyze patrons' requests to determine needed information and assist in furnishing or locating that information.",
+        "Supervise daily library operations, budgeting, planning, and personnel activities, such as hiring, training, scheduling, and performance evaluations.",
+        "Plan and teach classes on topics such as information literacy, library instruction, and technology use.",
+        "Code, classify, and catalog books, publications, films, audio-visual aids, and other library materials, based on subject matter or standard library classification systems.",
+        "Confer with colleagues, faculty, and community members and organizations to conduct informational programs, make collection decisions, and determine library services to offer.",
+        "Review and evaluate materials, using book reviews, catalogs, faculty recommendations, and current holdings to select and order print, audio-visual, and electronic resources.",
+        "Evaluate vendor products and performance, negotiate contracts, and place orders.",
+        "Direct and train library staff in duties, such as receiving, shelving, researching, cataloging, and equipment use.",
+        "Arrange for interlibrary loans of materials not available in a particular library.",
+        "Teach library patrons basic computer skills, such as searching computerized databases.",
+        "Check books in and out of the library.",
+        "Keep up-to-date records of circulation and materials, maintain inventory, and correct cataloging errors.",
+        "Locate unusual or unique information in response to specific requests.",
+        "Explain use of library facilities, resources, equipment, and services, and provide information about library policies.",
+        "Develop, maintain, and troubleshoot information access aids, such as databases, annotated bibliographies, Web pages, electronic pathfinders, software programs, and online tutorials.",
+        "Develop library policies and procedures.",
+        "Respond to customer complaints, taking action as necessary.",
+        "Engage in professional development activities, such as taking continuing education classes and attending or participating in conferences, workshops, professional meetings, and associations.",
+        "Plan and deliver client-centered programs and services, such as special services for corporate clients, storytelling for children, newsletters, or programs for special groups.",
+        "Confer with teachers to select course materials and to determine which training aids are best suited to particular grade levels.",
+        "Represent library or institution on internal and external committees.",
+        "Maintain hardware and software, including computers, media equipment, scanners, color copiers, and color laser printers.",
+        "Evaluate materials to determine outdated or unused items to be discarded.",
+        "Compile lists of books, periodicals, articles, and audio-visual materials on particular subjects.",
+        "Train faculty and media staff on the use of software and audio-visual equipment.",
+        "Maintain inventory of audio-visual equipment.",
+        "Assemble and arrange display materials.",
+        "Troubleshoot problems with audio-visual equipment.",
+        "Set up, adjust, and operate audio-visual equipment, such as cameras, film and slide projectors, and recording equipment, for meetings, events, classes, seminars, and video conferences."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-4022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-4022.00",
+        "locator": "evidence/onet-31.0/occupations/25-4022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-4022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

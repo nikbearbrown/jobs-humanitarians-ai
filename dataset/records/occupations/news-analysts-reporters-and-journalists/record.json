@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Report news stories for publication or broadcast, describing the background and details of events.",
+        "Gather information and develop perspectives about news subjects through research, interviews, observation, and experience.",
+        "Research a story's background information to provide complete and accurate information.",
+        "Arrange interviews with people who can provide information about a story.",
+        "Establish and maintain relationships with individuals who are credible sources of information.",
+        "Investigate breaking news developments, such as disasters, crimes, or human-interest stories.",
+        "Select material most pertinent to presentation, and organize this material into appropriate formats.",
+        "Report on specialized fields such as medicine, green technology, environmental issues, science, politics, sports, arts, consumer affairs, business, religion, crime, or education.",
+        "Review and evaluate notes taken about news events to isolate pertinent facts and details.",
+        "Receive assignments or evaluate leads or tips to develop story ideas.",
+        "Check reference materials, such as books, news files, or public records, to obtain relevant facts.",
+        "Determine a published or broadcasted story's emphasis, length, and format, organizing material accordingly.",
+        "Examine news items of local, national, and international significance to determine topics to address, or obtain assignments from editorial staff members.",
+        "Take pictures or video, and process them for inclusion in a story.",
+        "Review written, audio, or video copy, and correct errors in content, grammar, or punctuation, following prescribed editorial style and formatting guidelines.",
+        "Write commentaries, columns, or scripts, using computers.",
+        "Analyze and interpret news and information received from various sources to broadcast the information.",
+        "Conduct taped or filmed interviews or narratives.",
+        "Revise work to meet editorial approval or to fit time or space requirements.",
+        "Develop ideas or material for columns or commentaries by analyzing and interpreting news, current issues, or personal experiences.",
+        "Transmit news stories or reporting information from remote locations, using equipment such as satellite phones, telephones, fax machines, or modems.",
+        "Discuss issues with editors to establish priorities or positions.",
+        "Communicate with readers, viewers, advertisers, or the general public via mail, email, or telephone.",
+        "Photograph or videotape news events.",
+        "Write online blog entries that address news developments or offer additional information, opinions, or commentary on news events.",
+        "Write columns, editorials, commentaries, or reviews that interpret events or offer opinions.",
+        "Present live or recorded commentary via broadcast media.",
+        "Coordinate and serve as an anchor on news broadcast programs.",
+        "Present news stories, and introduce in-depth videotaped segments or live transmissions from on-the-scene reporters.",
+        "Assign stories to other reporters or duties to production staff."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3023.00",
+        "locator": "evidence/onet-31.0/occupations/27-3023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

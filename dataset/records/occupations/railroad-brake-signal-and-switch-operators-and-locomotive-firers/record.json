@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Signal locomotive engineers to start or stop trains when coupling or uncoupling cars, using hand signals, lanterns, or radio communication.",
+        "Observe train signals along routes and verify their meanings for engineers.",
+        "Inspect couplings, air hoses, journal boxes, and handbrakes to ensure that they are securely fastened and functioning properly.",
+        "Raise levers to couple and uncouple cars for makeup and breakup of trains.",
+        "Pull or push track switches to reroute cars.",
+        "Observe signals from other crew members so that work activities can be coordinated.",
+        "Conduct brake tests to determine the condition of brakes on trains.",
+        "Monitor trains as they go around curves to detect dragging equipment and smoking journal boxes.",
+        "Receive oral or written instructions from yardmasters or yard conductors indicating track assignments and cars to be switched.",
+        "Inspect tracks, cars, and engines for defects and to determine service needs, sending engines and cars for repairs as necessary.",
+        "Observe tracks from left sides of locomotives to detect obstructions on tracks.",
+        "Signal other workers to set brakes and to throw track switches when switching cars from trains to way stations.",
+        "Connect air hoses to cars, using wrenches.",
+        "Record numbers of cars available, numbers of cars sent to repair stations, and types of service needed.",
+        "Make minor repairs to couplings, air hoses, and journal boxes, using hand tools.",
+        "Inspect locomotives to detect damaged or worn parts.",
+        "Operate and drive locomotives, diesel switch engines, dinkey engines, flatcars, and railcars in train yards and at industrial sites.",
+        "Monitor oil, temperature, and pressure gauges on dashboards to determine if engines are operating safely and efficiently.",
+        "Check to see that trains are equipped with supplies such as fuel, water, and sand.",
+        "Climb ladders to tops of cars to set brakes.",
+        "Set flares, flags, lanterns, or torpedoes in front and at rear of trains during emergency stops to warn oncoming trains.",
+        "Refuel and lubricate engines.",
+        "Start diesel engines to warm engines before runs.",
+        "Operate locomotives in emergency situations.",
+        "Ride atop cars that have been shunted, and turn handwheels to control speeds or stop cars at specified positions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-4022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-4022.00",
+        "locator": "evidence/onet-31.0/occupations/53-4022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-4022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

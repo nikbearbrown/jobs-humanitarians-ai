@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Listen and provide emotional support and encouragement to psychiatric patients.",
+        "Provide patients with cognitive, intellectual, or developmental disabilities with routine physical, emotional, psychological, or rehabilitation care under the direction of nursing or medical staff.",
+        "Complete physical checks and monitor patients to detect unusual or harmful behavior and report observations to professional staff.",
+        "Restrain or aid patients as necessary to prevent injury.",
+        "Work as part of a team that may include psychiatrists, psychologists, psychiatric nurses, or social workers.",
+        "Record and maintain patient information, such as vital signs, eating habits, behavior, progress notes, treatments, or discharge plans.",
+        "Maintain patients' restrictions to assigned areas.",
+        "Organize, supervise, or encourage patient participation in social, educational, or recreational activities.",
+        "Provide patients with assistance in bathing, dressing, or grooming, demonstrating these skills as necessary.",
+        "Aid patients in becoming accustomed to hospital routines.",
+        "Serve meals or feed patients needing assistance or persuasion.",
+        "Clean and disinfect rooms and furnishings to maintain a safe and orderly environment.",
+        "Complete administrative tasks, such as entering orders into computer, answering telephone calls, or maintaining medical or facility information.",
+        "Accompany patients to and from wards for medical or dental treatments, shopping trips, or religious or recreational events.",
+        "Participate in recreational activities with patients, including card games, sports, or television viewing.",
+        "Perform nursing duties, such as administering medications, measuring vital signs, collecting specimens, or drawing blood samples.",
+        "Interview patients upon admission and record information."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-1133.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-1133.00",
+        "locator": "evidence/onet-31.0/occupations/31-1133.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-1133.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

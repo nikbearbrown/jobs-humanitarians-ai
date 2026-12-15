@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Receive payment or obtain credit authorization.",
+        "Assist customers, such as responding to customer complaints and updating them about back-ordered parts.",
+        "Fill customer orders from stock, and place orders when requested items are out of stock.",
+        "Receive and fill telephone orders for parts.",
+        "Locate and label parts, and maintain inventory of stock.",
+        "Prepare sales slips or sales contracts.",
+        "Read catalogs, microfiche viewers, or computer displays to determine replacement part stock numbers and prices.",
+        "Determine replacement parts required, according to inspections of old parts, customer requests, or customers' descriptions of malfunctions.",
+        "Examine returned parts for defects, and exchange defective parts or refund money.",
+        "Manage shipments by researching shipping methods or costs and tracking packages.",
+        "Mark and store parts in stockrooms, according to prearranged systems.",
+        "Maintain and clean work and inventory areas.",
+        "Place new merchandise on display.",
+        "Advise customers on substitution or modification of parts when identical replacements are not available.",
+        "Discuss use and features of various parts, based on knowledge of machines or equipment.",
+        "Demonstrate equipment to customers, and explain functioning of equipment.",
+        "Measure parts, using precision measuring instruments, to determine whether similar parts may be machined to required sizes.",
+        "Pick up and deliver parts.",
+        "Repair parts or equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +119,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 50.31% selected “Over 1 year, up to and including 2 years” (n=15, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 41-2022.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-2022.00",
+        "locator": "evidence/onet-31.0/occupations/41-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

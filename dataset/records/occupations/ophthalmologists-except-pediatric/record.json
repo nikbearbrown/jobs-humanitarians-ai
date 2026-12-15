@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform comprehensive examinations of the visual system to determine the nature or extent of ocular disorders.",
+        "Diagnose or treat injuries, disorders, or diseases of the eye and eye structures including the cornea, sclera, conjunctiva, or eyelids.",
+        "Provide or direct the provision of postoperative care.",
+        "Develop or implement plans and procedures for ophthalmologic services.",
+        "Prescribe or administer topical or systemic medications to treat ophthalmic conditions and to manage pain.",
+        "Develop treatment plans based on patients' histories and goals, the nature and severity of disorders, and treatment risks and benefits.",
+        "Perform ophthalmic surgeries such as cataract, glaucoma, refractive, corneal, vitro-retinal, eye muscle, or oculoplastic surgeries.",
+        "Educate patients about maintenance and promotion of healthy vision.",
+        "Document or evaluate patients' medical histories.",
+        "Perform, order, or interpret the results of diagnostic or clinical tests.",
+        "Provide ophthalmic consultation to other medical professionals.",
+        "Refer patients for more specialized treatments when conditions exceed the experience, expertise, or scope of practice of practitioner.",
+        "Perform laser surgeries to alter, remove, reshape, or replace ocular tissue.",
+        "Collaborate with multidisciplinary teams of health professionals to provide optimal patient care.",
+        "Prescribe corrective lenses such as glasses or contact lenses.",
+        "Prescribe ophthalmologic treatments or therapies such as chemotherapy, cryotherapy, or low vision therapy.",
+        "Instruct interns, residents, or others in ophthalmologic procedures and techniques.",
+        "Conduct clinical or laboratory-based research in ophthalmology."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1241.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1241.00",
+        "locator": "evidence/onet-31.0/occupations/29-1241.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1241.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

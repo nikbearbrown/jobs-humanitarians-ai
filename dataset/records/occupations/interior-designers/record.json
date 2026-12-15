@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design plans to be safe and to be compliant with the American Disabilities Act (ADA).",
+        "Use computer-aided drafting (CAD) and related software to produce construction documents.",
+        "Research health and safety code requirements to inform design.",
+        "Confer with client to determine factors affecting planning of interior environments, such as budget, architectural preferences, purpose, and function.",
+        "Advise client on interior design factors, such as space planning, layout and use of furnishings or equipment, and color coordination.",
+        "Coordinate with other professionals, such as contractors, architects, engineers, and plumbers, to ensure job success.",
+        "Review and detail shop drawings for construction plans.",
+        "Inspect construction work on site to ensure its adherence to the design plans.",
+        "Render design ideas in form of paste-ups or drawings.",
+        "Subcontract fabrication, installation, and arrangement of carpeting, fixtures, accessories, draperies, paint and wall coverings, art work, furniture, and related items.",
+        "Select or design, and purchase furnishings, art work, and accessories.",
+        "Estimate material requirements and costs, and present design to client for approval.",
+        "Research and explore the use of new materials, technologies, and products to incorporate into designs.",
+        "Design spaces to be environmentally friendly, using sustainable, recycled materials when feasible.",
+        "Formulate environmental plan to be practical, esthetic, and conducive to intended purposes, such as raising productivity or selling merchandise.",
+        "Plan and design interior environments for boats, planes, buses, trains, and other enclosed spaces."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-1025.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 84% selected “Bachelor's Degree” (n=25, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-1025.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-1025.00",
+        "locator": "evidence/onet-31.0/occupations/27-1025.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-1025.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

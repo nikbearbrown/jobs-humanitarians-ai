@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate telephone switchboard to answer, screen, or forward calls, providing information, taking messages, or scheduling appointments.",
+        "Greet persons entering establishment, determine nature and purpose of visit, and direct or escort them to specific destinations.",
+        "Receive payment and record receipts for services.",
+        "Schedule appointments and maintain and update appointment calendars.",
+        "Transmit information or documents to customers, using computer, mail, or facsimile machine.",
+        "Hear and resolve complaints from customers or the public.",
+        "File and maintain records.",
+        "Provide information about establishment, such as location of departments or offices, employees within the organization, or services provided.",
+        "Perform administrative support tasks, such as proofreading, transcribing handwritten information, or operating calculators or computers to work with pay records, invoices, balance sheets, or other documents.",
+        "Collect, sort, distribute, or prepare mail, messages, or courier deliveries.",
+        "Perform duties, such as taking care of plants or straightening magazines to maintain lobby or reception area.",
+        "Analyze data to determine answers to questions from customers or members of the public.",
+        "Calculate and quote rates for tours, stocks, insurance policies, or other products or services.",
+        "Keep a current record of staff members' whereabouts and availability.",
+        "Schedule space or equipment for special programs and prepare lists of participants.",
+        "Process and prepare memos, correspondence, travel vouchers, or other documents.",
+        "Enroll individuals to participate in programs and notify them of their acceptance.",
+        "Take orders for merchandise or materials and send them to the proper departments to be filled."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4171.00",
+        "locator": "evidence/onet-31.0/occupations/43-4171.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

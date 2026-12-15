@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Record and review patient medical histories.",
+        "Feel and visually examine gums for sores and signs of disease.",
+        "Examine gums, using probes, to locate periodontal recessed gums and signs of gum disease.",
+        "Clean calcareous deposits, accretions, and stains from teeth and beneath margins of gums, using dental instruments.",
+        "Provide clinical services or health education to improve and maintain the oral health of patients or the general public.",
+        "Chart conditions of decay and disease for diagnosis and treatment by dentist.",
+        "Expose and develop x-ray film.",
+        "Attend continuing education courses to maintain or update skills.",
+        "Apply fluorides or other cavity preventing agents to arrest dental decay.",
+        "Maintain dental equipment and sharpen and sterilize dental instruments.",
+        "Maintain patient recall system.",
+        "Feel lymph nodes under patient's chin to detect swelling or tenderness that could indicate presence of oral cancer.",
+        "Administer local anesthetic agents.",
+        "Remove excess cement from coronal surfaces of teeth.",
+        "Conduct dental health clinics for community groups to augment services of dentist.",
+        "Make impressions for study casts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1292.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75.18% selected “Associate's Degree or other 2-year degree” (n=19, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1292.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1292.00",
+        "locator": "evidence/onet-31.0/occupations/29-1292.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1292.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

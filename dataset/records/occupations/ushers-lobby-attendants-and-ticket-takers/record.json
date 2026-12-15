@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Sell or collect admission tickets, passes, or facility memberships from patrons at entertainment events.",
+        "Clean facilities.",
+        "Provide assistance with patrons' special needs, such as helping those with wheelchairs.",
+        "Maintain order and ensure adherence to safety rules.",
+        "Examine tickets or passes to verify authenticity, using criteria such as color or date issued.",
+        "Refuse admittance to undesirable persons or persons without tickets or passes.",
+        "Guide patrons to exits or provide other instructions or assistance in case of emergency.",
+        "Greet patrons attending entertainment events.",
+        "Search for lost articles or for parents of lost children.",
+        "Settle seating disputes or help solve other customer concerns.",
+        "Assist patrons by giving directions to points in or outside of the facility or providing information about local attractions.",
+        "Operate refreshment stands during intermission or obtain refreshments for press box patrons during performances.",
+        "Verify credentials of patrons desiring entrance into press box and permit only authorized persons to enter.",
+        "Count and record number of tickets collected.",
+        "Lead tours and answer visitors' questions about the exhibits.",
+        "Manage inventory or sale of artist merchandise.",
+        "Assist patrons in finding seats, lighting the way with flashlights, if necessary.",
+        "Schedule or manage staff, such as volunteer usher corps.",
+        "Page individuals wanted at the box office.",
+        "Manage informational kiosks or displays of event signs or posters.",
+        "Give door checks to patrons who are temporarily leaving establishments.",
+        "Work with others to change advertising displays.",
+        "Distribute programs to patrons."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +123,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75.32% selected “None” (n=21, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 39-3031.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-3031.00",
+        "locator": "evidence/onet-31.0/occupations/39-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

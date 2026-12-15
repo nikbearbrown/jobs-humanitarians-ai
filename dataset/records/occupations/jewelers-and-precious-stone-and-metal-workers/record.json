@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean and polish metal items and jewelry pieces, using jewelers' tools, polishing wheels, and chemical baths.",
+        "Smooth soldered joints and rough spots, using hand files and emery paper, and polish smoothed areas with polishing wheels or buffing wire.",
+        "Create jewelry from materials such as gold, silver, platinum, and precious or semiprecious stones.",
+        "Cut and file pieces of jewelry such as rings, brooches, bracelets, and lockets.",
+        "Examine assembled or finished products to ensure conformance to specifications, using magnifying glasses or precision measuring instruments.",
+        "Make repairs, such as enlarging or reducing ring sizes, soldering pieces of jewelry together, and replacing broken clasps and mountings.",
+        "Compute costs of labor and materials to determine production costs of products and articles.",
+        "Position stones and metal pieces, and set, mount, and secure items in place, using setting and hand tools.",
+        "Grade stones based on their color, perfection, and quality of cut.",
+        "Select and acquire metals and gems for designs.",
+        "Shape and straighten damaged or twisted articles by hand or using pliers.",
+        "Create new jewelry designs and modify existing designs, using computers as necessary.",
+        "Plate articles such as jewelry pieces and watch dials, using silver, gold, nickel, or other metals.",
+        "Record the weights and processing times of finished pieces.",
+        "Construct preliminary models of wax, metal, clay, or plaster, and form sample castings in molds.",
+        "Write or modify design specifications such as the metal contents and weights of items.",
+        "Soften metal to be used in designs by heating it with a gas torch and shape it, using hammers and dies.",
+        "Pierce and cut open designs in ornamentation, using hand drills and scroll saws.",
+        "Research and analyze reference materials, and consult with interested parties to develop new products or modify existing designs.",
+        "Mark, engrave, or emboss designs on metal pieces such as castings, wire, or jewelry, following specifications.",
+        "Pour molten metal alloys or other materials into molds to cast models of jewelry.",
+        "Buy and sell jewelry, or serve as agents between buyers and sellers.",
+        "Determine appraised values of diamonds and other gemstones based on price guides, market fluctuations, and stone grades and rarity.",
+        "Lay out designs on metal stock, and cut along markings to fabricate pieces used to cast metal molds.",
+        "Design and fabricate molds, models, and machine accessories, and modify hand tools used to cast metal and jewelry pieces.",
+        "Cut designs in molds or other materials to be used as models in the fabrication of metal and jewelry products.",
+        "Rout out locations where parts are to be joined to items, using routing machines.",
+        "Weigh, mix, and melt metal alloys or materials needed for jewelry models.",
+        "Anneal precious metal objects such as coffeepots, tea sets, and trays in gas ovens for prescribed times to soften metal for reworking.",
+        "Rotate molds to distribute alloys and to prevent formation of air pockets."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9071.00",
+        "locator": "evidence/onet-31.0/occupations/51-9071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

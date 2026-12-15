@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Receive and mark baggage by completing and attaching claim checks.",
+        "Greet incoming guests and escort them to their rooms.",
+        "Transport guests about premises and local areas, or arrange for transportation.",
+        "Maintain clean lobbies or entrance areas for travelers or guests.",
+        "Transfer luggage, trunks, and packages to and from rooms, loading areas, vehicles, or transportation terminals, by hand or using baggage carts.",
+        "Supply guests or travelers with directions, travel information, and other information, such as available services and points of interest.",
+        "Explain the operation of room features, such as locks, ventilation systems, and televisions.",
+        "Assist travelers and guests with disabilities.",
+        "Deliver messages and room service orders, and run errands for guests.",
+        "Pick up and return items for laundry and valet service.",
+        "Act as part of the security team at transportation terminals, hotels, or similar establishments.",
+        "Compute and complete charge slips for services rendered and maintain records.",
+        "Page guests in hotel lobbies, dining rooms, or other areas.",
+        "Set up conference rooms, display tables, racks, or shelves, and arrange merchandise displays for sales personnel.",
+        "Inspect guests' rooms to ensure that they are adequately stocked, orderly, and comfortable.",
+        "Complete baggage insurance forms.",
+        "Arrange for shipments of baggage, express mail, and parcels by providing weighing and billing services."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-6011.00",
+        "locator": "evidence/onet-31.0/occupations/39-6011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

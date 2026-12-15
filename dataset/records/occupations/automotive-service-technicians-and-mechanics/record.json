@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Follow checklists to ensure all important parts are examined, including belts, hoses, steering systems, spark plugs, brake and fuel systems, wheel bearings, and other potentially troublesome areas.",
+        "Test and adjust repaired systems to meet manufacturers' performance specifications.",
+        "Perform routine and scheduled maintenance services, such as oil changes, lubrications, and tune-ups.",
+        "Inspect vehicles for damage and record findings so that necessary repairs can be made.",
+        "Align wheels, axles, frames, torsion bars, and steering mechanisms of automobiles, using special alignment equipment and wheel-balancing machines.",
+        "Repair, reline, replace, and adjust brakes.",
+        "Repair, replace, or adjust defective fuel injectors, carburetor parts, and gasoline filters.",
+        "Align vehicles' front ends.",
+        "Repair and service air conditioning, heating, engine cooling, and electrical systems.",
+        "Review work orders and discuss work with supervisors.",
+        "Troubleshoot fuel, ignition, and emissions control systems, using electronic testing equipment.",
+        "Test drive vehicles and test components and systems, using equipment such as infrared engine analyzers, compression gauges, and computerized diagnostic devices.",
+        "Confer with customers to obtain descriptions of vehicle problems and to discuss work to be performed and future repair requirements.",
+        "Test electronic computer components in automobiles to ensure proper operation.",
+        "Maintain cleanliness of work area.",
+        "Overhaul or replace carburetors, blowers, generators, distributors, starters, and pumps.",
+        "Tune automobile engines to ensure proper and efficient functioning.",
+        "Repair or replace parts such as pistons, rods, gears, valves, and bearings.",
+        "Diagnose and replace or repair engine management systems or related sensors for flexible fuel vehicles (FFVs) with ignition timing, fuel rate, alcohol concentration, or air-to-fuel ratio malfunctions.",
+        "Tear down, repair, and rebuild faulty assemblies, such as power systems, steering systems, and linkages.",
+        "Plan work procedures, using charts, technical manuals, and experience.",
+        "Disassemble units and inspect parts for wear, using micrometers, calipers, and gauges.",
+        "Change spark plugs, fuel filters, air filters, and batteries in hybrid electric vehicles.",
+        "Rewire ignition systems, lights, and instrument panels.",
+        "Install, adjust, or repair hydraulic or electromagnetic automatic lift mechanisms used to raise and lower automobile windows, seats, and tops.",
+        "Estimate costs of vehicle repair.",
+        "Conduct visual inspections of compressed natural gas fuel systems to identify cracks, gouges, abrasions, discoloration, broken fibers, loose brackets, damaged gaskets, or other problems.",
+        "Repair or rebuild transmissions.",
+        "Rebuild parts, such as crankshafts and cylinder blocks.",
+        "Retrofit vehicle fuel systems with aftermarket products, such as vapor transfer devices, evaporation control devices, swirlers, lean burn devices, and friction reduction devices, to enhance combustion and fuel efficiency."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-3023.00",
+        "locator": "evidence/onet-31.0/occupations/49-3023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

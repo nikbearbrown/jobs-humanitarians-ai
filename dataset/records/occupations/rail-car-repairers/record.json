@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Record conditions of cars, and repair and maintenance work performed or to be performed.",
+        "Inspect components such as bearings, seals, gaskets, wheels, and coupler assemblies to determine if repairs are needed.",
+        "Repair or replace defective or worn parts such as bearings, pistons, and gears, using hand tools, torque wrenches, power tools, and welding equipment.",
+        "Inspect the interior and exterior of rail cars coming into rail yards to identify defects and to determine the extent of wear and damage.",
+        "Remove locomotives, car mechanical units, or other components, using pneumatic hoists and jacks, pinch bars, hand tools, and cutting torches.",
+        "Test units for operability before and after repairs.",
+        "Adjust repaired or replaced units as needed to ensure proper operation.",
+        "Repair, fabricate, and install steel or wood fittings, using blueprints, shop sketches, and instruction manuals.",
+        "Perform scheduled maintenance, and clean units and components.",
+        "Examine car roofs for wear and damage, and repair defective sections, using roofing material, cement, nails, and waterproof paint.",
+        "Paint car exteriors, interiors, and fixtures.",
+        "Repair and maintain electrical and electronic controls for propulsion and braking systems.",
+        "Disassemble units such as water pumps, control valves, and compressors so that repairs can be made.",
+        "Measure diameters of axle wheel seats, using micrometers, and mark dimensions on axles so that wheels can be bored to specified dimensions.",
+        "Test electrical systems of cars by operating systems and using testing equipment such as ammeters.",
+        "Replace defective wiring and insulation, and tighten electrical connections, using hand tools.",
+        "Install and repair interior flooring, fixtures, walls, plumbing, steps, and platforms.",
+        "Repair window sash frames, attach weather stripping and channels to frames, and replace window glass, using hand tools.",
+        "Align car sides for installation of car ends and crossties, using width gauges, turnbuckles, and wrenches.",
+        "Repair car upholstery."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-3043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.41% selected “High School Diploma or the equivalent (such as a GED)” (n=22, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-3043.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-3043.00",
+        "locator": "evidence/onet-31.0/occupations/49-3043.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-3043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read and interpret blueprints, technical drawings, schematics, or computer-generated reports.",
+        "Research, design, evaluate, install, operate, or maintain mechanical products, equipment, systems or processes to meet requirements.",
+        "Specify system components or direct modification of products to ensure conformance with engineering design, performance specifications, or environmental regulations.",
+        "Confer with engineers or other personnel to implement operating procedures, resolve system malfunctions, or provide technical information.",
+        "Investigate equipment failures or difficulties to diagnose faulty operation and recommend remedial actions.",
+        "Recommend design modifications to eliminate machine or system malfunctions.",
+        "Research and analyze customer design proposals, specifications, manuals, or other data to evaluate the feasibility, cost, or maintenance requirements of designs or applications.",
+        "Provide technical customer service.",
+        "Oversee installation, operation, maintenance, or repair to ensure that machines or equipment are installed and functioning according to specifications.",
+        "Assist drafters in developing the structural design of products, using drafting tools or computer-assisted drafting equipment or software.",
+        "Conduct research that tests or analyzes the feasibility, design, operation, or performance of equipment, components, or systems.",
+        "Develop or test models of alternate designs or processing methods to assess feasibility, sustainability, operating condition effects, potential new applications, or necessity of modification.",
+        "Provide feedback to design engineers on customer problems or needs.",
+        "Write performance requirements for product development or engineering projects.",
+        "Estimate costs or submit bids for engineering, construction, or extraction projects.",
+        "Develop, coordinate, or monitor all aspects of production, including selection of manufacturing methods, fabrication, or operation of product designs.",
+        "Design integrated mechanical or alternative systems, such as mechanical cooling systems with natural ventilation systems, to improve energy efficiency.",
+        "Calculate energy losses for buildings, using equipment such as computers, combustion analyzers, or pressure gauges.",
+        "Recommend the use of utility or energy services that minimize carbon footprints.",
+        "Perform personnel functions, such as supervision of production workers, technicians, technologists, or other engineers.",
+        "Apply engineering principles or practices to emerging fields, such as robotics, waste management, or biomedical engineering.",
+        "Direct the installation, operation, maintenance, or repair of renewable energy equipment, such as heating, ventilating, and air conditioning (HVAC) or water systems.",
+        "Select or install combined heat units, power units, cogeneration equipment, or trigeneration equipment that reduces energy use or pollution.",
+        "Evaluate mechanical designs or prototypes for energy performance or environmental impact.",
+        "Study industrial processes to maximize the efficiency of equipment applications, including equipment placement.",
+        "Design test control apparatus or equipment or develop procedures for testing products.",
+        "Establish or coordinate the maintenance or safety procedures, service schedule, or supply of materials required to maintain machines or equipment in the prescribed condition.",
+        "Solicit new business."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +117,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.29% selected “Bachelor's Degree” (n=24, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2141.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +147,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2141.00",
+        "locator": "evidence/onet-31.0/occupations/17-2141.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +175,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

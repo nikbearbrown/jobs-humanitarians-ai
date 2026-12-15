@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Consult with customers to determine objectives and requirements for events, such as meetings, conferences, and conventions.",
+        "Review event bills for accuracy and approve payment.",
+        "Coordinate services for events, such as accommodation and transportation for participants, facilities, catering, signage, displays, special needs requirements, printing and event security.",
+        "Arrange the availability of audio-visual equipment, transportation, displays, and other event needs.",
+        "Confer with staff at a chosen event site to coordinate details.",
+        "Inspect event facilities to ensure that they conform to customer requirements.",
+        "Maintain records of event aspects, including financial details.",
+        "Monitor event activities to ensure compliance with applicable regulations and laws, satisfaction of participants, and resolution of any problems that arise.",
+        "Negotiate contracts with such service providers and suppliers as hotels, convention centers, and speakers.",
+        "Evaluate and select providers of services according to customer requirements.",
+        "Plan and develop programs, agendas, budgets, and services according to customer requirements.",
+        "Hire, train, and supervise volunteers and support staff required for events.",
+        "Conduct post-event evaluations to determine how future events could be improved.",
+        "Direct administrative details, such as financial operations, dissemination of promotional materials, and responses to inquiries.",
+        "Meet with sponsors and organizing committees to plan scope and format of events, to establish and monitor budgets, or to review administrative procedures and event progress.",
+        "Read trade publications, attend seminars, and consult with other meeting professionals to keep abreast of meeting management standards and trends.",
+        "Organize registration of event participants.",
+        "Develop event topics and choose featured speakers.",
+        "Promote conference, convention and trades show services by performing tasks such as meeting with professional and trade associations, and producing brochures and other publications.",
+        "Design and implement efforts to publicize events and promote sponsorships.",
+        "Obtain permits from fire and health departments to erect displays and exhibits and serve food at events."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +121,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 51.71% selected “Over 1 year, up to and including 2 years” (n=24, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 13-1121.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1121.00",
+        "locator": "evidence/onet-31.0/occupations/13-1121.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

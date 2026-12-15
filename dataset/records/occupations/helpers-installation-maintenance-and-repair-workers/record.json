@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Install or replace machinery, equipment, and new or replacement parts and instruments, using hand or power tools.",
+        "Examine and test machinery, equipment, components, and parts for defects to ensure proper functioning.",
+        "Tend and observe equipment and machinery to verify efficient and safe operation.",
+        "Adjust, connect, or disconnect wiring, piping, tubing, and other parts, using hand or power tools.",
+        "Clean or lubricate vehicles, machinery, equipment, instruments, tools, work areas, and other objects, using hand tools, power tools, and cleaning equipment.",
+        "Hold or supply tools, parts, equipment, and supplies for other workers.",
+        "Diagnose electrical problems and install and rewire electrical components.",
+        "Disassemble broken or defective equipment to facilitate repair and reassemble equipment when repairs are complete.",
+        "Position vehicles, machinery, equipment, physical structures, and other objects for assembly or installation, using hand tools, power tools, and moving equipment.",
+        "Transfer tools, parts, equipment, and supplies to and from work stations and other areas.",
+        "Adjust, maintain, and repair tools, equipment, and machines, and assist more skilled workers with similar tasks.",
+        "Order new parts to maintain inventory.",
+        "Apply protective materials to equipment, components, and parts to prevent defects and corrosion.",
+        "Design, weld, and fabricate parts, using blueprints or other mechanical plans.",
+        "Assemble and maintain physical structures, using hand or power tools.",
+        "Prepare work stations for use by mechanics and repairers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9098.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9098.00",
+        "locator": "evidence/onet-31.0/occupations/49-9098.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9098.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

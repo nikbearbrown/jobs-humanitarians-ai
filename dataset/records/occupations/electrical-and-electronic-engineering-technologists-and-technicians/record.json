@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Review electrical engineering plans to ensure adherence to design specifications and compliance with applicable electrical codes and standards.",
+        "Read blueprints, wiring diagrams, schematic drawings, or engineering instructions for assembling electronics units, applying knowledge of electronic theory and components.",
+        "Assemble, test, or maintain circuitry or electronic components, according to engineering instructions, technical manuals, or knowledge of electronics, using hand or power tools.",
+        "Maintain system logs or manuals to document testing or operation of equipment.",
+        "Modify, maintain, or repair electronics equipment or systems to ensure proper functioning.",
+        "Compile and maintain records documenting engineering schematics, installed equipment, installation or operational problems, resources used, repairs, or corrective action performed.",
+        "Identify and resolve equipment malfunctions, working with manufacturers or field representatives as necessary to procure replacement parts.",
+        "Supervise the installation or operation of electronic equipment or systems.",
+        "Set up and operate specialized or standard test equipment to diagnose, test, or analyze the performance of electronic components, assemblies, or systems.",
+        "Calculate design specifications or cost, material, and resource estimates, and prepare project schedules and budgets.",
+        "Educate equipment operators on the proper use of equipment.",
+        "Select electronics equipment, components, or systems to meet functional specifications.",
+        "Participate in training or continuing education activities to stay abreast of engineering or industry advances.",
+        "Assemble electrical systems or prototypes, using hand tools or measuring instruments.",
+        "Review existing electrical engineering criteria to identify necessary revisions, deletions, or amendments to outdated material.",
+        "Install or maintain electrical control systems, industrial automation systems, or electrical equipment, including control circuits, variable speed drives, or programmable logic controllers.",
+        "Specify, coordinate, or conduct quality control or quality assurance programs or procedures.",
+        "Procure parts and maintain inventory and related documentation.",
+        "Produce electronics drawings or other graphics representing industrial control, instrumentation, sensors, or analog or digital telecommunications networks, using computer-aided design (CAD) software.",
+        "Design or modify engineering schematics for electrical transmission and distribution systems or for electrical installation in residential, commercial, or industrial buildings, using computer-aided design (CAD) software.",
+        "Review, develop, or prepare maintenance standards.",
+        "Replace defective components or parts, using hand tools and precision instruments.",
+        "Integrate software or hardware components, using computer, microprocessor, or control architecture.",
+        "Modify electrical prototypes, parts, assemblies, or systems to correct functional deviations.",
+        "Interpret test information to resolve design-related problems.",
+        "Research equipment or component needs, sources, competitive prices, delivery times, or ongoing operational costs.",
+        "Provide user applications or engineering support or recommendations for new or existing equipment with regard to installation, upgrades, or enhancements.",
+        "Conduct statistical studies to analyze or compare production costs for sustainable or nonsustainable designs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +128,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 58.01% selected “Over 2 years, up to and including 4 years” (n=24, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 17-3023.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +147,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3023.00",
+        "locator": "evidence/onet-31.0/occupations/17-3023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +175,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Hang ventilation tubing and ventilation curtains to ensure that the mining face area is kept properly ventilated.",
+        "Conduct methane gas checks to ensure breathing quality of air.",
+        "Check the stability of roof and rib support systems before mining face areas.",
+        "Operate mining machines to gather coal and convey it to floors or shuttle cars.",
+        "Drive machines into position at working faces.",
+        "Move controls to start and regulate movement of conveyors and to start and position drill cutters or torches.",
+        "Reposition machines to make additional holes or cuts.",
+        "Determine locations, boundaries, and depths of holes or channels to be cut.",
+        "Observe and listen to equipment operation to detect binding or stoppage of tools or other equipment malfunctions.",
+        "Repair, oil, and adjust machines, and change cutting teeth, using wrenches.",
+        "Install casings to prevent cave-ins.",
+        "Scrape or wash conveyors, using belt scrapers or belt washers, to minimize dust production.",
+        "Move levers to raise and lower hydraulic safety bars supporting roofs above machines until other workers complete framing.",
+        "Apply new technologies developed to minimize the environmental impact of coal mining.",
+        "Guide and assist crews laying track and resetting supports and blocking."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-5041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +104,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 81.27% selected “High School Diploma or the equivalent (such as a GED)” (n=29, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-5041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-5041.00",
+        "locator": "evidence/onet-31.0/occupations/47-5041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-5041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

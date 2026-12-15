@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Administer radiopharmaceuticals or radiation intravenously to detect or treat diseases, using radioisotope equipment, under direction of a physician.",
+        "Detect and map radiopharmaceuticals in patients' bodies, using a camera to produce photographic or computer images.",
+        "Process cardiac function studies, using computer.",
+        "Calculate, measure, and record radiation dosage or radiopharmaceuticals received, used, and disposed, using computer and following physician's prescription.",
+        "Record and process results of procedures.",
+        "Produce a computer-generated or film image for interpretation by a physician.",
+        "Prepare stock radiopharmaceuticals, adhering to safety standards that minimize radiation exposure to workers and patients.",
+        "Explain test procedures and safety precautions to patients and provide them with assistance during test procedures.",
+        "Perform quality control checks on laboratory equipment or cameras.",
+        "Dispose of radioactive materials and store radiopharmaceuticals, following radiation safety procedures.",
+        "Gather information on patients' illnesses and medical history to guide the choice of diagnostic procedures for therapy.",
+        "Maintain and calibrate radioisotope and laboratory equipment.",
+        "Measure glandular activity, blood volume, red cell survival, or radioactivity of patient, using scanners, Geiger counters, scintillometers, or other laboratory equipment.",
+        "Train or supervise student or subordinate nuclear medicine technologists.",
+        "Position radiation fields, radiation beams, and patient to allow for most effective treatment of patient's disease, using computer.",
+        "Add radioactive substances to biological specimens, such as blood, urine, or feces, to determine therapeutic drug or hormone levels.",
+        "Develop treatment procedures for nuclear medicine treatment programs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2033.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 62.63% selected “Associate's Degree or other 2-year degree” (n=46, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-2033.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2033.00",
+        "locator": "evidence/onet-31.0/occupations/29-2033.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2033.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

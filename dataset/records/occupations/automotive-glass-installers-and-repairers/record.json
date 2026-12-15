@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Select appropriate tools, safety equipment, and parts, according to job requirements.",
+        "Prime all scratches on pinchwelds with primer and allow to dry.",
+        "Remove all dirt, foreign matter, and loose glass from damaged areas, apply primer along windshield or window edges, and allow primer to dry.",
+        "Check for and remove moisture or contamination in damaged areas and keep areas dry until repairs are complete.",
+        "Apply a bead of urethane around the perimeter of each pinchweld and dress the remaining urethane on the pinchwelds so that it is of uniform level and thickness.",
+        "Obtain windshields or windows for specific automobile makes and models from stock and examine them for defects prior to installation.",
+        "Install, repair, or replace safety glass and related materials, such as back glass heating elements, on vehicles or equipment.",
+        "Install replacement glass in vehicles.",
+        "Allow all glass parts installed with urethane ample time to cure, taking temperature and humidity into account.",
+        "Replace all moldings, clips, windshield wipers, or other parts that were removed prior to glass replacement or repair.",
+        "Remove broken or damaged glass windshields or window glass from motor vehicles, using hand tools to remove screws from frames holding glass.",
+        "Replace or adjust motorized or manual window-raising mechanisms.",
+        "Remove moldings, clips, windshield wipers, screws, bolts, and inside A-pillar moldings and lower headliners in preparation for installation or repair work.",
+        "Install new foam dams on pinchwelds, if required.",
+        "Install rubber channeling strips around edges of glass or frames to weatherproof windows or to prevent rattling.",
+        "Cut flat safety glass according to specified patterns or perform precision pattern making and glass cutting to custom fit replacement windows.",
+        "Hold cut or uneven edges of glass against automated abrasive belts to shape or smooth edges.",
+        "Cool or warm glass in the event of temperature extremes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-3022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 89.5% selected “High School Diploma or the equivalent (such as a GED)” (n=17, 07/2014). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-3022.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-3022.00",
+        "locator": "evidence/onet-31.0/occupations/49-3022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-3022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

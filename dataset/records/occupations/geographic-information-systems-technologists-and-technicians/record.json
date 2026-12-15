@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Review existing or incoming data for currency, accuracy, usefulness, quality, or completeness of documentation.",
+        "Produce data layers, maps, tables, or reports, using spatial analysis procedures or Geographic Information Systems (GIS) technology, equipment, or systems.",
+        "Maintain or modify existing Geographic Information Systems (GIS) databases.",
+        "Select cartographic elements needed for effective presentation of information.",
+        "Enter data into Geographic Information Systems (GIS) databases, using techniques such as coordinate geometry, keyboard entry of tabular data, manual digitizing of maps, scanning or automatic conversion to vectors, or conversion of other sources of digital data.",
+        "Interpret aerial or ortho photographs.",
+        "Create, analyze, report, convert, or transfer data, using specialized applications program software.",
+        "Design, program, or model Geographic Information Systems (GIS) applications or procedures.",
+        "Perform geospatial data building, modeling, or analysis, using advanced spatial analysis, data manipulation, or cartography software.",
+        "Meet with clients to discuss topics such as technical specifications, customized solutions, or operational problems.",
+        "Design or prepare graphic representations of Geographic Information Systems (GIS) data, using GIS hardware or software applications.",
+        "Provide technical expertise in Geographic Information Systems (GIS) technology to clients or users.",
+        "Design or coordinate the development of integrated Geographic Information Systems (GIS) spatial or non-spatial databases.",
+        "Confer with users to analyze, configure, or troubleshoot applications.",
+        "Collect, compile, or integrate Geographic Information Systems (GIS) data, such as remote sensing or cartographic data for inclusion in map manuscripts.",
+        "Transfer or rescale information from original photographs onto maps or other photographs.",
+        "Perform integrated or computerized Geographic Information Systems (GIS) analyses to address scientific problems.",
+        "Provide technical support to users or clients regarding the maintenance, development, or operation of Geographic Information Systems (GIS) databases, equipment, or applications.",
+        "Conduct research, data analysis, systems design, or support for software such as Geographic Information Systems (GIS) or Global Positioning Systems (GPS) mapping software.",
+        "Read current literature, talk with colleagues, continue education, or participate in professional organizations or conferences to keep abreast of developments in Geographic Information Systems (GIS) technology, equipment, or systems.",
+        "Document, design, code, or test Geographic Information Systems (GIS) models, internet mapping solutions, or other applications.",
+        "Create visual representations of geospatial data, using complex procedures such as analytical modeling, three-dimensional renderings, or plot creation.",
+        "Recommend procedures, equipment, or software upgrades to increase data accessibility or ease of use.",
+        "Perform computer programming, data analysis, or software development for Geographic Information Systems (GIS) applications, including the maintenance of existing systems or research and development for future enhancements.",
+        "Develop specialized computer software routines, internet-based Geographic Information Systems (GIS) databases, or business applications to customize geographic information.",
+        "Assist users in formulating Geographic Information Systems (GIS) requirements or understanding the implications of alternatives.",
+        "Prepare training materials for, or make presentations to, Geographic Information Systems (GIS) users.",
+        "Make recommendations regarding upgrades, considering implications of new or revised Geographic Information Systems (GIS) software, equipment, or applications.",
+        "Apply three-dimensional (3D) or four-dimensional (4D) technologies to geospatial data to allow for new or different analyses or applications."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.02",
+        "locator": "evidence/onet-31.0/occupations/15-1299.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

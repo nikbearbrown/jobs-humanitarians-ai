@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct or direct system-level automotive testing.",
+        "Provide technical direction to other engineers or engineering support personnel.",
+        "Perform failure, variation, or root cause analyses.",
+        "Calibrate vehicle systems, including control algorithms or other software systems.",
+        "Design or analyze automobile systems in areas such as aerodynamics, alternate fuels, ergonomics, hybrid power, brakes, transmissions, steering, calibration, safety, or diagnostics.",
+        "Prepare or present technical or project status reports.",
+        "Conduct research studies to develop new concepts in the field of automotive engineering.",
+        "Establish production or quality control standards.",
+        "Alter or modify designs to obtain specified functional or operational performance.",
+        "Research or implement green automotive technologies involving alternative fuels, electric or hybrid cars, or lighter or more fuel-efficient vehicles.",
+        "Develop calibration methodologies, test methodologies, or tools.",
+        "Create design alternatives for vehicle components, such as camless or dual-clutch engines or alternative air-conditioning systems, to increase fuel efficiency.",
+        "Develop or implement operating methods or procedures.",
+        "Develop engineering specifications or cost estimates for automotive design concepts.",
+        "Conduct automotive design reviews.",
+        "Design vehicles that use lighter materials, such as aluminum, magnesium alloy, or plastic, to improve fuel efficiency.",
+        "Write, review, or maintain engineering documentation.",
+        "Develop specifications for vehicles powered by alternative fuels or alternative power methods.",
+        "Build models for algorithm or control feature verification testing.",
+        "Coordinate production activities with other functional units, such as procurement, maintenance, or quality control.",
+        "Design control systems or algorithms for purposes such as automotive energy management, emissions management, or increased operational safety or performance.",
+        "Develop or integrate control feature requirements.",
+        "Research computerized automotive applications, such as telemetrics, intelligent transportation systems, artificial intelligence, or automatic control.",
+        "Read current literature, attend meetings or conferences, or talk with colleagues to stay abreast of new automotive technology or competitive products.",
+        "Design vehicles for increased recyclability or use of natural, renewable, or recycled materials in vehicle construction."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2141.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 71.43% selected “Bachelor's Degree” (n=21, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2141.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2141.02",
+        "locator": "evidence/onet-31.0/occupations/17-2141.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2141.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

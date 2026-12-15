@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Create a master pattern for each size within a range of garment sizes, using charts, drafting instruments, computers, or grading devices.",
+        "Input specifications into computers to assist with pattern design and pattern cutting.",
+        "Draw details on outlined parts to indicate where parts are to be joined, as well as the positions of pleats, pockets, buttonholes, and other features, using computers or drafting instruments.",
+        "Make adjustments to patterns after fittings.",
+        "Compute dimensions of patterns according to sizes, considering stretching of material.",
+        "Mark samples and finished patterns with information, such as garment size, section, style, identification, and sewing instructions.",
+        "Draw outlines of pattern parts by adapting or copying existing patterns, or by drafting new patterns.",
+        "Test patterns by making and fitting sample garments.",
+        "Position and cut out master or sample patterns, using scissors and knives, or print out copies of patterns, using computers.",
+        "Create a paper pattern from which to mass-produce a design concept.",
+        "Discuss design specifications with designers, and convert their original models of garments into patterns of separate parts that can be laid out on a length of fabric.",
+        "Examine sketches, sample articles, and design specifications to determine quantities, shapes, and sizes of pattern parts, and to determine the amount of material or fabric required to make a product.",
+        "Determine the best layout of pattern pieces to minimize waste of material, and mark fabric accordingly.",
+        "Create design specifications to provide instructions on garment sewing and assembly.",
+        "Trace outlines of paper onto cardboard patterns, and cut patterns into parts to make templates.",
+        "Trace outlines of specified patterns onto material, and cut fabric, using scissors."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-6092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-6092.00",
+        "locator": "evidence/onet-31.0/occupations/51-6092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-6092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Rescue survivors from burning buildings, accident sites, and water hazards.",
+        "Administer first aid and cardiopulmonary resuscitation to injured persons or provide emergency medical care such as basic or advanced life support.",
+        "Dress with equipment such as fire-resistant clothing and breathing apparatus.",
+        "Move toward the source of a fire, using knowledge of types of fires, construction design, building materials, and physical layout of properties.",
+        "Drive and operate fire fighting vehicles and equipment.",
+        "Respond to fire alarms and other calls for assistance, such as automobile and industrial accidents.",
+        "Search to locate fire survivors.",
+        "Operate pumps connected to high-pressure hoses.",
+        "Maintain contact with fire dispatchers at all times to notify them of the need for additional firefighters and supplies, or to detail any difficulties encountered.",
+        "Extinguish flames and embers to suppress fires, using shovels or engine- or hand-driven water or chemical pumps.",
+        "Maintain knowledge of current firefighting practices by participating in drills and by attending seminars, conventions, and conferences.",
+        "Select and attach hose nozzles, depending on fire type, and direct streams of water or chemicals onto fires.",
+        "Collaborate with other firefighters as a member of a firefighting crew.",
+        "Train new employees to control and suppress fires.",
+        "Position and climb ladders to gain access to upper levels of buildings, or to rescue individuals from burning structures.",
+        "Create openings in buildings for ventilation or entrance, using axes, chisels, crowbars, electric saws, or core cutters.",
+        "Participate in fire drills and demonstrations of fire fighting techniques.",
+        "Assess fires and situations and report conditions to superiors to receive instructions, using two-way radios.",
+        "Inspect fire sites after flames have been extinguished to ensure that there is no further danger.",
+        "Patrol burned areas after fires to locate and eliminate hot spots that may restart fires.",
+        "Take action to contain any hazardous chemicals that could catch fire, leak, or spill.",
+        "Prepare written reports that detail specifics of fire incidents.",
+        "Protect property from water and smoke, using waterproof salvage covers, smoke ejectors, and deodorants.",
+        "Inspect buildings for fire hazards and compliance with fire prevention ordinances, testing and checking smoke alarms and fire suppression equipment as necessary.",
+        "Collaborate with police to respond to accidents, disasters, and arson investigation calls.",
+        "Salvage property by removing broken glass, pumping out water, and ventilating buildings to remove smoke.",
+        "Clean and maintain fire stations and fire fighting equipment and apparatus.",
+        "Inform and educate the public on fire prevention.",
+        "Participate in physical training activities to maintain a high level of physical fitness.",
+        "Orient self in relation to fire, using compass and map, and collect supplies and equipment dropped by parachute."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +130,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 53.56% selected “None” (n=23, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 33-2011.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-2011.00",
+        "locator": "evidence/onet-31.0/occupations/33-2011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

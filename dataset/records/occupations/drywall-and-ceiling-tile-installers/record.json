@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read blueprints or other specifications to determine methods of installation, work procedures, or material or tool requirements.",
+        "Measure and mark surfaces to lay out work, according to blueprints or drawings, using tape measures, straightedges or squares, and marking devices.",
+        "Cut and screw together metal channels to make floor or ceiling frames, according to plans for the location of rooms or hallways.",
+        "Hang drywall panels on metal frameworks of walls and ceilings in offices, schools, or other large buildings, using lifts or hoists to adjust panel heights, when necessary.",
+        "Fit and fasten wallboard or drywall into position on wood or metal frameworks, using glue, nails, or screws.",
+        "Measure and cut openings in panels or tiles for electrical outlets, windows, vents, plumbing, or other fixtures, using keyhole saws or other cutting tools.",
+        "Cut metal or wood framing and trim to size, using cutting tools.",
+        "Cut fixture or border tiles to size, using keyhole saws, and insert them into surrounding frameworks.",
+        "Coordinate work with drywall finishers who cover the seams between drywall panels.",
+        "Trim rough edges from wallboard to maintain even joints, using knives.",
+        "Install horizontal and vertical metal or wooden studs to frames so that wallboard can be attached to interior walls.",
+        "Fasten metal or rockboard lath to the structural framework of walls, ceilings, or partitions of buildings, using nails, screws, staples, or wire-ties.",
+        "Install blanket insulation between studs and tack plastic moisture barriers over insulation.",
+        "Assemble or install metal framing or decorative trim for windows, doorways, or vents.",
+        "Scribe and cut edges of tile to fit walls where wall molding is not specified.",
+        "Hang dry lines to wall moldings to guide positioning of main runners.",
+        "Apply or mount acoustical tile or blocks, strips, or sheets of shock-absorbing materials to ceilings or walls of buildings to reduce reflection of sound or to decorate rooms.",
+        "Remove existing plaster, drywall, or paneling, using crowbars and hammers.",
+        "Suspend angle iron grids or channel irons from ceilings, using wire.",
+        "Seal joints between ceiling tiles and walls.",
+        "Inspect furrings, mechanical mountings, or masonry surfaces for plumbness and level, using spirit or water levels.",
+        "Install metal lath where plaster applications will be exposed to weather or water, or for curved or irregular surfaces.",
+        "Nail channels or wood furring strips to surfaces to provide mounting for tile.",
+        "Mount tile, using adhesives, or by nailing, screwing, stapling, or wire-tying lath directly to structural frameworks."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2081.00",
+        "locator": "evidence/onet-31.0/occupations/47-2081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

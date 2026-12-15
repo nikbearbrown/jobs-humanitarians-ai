@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Manage and maintain executives' schedules.",
+        "Make travel arrangements for executives.",
+        "Prepare invoices, reports, memos, letters, financial statements, and other documents, using word processing, spreadsheet, database, or presentation software.",
+        "Coordinate and direct office services, such as records, departmental finances, budget preparation, personnel issues, and housekeeping, to aid executives.",
+        "Answer phone calls and direct calls to appropriate parties or take messages.",
+        "Prepare responses to correspondence containing routine inquiries.",
+        "Open, sort, and distribute incoming correspondence, including faxes and email.",
+        "Greet visitors and determine whether they should be given access to specific individuals.",
+        "Prepare agendas and make arrangements, such as coordinating catering for luncheons, for committee, board, and other meetings.",
+        "Conduct research, compile data, and prepare papers for consideration and presentation by executives, committees, and boards of directors.",
+        "Perform general office duties, such as ordering supplies, maintaining records management database systems, and performing basic bookkeeping work.",
+        "File and retrieve corporate documents, records, and reports.",
+        "Read and analyze incoming memos, submissions, and reports to determine their significance and plan their distribution.",
+        "Provide clerical support to other departments.",
+        "Attend meetings to record minutes.",
+        "Process payroll information.",
+        "Interpret administrative and operating policies and procedures for employees.",
+        "Set up and oversee administrative policies and procedures for offices or organizations.",
+        "Meet with individuals, special interest groups, and others on behalf of executives, committees, and boards of directors.",
+        "Compile, transcribe, and distribute minutes of meetings.",
+        "Supervise and train other clerical staff and arrange for employee training by scheduling training or organizing training material.",
+        "Review operating practices and procedures to determine whether improvements can be made in areas such as workflow, reporting procedures, or expenditures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-6011.00",
+        "locator": "evidence/onet-31.0/occupations/43-6011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Verify conformance of machined work to specifications, using measuring instruments, such as calipers, micrometers, or fixed or telescoping gauges.",
+        "Study machining instructions, job orders, or blueprints to determine dimensional or finish specifications, sequences of operations, setups, or tooling requirements.",
+        "Move machine controls to lower tools to workpieces and to engage automatic feeds.",
+        "Verify that workpiece reference lines are parallel to the axis of table rotation, using dial indicators mounted in spindles.",
+        "Establish zero reference points on workpieces, such as at the intersections of two edges or over hole locations.",
+        "Change worn cutting tools, using wrenches.",
+        "Select and set cutting speeds, feed rates, depths of cuts, and cutting tools, according to machining instructions or knowledge of metal properties.",
+        "Position and secure workpieces on tables, using bolts, jigs, clamps, shims, or other holding devices.",
+        "Observe drilling or boring machine operations to detect any problems.",
+        "Lift workpieces onto work tables either manually or with hoists or direct crane operators to lift and position workpieces.",
+        "Turn valves and direct flow of coolants or cutting oil over cutting areas.",
+        "Install tools in spindles.",
+        "Perform minor assembly, such as fastening parts with nuts, bolts, or screws, using power tools or hand tools.",
+        "Operate single- or multiple-spindle drill presses to bore holes so that machining operations can be performed on metal or plastic workpieces.",
+        "Lay out reference lines and machining locations on work, using layout tools, and applying knowledge of shop math and layout techniques.",
+        "Sharpen cutting tools, using bench grinders.",
+        "Operate tracing attachments to duplicate contours from templates or models."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.88% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-4032.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4032.00",
+        "locator": "evidence/onet-31.0/occupations/51-4032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

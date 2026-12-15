@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Coordinate with engineers, planners, field personnel, or other utility workers to provide information such as clearances, switching orders, or distribution process changes.",
+        "Respond to emergencies, such as transformer or transmission line failures, and route current around affected areas.",
+        "Control, monitor, or operate equipment that regulates or distributes electricity or steam, using data obtained from instruments or computers.",
+        "Direct personnel engaged in controlling or operating distribution equipment or machinery, such as instructing control room operators to start boilers or generators.",
+        "Distribute or regulate the flow of power between entities, such as generating stations, substations, distribution lines, or users, keeping track of the status of circuits or connections.",
+        "Manipulate controls to adjust or activate power distribution equipment or machines.",
+        "Prepare switching orders that will isolate work areas without causing power outages, referring to drawings of power systems.",
+        "Monitor and record switchboard or control board readings to ensure that electrical or steam distribution equipment is operating properly.",
+        "Implement energy schedules, including real-time transmission reservations or schedules.",
+        "Calculate load estimates or equipment requirements to determine required control settings.",
+        "Track conditions that could affect power needs, such as changes in the weather, and adjust equipment to meet any anticipated changes.",
+        "Record and compile operational data, such as chart or meter readings, power demands, or usage and operating times, using transmission system maps.",
+        "Inspect equipment to ensure that specifications are met or to detect any defects.",
+        "Tend auxiliary equipment used in the power distribution process."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-8012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-8012.00",
+        "locator": "evidence/onet-31.0/occupations/51-8012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-8012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

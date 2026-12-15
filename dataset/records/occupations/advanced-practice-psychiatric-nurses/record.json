@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Assess patients' mental and physical status, based on the presenting symptoms and complaints.",
+        "Diagnose psychiatric disorders and mental health conditions.",
+        "Document patients' medical and psychological histories, physical assessment results, diagnoses, treatment plans, prescriptions, or outcomes.",
+        "Educate patients and family members about mental health and medical conditions, preventive health measures, medications, or treatment plans.",
+        "Write prescriptions for psychotropic medications as allowed by state regulations and collaborative practice agreements.",
+        "Monitor patients' medication usage and results.",
+        "Evaluate patients' behavior to formulate diagnoses or assess treatments.",
+        "Distinguish between physiologically- and psychologically-based disorders, and diagnose appropriately.",
+        "Develop and implement treatment plans.",
+        "Conduct individual, group, or family psychotherapy for those with chronic or acute mental disorders.",
+        "Participate in activities aimed at professional growth and development, including conferences or continuing education activities.",
+        "Collaborate with interdisciplinary team members, including psychiatrists, psychologists, or nursing staff, to develop, implement, or evaluate treatment plans.",
+        "Consult with psychiatrists or other professionals when unusual or complex cases are encountered.",
+        "Refer patients requiring more specialized or complex treatment to psychiatrists, primary care physicians, or other medical specialists.",
+        "Participate in treatment team conferences regarding diagnosis or treatment of difficult cases.",
+        "Interpret diagnostic or laboratory tests, such as electrocardiograms (EKGs) and renal functioning tests.",
+        "Develop practice protocols for mental health problems, based on review and evaluation of published research.",
+        "Provide routine physical health screenings to detect or monitor problems such as heart disease and diabetes.",
+        "Administer medications, including those administered by injection.",
+        "Develop, implement, or evaluate programs such as outreach activities, community mental health programs, and crisis situation response activities.",
+        "Monitor the use and status of medical and pharmaceutical supplies.",
+        "Treat patients for routine physical health problems.",
+        "Direct or provide home health services.",
+        "Teach classes in mental health topics, such as stress reduction."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1141.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +113,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 86.96% selected “Master's Degree” (n=23, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1141.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1141.02",
+        "locator": "evidence/onet-31.0/occupations/29-1141.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1141.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

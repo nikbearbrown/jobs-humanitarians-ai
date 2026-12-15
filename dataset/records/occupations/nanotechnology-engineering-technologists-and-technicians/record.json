@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Produce images or measurements, using tools or techniques such as atomic force microscopy, scanning electron microscopy, optical microscopy, particle size analysis, or zeta potential analysis.",
+        "Maintain accurate record or batch-record documentation of nanoproduction.",
+        "Calibrate nanotechnology equipment, such as weighing, testing, or production equipment.",
+        "Maintain work area according to cleanroom or other processing standards.",
+        "Repair nanotechnology processing or testing equipment or submit work orders for equipment repair.",
+        "Assist nanoscientists or engineers in processing or characterizing materials according to physical or chemical properties.",
+        "Collaborate with scientists or engineers to design or conduct experiments for the development of nanotechnology materials, components, devices, or systems.",
+        "Operate nanotechnology compounding, testing, processing, or production equipment in accordance with appropriate standard operating procedures, good manufacturing practices, hazardous material restrictions, or health and safety requirements.",
+        "Monitor hazardous waste cleanup procedures to ensure proper application of nanocomposites or accomplishment of objectives.",
+        "Monitor equipment during operation to ensure adherence to specifications for characteristics such as pressure, temperature, or flow.",
+        "Measure or mix chemicals or compounds in accordance with detailed instructions or formulas.",
+        "Inspect or measure thin films of carbon nanotubes, polymers, or inorganic coatings, using a variety of techniques or analytical tools.",
+        "Prepare capability data, training materials, or other documentation for transfer of processes to production.",
+        "Collect or compile nanotechnology research or engineering data.",
+        "Prepare detailed verbal or written presentations for scientists, engineers, project managers, or upper management.",
+        "Contribute written material or data for grant or patent applications.",
+        "Implement new or enhanced methods or processes for the processing, testing, or manufacture of nanotechnology materials or products.",
+        "Develop or modify wet chemical or industrial laboratory experimental techniques for nanoscale use.",
+        "Assist nanoscientists or engineers in writing process specifications or documentation.",
+        "Measure emission of nanodust or nanoparticles during nanocomposite or other nano-scale production processes, using systems such as aerosol detection systems.",
+        "Perform functional tests of nano-enhanced assemblies, components, or systems, using equipment such as torque gauges or conductivity meters.",
+        "Compare the performance or environmental impact of nanomaterials by nanoparticle size, shape, or organization.",
+        "Process nanoparticles or nanostructures, using technologies such as ultraviolet radiation, microwave energy, or catalysis.",
+        "Assemble components, using techniques such as interference fitting, solvent bonding, adhesive bonding, heat sealing, or ultrasonic welding.",
+        "Analyze the life cycle of nanomaterials or nano-enabled products to determine environmental impact."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3026.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3026.01",
+        "locator": "evidence/onet-31.0/occupations/17-3026.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3026.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

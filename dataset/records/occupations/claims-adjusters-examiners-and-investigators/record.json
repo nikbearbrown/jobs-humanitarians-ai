@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Examine claims forms and other records to determine insurance coverage.",
+        "Analyze information gathered by investigation and report findings and recommendations.",
+        "Pay and process claims within designated authority level.",
+        "Investigate, evaluate, and settle claims, applying technical knowledge and human relations skills to effect fair and prompt disposal of cases and to contribute to a reduced loss ratio.",
+        "Verify and analyze data used in settling claims to ensure that claims are valid and that settlements are made according to company practices and procedures.",
+        "Review police reports, medical treatment records, medical bills, or physical property damage to determine the extent of liability.",
+        "Investigate and assess damage to property and create or review property damage estimates.",
+        "Interview or correspond with agents and claimants to correct errors or omissions and to investigate questionable claims.",
+        "Interview or correspond with claimants, witnesses, police, physicians, or other relevant parties to determine claim settlement, denial, or review.",
+        "Enter claim payments, reserves and new claims on computer system, inputting concise yet sufficient file documentation.",
+        "Resolve complex, severe exposure claims, using high service oriented file handling.",
+        "Adjust reserves or provide reserve recommendations to ensure that reserve activities are consistent with corporate policies.",
+        "Confer with legal counsel on claims requiring litigation.",
+        "Examine claims investigated by insurance adjusters, further investigating questionable claims to determine whether to authorize payments.",
+        "Maintain claim files, such as records of settled claims and an inventory of claims requiring detailed analysis.",
+        "Refer questionable claims to investigator or claims adjuster for investigation or settlement.",
+        "Collect evidence to support contested claims in court.",
+        "Contact or interview claimants, doctors, medical specialists, or employers to get additional information.",
+        "Present cases and participate in their discussion at claim committee meetings.",
+        "Report overpayments, underpayments, and other irregularities.",
+        "Attend mediations or trials.",
+        "Supervise claims adjusters to ensure that adjusters have followed proper methods.",
+        "Conduct detailed bill reviews to implement sound litigation management and expense control.",
+        "Communicate with reinsurance brokers to obtain information necessary for processing claims.",
+        "Prepare reports to be submitted to company's data processing department.",
+        "Examine titles to property to determine validity and act as company agent in transactions with property owners.",
+        "Obtain credit information from banks and other credit services.",
+        "Communicate with former associates to verify employment record or to obtain background information regarding persons or businesses applying for credit.",
+        "Negotiate claim settlements or recommend litigation when settlement cannot be negotiated."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +118,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 55.82% selected “Bachelor's Degree” (n=40, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +148,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1031.00",
+        "locator": "evidence/onet-31.0/occupations/13-1031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +176,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

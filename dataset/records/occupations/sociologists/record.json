@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze and interpret data to increase the understanding of human social behavior.",
+        "Prepare publications and reports containing research findings.",
+        "Develop, implement, and evaluate methods of data collection, such as questionnaires or interviews.",
+        "Collect data about the attitudes, values, and behaviors of people in groups, using observation, interviews, and review of documents.",
+        "Teach sociology.",
+        "Plan and conduct research to develop and test theories about societal issues such as crime, group relations, poverty, and aging.",
+        "Present research findings at professional meetings.",
+        "Explain sociological research to the general public.",
+        "Develop problem intervention procedures, using techniques such as interviews, consultations, role playing, and participant observation of group interactions.",
+        "Consult with and advise individuals such as administrators, social workers, and legislators regarding social issues and policies, as well as the implications of research findings.",
+        "Direct work of statistical clerks, statisticians, and others who compile and evaluate research data.",
+        "Collaborate with research workers in other disciplines.",
+        "Write grants to obtain funding for research projects.",
+        "Develop approaches to the solution of groups' problems, based on research findings in sociology and related disciplines.",
+        "Observe group interactions and role affiliations to collect data, identify problems, evaluate progress, and determine the need for additional change."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3041.00",
+        "locator": "evidence/onet-31.0/occupations/19-3041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

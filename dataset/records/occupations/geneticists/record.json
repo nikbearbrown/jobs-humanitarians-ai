@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Supervise or direct the work of other geneticists, biologists, technicians, or biometricians working on genetics research projects.",
+        "Plan or conduct basic genomic and biological research related to areas such as regulation of gene expression, protein interactions, metabolic networks, and nucleic acid or protein complexes.",
+        "Prepare results of experimental findings for presentation at professional conferences or in scientific journals.",
+        "Maintain laboratory notebooks that record research methods, procedures, and results.",
+        "Write grants and papers or attend fundraising events to seek research funds.",
+        "Search scientific literature to select and modify methods and procedures most appropriate for genetic research goals.",
+        "Review, approve, or interpret genetic laboratory results.",
+        "Attend clinical and research conferences and read scientific literature to keep abreast of technological advances and current genetic research findings.",
+        "Evaluate genetic data by performing appropriate mathematical or statistical calculations and analyses.",
+        "Analyze determinants responsible for specific inherited traits, and devise methods for altering traits or producing new traits.",
+        "Extract deoxyribonucleic acid (DNA) or perform diagnostic tests involving processes such as gel electrophoresis, Southern blot analysis, and polymerase chain reaction analysis.",
+        "Collaborate with biologists and other professionals to conduct appropriate genetic and biochemical analyses.",
+        "Instruct medical students, graduate students, or others in methods or procedures for diagnosis and management of genetic disorders.",
+        "Create or use statistical models for the analysis of genetic data.",
+        "Maintain laboratory safety programs and train personnel in laboratory safety techniques.",
+        "Verify that cytogenetic, molecular genetic, and related equipment and instrumentation is maintained in working condition to ensure accuracy and quality of experimental results.",
+        "Develop protocols to improve existing genetic techniques or to incorporate new diagnostic procedures.",
+        "Confer with information technology specialists to develop computer applications for genetic data analysis.",
+        "Design sampling plans or coordinate the field collection of samples such as tissue specimens.",
+        "Evaluate, diagnose, or treat genetic diseases.",
+        "Conduct family medical studies to evaluate the genetic basis for traits or diseases.",
+        "Design and maintain genetics computer databases.",
+        "Participate in the development of endangered species breeding programs or species survival plans.",
+        "Plan curatorial programs for species collections that include acquisition, distribution, maintenance, or regeneration."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-1029.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-1029.03",
+        "locator": "evidence/onet-31.0/occupations/19-1029.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-1029.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

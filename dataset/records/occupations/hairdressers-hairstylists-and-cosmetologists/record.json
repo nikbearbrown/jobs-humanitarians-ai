@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Keep work stations clean and sanitize tools, such as scissors and combs.",
+        "Schedule client appointments.",
+        "Bleach, dye, or tint hair, using applicator or brush.",
+        "Cut, trim and shape hair or hairpieces, based on customers' instructions, hair type, and facial features, using clippers, scissors, trimmers and razors.",
+        "Shampoo, rinse, condition, and dry hair and scalp or hairpieces with water, liquid soap, or other solutions.",
+        "Update and maintain customer information records, such as beauty services provided.",
+        "Analyze patrons' hair and other physical features to determine and recommend beauty treatment or suggest hair styles.",
+        "Massage and treat scalp for hygienic and remedial purposes, using hands, fingers, or vibrating equipment.",
+        "Apply water or setting, straightening or waving solutions to hair, and use curlers, rollers, hot combs and curling irons to press and curl hair.",
+        "Shave, trim, and shape beards and moustaches.",
+        "Comb, brush, and spray hair or wigs to set style.",
+        "Develop new styles and techniques.",
+        "Demonstrate and sell hair care products and cosmetics.",
+        "Order, display, and maintain supplies.",
+        "Operate cash registers to receive payments from patrons.",
+        "Shape eyebrows and remove facial hair, using depilatory cream, tweezers, electrolysis or wax.",
+        "Administer therapeutic medication and advise patron to seek medical treatment for chronic or contagious scalp conditions.",
+        "Recommend and explain the use of cosmetics, lotions, and creams to soften and lubricate skin and enhance and restore natural appearance.",
+        "Train or supervise other hairstylists, hairdressers, and assistants.",
+        "Attach wigs or hairpieces to model heads and dress wigs and hairpieces according to instructions, samples, sketches or photographs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-5012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-5012.00",
+        "locator": "evidence/onet-31.0/occupations/39-5012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-5012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

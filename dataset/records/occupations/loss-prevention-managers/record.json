@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Coordinate or conduct internal investigations of problems such as employee theft and violations of corporate loss prevention policies.",
+        "Administer systems and programs to reduce loss, maintain inventory control, or increase safety.",
+        "Review loss prevention exception reports and cash discrepancies to ensure adherence to guidelines.",
+        "Train loss prevention staff, retail managers, or store employees on loss control and prevention measures.",
+        "Investigate or interview individuals suspected of shoplifting or internal theft.",
+        "Provide recommendations and solutions in crisis situations such as workplace violence, protests, and demonstrations.",
+        "Identify potential for loss and develop strategies to eliminate it.",
+        "Hire or supervise loss prevention staff.",
+        "Advise retail managers on compliance with applicable codes, laws, regulations, or standards.",
+        "Develop and maintain partnerships with federal, state, or local law enforcement agencies or members of the retail loss prevention community.",
+        "Perform or direct inventory investigations in response to shrink results outside of acceptable ranges.",
+        "Maintain documentation of all loss prevention activity.",
+        "Assess security needs across locations to ensure proper deployment of loss prevention resources, such as staff and technology.",
+        "Monitor compliance to operational, safety, or inventory control procedures, including physical security standards.",
+        "Verify correct use and maintenance of physical security systems, such as closed-circuit television, merchandise tags, and burglar alarms.",
+        "Visit stores to ensure compliance with company policies and procedures.",
+        "Analyze retail data to identify current or emerging trends in theft or fraud.",
+        "Direct loss prevention audit programs including target store audits, maintenance audits, safety audits, or electronic article surveillance (EAS) audits.",
+        "Collaborate with law enforcement to investigate and solve external theft or fraud cases.",
+        "Coordinate theft and fraud investigations involving career criminals or organized group activities.",
+        "Supervise surveillance, detection, or criminal processing related to theft and criminal cases.",
+        "Perform cash audits and deposit investigations to fully account for store cash.",
+        "Recommend improvements in loss prevention programs, staffing, scheduling, or training.",
+        "Direct installation of covert surveillance equipment, such as security cameras.",
+        "Monitor and review paperwork procedures and systems to prevent error-related shortages.",
+        "Advise retail establishments on development of loss-investigation procedures.",
+        "Maintain databases such as bad check logs, reports on multiple offenders, and alarm activation lists."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.55% selected “Bachelor's Degree” (n=22, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9199.08; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.08",
+        "locator": "evidence/onet-31.0/occupations/11-9199.08.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Deliver and pick up medical records, lab specimens, and medications to and from hospitals and other medical facilities.",
+        "Walk, ride bicycles, drive vehicles, or use public conveyances to reach destinations to deliver messages or materials.",
+        "Load vehicles with listed goods, ensuring goods are loaded correctly and taking precautions with hazardous goods.",
+        "Receive messages or materials to be delivered, and information on recipients, such as names, addresses, telephone numbers, and delivery instructions, communicated via telephone, two-way radio, or in person.",
+        "Deliver messages and items, such as newspapers, documents, and packages, between establishment departments and to other establishments and private homes.",
+        "Record information, such as items received and delivered and recipients' responses to messages.",
+        "Unload and sort items collected along delivery routes.",
+        "Sort items to be delivered according to the delivery route.",
+        "Plan and follow the most efficient routes for delivering goods.",
+        "Perform routine maintenance on delivery vehicles, such as monitoring fluid levels and replenishing fuel.",
+        "Obtain signatures and payments, or arrange for recipients to make payments.",
+        "Unload goods from large trucks, and load them onto smaller delivery vehicles.",
+        "Open, sort, and distribute incoming mail.",
+        "Check with home offices after completed deliveries to confirm deliveries and collections and to receive instructions for other deliveries.",
+        "Use telephone to deliver verbal messages.",
+        "Perform general office or clerical work, such as filing materials, operating duplicating machines, or running errands."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-5021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-5021.00",
+        "locator": "evidence/onet-31.0/occupations/43-5021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-5021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

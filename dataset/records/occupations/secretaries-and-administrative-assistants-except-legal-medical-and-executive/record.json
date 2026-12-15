@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Answer telephones and give information to callers, take messages, or transfer calls to appropriate individuals.",
+        "Greet visitors or callers and handle their inquiries or direct them to the appropriate persons according to their needs.",
+        "Create, maintain, and enter information into databases.",
+        "Use computers for various applications, such as database management or word processing.",
+        "Operate office equipment, such as fax machines, copiers, or phone systems and arrange for repairs when equipment malfunctions.",
+        "Set up and manage paper or electronic filing systems, recording information, updating paperwork, or maintaining documents, such as attendance records, correspondence, or other material.",
+        "Operate electronic mail systems and coordinate the flow of information, internally or with other organizations.",
+        "Schedule and confirm appointments for clients, customers, or supervisors.",
+        "Maintain scheduling and event calendars.",
+        "Compose, type, and distribute meeting notes, routine correspondence, or reports, such as presentations or expense, statistical, or monthly reports.",
+        "Complete forms in accordance with company procedures.",
+        "Locate and attach appropriate files to incoming correspondence requiring replies.",
+        "Conduct searches to find needed information, using such sources as the Internet.",
+        "Open, read, route, and distribute incoming mail or other materials and answer routine letters.",
+        "Review work done by others to check for correct spelling and grammar, ensure that company format policies are followed, and recommend revisions.",
+        "Make copies of correspondence or other printed material.",
+        "Learn to operate new office technologies as they are developed and implemented.",
+        "Train and assist staff with computer usage.",
+        "Order and dispense supplies.",
+        "Prepare conference or event materials, such as flyers or invitations.",
+        "Perform payroll functions, such as maintaining timekeeping information and processing and submitting payroll.",
+        "Collect and deposit money into accounts, disburse funds from cash accounts to pay bills or invoices, keep records of collections and disbursements, and ensure accounts are balanced.",
+        "Establish work procedures or schedules and keep track of the daily work of clerical staff.",
+        "Provide services to customers, such as order placement or account information.",
+        "Prepare and mail checks.",
+        "Arrange conference, meeting, or travel reservations for office personnel.",
+        "Supervise other clerical staff and provide training and orientation to new staff.",
+        "Manage projects or contribute to committee or team work.",
+        "Coordinate conferences, meetings, or special events, such as luncheons or graduation ceremonies.",
+        "Mail newsletters, promotional material, or other information.",
+        "Develop or maintain internal or external company Web sites."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-6014.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-6014.00",
+        "locator": "evidence/onet-31.0/occupations/43-6014.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-6014.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

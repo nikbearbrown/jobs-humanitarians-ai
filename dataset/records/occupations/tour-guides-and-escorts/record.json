@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Describe tour points of interest to group members, and respond to questions.",
+        "Escort individuals or groups on cruises, sightseeing tours, or through places of interest, such as industrial establishments, public buildings, or art galleries.",
+        "Monitor visitors' activities to ensure compliance with establishment or tour regulations and safety practices.",
+        "Conduct educational activities for school children.",
+        "Research various topics, including site history, environmental conditions, and clients' skills and abilities to plan appropriate expeditions, instruction, and commentary.",
+        "Provide directions and other pertinent information to visitors.",
+        "Select travel routes and sites to be visited based on knowledge of specific areas.",
+        "Provide for physical safety of groups, performing such activities as providing first aid or directing emergency evacuations.",
+        "Assemble and check the required supplies and equipment prior to departure.",
+        "Greet and register visitors, and issue any required identification badges or safety devices.",
+        "Distribute brochures, show audiovisual presentations, and explain establishment processes and operations at tour sites.",
+        "Drive motor vehicles to transport visitors to establishments and tour site locations.",
+        "Train other guides and volunteers.",
+        "Provide information about wildlife varieties and habitats, as well as any relevant regulations, such as those pertaining to hunting and fishing.",
+        "Teach skills, such as proper climbing methods, and demonstrate and advise on the use of equipment.",
+        "Collect fees and tickets from group members.",
+        "Perform clerical duties, such as filing, typing, operating switchboards, or routing mail and messages.",
+        "Solicit tour patronage and sell souvenirs.",
+        "Speak foreign languages to communicate with foreign visitors."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-7011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-7011.00",
+        "locator": "evidence/onet-31.0/occupations/39-7011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-7011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Reserve, circulate, renew, and discharge books and other materials.",
+        "Answer routine telephone or in-person reference inquiries, referring patrons to librarians for further assistance, when necessary.",
+        "Help patrons find and use library resources, such as reference materials, audio-visual equipment, computers, and other electronic resources and provide technical assistance when needed.",
+        "Deliver and retrieve items throughout the library by hand or using pushcart.",
+        "Process print and non-print library materials to prepare them for inclusion in library collections.",
+        "Catalogue and sort books and other print and non-print materials according to procedure and return them to shelves, files, or other designated storage areas.",
+        "Enter and update patrons' records on computers.",
+        "Provide assistance to teachers and students by locating materials and helping to complete special projects.",
+        "Compile and maintain records relating to circulation, materials, and equipment.",
+        "Take actions to halt disruption of library activities by problem patrons.",
+        "Maintain and troubleshoot problems with library equipment, including computers, photocopiers, and audio-visual equipment.",
+        "Check for damaged library materials, such as books or audio-visual equipment, and provide replacements or make repairs.",
+        "Collect fines and respond to complaints about fines.",
+        "Train other staff, volunteers, or student assistants and schedule and supervise their work.",
+        "Conduct reference searches, using printed materials and in-house and online databases.",
+        "Compile data and create statistical reports on library usage.",
+        "Design posters and special displays to promote use of library facilities or specific reading programs at libraries.",
+        "Issue identification cards to borrowers.",
+        "Review subject matter of materials to be classified and select classification numbers and headings according to classification systems.",
+        "Process interlibrary loans for patrons.",
+        "Order all print and non-print library materials, checking prices, figuring costs, preparing order slips, and making payments.",
+        "Send out notices about lost or overdue books.",
+        "Retrieve information from central databases for storage in a library's computer.",
+        "Verify bibliographical data for materials, including author, title, publisher, publication date, and edition.",
+        "Plan and conduct children's programs, community outreach programs, and other specialized programs, such as library tours.",
+        "Organize and maintain periodicals and reference materials.",
+        "Claim missing issues of periodicals and journals.",
+        "Compose explanatory summaries of contents of books and other reference materials.",
+        "Sort and deliver library mail and packages.",
+        "Operate and maintain audio-visual equipment, such as projectors, tape recorders, and videocassette recorders.",
+        "Compile bibliographies and prepare abstracts on subjects of interest to particular organizations or groups."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-4031.00",
+        "locator": "evidence/onet-31.0/occupations/25-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

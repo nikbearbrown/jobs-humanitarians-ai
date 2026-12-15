@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Determine the nature of code violations and actions to be taken, and issue written notices of violation, participating in enforcement hearings, as necessary.",
+        "Prepare, organize, and maintain inspection records.",
+        "Investigate complaints and suspected violations regarding illegal dumping, pollution, pesticides, product quality, or labeling laws.",
+        "Determine which sites and violation reports to investigate, and coordinate compliance and enforcement activities with other government agencies.",
+        "Interview individuals to determine the nature of suspected violations and to obtain evidence of violations.",
+        "Inform individuals and groups of pollution control regulations and inspection findings, and explain how problems can be corrected.",
+        "Verify that hazardous chemicals are handled, stored, and disposed of in accordance with regulations.",
+        "Learn and observe proper safety precautions, rules, regulations, and practices so that unsafe conditions can be recognized and proper safety protocols implemented.",
+        "Monitor follow-up actions in cases where violations were found, and review compliance monitoring reports.",
+        "Examine permits, licenses, applications, and records to ensure compliance with licensing requirements.",
+        "Prepare written, oral, tabular, and graphic reports summarizing requirements and regulations, including enforcement and chain of custody documentation.",
+        "Observe and record field conditions, gathering, interpreting, and reporting data such as flow meter readings and chemical levels.",
+        "Determine sampling locations and methods, and collect water or wastewater samples for analysis, preserving samples with appropriate containers and preservation methods.",
+        "Research and keep informed of pertinent information and developments in areas such as EPA laws and regulations.",
+        "Participate in the development of spill prevention programs and hazardous waste rules and regulations, and recommend corrective actions for hazardous waste problems.",
+        "Inspect waste pretreatment, treatment, and disposal facilities and systems for conformance to federal, state, or local regulations.",
+        "Analyze and implement state, federal or local requirements as necessary to maintain approved pretreatment, pollution prevention, and storm water runoff programs.",
+        "Evaluate label information for accuracy and conformance to regulatory requirements.",
+        "Respond to questions and inquiries, such as those concerning service charges and capacity fees, or refer them to supervisors.",
+        "Research and perform calculations related to landscape allowances, discharge volumes, production-based and alternative limits, and wastewater strength classifications, making recommendations and completing documentation.",
+        "Perform laboratory tests on samples collected, such as analyzing the content of contaminated wastewater.",
+        "Inform health professionals, property owners, and the public about harmful properties and related problems of water pollution and contaminated wastewater.",
+        "Review and evaluate applications for registration of products containing dangerous materials, or for pollution control discharge permits.",
+        "Conduct research on hazardous waste management projects to determine the magnitude of problems and treatment or disposal alternatives and costs.",
+        "Maintain and repair materials, work sites, and equipment.",
+        "Prepare data to calculate sewer service charges and capacity fees."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1041.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75% selected “Bachelor's Degree” (n=20, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1041.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1041.01",
+        "locator": "evidence/onet-31.0/occupations/13-1041.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1041.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

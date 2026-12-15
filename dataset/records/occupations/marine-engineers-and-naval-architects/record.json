@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform monitoring activities to ensure that ships comply with international regulations and standards for life-saving equipment and pollution preventatives.",
+        "Design complete hull and superstructure according to specifications and test data, in conformity with standards of safety, efficiency, and economy.",
+        "Conduct analyses of ships, such as stability, structural, weight, and vibration analyses.",
+        "Study design proposals and specifications to establish basic characteristics of craft, such as size, weight, speed, propulsion, displacement, and draft.",
+        "Maintain contact with, and formulate reports for, contractors and clients to ensure completion of work at minimum cost.",
+        "Coordinate activities with regulatory bodies to ensure repairs and alterations are at minimum cost and consistent with safety.",
+        "Check, test, and maintain automatic controls and alarm systems.",
+        "Prepare technical reports for use by engineering, management, or sales personnel.",
+        "Design layout of craft interior, including cargo space, passenger compartments, ladder wells, and elevators.",
+        "Prepare, or direct the preparation of, product or system layouts and detailed drawings and schematics.",
+        "Evaluate performance of craft during dock and sea trials to determine design changes and conformance with national and international standards.",
+        "Inspect marine equipment and machinery to draw up work requests and job specifications.",
+        "Evaluate operation of marine equipment during acceptance testing and shakedown cruises.",
+        "Conduct analytical, environmental, operational, or performance studies to develop designs for products, such as marine engines, equipment, and structures.",
+        "Establish arrangement of boiler room equipment and propulsion machinery, heating and ventilating systems, refrigeration equipment, piping, and other functional equipment.",
+        "Investigate and observe tests on machinery and equipment for compliance with standards.",
+        "Prepare plans, estimates, design and construction schedules, and contract specifications, including any special provisions.",
+        "Design and oversee testing, installation, and repair of marine apparatus and equipment.",
+        "Conduct environmental, operational, or performance tests on marine machinery and equipment.",
+        "Analyze data to determine feasibility of product proposals.",
+        "Determine conditions under which tests are to be conducted, as well as sequences and phases of test operations.",
+        "Confer with research personnel to clarify or resolve problems and to develop or modify designs.",
+        "Review work requests and compare them with previous work completed on ships to ensure that costs are economically sound.",
+        "Supervise other engineers and crew members and train them for routine and emergency duties.",
+        "Act as liaisons between ships' captains and shore personnel to ensure that schedules and budgets are maintained, and that ships are operated safely and efficiently.",
+        "Maintain records of engineering department activities, including expense records and details of equipment maintenance and repairs.",
+        "Maintain and coordinate repair of marine machinery and equipment for installation on vessels.",
+        "Oversee construction and testing of prototype in model basin and develop sectional and waterline curves of hull to establish center of gravity, ideal hull form, and buoyancy and stability data.",
+        "Procure materials needed to repair marine equipment and machinery.",
+        "Schedule machine overhauls and the servicing of electrical, heating, ventilation, refrigeration, water, and sewage systems."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +119,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.63% selected “Bachelor's Degree” (n=19, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2121.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2121.00",
+        "locator": "evidence/onet-31.0/occupations/17-2121.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

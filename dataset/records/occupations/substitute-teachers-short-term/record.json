@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Enforce school and class rules to maintain order in the classroom.",
+        "Answer students' questions.",
+        "Follow lesson plans designed by absent teachers.",
+        "Take class attendance and maintain attendance records.",
+        "Supervise students during activities outside the classroom, such as recess, lunch, and field trips.",
+        "Teach social skills to students, such as communication, conflict resolution, and etiquette.",
+        "Tutor or assist students individually or in small groups.",
+        "Distribute or collect tests or homework assignments.",
+        "Distribute teaching materials, such as textbooks, workbooks, papers, and pencils, to students.",
+        "Teach a variety of subjects, such as English, mathematics, and social studies.",
+        "Operate equipment such as computers or audio-visual aids to supplement presentations.",
+        "Counsel students with adjustment or academic problems.",
+        "Attend professional meetings, educational conferences, or teacher training workshops to improve professional competence.",
+        "Provide students with disabilities with assistive devices, supportive technology, or assistance accessing facilities, such as restrooms.",
+        "Organize and supervise games or other recreational activities.",
+        "Assist students with boarding or exiting school buses.",
+        "Grade students' assignments and exams.",
+        "Restock teaching materials or supplies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-3031.00",
+        "locator": "evidence/onet-31.0/occupations/25-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

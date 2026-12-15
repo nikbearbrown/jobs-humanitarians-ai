@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Confirm the identities of patients by verifying their personal information.",
+        "Match laboratory requisition forms to specimen tubes.",
+        "Dispose of contaminated sharps, in accordance with applicable laws, standards, and policies.",
+        "Dispose of blood or other biohazard fluids or tissue, in accordance with applicable laws, standards, or policies.",
+        "Collect specimens at specific time intervals for tests, such as those assessing therapeutic drug levels.",
+        "Draw blood from veins by vacuum tube, syringe, or butterfly venipuncture methods.",
+        "Organize or clean blood-drawing trays, ensuring that all instruments are sterile and all needles, syringes, or related items are of first-time use.",
+        "Enter patient, specimen, insurance, or billing information into computer.",
+        "Conduct standards tests, such as blood alcohol, blood culture, oral glucose tolerance, glucose screening, blood smears, or peak and trough drug levels tests.",
+        "Process blood or other fluid samples for further analysis by other medical professionals.",
+        "Provide sample analysis results to physicians to assist diagnosis.",
+        "Document route of specimens from collection to laboratory analysis and diagnosis.",
+        "Monitor blood or plasma donors during and after procedures to ensure health, safety, and comfort.",
+        "Explain fluid or tissue collection procedures to patients.",
+        "Transport specimens or fluid samples from collection sites to laboratories.",
+        "Draw blood from capillaries by dermal puncture, such as heel or finger stick methods.",
+        "Conduct hemoglobin tests to ensure donor iron levels are normal.",
+        "Train other medical personnel in phlebotomy or laboratory techniques.",
+        "Serve refreshments to donors to ensure absorption of sugar into their systems.",
+        "Draw blood from arteries, using arterial collection techniques.",
+        "Collect fluid or tissue samples, using appropriate collection procedures.",
+        "Determine donor suitability, according to interview results, vital signs, and medical history.",
+        "Calibrate or maintain machines, such as those used for plasma collection."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-9097.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-9097.00",
+        "locator": "evidence/onet-31.0/occupations/31-9097.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-9097.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

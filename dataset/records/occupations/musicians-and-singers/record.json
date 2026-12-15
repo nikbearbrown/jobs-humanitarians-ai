@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform before live audiences in concerts, recitals, educational presentations, and other social gatherings.",
+        "Practice performances, individually or in rehearsal with other musicians, to master individual pieces of music or to maintain and improve skills.",
+        "Specialize in playing a specific family of instruments or a particular type of music.",
+        "Play musical instruments as soloists, or as members or guest artists of musical groups such as orchestras, ensembles, or bands.",
+        "Provide the musical background for live shows, such as ballets, operas, musical theatre, and cabarets.",
+        "Play from memory or by following scores.",
+        "Sight-read musical parts during rehearsals.",
+        "Seek out and learn new music suitable for live performance or recording.",
+        "Listen to recordings to master pieces or to maintain and improve skills.",
+        "Make or participate in recordings.",
+        "Make or participate in recordings in music studios.",
+        "Sing as a soloist or as a member of a vocal group.",
+        "Interpret or modify music, applying knowledge of harmony, melody, rhythm, and voice production to individualize presentations and maintain audience interest.",
+        "Practice singing exercises and study with vocal coaches to develop voice and skills and to rehearse for upcoming roles.",
+        "Sing a cappella or with musical accompaniment.",
+        "Teach music for specific instruments.",
+        "Transpose music to alternate keys, or to fit individual styles or purposes.",
+        "Memorize musical selections and routines, or sing following printed text, musical notation, or customer instructions.",
+        "Observe choral leaders or prompters for cues or directions in vocal presentation.",
+        "Collaborate with a manager or agent who handles administrative details, finds work, and negotiates contracts.",
+        "Arrange and edit music to fit style and purpose.",
+        "Improvise music during performances.",
+        "Audition for orchestras, bands, or other musical groups.",
+        "Perform in television, radio, or movie productions.",
+        "Promote their own or their group's music by participating in media interviews and other activities.",
+        "Research particular roles to find out more about a character, or the time and place in which a piece is set."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2042.00",
+        "locator": "evidence/onet-31.0/occupations/27-2042.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

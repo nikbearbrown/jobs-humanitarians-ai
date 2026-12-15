@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Document all investigative activities.",
+        "Create and maintain logs, records, or databases of information about fraudulent activity.",
+        "Prepare written reports of investigation findings.",
+        "Interview witnesses or suspects and take statements.",
+        "Gather financial documents related to investigations.",
+        "Analyze financial data to detect irregularities in areas such as billing trends, financial relationships, and regulatory compliance procedures.",
+        "Review reports of suspected fraud to determine need for further investigation.",
+        "Recommend actions in fraud cases.",
+        "Lead, or participate in, fraud investigation teams.",
+        "Coordinate investigative efforts with law enforcement officers and attorneys.",
+        "Prepare evidence for presentation in court.",
+        "Design, implement, or maintain fraud detection tools or procedures.",
+        "Testify in court regarding investigation findings.",
+        "Conduct in-depth investigations of suspicious financial activity, such as suspected money-laundering efforts.",
+        "Train others in fraud detection and prevention techniques.",
+        "Maintain knowledge of current events and trends in such areas as money laundering and criminal tools and techniques.",
+        "Evaluate business operations to identify risk areas for fraud.",
+        "Advise businesses or agencies on ways to improve fraud detection.",
+        "Research or evaluate new technologies for use in fraud detection systems.",
+        "Conduct field surveillance to gather case-related information.",
+        "Obtain and serve subpoenas.",
+        "Arrest individuals to be charged with fraud.",
+        "Negotiate with responsible parties to arrange for recovery of losses due to fraud."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2099.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2099.04",
+        "locator": "evidence/onet-31.0/occupations/13-2099.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2099.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

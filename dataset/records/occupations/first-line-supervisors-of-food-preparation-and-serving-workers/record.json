@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Resolve customer complaints regarding food service.",
+        "Train workers in food preparation, and in service, sanitation, and safety procedures.",
+        "Assign duties, responsibilities, and work stations to employees in accordance with work requirements.",
+        "Present bills and accept payments.",
+        "Perform various financial activities, such as cash handling, deposit preparation, and payroll.",
+        "Supervise and participate in kitchen and dining area cleaning activities.",
+        "Recommend measures for improving work procedures and worker performance to increase service quality and enhance job safety.",
+        "Specify food portions and courses, production and time sequences, and workstation and equipment arrangements.",
+        "Control inventories of food, equipment, smallware, and liquor, and report shortages to designated personnel.",
+        "Observe and evaluate workers and work procedures to ensure quality standards and service, and complete disciplinary write-ups.",
+        "Analyze operational problems, such as theft and wastage, and establish procedures to alleviate these problems.",
+        "Inspect supplies, equipment, and work areas to ensure efficient service and conformance to standards.",
+        "Greet and seat guests, and present menus and wine lists.",
+        "Evaluate new products for usefulness and suitability.",
+        "Compile and balance cash receipts at the end of the day or shift.",
+        "Forecast staff, equipment, and supply requirements, based on a master menu.",
+        "Assess nutritional needs of patients, plan special menus, supervise the assembly of regular and special diet trays, and oversee the delivery of food trolleys to hospital patients.",
+        "Record production, operational, and personnel data on specified forms.",
+        "Perform personnel actions, such as hiring and firing staff, providing employee orientation and training, and conducting supervisory activities, such as creating work schedules or organizing employee time sheets.",
+        "Estimate ingredients and supplies required to prepare a recipe.",
+        "Purchase or requisition supplies and equipment needed to ensure quality and timely delivery of services.",
+        "Perform food preparation and serving duties, such as carving meat, preparing flambe dishes, or serving wine and liquor.",
+        "Schedule parties and take reservations.",
+        "Develop departmental objectives, budgets, policies, procedures, and strategies.",
+        "Conduct meetings and collaborate with other personnel for menu planning, serving arrangements, and related details.",
+        "Develop equipment maintenance schedules and arrange for repairs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.59% selected “High School Diploma or the equivalent (such as a GED)” (n=24, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 35-1012.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-1012.00",
+        "locator": "evidence/onet-31.0/occupations/35-1012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

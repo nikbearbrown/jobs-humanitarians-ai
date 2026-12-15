@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop data warehouse process models, including sourcing, loading, transformation, and extraction.",
+        "Verify the structure, accuracy, or quality of warehouse data.",
+        "Map data between source systems, data warehouses, and data marts.",
+        "Develop and implement data extraction procedures from other systems, such as administration, billing, or claims.",
+        "Design and implement warehouse database structures.",
+        "Develop or maintain standards, such as organization, structure, or nomenclature, for the design of data warehouse elements, such as data architectures, models, tools, and databases.",
+        "Provide or coordinate troubleshooting support for data warehouses.",
+        "Write new programs or modify existing programs to meet customer requirements, using current programming languages and technologies.",
+        "Design, implement, or operate comprehensive data warehouse systems to balance optimization of data access with batch loading and resource utilization factors, according to customer requirements.",
+        "Perform system analysis, data analysis or programming, using a variety of computer languages and procedures.",
+        "Create supporting documentation, such as metadata and diagrams of entity relationships, business processes, and process flow.",
+        "Create or implement metadata processes and frameworks.",
+        "Review designs, codes, test plans, or documentation to ensure quality.",
+        "Create plans, test files, and scripts for data warehouse testing, ranging from unit to integration testing.",
+        "Select methods, techniques, or criteria for data warehousing evaluative procedures.",
+        "Implement business rules via stored procedures, middleware, or other technologies.",
+        "Prepare functional or technical documentation for data warehouses.",
+        "Test software systems or applications for software enhancements or new products."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1243.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 78.26% selected “Bachelor's Degree” (n=23, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-1243.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1243.01",
+        "locator": "evidence/onet-31.0/occupations/15-1243.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1243.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Learn and follow safety regulations.",
+        "Take actions to avoid potential hazards or obstructions, such as utility lines, other equipment, other workers, or falling objects.",
+        "Start engines, move throttles, switches, or levers, or depress pedals to operate machines, such as bulldozers, trench excavators, road graders, or backhoes.",
+        "Coordinate machine actions with other activities, positioning or moving loads in response to hand or audio signals from crew members.",
+        "Align machines, cutterheads, or depth gauge makers with reference stakes and guidelines or ground or position equipment, following hand signals of other workers.",
+        "Locate underground services, such as pipes or wires, prior to beginning work.",
+        "Signal operators to guide movement of tractor-drawn machines.",
+        "Repair and maintain equipment, making emergency adjustments or assisting with major repairs as necessary.",
+        "Load and move dirt, rocks, equipment, or other materials, using trucks, crawler tractors, power cranes, shovels, graders, or related equipment.",
+        "Drive and maneuver equipment equipped with blades in successive passes over working areas to remove topsoil, vegetation, or rocks or to distribute and level earth or terrain.",
+        "Operate tractors or bulldozers to perform such tasks as clearing land, mixing sludge, trimming backfills, or building roadways or parking lots.",
+        "Monitor operations to ensure that health and safety standards are met.",
+        "Connect hydraulic hoses, belts, mechanical linkages, or power takeoff shafts to tractors.",
+        "Select and fasten bulldozer blades or other attachments to tractors, using hitches.",
+        "Operate loaders to pull out stumps, rip asphalt or concrete, rough-grade properties, bury refuse, or perform general cleanup.",
+        "Operate equipment to demolish or remove debris or to remove snow from streets, roads, or parking lots.",
+        "Keep records of material or equipment usage or problems encountered.",
+        "Adjust handwheels and depress pedals to control attachments, such as blades, buckets, scrapers, or swing booms.",
+        "Check fuel supplies at sites to ensure adequate availability.",
+        "Talk to clients and study instructions, plans, or diagrams to establish work requirements.",
+        "Drive tractor-trailer trucks to move equipment from site to site.",
+        "Push other equipment when extra traction or assistance is required.",
+        "Operate road watering, oiling, or rolling equipment, or street sealing equipment, such as chip spreaders.",
+        "Operate compactors, scrapers, or rollers to level, compact, or cover refuse at disposal grounds.",
+        "Test atmosphere for adequate oxygen or explosive conditions when working in confined spaces.",
+        "Turn valves to control air or water output of compressors or pumps."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2073.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2073.00",
+        "locator": "evidence/onet-31.0/occupations/47-2073.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2073.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

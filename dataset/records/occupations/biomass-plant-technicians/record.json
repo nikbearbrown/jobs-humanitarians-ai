@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate biomass fuel-burning boiler or biomass fuel gasification system equipment in accordance with specifications or instructions.",
+        "Perform tests of water chemistry in boilers.",
+        "Operate high-pressure steam boiler or water chiller equipment for electrical cogeneration operations.",
+        "Operate equipment to heat biomass, using knowledge of controls, combustion, and firing mechanisms.",
+        "Operate equipment to start, stop, or regulate biomass-fueled generators, generator units, boilers, engines, or auxiliary systems.",
+        "Inspect biomass power plant or processing equipment, recording or reporting damage and mechanical problems.",
+        "Record or report operational data, such as readings on meters, instruments, and gauges.",
+        "Operate valves, pumps, engines, or generators to control and adjust production of biofuels or biomass-fueled power.",
+        "Calculate, measure, load, or mix biomass feedstock for power generation.",
+        "Clean work areas to ensure compliance with safety regulations.",
+        "Perform routine maintenance or make minor repairs to mechanical, electrical, or electronic equipment in biomass plants.",
+        "Measure and monitor raw biomass feedstock, including wood, waste, or refuse materials.",
+        "Calibrate liquid flow devices or meters, including fuel, chemical, and water meters.",
+        "Assess quality of biomass feedstock.",
+        "Read and interpret instruction manuals or technical drawings related to biomass-fueled power or biofuels production equipment or processes.",
+        "Operate heavy equipment, such as bulldozers and front-end loaders.",
+        "Preprocess feedstock to prepare for biochemical or thermochemical production processes.",
+        "Manage parts and supply inventories for biomass plants."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-8013.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-8013.03",
+        "locator": "evidence/onet-31.0/occupations/51-8013.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-8013.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

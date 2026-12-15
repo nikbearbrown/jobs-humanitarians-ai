@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Program and use computers to store, process, and analyze data.",
+        "Prepare technical and research reports, such as environmental impact reports, and communicate the results to individuals in industry, government, or the general public.",
+        "Supervise biological technicians and technologists and other scientists.",
+        "Develop and maintain liaisons and effective working relations with groups and individuals, agencies, and the public to encourage cooperative management strategies or to develop information and interpret findings.",
+        "Identify, classify, and study structure, behavior, ecology, physiology, nutrition, culture, and distribution of plant and animal species.",
+        "Study basic principles of plant and animal life, such as origin, relationship, development, anatomy, and function.",
+        "Collect and analyze biological data about relationships among and between organisms and their environment.",
+        "Review reports and proposals, such as those relating to land use classifications and recreational development, for accuracy, adequacy, or adherence to policies, regulations, or scientific standards.",
+        "Write grant proposals to obtain funding for biological research.",
+        "Teach or supervise students and perform research at universities and colleges.",
+        "Prepare requests for proposals or statements of work.",
+        "Communicate test results to state and federal representatives and general public.",
+        "Represent employer in a technical capacity at conferences.",
+        "Research environmental effects of present and potential uses of land and water areas, determining methods of improving environmental conditions or such outputs as crop yields.",
+        "Study aquatic plants and animals and environmental conditions affecting them, such as radioactivity or pollution.",
+        "Study and manage wild animal populations.",
+        "Prepare plans for management of renewable resources.",
+        "Measure salinity, acidity, light, oxygen content, and other physical conditions of water to determine their relationship to aquatic life.",
+        "Develop pest management and control measures, and conduct risk assessments related to pest exclusion, using scientific methods.",
+        "Develop methods and apparatus for securing representative plant, animal, aquatic, or soil samples.",
+        "Plan and administer biological research programs for government, research firms, medical industries, or manufacturing firms.",
+        "Study reactions of plants, animals, and marine species to parasites."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-1029.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.99% selected “Master's Degree” (n=19, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-1029.04; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +127,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 62.97% selected “Over 4 years, up to and including 6 years” (n=19, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 19-1029.04; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-1029.04",
+        "locator": "evidence/onet-31.0/occupations/19-1029.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-1029.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

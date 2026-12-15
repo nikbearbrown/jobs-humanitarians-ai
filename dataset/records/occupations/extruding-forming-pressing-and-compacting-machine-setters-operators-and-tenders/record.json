@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Adjust machine components to regulate speeds, pressures, and temperatures, and amounts, dimensions, and flow of materials or ingredients.",
+        "Press control buttons to activate machinery and equipment.",
+        "Examine, measure, and weigh materials or products to verify conformance to standards, using measuring devices such as templates, micrometers, or scales.",
+        "Monitor machine operations and observe lights and gauges to detect malfunctions.",
+        "Clear jams, and remove defective or substandard materials or products.",
+        "Notify supervisors when extruded filaments fail to meet standards.",
+        "Record and maintain production data, such as meter readings, and quantities, types, and dimensions of materials produced.",
+        "Review work orders, specifications, or instructions to determine materials, ingredients, procedures, components, settings, and adjustments for extruding, forming, pressing, or compacting machines.",
+        "Turn controls to adjust machine functions, such as regulating air pressure, creating vacuums, and adjusting coolant flow.",
+        "Clean dies, arbors, compression chambers, and molds, using swabs, sponges, or air hoses.",
+        "Synchronize speeds of sections of machines when producing products involving several steps or processes.",
+        "Move materials, supplies, components, and finished products between storage and work areas, using work aids such as racks, hoists, and handtrucks.",
+        "Activate machines to shape or form products, such as candy bars, light bulbs, balloons, or insulation panels.",
+        "Select and install machine components, such as dies, molds, and cutters, according to specifications, using hand tools and measuring devices.",
+        "Send product samples to laboratories for analysis.",
+        "Couple air and gas lines to machines to maintain plasticity of material and to regulate solidification of final products.",
+        "Pour, scoop, or dump specified ingredients, metal assemblies, or mixtures into sections of machine prior to starting machines.",
+        "Measure, mix, cut, shape, soften, and join materials and ingredients, such as powder, cornmeal, or rubber to prepare them for machine processing.",
+        "Remove materials or products from molds or from extruding, forming, pressing, or compacting machines, and stack or store them for additional processing.",
+        "Feed products into machines by hand or conveyor.",
+        "Measure arbors and dies to verify sizes specified on work tickets.",
+        "Complete work tickets, and place them with products.",
+        "Disassemble equipment to repair it or to replace parts, such as nozzles, punches, and filters.",
+        "Remove molds, mold components, and feeder tubes from machinery after production is complete.",
+        "Swab molds with solutions to prevent products from sticking.",
+        "Install, align, and adjust neck rings, press plungers, and feeder tubes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 78.21% selected “High School Diploma or the equivalent (such as a GED)” (n=30, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-9041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9041.00",
+        "locator": "evidence/onet-31.0/occupations/51-9041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

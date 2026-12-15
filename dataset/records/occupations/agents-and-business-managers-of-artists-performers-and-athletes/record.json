@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Collect fees, commissions, or other payments, according to contract terms.",
+        "Send samples of clients' work and other promotional material to potential employers to obtain auditions, sponsorships, or endorsement deals.",
+        "Keep informed of industry trends and deals.",
+        "Conduct auditions or interviews to evaluate potential clients.",
+        "Negotiate with managers, promoters, union officials, and other persons regarding clients' contractual rights and obligations.",
+        "Confer with clients to develop strategies for their careers, and to explain actions taken on their behalf.",
+        "Develop contacts with individuals and organizations, and apply effective strategies and techniques to ensure their clients' success.",
+        "Schedule promotional or performance engagements for clients.",
+        "Arrange meetings concerning issues involving their clients.",
+        "Manage business and financial affairs for clients, such as arranging travel and lodging, selling tickets, and directing marketing and advertising activities.",
+        "Hire trainers or coaches to advise clients on performance matters, such as training techniques or performance presentations.",
+        "Prepare periodic accounting statements for clients.",
+        "Obtain information about or inspect performance facilities, equipment, and accommodations to ensure that they meet specifications.",
+        "Advise clients on financial and legal matters, such as investments and taxes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1011.00",
+        "locator": "evidence/onet-31.0/occupations/13-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

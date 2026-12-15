@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop regulatory strategies and implementation plans for the preparation and submission of new products.",
+        "Review all regulatory agency submission materials to ensure timeliness, accuracy, comprehensiveness, or compliance with regulatory standards.",
+        "Direct the preparation and submission of regulatory agency applications, reports, or correspondence.",
+        "Investigate product complaints and prepare documentation and submissions to appropriate regulatory agencies as necessary.",
+        "Provide responses to regulatory agencies regarding product information or issues.",
+        "Represent organizations before domestic or international regulatory agencies on major policy matters or decisions regarding company products.",
+        "Provide regulatory guidance to departments or development project teams regarding design, development, evaluation, or marketing of products.",
+        "Manage activities such as audits, regulatory agency inspections, or product recalls.",
+        "Communicate regulatory information to multiple departments and ensure that information is interpreted correctly.",
+        "Maintain current knowledge of relevant regulations, including proposed and final rules.",
+        "Formulate or implement regulatory affairs policies and procedures to ensure that regulatory compliance is maintained or enhanced.",
+        "Direct documentation efforts to ensure compliance with domestic and international regulations and standards.",
+        "Review materials such as marketing literature or user manuals to ensure that regulatory agency requirements are met.",
+        "Participate in the development or implementation of clinical trial protocols.",
+        "Implement or monitor complaint processing systems to ensure effective and timely resolution of all complaint investigations.",
+        "Establish procedures or systems for publishing document submissions in hardcopy or electronic formats.",
+        "Establish regulatory priorities or budgets and allocate resources and workloads.",
+        "Train staff in regulatory policies or procedures.",
+        "Develop and maintain standard operating procedures or local working practices.",
+        "Contribute to the development or implementation of business unit strategic and operating plans.",
+        "Monitor regulatory affairs activities to ensure their alignment with corporate sustainability or green initiatives.",
+        "Coordinate internal discoveries and depositions with legal department staff.",
+        "Monitor emerging trends regarding industry regulations to determine potential impacts on organizational processes.",
+        "Develop relationships with state or federal environmental regulatory agencies to learn about and analyze the potential impacts of proposed environmental policy regulations.",
+        "Monitor regulatory affairs trends related to environmental issues.",
+        "Evaluate regulatory affairs aspects that are specifically green, such as the use of toxic substances in packaging, carbon footprinting issues, or green policy implementation.",
+        "Evaluate new software publishing systems and confer with regulatory agencies concerning news or updates on electronic publishing of submissions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 73.91% selected “Bachelor's Degree” (n=23, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9199.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.01",
+        "locator": "evidence/onet-31.0/occupations/11-9199.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

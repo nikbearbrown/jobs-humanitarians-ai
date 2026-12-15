@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Write budgets to plan recreational activities or programs.",
+        "Talk to coworkers using electronic devices, such as computers and radios.",
+        "Talk to customers to convey information about events or activities.",
+        "Plan programs of events or schedules of activities.",
+        "Explain rules and regulations of facilities and entertainment attractions to customers.",
+        "Calculate and record department expenses and revenue.",
+        "Interview and hire associates to fill staff vacancies.",
+        "Assign tasks and work hours to staff.",
+        "Plan, organize, or lead group activities for customers, such as exercise routines, athletic events, or arts and crafts.",
+        "Resolve customer complaints regarding worker performance or services rendered.",
+        "Train workers in company procedures or policy.",
+        "Administer first aid in emergency situations.",
+        "Write and present strategies for recreational facility programming using customer or employee data.",
+        "Store and retrieve equipment, such as vehicles, radios, and ride components.",
+        "Inspect equipment, such as rides, games, and vehicles, to detect wear and damage.",
+        "Clean equipment and areas of amusement park, cruise ship, or other recreational facility.",
+        "Operate, drive, or explain the use of mechanical equipment in amusement parks, cruise ships, or other recreational facilities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9072.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9072.00",
+        "locator": "evidence/onet-31.0/occupations/11-9072.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9072.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

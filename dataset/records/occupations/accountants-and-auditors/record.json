@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare, examine, or analyze accounting records, financial statements, or other financial reports to assess accuracy, completeness, and conformance to reporting and procedural standards.",
+        "Process invoices for payment.",
+        "Review accounts for discrepancies and reconcile differences.",
+        "Compute taxes owed and prepare tax returns, ensuring compliance with payment, reporting, or other tax requirements.",
+        "Prepare adjusting journal entries.",
+        "Inspect account books and accounting systems for efficiency, effectiveness, and use of accepted accounting procedures to record transactions.",
+        "Prepare detailed reports on audit findings.",
+        "Prepare, analyze, or verify annual reports, financial statements, and other records, using accepted accounting and statistical procedures to assess financial condition and facilitate financial planning.",
+        "Collect and analyze data to detect deficient controls, duplicated effort, extravagance, fraud, or non-compliance with laws, regulations, and management policies.",
+        "Review data about material assets, net worth, liabilities, capital stock, surplus, income, or expenditures.",
+        "Report to management regarding the finances of establishment.",
+        "Evaluate taxpayer finances to determine tax liability, using knowledge of interest and discount rates, annuities, valuation of stocks and bonds, and amortization valuation of depletable assets.",
+        "Supervise auditing of establishments, and determine scope of investigation required.",
+        "Develop, implement, modify, and document recordkeeping and accounting systems, making use of current computer technology.",
+        "Confer with company officials about financial and regulatory matters.",
+        "Review taxpayer accounts, and conduct audits on-site, by correspondence, or by summoning taxpayer to office.",
+        "Establish tables of accounts and assign entries to proper accounts.",
+        "Inspect cash on hand, notes receivable and payable, negotiable securities, and canceled checks to confirm records are accurate.",
+        "Examine and evaluate financial and information systems, recommending controls to ensure system reliability and data integrity.",
+        "Examine records and interview workers to ensure recording of transactions and compliance with laws and regulations.",
+        "Analyze business operations, trends, costs, revenues, financial commitments, and obligations to project future revenues and expenses or to provide advice.",
+        "Develop, maintain, or analyze budgets, preparing periodic reports that compare budgeted costs to actual costs.",
+        "Represent clients before taxing authorities and provide support during litigation involving financial issues.",
+        "Direct activities of personnel engaged in filing, recording, compiling, and transmitting financial records.",
+        "Audit payroll and personnel records to determine unemployment insurance premiums, workers' compensation coverage, liabilities, and compliance with tax laws.",
+        "Examine whether the organization's objectives are reflected in its management activities, and whether employees understand the objectives.",
+        "Conduct pre-implementation audits to determine if systems and programs under development will work as planned.",
+        "Advise clients in areas such as compensation, employee health care benefits, the design of accounting or data processing systems, or long-range tax or estate plans.",
+        "Examine inventory to verify journal and ledger entries.",
+        "Report to management about asset utilization and audit results, and recommend changes in operations and financial activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2011.00",
+        "locator": "evidence/onet-31.0/occupations/13-2011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

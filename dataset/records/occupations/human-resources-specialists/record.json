@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Interpret and explain human resources policies, procedures, laws, standards, or regulations.",
+        "Hire employees and process hiring-related paperwork.",
+        "Maintain current knowledge of Equal Employment Opportunity (EEO) and affirmative action guidelines and laws, such as the Americans with Disabilities Act (ADA).",
+        "Prepare or maintain employment records related to events, such as hiring, termination, leaves, transfers, or promotions, using human resources management system software.",
+        "Address employee relations issues, such as harassment allegations, work complaints, or other employee concerns.",
+        "Review employment applications and job orders to match applicants with job requirements.",
+        "Inform job applicants of details such as duties and responsibilities, compensation, benefits, schedules, working conditions, or promotion opportunities.",
+        "Select qualified job applicants or refer them to managers, making hiring recommendations when appropriate.",
+        "Schedule or conduct new employee orientations.",
+        "Maintain and update human resources documents, such as organizational charts, employee handbooks or directories, or performance evaluation forms.",
+        "Confer with management to develop or implement personnel policies or procedures.",
+        "Contact job applicants to inform them of the status of their applications.",
+        "Conduct exit interviews and ensure that necessary employment termination paperwork is completed.",
+        "Interview job applicants to obtain information on work history, training, education, or job skills.",
+        "Perform searches for qualified job candidates, using sources such as computer databases, networking, Internet recruiting resources, media advertisements, job fairs, recruiting firms, or employee referrals.",
+        "Provide management with information or training related to interviewing, performance appraisals, counseling techniques, or documentation of performance issues.",
+        "Analyze employment-related data and prepare required reports.",
+        "Advise management on organizing, preparing, or implementing recruiting or retention programs.",
+        "Develop or implement recruiting strategies to meet current or anticipated staffing needs.",
+        "Administer employee benefit plans.",
+        "Schedule or administer skill, intelligence, psychological, or drug tests for current or prospective employees.",
+        "Conduct reference or background checks on job applicants.",
+        "Review and evaluate applicant qualifications or eligibility for specified licensing, according to established guidelines and designated licensing codes.",
+        "Evaluate recruitment or selection criteria to ensure conformance to professional, statistical, or testing standards, recommending revisions, as needed.",
+        "Coordinate with outside staffing agencies to secure temporary employees, based on departmental needs.",
+        "Evaluate selection or testing techniques by conducting research or follow-up activities and conferring with management or supervisory personnel."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +126,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 50.88% selected “Over 4 years, up to and including 6 years” (n=40, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 13-1071.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1071.00",
+        "locator": "evidence/onet-31.0/occupations/13-1071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

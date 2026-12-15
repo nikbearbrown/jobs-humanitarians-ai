@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan and coordinate installations of photovoltaic (PV) solar and solar thermal systems to ensure conformance to codes.",
+        "Supervise solar installers, technicians, and subcontractors for solar installation projects to ensure compliance with safety standards.",
+        "Estimate materials, equipment, and personnel needed for residential or commercial solar installation projects.",
+        "Prepare solar installation project proposals, quotes, budgets, or schedules.",
+        "Provide technical assistance to installers, technicians, or other solar professionals in areas such as solar electric systems, solar thermal systems, electrical systems, or mechanical systems.",
+        "Coordinate or schedule building inspections for solar installation projects.",
+        "Perform start-up of systems for testing or customer implementation.",
+        "Identify means to reduce costs, minimize risks, or increase efficiency of solar installation projects.",
+        "Assess system performance or functionality at the system, subsystem, and component levels.",
+        "Assess potential solar installation sites to determine feasibility and design requirements.",
+        "Monitor work of contractors and subcontractors to ensure projects conform to plans, specifications, schedules, or budgets.",
+        "Visit customer sites to determine solar system needs, requirements, or specifications.",
+        "Purchase or rent equipment for solar energy system installation.",
+        "Develop and maintain system architecture, including all piping, instrumentation, or process flow diagrams.",
+        "Evaluate subcontractors or subcontractor bids for quality, cost, and reliability."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-1011.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +104,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.86% selected “High School Diploma or the equivalent (such as a GED)” (n=18, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-1011.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-1011.03",
+        "locator": "evidence/onet-31.0/occupations/47-1011.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-1011.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

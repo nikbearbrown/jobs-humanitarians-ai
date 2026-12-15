@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Record information about crops, such as pesticide use, yields, or costs.",
+        "Direct and monitor the work of casual and seasonal help during planting and harvesting.",
+        "Participate in the inspection, grading, sorting, storage, and post-harvest treatment of crops.",
+        "Harvest plants, and transplant or pot and label them.",
+        "Repair and maintain farm vehicles, implements, and mechanical equipment.",
+        "Harvest fruits and vegetables by hand.",
+        "Set up and operate irrigation equipment.",
+        "Inform farmers or farm managers of crop progress.",
+        "Identify plants, pests, and weeds to determine the selection and application of pesticides and fertilizers.",
+        "Operate tractors, tractor-drawn machinery, and self-propelled machinery to plow, harrow and fertilize soil, or to plant, cultivate, spray and harvest crops.",
+        "Load agricultural products into trucks, and drive trucks to market or storage facilities.",
+        "Clean work areas, and maintain grounds and landscaping.",
+        "Sell and deliver plants and flowers to customers.",
+        "Regulate greenhouse conditions, and indoor and outdoor irrigation systems.",
+        "Feel plants' leaves and note their coloring to detect the presence of insects or disease.",
+        "Provide information and advice to the public regarding the selection, purchase, and care of products.",
+        "Maintain and repair irrigation and climate control systems.",
+        "Dig, cut, and transplant seedlings, cuttings, trees, and shrubs.",
+        "Record information about plants and plant growth.",
+        "Maintain inventory, ordering materials as required.",
+        "Dig, rake, and screen soil, filling cold frames and hot beds in preparation for planting.",
+        "Inspect plants and bud ties to assess quality.",
+        "Move containerized shrubs, plants, and trees, using wheelbarrows or tractors.",
+        "Tie and bunch flowers, plants, shrubs, and trees, wrap their roots, and pack them into boxes to fill orders.",
+        "Haul and spread topsoil, fertilizer, peat moss, and other materials to condition soil, using wheelbarrows or carts and shovels.",
+        "Repair farm buildings, fences, and other structures.",
+        "Plant, spray, weed, fertilize, water, and prune plants, shrubs, and trees, using gardening tools."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 45-2092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "45-2092.00",
+        "locator": "evidence/onet-31.0/occupations/45-2092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 45-2092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Dismantle machines and remove parts for repair, using hand tools, chain falls, jacks, cranes, or hoists.",
+        "Reassemble machines after the completion of repair or maintenance work.",
+        "Record production, repair, and machine maintenance information.",
+        "Lubricate or apply adhesives or other materials to machines, machine parts, or other equipment according to specified procedures.",
+        "Install, replace, or change machine parts and attachments, according to production specifications.",
+        "Set up and operate machines, and adjust controls to regulate operations.",
+        "Collaborate with other workers to repair or move machines, machine parts, or equipment.",
+        "Read work orders and specifications to determine machines and equipment requiring repair or maintenance.",
+        "Inspect or test damaged machine parts, and mark defective areas or advise supervisors of repair needs.",
+        "Start machines and observe mechanical operation to determine efficiency and to detect problems.",
+        "Transport machine parts, tools, equipment, and other material between work areas and storage, using cranes, hoists, or dollies.",
+        "Collect and discard worn machine parts and other refuse to maintain machinery and work areas.",
+        "Inventory and requisition machine parts, equipment, and other supplies so that stock can be maintained and replenished.",
+        "Remove hardened material from machines or machine parts, using abrasives, power and hand tools, jackhammers, sledgehammers, or other equipment.",
+        "Replace, empty, or replenish machine and equipment containers such as gas tanks or boxes.",
+        "Clean machines and machine parts, using cleaning solvents, cloths, air guns, hoses, vacuums, or other equipment.",
+        "Replace or repair metal, wood, leather, glass, or other lining in machines, or in equipment compartments or containers.",
+        "Measure, mix, prepare, and test chemical solutions used to clean or repair machinery and equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.1% selected “Post-Secondary Certificate” (n=17, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-9043.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9043.00",
+        "locator": "evidence/onet-31.0/occupations/49-9043.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

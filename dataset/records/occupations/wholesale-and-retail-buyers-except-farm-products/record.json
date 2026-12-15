@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Negotiate prices, discount terms, or transportation arrangements with suppliers.",
+        "Inspect merchandise or products to determine quality, value, or yield.",
+        "Recommend mark-up rates, mark-down rates, or merchandise selling prices.",
+        "Obtain information about customer needs or preferences by conferring with sales or purchasing personnel.",
+        "Buy merchandise or commodities for resale to wholesale or retail consumers.",
+        "Collaborate with vendors to obtain or develop desired products.",
+        "Authorize payment of invoices or return of merchandise.",
+        "Consult with store or merchandise managers about budgets or goods to be purchased.",
+        "Monitor and analyze sales records, trends, or economic conditions to anticipate consumer buying patterns, company sales, and needed inventory.",
+        "Examine, select, order, or purchase merchandise consistent with quality, quantity, specification requirements, or other factors, such as environmental soundness.",
+        "Provide clerks with information to print on price tags, such as price, mark-ups or mark-downs, manufacturer number, season code, or style number.",
+        "Analyze environmental aspects of competing merchandise when making buying decisions.",
+        "Determine which products should be featured in advertising, the advertising medium to be used, or when the ads should be run.",
+        "Train or supervise sales or clerical staff.",
+        "Conduct sales meetings to introduce new merchandise.",
+        "Monitor competitors' sales activities by following their advertisements in newspapers or other media."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1022.00",
+        "locator": "evidence/onet-31.0/occupations/13-1022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

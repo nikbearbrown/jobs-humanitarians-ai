@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Estimate production costs, cost saving methods, and the effects of product design changes on expenditures for management review, action, and control.",
+        "Plan and establish sequence of operations to fabricate and assemble parts or products and to promote efficient utilization.",
+        "Analyze statistical data and product specifications to determine standards and establish quality and reliability objectives of finished product.",
+        "Confer with clients, vendors, staff, and management personnel regarding purchases, product and production specifications, manufacturing capabilities, or project status.",
+        "Communicate with management and user personnel to develop production and design standards.",
+        "Evaluate precision and accuracy of production and testing equipment and engineering drawings to formulate corrective action plan.",
+        "Recommend methods for improving utilization of personnel, material, and utilities.",
+        "Record or oversee recording of information to ensure currency of engineering drawings and documentation of production problems.",
+        "Draft and design layout of equipment, materials, and workspace to illustrate maximum efficiency using drafting tools and computer.",
+        "Direct workers engaged in product measurement, inspection, and testing activities to ensure quality control and reliability.",
+        "Develop manufacturing methods, labor utilization standards, and cost analysis systems to promote efficient staff and facility utilization.",
+        "Review production schedules, engineering specifications, orders, and related information to obtain knowledge of manufacturing methods, procedures, and activities.",
+        "Complete production reports, purchase orders, and material, tool, and equipment lists.",
+        "Coordinate and implement quality control objectives, activities, or procedures to resolve production problems, maximize product reliability, or minimize costs.",
+        "Implement methods and procedures for disposition of discrepant material and defective or damaged parts, and assess cost and responsibility.",
+        "Apply statistical methods and perform mathematical calculations to determine manufacturing processes, staff requirements, and production standards.",
+        "Study operations sequence, material flow, functional statements, organization charts, and project information to determine worker functions and responsibilities.",
+        "Formulate sampling procedures and designs and develop forms and instructions for recording, evaluating, and reporting quality and reliability data.",
+        "Regulate and alter workflow schedules according to established manufacturing sequences and lead times to expedite production operations.",
+        "Schedule deliveries based on production forecasts, material substitutions, storage and handling facilities, and maintenance requirements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2112.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 58.62% selected “Bachelor's Degree” (n=29, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2112.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2112.00",
+        "locator": "evidence/onet-31.0/occupations/17-2112.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2112.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

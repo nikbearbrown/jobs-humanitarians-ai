@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct surveys and collect data, using methods such as interviews, questionnaires, focus groups, market analysis surveys, public opinion polls, literature reviews, and file reviews.",
+        "Prepare and present summaries and analyses of survey data, including tables, graphs, and fact sheets that describe survey techniques and results.",
+        "Consult with clients to identify survey needs and specific requirements, such as special samples.",
+        "Determine and specify details of survey projects, including sources of information, procedures to be used, and the design of survey instruments and materials.",
+        "Support, plan, and coordinate operations for single or multiple surveys.",
+        "Monitor and evaluate survey progress and performance, using sample disposition reports and response rate calculations.",
+        "Collaborate with other researchers in the planning, implementation, and evaluation of surveys.",
+        "Conduct research to gather information about survey topics.",
+        "Direct and review the work of staff members, including survey support staff and interviewers who gather survey data.",
+        "Direct updates and changes in survey implementation and methods.",
+        "Produce documentation of the questionnaire development process, data collection methods, sampling designs, and decisions related to sample statistical weighting.",
+        "Write proposals to win new projects.",
+        "Review, classify, and record survey data in preparation for computer analysis.",
+        "Analyze data from surveys, old records, or case studies, using statistical software.",
+        "Write training manuals to be used by survey interviewers.",
+        "Hire and train recruiters and data collectors."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3022.00",
+        "locator": "evidence/onet-31.0/occupations/19-3022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

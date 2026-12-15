@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Communicate with staff or clients to understand specific system requirements.",
+        "Investigate system component suitability for specified purposes, and make recommendations regarding component use.",
+        "Provide customers or installation teams guidelines for implementing secure systems.",
+        "Direct the analysis, development, and operation of complete computer systems.",
+        "Direct the installation of operating systems, network or application software, or computer or network hardware.",
+        "Monitor system operation to detect potential problems.",
+        "Identify system data, hardware, or software components required to meet user needs.",
+        "Perform ongoing hardware and software maintenance operations, including installing or upgrading hardware or software.",
+        "Verify stability, interoperability, portability, security, or scalability of system architecture.",
+        "Research, test, or verify proper functioning of software patches and fixes.",
+        "Configure servers to meet functional specifications.",
+        "Collaborate with engineers or software developers to select appropriate design solutions or ensure the compatibility of system components.",
+        "Design and conduct hardware or software tests.",
+        "Evaluate existing systems to determine effectiveness, and suggest changes to meet organizational requirements.",
+        "Document design specifications, installation instructions, and other system-related information.",
+        "Perform security analyses of developed or packaged software components.",
+        "Provide technical guidance or support for the development or troubleshooting of systems.",
+        "Define and analyze objectives, scope, issues, or organizational impact of information systems.",
+        "Establish functional or system standards to address operational requirements, quality requirements, and design constraints.",
+        "Develop system engineering, software engineering, system integration, or distributed system architectures.",
+        "Provide advice on project costs, design concepts, or design changes.",
+        "Evaluate current or emerging technologies to consider factors such as cost, portability, compatibility, or usability.",
+        "Develop or approve project plans, schedules, or budgets.",
+        "Communicate project information through presentations, technical reports, or white papers.",
+        "Train system users in system operation or maintenance.",
+        "Complete models and simulations, using manual or automated tools, to analyze or predict system performance under different operating conditions.",
+        "Develop efficient and effective system controllers.",
+        "Develop application-specific software."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.08",
+        "locator": "evidence/onet-31.0/occupations/15-1299.08.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

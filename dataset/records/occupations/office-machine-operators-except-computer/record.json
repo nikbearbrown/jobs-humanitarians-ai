@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read job orders to determine the type of work to be done, the quantities to be produced, and the materials needed.",
+        "Deliver completed work.",
+        "Place original copies in feed trays, feed originals into feed rolls, or position originals on tables beneath camera lenses.",
+        "Sort, assemble, and proof completed work.",
+        "Operate office machines such as high speed business photocopiers, readers, scanners, addressing machines, stencil-cutting machines, microfilm readers or printers, folding and inserting machines, bursters, and binder machines.",
+        "Complete records of production, including work volumes and outputs, materials used, and any backlogs.",
+        "Compute prices for services and receive payment, or provide supervisors with billing information.",
+        "Set up and adjust machines, regulating factors such as speed, ink flow, focus, and number of copies.",
+        "Load machines with materials such as blank paper or film.",
+        "Monitor machine operation, and make adjustments as necessary to ensure proper operation.",
+        "Clean machines, perform minor repairs, and report major repair needs.",
+        "File and store completed documents.",
+        "Operate auxiliary machines such as collators, pad and tablet making machines, staplers, and paper punching, folding, cutting, and perforating machines.",
+        "Maintain stock of supplies, and requisition any needed items.",
+        "Prepare and process papers for use in scanning, microfilming, and microfiche.",
+        "Clean and file master copies or plates.",
+        "Cut copies apart and write identifying information, such as page numbers or titles, on copies.",
+        "Move heat units and clamping frames over screen beds to form Braille impressions on pages, raising frames to release individual copies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 67.73% selected “High School Diploma or the equivalent (such as a GED)” (n=16, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 43-9071.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-9071.00",
+        "locator": "evidence/onet-31.0/occupations/43-9071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

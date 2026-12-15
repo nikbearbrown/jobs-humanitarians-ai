@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Install, maintain, or repair security systems, alarm devices, or related equipment, following blueprints of electrical layouts and building plans.",
+        "Mount and fasten control panels, door and window contacts, sensors, or video cameras, and attach electrical and telephone wiring to connect components.",
+        "Demonstrate systems for customers and explain details, such as the causes and consequences of false alarms.",
+        "Test and repair circuits and sensors, following wiring and system specifications.",
+        "Feed cables through access holes, roof spaces, or cavity walls to reach fixture outlets, positioning and terminating cables, wires, or strapping.",
+        "Examine systems to locate problems, such as loose connections or broken insulation.",
+        "Test backup batteries, keypad programming, sirens, or other security features to ensure proper functioning or to diagnose malfunctions.",
+        "Drill holes for wiring in wall studs, joists, ceilings, or floors.",
+        "Inspect installation sites and study work orders, building plans, and installation manuals to determine materials requirements and installation procedures.",
+        "Consult with clients to assess risks and to determine security requirements.",
+        "Mount raceways and conduits and fasten wires to wood framing, using staplers.",
+        "Adjust sensitivity of units, based on room structures and manufacturers' recommendations, using programming keypads.",
+        "Keep informed of new products and developments.",
+        "Order replacement parts.",
+        "Prepare documents, such as invoices or warranties.",
+        "Provide customers with cost estimates for equipment installation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-2098.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-2098.00",
+        "locator": "evidence/onet-31.0/occupations/49-2098.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-2098.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

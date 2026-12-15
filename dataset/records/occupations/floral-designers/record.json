@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan arrangement according to client's requirements, using knowledge of design and properties of materials, or select appropriate standard design pattern.",
+        "Trim material and arrange bouquets, wreaths, terrariums, and other items, using trimmers, shapers, wire, pins, floral tape, foam, and other materials.",
+        "Confer with clients regarding price and type of arrangement desired and the date, time, and place of delivery.",
+        "Perform office and retail service duties, such as keeping financial records, serving customers, answering telephones, selling giftware items, and receiving payment.",
+        "Wrap and price completed arrangements.",
+        "Deliver arrangements to customers, or oversee employees responsible for deliveries.",
+        "Water plants, and cut, condition, and clean flowers and foliage for storage.",
+        "Select flora and foliage for arrangements, working with numerous combinations to synthesize and develop new creations.",
+        "Order and purchase flowers and supplies from wholesalers and growers.",
+        "Perform general cleaning duties in the store to ensure the shop is clean and tidy.",
+        "Decorate, or supervise the decoration of, buildings, halls, churches, or other facilities for parties, weddings and other occasions.",
+        "Inform customers about the care, maintenance, and handling of various flowers and foliage, indoor plants, and other items.",
+        "Unpack stock as it comes into the shop.",
+        "Create and change in-store and window displays, designs, and looks to enhance a shop's image.",
+        "Conduct classes or demonstrations, or train other workers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-1023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-1023.00",
+        "locator": "evidence/onet-31.0/occupations/27-1023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-1023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

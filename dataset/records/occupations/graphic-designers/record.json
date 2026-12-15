@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Key information into computer equipment to create layouts for client or supervisor.",
+        "Review final layouts and suggest improvements, as needed.",
+        "Determine size and arrangement of illustrative material and copy, and select style and size of type.",
+        "Develop graphics and layouts for product illustrations, company logos, and Web sites.",
+        "Create designs, concepts, and sample layouts, based on knowledge of layout principles and esthetic design concepts.",
+        "Use computer software to generate new images.",
+        "Prepare digital files for printing.",
+        "Confer with clients to discuss and determine layout design.",
+        "Research the target audience of projects.",
+        "Draw and print charts, graphs, illustrations, and other artwork, using computer.",
+        "Mark up, paste, and assemble final layouts to prepare layouts for printer.",
+        "Study illustrations and photographs to plan presentation of materials, products, or services.",
+        "Maintain archive of images, photos, or previous work products.",
+        "Prepare notes and instructions for workers who assemble and prepare final layouts for printing.",
+        "Prepare illustrations or rough sketches of material, discussing them with clients or supervisors and making necessary changes.",
+        "Research new software or design concepts.",
+        "Produce still and animated graphics for on-air and taped portions of television news broadcasts, using electronic video equipment.",
+        "Photograph layouts, using camera, to make layout prints for supervisors or clients.",
+        "Write or edit copy for clients."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-1024.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65% selected “Bachelor's Degree” (n=20, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-1024.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-1024.00",
+        "locator": "evidence/onet-31.0/occupations/27-1024.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-1024.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

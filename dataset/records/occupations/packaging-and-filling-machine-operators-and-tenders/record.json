@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Attach identification labels to finished packaged items, or cut stencils and stencil information on containers, such as lot numbers or shipping destinations.",
+        "Sort, grade, weigh, and inspect products, verifying and adjusting product weight or measurement to meet specifications.",
+        "Stop or reset machines when malfunctions occur, clear machine jams, and report malfunctions to a supervisor.",
+        "Observe machine operations to ensure quality and conformity of filled or packaged products to standards.",
+        "Remove finished packaged items from machine and separate rejected items.",
+        "Monitor the production line, watching for problems such as pile-ups, jams, or glue that isn't sticking properly.",
+        "Inspect and remove defective products and packaging material.",
+        "Start machine by engaging controls.",
+        "Tend or operate machine that packages product.",
+        "Clean, oil, and make minor adjustments or repairs to machinery and equipment, such as opening valves or setting guides.",
+        "Regulate machine flow, speed, or temperature.",
+        "Adjust machine components and machine tension and pressure according to size or processing angle of product.",
+        "Supply materials to spindles, conveyors, hoppers, or other feeding devices and unload packaged product.",
+        "Stack finished packaged items, or wrap protective material around each item, and pack the items in cartons or containers.",
+        "Package the product in the form in which it will be sent out, for example, filling bags with flour from a chute or spout.",
+        "Stock and sort product for packaging or filling machine operation, and replenish packaging supplies, such as wrapping paper, plastic sheet, boxes, cartons, glue, ink, or labels.",
+        "Count and record finished and rejected packaged items.",
+        "Clean packaging containers, line and pad crates, or assemble cartons to prepare for product packing.",
+        "Secure finished packaged items by hand tying, sewing, gluing, stapling, or attaching fastener.",
+        "Clean and remove damaged or otherwise inferior materials to prepare raw products for processing."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9111.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9111.00",
+        "locator": "evidence/onet-31.0/occupations/51-9111.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9111.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Counsel clients or patients, individually or in group sessions, to assist in overcoming dependencies, adjusting to life, or making changes.",
+        "Attend training sessions to increase knowledge and skills.",
+        "Develop client treatment plans based on research, clinical experience, and client histories.",
+        "Complete and maintain accurate records or reports regarding the patients' histories and progress, services provided, or other required information.",
+        "Review and evaluate clients' progress in relation to measurable goals described in treatment and care plans.",
+        "Plan or implement follow-up or aftercare programs for clients to be discharged from treatment programs.",
+        "Intervene as an advocate for clients or patients to resolve emergency problems in crisis situations.",
+        "Coordinate counseling efforts with mental health professionals or other health professionals, such as doctors, nurses, or social workers.",
+        "Interview clients, review records, and confer with other professionals to evaluate individuals' mental and physical condition and to determine their suitability for participation in a specific program.",
+        "Participate in case conferences or staff meetings.",
+        "Coordinate activities with courts, probation officers, community services, or other post-treatment agencies.",
+        "Conduct chemical dependency program orientation sessions.",
+        "Supervise or direct other workers providing services to clients or patients.",
+        "Modify treatment plans to comply with changes in client status.",
+        "Instruct others in program methods, procedures, or functions.",
+        "Act as liaisons between clients and medical staff.",
+        "Provide clients or family members with information about addiction issues and about available services or programs, making appropriate referrals when necessary.",
+        "Train or supervise student interns or new staff members.",
+        "Counsel family members to assist them in understanding, dealing with, and supporting clients or patients.",
+        "Assess individuals' degree of drug dependency by collecting and analyzing urine samples.",
+        "Develop, implement, or evaluate public education, prevention, or health promotion programs, working in collaboration with organizations, institutions, or communities.",
+        "Follow progress of discharged patients to determine effectiveness of treatments.",
+        "Confer with family members or others close to clients to keep them informed of treatment planning and progress."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-1011.00",
+        "locator": "evidence/onet-31.0/occupations/21-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

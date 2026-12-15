@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Repair and replace damaged or worn parts.",
+        "Test mechanical products and equipment after repair or assembly to ensure proper performance and compliance with manufacturers' specifications.",
+        "Operate and inspect machines or heavy equipment to diagnose defects.",
+        "Read and understand operating manuals, blueprints, and technical drawings.",
+        "Dismantle and reassemble heavy equipment using hoists and hand tools.",
+        "Overhaul and test machines or equipment to ensure operating efficiency.",
+        "Adjust, maintain, and repair or replace subassemblies, such as transmissions and crawler heads, using hand tools, jacks, and cranes.",
+        "Repair, rewire, and troubleshoot electrical systems.",
+        "Diagnose faults or malfunctions to determine required repairs, using engine diagnostic equipment such as computerized test equipment and calibration devices.",
+        "Examine parts for damage or excessive wear, using micrometers and gauges.",
+        "Weld or solder broken parts and structural members, using electric or gas welders and soldering tools.",
+        "Research, order, and maintain parts inventory for services and repairs.",
+        "Fit bearings to adjust, repair, or overhaul mobile mechanical, hydraulic, and pneumatic equipment.",
+        "Schedule maintenance for industrial machines and equipment, and keep equipment service records.",
+        "Clean, lubricate, and perform other routine maintenance work on equipment and vehicles.",
+        "Assemble gear systems, and align frames and gears.",
+        "Clean parts by spraying them with grease solvent or immersing them in tanks of solvent.",
+        "Adjust and maintain industrial machinery, using control and regulating devices.",
+        "Fabricate needed parts or items from sheet metal.",
+        "Direct workers who are assembling or disassembling equipment or cleaning parts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-3042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.58% selected “Post-Secondary Certificate” (n=51, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-3042.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-3042.00",
+        "locator": "evidence/onet-31.0/occupations/49-3042.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-3042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and package environmental samples for shipping or testing.",
+        "Assist in the cleanup of hazardous material spills.",
+        "Perform environmental quality work in field or office settings.",
+        "Receive, set up, test, or decontaminate equipment.",
+        "Inspect facilities to monitor compliance with regulations governing substances, such as asbestos, lead, or wastewater.",
+        "Maintain project logbook records or computer program files.",
+        "Record laboratory or field data, including numerical data, test results, photographs, or summaries of visual observations.",
+        "Decontaminate or test field equipment used to clean or test pollutants from soil, air, or water.",
+        "Collect and analyze pollution samples, such as air or ground water.",
+        "Review technical documents to ensure completeness and conformance to requirements.",
+        "Prepare permit applications or review compliance with environmental permits.",
+        "Oversee support staff.",
+        "Arrange for the disposal of lead, asbestos, or other hazardous materials.",
+        "Review work plans to schedule activities.",
+        "Assess the ability of environments to naturally remove or reduce conventional or emerging contaminants from air, water, or soil.",
+        "Develop work plans, including writing specifications or establishing material, manpower, or facilities needs.",
+        "Improve chemical processes to reduce toxic emissions.",
+        "Evaluate and select technologies to clean up polluted sites, restore polluted air, water, or soil, or rehabilitate degraded ecosystems.",
+        "Produce environmental assessment reports, tabulating data and preparing charts, graphs, or sketches.",
+        "Maintain process parameters and evaluate process anomalies.",
+        "Obtain product information, identify vendors or suppliers, or order materials or equipment to maintain inventory.",
+        "Work with customers to assess the environmental impact of proposed construction or to develop pollution prevention programs.",
+        "Provide technical engineering support in the planning of projects, such as wastewater treatment plants, to ensure compliance with environmental regulations and policies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3025.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 67.31% selected “Bachelor's Degree” (n=23, 07/2014). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-3025.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3025.00",
+        "locator": "evidence/onet-31.0/occupations/17-3025.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3025.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

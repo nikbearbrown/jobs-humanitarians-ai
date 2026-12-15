@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Start machine, engage clutch, and push and move levers to guide machine along forms or guidelines and to control the operation of machine attachments.",
+        "Fill tanks, hoppers, or machines with paving materials.",
+        "Control paving machines to push dump trucks and to maintain a constant flow of asphalt or other material into hoppers or screeds.",
+        "Observe distribution of paving material to adjust machine settings or material flow, and indicate low spots for workers to add material.",
+        "Coordinate truck dumping.",
+        "Drive machines onto truck trailers, and drive trucks to transport machines and material to and from job sites.",
+        "Inspect, clean, maintain, and repair equipment, using mechanics' hand tools, or report malfunctions to supervisors.",
+        "Set up and tear down equipment.",
+        "Operate machines to spread, smooth, level, or steel-reinforce stone, concrete, or asphalt on road beds.",
+        "Light burners or start heating units of machines, and regulate screed temperatures and asphalt flow rates.",
+        "Control traffic.",
+        "Shovel blacktop.",
+        "Operate tamping machines or manually roll surfaces to compact earth fills, foundation forms, and finished road materials, according to grade specifications.",
+        "Operate oil distributors, loaders, chip spreaders, dump trucks, and snow plows.",
+        "Place strips of material, such as cork, asphalt, or steel into joints, or place rolls of expansion-joint material on machines that automatically insert material.",
+        "Drive and operate curbing machines to extrude concrete or asphalt curbing.",
+        "Operate machines that clean or cut expansion joints in concrete or asphalt and that rout out cracks in pavement.",
+        "Cut or break up pavement and drive guardrail posts, using machines equipped with interchangeable hammers.",
+        "Install dies, cutters, and extensions to screeds onto machines, using hand tools.",
+        "Set up forms and lay out guidelines for curbs, according to written specifications, using string, spray paint, and concrete or water mixes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2071.00",
+        "locator": "evidence/onet-31.0/occupations/47-2071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

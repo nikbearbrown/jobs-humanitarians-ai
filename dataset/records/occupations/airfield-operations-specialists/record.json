@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect airfield conditions to ensure compliance with federal regulatory requirements.",
+        "Implement airfield safety procedures to ensure a safe operating environment for personnel and aircraft operation.",
+        "Conduct inspections of the airport property and perimeter to maintain controlled access to airfields.",
+        "Assist in responding to aircraft and medical emergencies.",
+        "Initiate or conduct airport-wide coordination of snow removal on runways and taxiways.",
+        "Manage wildlife on and around airport grounds.",
+        "Coordinate communications between air traffic control and maintenance personnel.",
+        "Perform and supervise airfield management activities, including mobile airfield management functions.",
+        "Plan and coordinate airfield construction.",
+        "Monitor the arrival, parking, refueling, loading, and departure of all aircraft.",
+        "Train operations staff.",
+        "Coordinate with agencies, such as air traffic control, civil engineers, or command posts, to ensure support of airfield management activities.",
+        "Relay departure, arrival, delay, aircraft and airfield status, and other pertinent information to upline controlling agencies.",
+        "Provide aircrews with information and services needed for airfield management and flight planning.",
+        "Coordinate with agencies to meet aircrew requirements for billeting, messing, refueling, ground transportation, and transient aircraft maintenance.",
+        "Use airfield landing and navigational aids and digital data terminal communications equipment to perform duties.",
+        "Receive, transmit, and control message traffic.",
+        "Maintain air-to-ground and point-to-point radio contact with aircraft commanders.",
+        "Procure, produce, and provide information on the safe operation of aircraft, such as flight planning publications, operations publications, charts and maps, or weather information.",
+        "Anticipate aircraft equipment needs for air evacuation and cargo flights.",
+        "Post visual display boards and status boards.",
+        "Receive and post weather information and flight plan data, such as air routes or arrival and departure times.",
+        "Conduct departure and arrival briefings.",
+        "Collaborate with others to plan flight schedules and air crew assignments.",
+        "Maintain flight and event logs, air crew flying records, and flight operations records of incoming and outgoing flights.",
+        "Coordinate changes to flight itineraries with appropriate Air Traffic Control (ATC) agencies.",
+        "Check military flight plans with civilian agencies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-2022.00",
+        "locator": "evidence/onet-31.0/occupations/53-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

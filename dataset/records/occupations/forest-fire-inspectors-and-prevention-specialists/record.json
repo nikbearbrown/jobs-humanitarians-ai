@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Relay messages about emergencies, accidents, locations of crew and personnel, and fire hazard conditions.",
+        "Conduct wildland firefighting training.",
+        "Estimate sizes and characteristics of fires, and report findings to base camps by radio or telephone.",
+        "Direct crews working on firelines during forest fires.",
+        "Locate forest fires on area maps, using azimuth sighters and known landmarks.",
+        "Extinguish smaller fires with portable extinguishers, shovels, and axes.",
+        "Patrol assigned areas, looking for forest fires, hazardous conditions, and weather phenomena.",
+        "Compile and report meteorological data, such as temperature, relative humidity, wind direction and velocity, and types of cloud formations.",
+        "Examine and inventory firefighting equipment, such as axes, fire hoses, shovels, pumps, buckets, and fire extinguishers, to determine amount and condition.",
+        "Educate the public about fire safety and prevention.",
+        "Direct maintenance and repair of firefighting equipment, or requisition new equipment.",
+        "Maintain records and logbooks.",
+        "Administer regulations regarding sanitation, fire prevention, violation corrections, and related forest regulations.",
+        "Restrict public access and recreational use of forest lands during critical fire seasons.",
+        "Inspect camp sites to ensure that campers are in compliance with forest use regulations.",
+        "Inspect forest tracts and logging areas for fire hazards such as accumulated wastes or mishandling of combustibles, and recommend appropriate fire prevention measures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-2022.00",
+        "locator": "evidence/onet-31.0/occupations/33-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

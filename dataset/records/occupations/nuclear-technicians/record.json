@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Follow nuclear equipment operational policies and procedures that ensure environmental safety.",
+        "Conduct surveillance testing to determine safety of nuclear equipment.",
+        "Monitor nuclear reactor equipment performance to identify operational inefficiencies, hazards, or needs for maintenance or repair.",
+        "Test plant equipment to ensure it is operating properly.",
+        "Apply safety tags to equipment needing maintenance.",
+        "Follow policies and procedures for radiation workers to ensure personnel safety.",
+        "Modify, devise, or maintain nuclear equipment used in operations.",
+        "Monitor instruments, gauges, or recording devices under direction of nuclear experimenters.",
+        "Perform testing, maintenance, repair, or upgrading of accelerator systems.",
+        "Warn maintenance workers of radiation hazards and direct workers to vacate hazardous areas.",
+        "Calculate equipment operating factors, such as radiation times, dosages, temperatures, gamma intensities, or pressures, using standard formulas and conversion tables.",
+        "Measure the intensity and identify the types of radiation in work areas, equipment, or materials, using radiation detectors or other instruments.",
+        "Communicate with accelerator maintenance personnel to ensure readiness of support systems, such as vacuum, water cooling, or radio frequency power sources.",
+        "Identify and implement appropriate decontamination procedures, based on equipment and the size, nature, and type of contamination.",
+        "Decontaminate objects by cleaning them using soap or solvents or by abrading using brushes, buffing machines, or sandblasting machines.",
+        "Collect air, water, gas or solid samples for testing to determine radioactivity levels or to ensure appropriate radioactive containment.",
+        "Determine or recommend radioactive decontamination procedures, according to the size and nature of equipment and the degree of contamination.",
+        "Set up equipment that automatically detects area radiation deviations and test detection equipment to ensure its accuracy."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4051.00",
+        "locator": "evidence/onet-31.0/occupations/19-4051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +160,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
@@ -139,7 +168,7 @@
     "facts.typical_experience": "not_researched",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

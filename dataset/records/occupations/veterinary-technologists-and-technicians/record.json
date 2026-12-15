@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Administer anesthesia to animals, under the direction of a veterinarian, and monitor animals' responses to anesthetics so that dosages can be adjusted.",
+        "Care for and monitor the condition of animals recovering from surgery.",
+        "Maintain controlled drug inventory and related log books.",
+        "Perform laboratory tests on blood, urine, or feces, such as urinalyses or blood counts, to assist in the diagnosis and treatment of animal health problems.",
+        "Prepare and administer medications, vaccines, serums, or treatments, as prescribed by veterinarians.",
+        "Restrain animals during exams or procedures.",
+        "Administer emergency first aid, such as performing emergency resuscitation or other life saving procedures.",
+        "Clean and sterilize instruments, equipment, or materials.",
+        "Provide veterinarians with the correct equipment or instruments, as needed.",
+        "Perform dental work, such as cleaning, polishing, or extracting teeth.",
+        "Observe the behavior and condition of animals and monitor their clinical symptoms.",
+        "Give enemas and perform catheterizations, ear flushes, intravenous feedings, or gavages.",
+        "Fill prescriptions, measuring medications and labeling containers.",
+        "Collect, prepare, and label samples for laboratory testing, culture, or microscopic examination.",
+        "Prepare animals for surgery, performing such tasks as shaving surgical areas.",
+        "Take and develop diagnostic radiographs, using x-ray equipment.",
+        "Discuss medical health of pets with clients, such as post-operative status.",
+        "Clean kennels, animal holding areas, surgery suites, examination rooms, or animal loading or unloading facilities to control the spread of disease.",
+        "Take animals into treatment areas and assist with physical examinations by performing such duties as obtaining temperature, pulse, or respiration data.",
+        "Prepare treatment rooms for surgery.",
+        "Maintain laboratory, research, or treatment records, as well as inventories of pharmaceuticals, equipment, or supplies.",
+        "Maintain instruments, equipment, or machinery to ensure proper working condition.",
+        "Dress and suture wounds and apply splints or other protective devices.",
+        "Provide assistance with animal euthanasia and the disposal of remains.",
+        "Schedule appointments and procedures for animals.",
+        "Provide information or counseling regarding issues such as animal health care, behavior problems, or nutrition.",
+        "Monitor medical supplies and place orders when inventory is low.",
+        "Supervise or train veterinary students or other staff members.",
+        "Perform a variety of office, clerical, or accounting duties, such as reception, billing, bookkeeping, or selling products.",
+        "Bathe animals, clip nails or claws, and brush or cut animals' hair.",
+        "Conduct specialized procedures, such as animal branding or tattooing or hoof trimming."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2056.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2056.00",
+        "locator": "evidence/onet-31.0/occupations/29-2056.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2056.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

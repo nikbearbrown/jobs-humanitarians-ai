@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Present information with a variety of instructional techniques or formats, such as role playing, simulations, team exercises, group discussions, videos, or lectures.",
+        "Obtain, organize, or develop training procedure manuals, guides, or course materials, such as handouts or visual materials.",
+        "Evaluate modes of training delivery, such as in-person or virtual, to optimize training effectiveness, training costs, or environmental impacts.",
+        "Offer specific training programs to help workers maintain or improve job skills.",
+        "Assess training needs through surveys, interviews with employees, focus groups, or consultation with managers, instructors, or customer representatives.",
+        "Monitor, evaluate, or record training activities or program effectiveness.",
+        "Design, plan, organize, or direct orientation and training programs for employees or customers.",
+        "Develop alternative training methods if expected improvements are not seen.",
+        "Evaluate training materials prepared by instructors, such as outlines, text, or handouts.",
+        "Monitor training costs and prepare budget reports to justify expenditures.",
+        "Devise programs to develop executive potential among employees in lower-level positions.",
+        "Keep up with developments in area of expertise by reading current journals, books, or magazine articles.",
+        "Attend meetings or seminars to obtain information for use in training programs or to inform management of training program status.",
+        "Coordinate recruitment and placement of training program participants.",
+        "Select and assign instructors to conduct training.",
+        "Negotiate contracts with clients for desired training outcomes, fees, or expenses.",
+        "Supervise, evaluate, or refer instructors to skill development classes.",
+        "Schedule classes based on availability of classrooms, equipment, or instructors.",
+        "Refer trainees to employer relations representatives, to locations offering job placement assistance, or to appropriate social services agencies, if warranted.",
+        "Develop or implement training programs related to efficiency, recycling, or other issues with environmental impacts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 78.26% selected “Bachelor's Degree” (n=23, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1151.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1151.00",
+        "locator": "evidence/onet-31.0/occupations/13-1151.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

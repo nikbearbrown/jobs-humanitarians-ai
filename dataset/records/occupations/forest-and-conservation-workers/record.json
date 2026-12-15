@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Check equipment to ensure that it is operating properly.",
+        "Fight forest fires or perform prescribed burning tasks under the direction of fire suppression officers or forestry technicians.",
+        "Perform fire protection or suppression duties, such as constructing fire breaks or disposing of brush.",
+        "Confer with other workers to discuss issues, such as safety, cutting heights, or work needs.",
+        "Maintain tallies of trees examined and counted during tree marking or measuring efforts.",
+        "Explain or enforce regulations regarding camping, vehicle use, fires, use of buildings, or sanitation.",
+        "Operate skidders, bulldozers, or other prime movers to pull a variety of scarification or site preparation equipment over areas to be regenerated.",
+        "Spray or inject vegetation with insecticides to kill insects or to protect against disease or with herbicides to reduce competing vegetation.",
+        "Thin or space trees, using power thinning saws.",
+        "Identify diseased or undesirable trees and remove them, using power saws or hand saws.",
+        "Select or cut trees according to markings or sizes, types, or grades.",
+        "Prune or shear tree tops or limbs to control growth, increase density, or improve shape.",
+        "Maintain campsites or recreational areas, replenishing firewood or other supplies and cleaning kitchens or restrooms.",
+        "Erect signs or fences, using posthole diggers, shovels, or other hand tools.",
+        "Select tree seedlings, prepare the ground, or plant the trees in reforestation areas, using manual planting tools.",
+        "Provide assistance to forest survey crews by clearing site-lines, holding measuring tools, or setting stakes.",
+        "Sort tree seedlings, discarding substandard seedlings, according to standard charts or verbal instructions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 45-4011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "45-4011.00",
+        "locator": "evidence/onet-31.0/occupations/45-4011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 45-4011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

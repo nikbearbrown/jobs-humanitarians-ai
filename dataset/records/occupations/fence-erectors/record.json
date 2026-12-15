@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Establish the location for a fence, and gather information needed to ensure that there are no electric cables or water lines in the area.",
+        "Set metal or wooden posts in upright positions in postholes.",
+        "Measure and lay out fence lines and mark posthole positions, following instructions, drawings, or specifications.",
+        "Align posts, by lines or sighting, and verify vertical alignment of posts, using plumb bobs or spirit levels.",
+        "Attach rails or tension wire along bottoms of posts to form fencing frames.",
+        "Dig postholes, using spades, posthole diggers, or power-driven augers.",
+        "Attach fence rail supports to posts, using hammers and pliers.",
+        "Assemble gates, and fasten gates into position, using hand tools.",
+        "Mix and pour concrete around bases of posts, or tamp soil into postholes to embed posts.",
+        "Make rails for fences, by sawing lumber or by cutting metal tubing to required lengths.",
+        "Nail top and bottom rails to fence posts, or insert them in slots on posts.",
+        "Discuss fencing needs with customers, and estimate and quote prices.",
+        "Stretch wire, wire mesh, or chain link fencing between posts, and attach fencing to frames.",
+        "Complete top fence rails of metal fences by connecting tube sections, using metal sleeves.",
+        "Erect alternate panel, basket weave, and louvered fences.",
+        "Insert metal tubing through rail supports.",
+        "Nail pointed slats to rails to construct picket fences.",
+        "Construct and repair barriers, retaining walls, trellises, and other types of fences, walls, and gates.",
+        "Weld metal parts together, using portable gas welding equipment.",
+        "Blast rock formations and rocky areas with dynamite to facilitate posthole digging."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4031.00",
+        "locator": "evidence/onet-31.0/occupations/47-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

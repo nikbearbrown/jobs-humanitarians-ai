@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Keep records of customers' charges and payments.",
+        "Compile and analyze credit information gathered by investigation.",
+        "Obtain information about potential creditors from banks, credit bureaus, and other credit services, and provide reciprocal information if requested.",
+        "Interview credit applicants by telephone or in person to obtain personal and financial data needed to complete credit report.",
+        "Evaluate customers' computerized credit records and payment histories to decide whether to approve new credit, based on predetermined standards.",
+        "File sales slips in customers' ledgers for billing purposes.",
+        "Receive charge slips or credit applications by mail, or receive information from salespeople or merchants by telephone.",
+        "Mail charge statements to customers.",
+        "Examine city directories and public records to verify residence property ownership, bankruptcies, liens, arrest record, or unpaid taxes of applicants.",
+        "Relay credit report information to subscribers by mail or by telephone.",
+        "Prepare credit cards or charge account plates.",
+        "Call customers to collect payment on delinquent accounts.",
+        "Consult with customers to resolve complaints or verify financial or credit transactions.",
+        "Contact former employers and other acquaintances to verify applicants' references, employment, health history, or social behavior.",
+        "Prepare reports of findings and recommendations.",
+        "Review individual or commercial customer files to identify and select delinquent accounts for collection."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4041.00",
+        "locator": "evidence/onet-31.0/occupations/43-4041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +158,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
@@ -139,7 +166,7 @@
     "facts.typical_experience": "not_researched",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

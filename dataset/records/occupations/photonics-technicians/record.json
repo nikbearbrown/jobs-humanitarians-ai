@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Compute or record photonic test data.",
+        "Maintain clean working environments, according to clean room standards.",
+        "Adjust or maintain equipment, such as lasers, laser systems, microscopes, oscilloscopes, pulse generators, power meters, beam analyzers, or energy measurement devices.",
+        "Document procedures, such as calibration of optical or fiber optic equipment.",
+        "Set up or operate assembly or processing equipment, such as lasers, cameras, die bonders, wire bonders, dispensers, reflow ovens, soldering irons, die shears, wire pull testers, temperature or humidity chambers, or optical spectrum analyzers.",
+        "Assist scientists or engineers in the conduct of photonic experiments.",
+        "Test or perform failure analysis for optomechanical or optoelectrical products, according to test plans.",
+        "Assist engineers in the development of new products, fixtures, tools, or processes.",
+        "Recommend optical or optic equipment design or material changes to reduce costs or processing times.",
+        "Set up or operate prototype or test apparatus, such as control consoles, collimators, recording equipment, or cables.",
+        "Monitor inventory levels and order supplies as necessary.",
+        "Assemble fiber optical, optoelectronic, or free-space optics components, subcomponents, assemblies, or subassemblies.",
+        "Optimize photonic process parameters by making prototype or production devices.",
+        "Splice fibers, using fusion splicing or other techniques.",
+        "Build prototype optomechanical devices for use in equipment such as aerial cameras, gun sights, or telescopes.",
+        "Terminate, cure, polish, or test fiber cables with mechanical connectors.",
+        "Perform diagnostic analyses of processing steps, using analytical or metrological tools, such as microscopy, profilometry, or ellipsometry devices.",
+        "Assemble or adjust parts or related electrical units of prototypes to prepare for testing.",
+        "Repair or calibrate products, such as surgical lasers.",
+        "Design, build, or modify fixtures used to assemble parts.",
+        "Assemble components of energy-efficient optical communications systems involving photonic switches, optical backplanes, or optoelectronic interfaces.",
+        "Lay out cutting lines for machining, using drafting tools.",
+        "Mix, pour, or use processing chemicals or gases according to safety standards or established operating procedures.",
+        "Fabricate devices, such as optoelectronic or semiconductor devices."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3029.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3029.08",
+        "locator": "evidence/onet-31.0/occupations/17-3029.08.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3029.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

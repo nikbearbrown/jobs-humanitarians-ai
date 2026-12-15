@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor machine operation to detect problems such as defective stitching, breaks in thread, or machine malfunctions.",
+        "Place spools of thread, cord, or other materials on spindles, insert bobbins, and thread ends through machine guides and components.",
+        "Position items under needles, using marks on machines, clamps, templates, or cloth as guides.",
+        "Guide garments or garment parts under machine needles and presser feet to sew parts together.",
+        "Remove holding devices and finished items from machines.",
+        "Match cloth pieces in correct sequences prior to sewing them, and verify that dye lots and patterns match.",
+        "Fold or stretch edges or lengths of items while sewing to facilitate forming specified sections.",
+        "Cut excess material or thread from finished products.",
+        "Select supplies such as fasteners and thread, according to job requirements.",
+        "Examine and measure finished articles to verify conformance to standards, using rulers.",
+        "Start and operate or tend machines, such as single or double needle serging and flat-bed felling machines, to automatically join, reinforce, or decorate material or articles.",
+        "Record quantities of materials processed.",
+        "Turn knobs, screws, and dials to adjust settings of machines, according to garment styles and equipment performance.",
+        "Attach tape, trim, appliques, or elastic to specified garments or garment parts, according to item specifications.",
+        "Repair or alter items by adding replacement parts or missing stitches.",
+        "Perform equipment maintenance tasks such as replacing needles, sanding rough areas of needles, or cleaning and oiling sewing machines.",
+        "Mount attachments, such as needles, cutting blades, or pattern plates, and adjust machine guides according to specifications.",
+        "Cut materials according to specifications, using blades, scissors, or electric knives.",
+        "Inspect garments, and examine repair tags and markings on garments to locate defects or damage, and mark errors as necessary.",
+        "Attach buttons, hooks, zippers, fasteners, or other accessories to fabric, using feeding hoppers or clamp holders.",
+        "Position material or articles in clamps, templates, or hoop frames prior to automatic operation of machines.",
+        "Draw markings or pin appliques on fabric to obtain variations in design.",
+        "Tape or twist together thread or cord to repair breaks.",
+        "Baste edges of material to align and temporarily secure parts for final assembly.",
+        "Position and mark patterns on materials to prepare for sewing.",
+        "Perform specialized or automatic sewing machine functions, such as buttonhole making or tacking."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-6031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.93% selected “Less than a High School Diploma” (n=38, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-6031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-6031.00",
+        "locator": "evidence/onet-31.0/occupations/51-6031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-6031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

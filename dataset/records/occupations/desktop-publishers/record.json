@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate desktop publishing software and equipment to design, lay out, and produce camera-ready copy.",
+        "Position text and art elements from a variety of databases in a visually appealing way to design print or web pages, using knowledge of type styles and size and layout patterns.",
+        "Check preliminary and final proofs for errors and make necessary corrections.",
+        "View monitors for visual representation of work in progress and for instructions and feedback throughout process, making modifications as necessary.",
+        "Enter text into computer keyboard and select the size and style of type, column width, and appropriate spacing for printed materials.",
+        "Prepare sample layouts for approval, using computer software.",
+        "Import text and art elements, such as electronic clip art or electronic files from photographs that have been scanned or produced with a digital camera, using computer software.",
+        "Study layout or other design instructions to determine work to be done and sequence of operations.",
+        "Select number of colors and determine color separations.",
+        "Convert various types of files for printing or for the Internet, using computer software.",
+        "Enter digitized data into electronic prepress system computer memory, using scanner, camera, keyboard, or mouse.",
+        "Edit graphics and photos, using pixel or bitmap editing, airbrushing, masking, or image retouching.",
+        "Enter data, such as coordinates of images and color specifications, into system to retouch and make color corrections.",
+        "Transmit, deliver, or mail publication master to printer for production into film and plates.",
+        "Collaborate with graphic artists, editors and writers to produce master copies according to design specifications.",
+        "Store copies of publications on paper, magnetic tape, film, or diskette.",
+        "Create special effects such as vignettes, mosaics, and image combining, and add elements such as sound and animation to electronic publications.",
+        "Load floppy disks or tapes containing information into system."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-9031.00",
+        "locator": "evidence/onet-31.0/occupations/43-9031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct research, or assist in the conduct of research, including the collection of information and samples, such as blood, water, soil, plants and animals.",
+        "Monitor and observe experiments, recording production and test data for evaluation by research personnel.",
+        "Examine animals and specimens to detect the presence of disease or other problems.",
+        "Input data into databases.",
+        "Isolate, identify and prepare specimens for examination.",
+        "Monitor laboratory work to ensure compliance with set standards.",
+        "Keep detailed logs of all work-related activities.",
+        "Use computers, computer-interfaced equipment, robotics or high-technology industrial applications to perform work duties.",
+        "Measure or weigh compounds and solutions for use in testing or animal feed.",
+        "Clean, maintain and prepare supplies and work areas.",
+        "Set up, adjust, calibrate, clean, maintain, and troubleshoot laboratory and field equipment.",
+        "Conduct standardized biological, microbiological or biochemical tests and laboratory analyses to evaluate the quantity or quality of physical or chemical substances in food or other products.",
+        "Place orders for laboratory equipment and supplies.",
+        "Participate in the research, development, or manufacturing of medicinal and pharmaceutical preparations.",
+        "Feed livestock or laboratory animals.",
+        "Analyze experimental data and interpret results to write reports and summaries of findings.",
+        "Conduct or supervise operational programs, such as fish hatcheries, greenhouses and livestock production programs.",
+        "Provide technical support and services for scientists and engineers working in fields such as agriculture, environmental science, resource management, biology, and health sciences."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4021.00",
+        "locator": "evidence/onet-31.0/occupations/19-4021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

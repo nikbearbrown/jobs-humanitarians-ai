@@ -39,9 +39,47 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Counsel and provide guidance to students regarding personal, academic, vocational, or behavioral issues.",
+        "Confer with parents and staff to discuss educational activities, policies, and student behavior or learning problems.",
+        "Observe teaching methods and examine learning materials to evaluate and standardize curricula and teaching techniques and to determine areas for improvement.",
+        "Determine the scope of educational program offerings, and prepare drafts of course schedules and descriptions to estimate staffing and facility requirements.",
+        "Enforce discipline and attendance rules.",
+        "Recruit, hire, train, and evaluate primary and supplemental staff.",
+        "Collaborate with teachers to develop and maintain curriculum standards, develop mission statements, and set performance goals and objectives.",
+        "Set educational standards and goals, and help establish policies and procedures to carry them out.",
+        "Evaluate curricula, teaching methods, and programs to determine their effectiveness, efficiency, and use, and to ensure compliance with federal, state, and local regulations.",
+        "Plan and lead professional development activities for teachers, administrators, and support staff.",
+        "Create school improvement plans, using student performance data.",
+        "Determine allocations of funds for staff, supplies, materials, and equipment, and authorize purchases.",
+        "Direct and coordinate activities of teachers, administrators, and support staff at schools, public agencies, and institutions.",
+        "Prepare and submit budget requests and recommendations, or grant proposals to solicit program funding.",
+        "Plan and develop instructional methods and content for educational, vocational, or student activity programs.",
+        "Teach classes or courses to students.",
+        "Participate in special education-related activities, such as attending meetings and providing support to special educators throughout the district.",
+        "Prepare, maintain, or oversee the preparation and maintenance of attendance, activity, planning, or personnel reports and records.",
+        "Recommend personnel actions related to programs and services.",
+        "Meet with federal, state, and local agencies to stay abreast of policies and to discuss improvements for education programs.",
+        "Review and approve new programs, or recommend modifications to existing programs, submitting program proposals for school board approval as necessary.",
+        "Organize and direct committees of specialists, volunteers, and staff to provide technical and advisory assistance for programs.",
+        "Coordinate and direct extracurricular activities and programs, such as after-school events and athletic contests.",
+        "Write articles, manuals, and other publications, and assist in the distribution of promotional literature about facilities and programs.",
+        "Mentor and support administrative staff members, such as superintendents and principals.",
+        "Collect and analyze survey data, regulatory information, and data on demographic and employment trends to forecast enrollment patterns and curriculum change needs.",
+        "Advocate for new schools to be built, or for existing facilities to be repaired or remodeled.",
+        "Establish, coordinate, and oversee particular programs across school districts, such as programs to evaluate student academic achievement.",
+        "Plan, coordinate, and oversee school logistics programs, such as bus and food services.",
+        "Review and interpret government codes, and develop programs to ensure adherence to codes and facility safety, security, and maintenance.",
+        "Develop partnerships with businesses, communities, and other organizations to help meet identified educational needs and to provide school-to-work programs.",
+        "Direct and coordinate school maintenance services and the use of school facilities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9032.00",
+        "locator": "evidence/onet-31.0/occupations/11-9032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

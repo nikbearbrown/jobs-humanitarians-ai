@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Consult with families or friends of the deceased to arrange funeral details, such as obituary notice wording, casket selection, or plans for services.",
+        "Schedule funerals, burials, or cremations.",
+        "Deliver death certificates to medical facilities or offices to obtain signatures from legally authorized persons.",
+        "Offer counsel and comfort to families and friends of the deceased.",
+        "Monitor funeral service operations to ensure that they comply with applicable policies, regulations, and laws.",
+        "Direct and supervise work of embalmers, funeral attendants, death certificate clerks, cosmetologists, or other staff.",
+        "Complete and maintain records, such as state-required documents, tracking documents, or product inventories.",
+        "Sell funeral services, products, or merchandise to clients.",
+        "Plan and implement changes to service offerings to meet community needs or increase funeral home revenues.",
+        "Respond to customer complaints, legal inquiries, payment negotiations, or other post-service matters.",
+        "Negotiate contracts for prearranged funeral services.",
+        "Explain goals, policies, or procedures to staff members.",
+        "Schedule work hours for funeral home or contract employees.",
+        "Set prices or credit terms for funeral products or services.",
+        "Review financial statements, sales or activity reports, or other performance data to identify opportunities for cost reductions or service improvements.",
+        "Interview and hire new employees.",
+        "Identify skill development needs for funeral home staff.",
+        "Direct or monitor administrative, support, repair, or maintenance services for funeral homes.",
+        "Set marketing, sales, or other financial goals for funeral service establishments and monitor progress toward these goals.",
+        "Attend or make presentations at community events to promote funeral home services or build community relationships.",
+        "Evaluate the performance of vendors, contract employees, or other service providers to ensure quality and cost-efficiency.",
+        "Conduct market research and analyze industry trends.",
+        "Plan and implement sales promotions or other marketing strategies and activities for funeral home operations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9171.00",
+        "locator": "evidence/onet-31.0/occupations/11-9171.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9171.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

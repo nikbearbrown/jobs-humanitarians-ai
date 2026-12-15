@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor sales staff performance to ensure that goals are met.",
+        "Provide staff with assistance in performing difficult or complicated duties.",
+        "Direct and supervise employees engaged in sales, inventory-taking, reconciling cash receipts, or performing specific services.",
+        "Listen to and resolve customer complaints regarding services, products, or personnel.",
+        "Keep records pertaining to purchases, sales, and requisitions.",
+        "Hire, train, and evaluate personnel.",
+        "Confer with company officials to develop methods and procedures to increase sales, expand markets, and promote business.",
+        "Plan and prepare work schedules, and assign employees to specific duties.",
+        "Attend company meetings to exchange product information and coordinate work activities with other departments.",
+        "Visit retailers and sales representatives to promote products and gather information.",
+        "Formulate pricing policies on merchandise according to profitability requirements.",
+        "Prepare sales and inventory reports for management and budget departments.",
+        "Examine products purchased for resale or received for storage to determine product condition.",
+        "Examine merchandise to ensure correct pricing and display, and that it functions as advertised.",
+        "Analyze details of sales territories to assess their growth potential and to set quotas.",
+        "Inventory stock and reorder when inventories drop to specified levels.",
+        "Coordinate sales promotion activities, such as preparing merchandise displays and advertising copy.",
+        "Prepare rental or lease agreements, specifying charges and payment procedures for use of machinery, tools, or other items."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-1012.00",
+        "locator": "evidence/onet-31.0/occupations/41-1012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,26 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Drive trucks to deliver such items as food, medical supplies, or newspapers.",
+        "Inform regular customers of new products or services and price changes.",
+        "Record sales or delivery information on daily sales or delivery record.",
+        "Listen to and resolve customers' complaints regarding products or services.",
+        "Collect money from customers, make change, and record transactions on customer receipts.",
+        "Maintain trucks and food-dispensing equipment and clean inside of machines that dispense food or beverages.",
+        "Arrange merchandise and sales promotion displays or issue sales promotion materials to customers.",
+        "Collect coins from vending machines, refill machines, and remove aged merchandise.",
+        "Write customer orders and sales contracts according to company guidelines.",
+        "Review lists of dealers, customers, or station drops and load trucks.",
+        "Sell food specialties, such as sandwiches and beverages, to office workers and patrons of sports events."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +125,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-3031.00",
+        "locator": "evidence/onet-31.0/occupations/53-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +153,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

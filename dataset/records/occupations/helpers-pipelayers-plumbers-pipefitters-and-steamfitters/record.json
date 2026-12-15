@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Fit or assist in fitting valves, couplings, or assemblies to tanks, pumps, or systems, using hand tools.",
+        "Mount brackets and hangers on walls and ceilings to hold pipes, and set sleeves or inserts to provide support for pipes.",
+        "Perform rough-ins, repair and replace fixtures and water heaters, and locate, repair, or remove leaking or broken pipes.",
+        "Cut pipe and lift up to fitters.",
+        "Measure, cut, thread and assemble new pipe, placing the assembled pipe in hangers or other supports.",
+        "Assist pipe fitters in the layout, assembly, and installation of piping for air, ammonia, gas, and water systems.",
+        "Requisition tools and equipment, select type and size of pipe, and collect and transport materials and equipment to work site.",
+        "Disassemble and remove damaged or worn pipe.",
+        "Cut or drill holes in walls or floors to accommodate the passage of pipes.",
+        "Clean shop, work area, and machines, using solvent and rags.",
+        "Excavate and grade ditches, and lay and join pipe for water and sewer service.",
+        "Immerse pipe in chemical solution to remove dirt, oil, and scale.",
+        "Clean and renew steam traps.",
+        "Fill pipes with sand or resin to prevent distortion, and hold pipes during bending and installation.",
+        "Install gas burners to convert furnaces from wood, coal, or oil."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-3015.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-3015.00",
+        "locator": "evidence/onet-31.0/occupations/47-3015.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-3015.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

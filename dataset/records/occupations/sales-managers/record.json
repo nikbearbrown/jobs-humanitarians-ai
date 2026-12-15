@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Oversee regional and local sales managers and their staffs.",
+        "Resolve customer complaints regarding sales and service.",
+        "Monitor customer preferences to determine focus of sales efforts.",
+        "Confer with potential customers regarding equipment needs, and advise customers on types of equipment to purchase.",
+        "Review operational records and reports to project sales and determine profitability.",
+        "Plan and direct staffing, training, and performance evaluations to develop and control sales and service programs.",
+        "Direct and coordinate activities involving sales of manufactured products, services, commodities, real estate, or other subjects of sale.",
+        "Determine price schedules and discount rates.",
+        "Prepare budgets and approve budget expenditures.",
+        "Confer or consult with department heads to plan advertising services and to secure information on equipment and customer specifications.",
+        "Visit franchised dealers to stimulate interest in establishment or expansion of leasing programs.",
+        "Represent company at trade association meetings to promote products.",
+        "Advise dealers and distributors on policies and operating procedures to ensure functional effectiveness of business.",
+        "Direct, coordinate, and review sales and service accounting and record-keeping, as well as receiving and shipping.",
+        "Direct clerical staff to keep records of export correspondence, bid requests, and credit collections, and to maintain current information on tariffs, licenses, and restrictions.",
+        "Assess marketing potential of new and existing store locations, considering statistics and expenditures.",
+        "Direct foreign sales and service outlets of an organization."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 71.43% selected “Bachelor's Degree” (n=21, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-2022.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-2022.00",
+        "locator": "evidence/onet-31.0/occupations/11-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

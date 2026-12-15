@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide guests with menus.",
+        "Greet guests and seat them at tables or in waiting areas.",
+        "Maintain contact with kitchen staff, management, serving staff, and customers to ensure that dining details are handled properly and customers' concerns are addressed.",
+        "Assign patrons to tables suitable for their needs and according to rotation so that servers receive an appropriate number of seatings.",
+        "Speak with patrons to ensure satisfaction with food and service, to respond to complaints, or to make conversation.",
+        "Inspect dining and serving areas to ensure cleanliness and proper setup.",
+        "Supervise and coordinate activities of dining room staff to ensure that patrons receive prompt and courteous service.",
+        "Answer telephone calls and respond to inquiries or transfer calls.",
+        "Assist other restaurant workers by serving food and beverages, or by bussing tables.",
+        "Inspect restrooms for cleanliness and availability of supplies, and clean restrooms when necessary.",
+        "Take and prepare to-go orders.",
+        "Inform patrons of establishment specialties and features.",
+        "Receive and record patrons' dining reservations.",
+        "Operate cash registers to accept payments for food and beverages.",
+        "Direct patrons to coatrooms and waiting areas, such as lounges.",
+        "Prepare cash receipts after establishments close, and make bank deposits.",
+        "Order or requisition supplies and equipment for tables and serving stations.",
+        "Hire, train, and supervise food and beverage service staff.",
+        "Confer with other staff to help plan establishments' menus.",
+        "Perform marketing and advertising services."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +120,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 63.23% selected “None” (n=22, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 35-9031.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-9031.00",
+        "locator": "evidence/onet-31.0/occupations/35-9031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

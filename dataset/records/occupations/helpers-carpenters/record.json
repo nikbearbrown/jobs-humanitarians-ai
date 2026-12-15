@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Erect scaffolding, shoring, or braces.",
+        "Clean work areas, machines, or equipment, to maintain a clean and safe job site.",
+        "Align, straighten, plumb, or square forms for installation.",
+        "Select tools, equipment, or materials from storage and transport items to work site.",
+        "Fasten timbers or lumber with glue, screws, pegs, or nails and install hardware.",
+        "Position and hold timbers, lumber, or paneling in place for fastening or cutting.",
+        "Cut timbers, lumber, or paneling to specified dimensions.",
+        "Hold plumb bobs, sighting rods, or other equipment to aid in establishing reference points and lines.",
+        "Cut or weld metal.",
+        "Drill holes in timbers or lumber.",
+        "Glue and clamp edges or joints of assembled parts.",
+        "Install handrails under the direction of a carpenter.",
+        "Construct forms and assist in raising them to the required elevation.",
+        "Secure stakes to grids for constructions of footings, nail scabs to footing forms, and vibrate and float concrete.",
+        "Perform tie spacing layout and measure, mark, drill or cut.",
+        "Smooth or sand surfaces to remove ridges, tool marks, glue, or caulking.",
+        "Cover surfaces with laminated plastic covering material.",
+        "Cut and install insulating or sound-absorbing material.",
+        "Cut tile or linoleum to fit and spread adhesives on flooring for installation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-3012.00",
+        "locator": "evidence/onet-31.0/occupations/47-3012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

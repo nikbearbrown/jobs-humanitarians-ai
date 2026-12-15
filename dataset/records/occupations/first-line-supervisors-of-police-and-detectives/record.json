@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Supervise and coordinate the investigation of criminal cases, offering guidance and expertise to investigators, and ensuring that procedures are conducted in accordance with laws and regulations.",
+        "Prepare work schedules and assign duties to subordinates.",
+        "Direct collection, preparation, and handling of evidence and personal property of prisoners.",
+        "Investigate and resolve personnel problems within organization and charges of misconduct against staff.",
+        "Explain police operations to subordinates to assist them in performing their job duties.",
+        "Maintain logs, prepare reports, and direct the preparation, handling, and maintenance of departmental records.",
+        "Inform personnel of changes in regulations and policies, implications of new or amended laws, and new techniques of police work.",
+        "Train staff in proper police work procedures.",
+        "Discipline staff for violation of department rules and regulations.",
+        "Monitor and evaluate the job performance of subordinates, and authorize promotions and transfers.",
+        "Review contents of written orders to ensure adherence to legal requirements.",
+        "Conduct raids and order detention of witnesses and suspects for questioning.",
+        "Cooperate with court personnel and officials from other law enforcement agencies and testify in court, as necessary.",
+        "Meet with civic, educational, and community groups to develop community programs and events, and to discuss law enforcement subjects.",
+        "Inspect facilities, supplies, vehicles, and equipment to ensure conformance to standards.",
+        "Direct release or transfer of prisoners.",
+        "Requisition and issue equipment and supplies.",
+        "Develop, implement, and revise departmental policies and procedures.",
+        "Prepare news releases and respond to police correspondence.",
+        "Prepare budgets and manage expenditures of department funds."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.42% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 33-1012.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +125,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 71.55% selected “None” (n=26, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 33-1012.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-1012.00",
+        "locator": "evidence/onet-31.0/occupations/33-1012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

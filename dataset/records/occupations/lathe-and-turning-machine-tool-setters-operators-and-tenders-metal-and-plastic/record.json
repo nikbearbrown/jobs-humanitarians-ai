@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Adjust machine controls and change tool settings to keep dimensions within specified tolerances.",
+        "Move controls to set cutting speeds and depths and feed rates, and to position tools in relation to workpieces.",
+        "Study blueprints, layouts or charts, and job orders for information on specifications and tooling instructions, and to determine material requirements and operational sequences.",
+        "Inspect sample workpieces to verify conformance with specifications, using instruments such as gauges, micrometers, and dial indicators.",
+        "Replace worn tools, and sharpen dull cutting tools and dies, using bench grinders or cutter-grinding machines.",
+        "Move toolholders manually or by turning handwheels, or engage automatic feeding mechanisms to feed tools to and along workpieces.",
+        "Compute unspecified dimensions and machine settings, using knowledge of metal properties and shop mathematics.",
+        "Crank machines through cycles, stopping to adjust tool positions and machine controls to ensure specified timing, clearances, and tolerances.",
+        "Position, secure, and align cutting tools in toolholders on machines, using hand tools, and verify their positions with measuring instruments.",
+        "Start lathe or turning machines and observe operations to ensure that specifications are met.",
+        "Program computer numerical control machines.",
+        "Refill, change, and monitor the level of fluids, such as oil and coolant, in machines.",
+        "Clean work area.",
+        "Lift metal stock or workpieces manually or using hoists, and position and secure them in machines, using fasteners and hand tools.",
+        "Install holding fixtures, cams, gears, and stops to control stock and tool movement, using hand tools, power tools, and measuring instruments.",
+        "Select cutting tools and tooling instructions, according to written specifications or knowledge of metal properties and shop mathematics.",
+        "Mount attachments, such as relieving or tracing attachments, to perform operations, such as duplicating contours of templates or trimming workpieces.",
+        "Turn valve handles to direct the flow of coolant onto work areas or to coat disks with spinning compounds."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4034.00",
+        "locator": "evidence/onet-31.0/occupations/51-4034.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

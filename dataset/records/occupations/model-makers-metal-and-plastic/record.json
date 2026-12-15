@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Study blueprints, drawings, and sketches to determine material dimensions, required equipment, and operations sequences.",
+        "Set up and operate machines, such as lathes, drill presses, punch presses, or bandsaws, to fabricate prototypes or models.",
+        "Program computer numerical control (CNC) machines to fabricate model parts.",
+        "Inspect and test products to verify conformance to specifications, using precision measuring instruments or circuit testers.",
+        "Cut, shape, and form metal parts, using lathes, power saws, snips, power brakes and shears, files, and mallets.",
+        "Rework or alter component model or parts as required to ensure that products meet standards.",
+        "Drill, countersink, and ream holes in parts and assemblies for bolts, screws, and other fasteners, using power tools.",
+        "Grind, file, and sand parts to finished dimensions.",
+        "Devise and construct tools, dies, molds, jigs, and fixtures, or modify existing tools and equipment.",
+        "Record specifications, production operations, and final dimensions of models for use in establishing operating standards and procedures.",
+        "Align, fit, and join parts, using bolts and screws or by welding or gluing.",
+        "Lay out and mark reference points and dimensions on materials, using measuring instruments and drawing or scribing tools.",
+        "Consult and confer with engineering personnel to discuss developmental problems and to recommend product modifications.",
+        "Use computer-aided design (CAD) and computer-aided manufacturing (CAM) software or hardware to fabricate model parts.",
+        "Assemble mechanical, electrical, and electronic components into models or prototypes, using hand tools, power tools, and fabricating machines.",
+        "Wire and solder electrical and electronic connections and components."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4061.00",
+        "locator": "evidence/onet-31.0/occupations/51-4061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

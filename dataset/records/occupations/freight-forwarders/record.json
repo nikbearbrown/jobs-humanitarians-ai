@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Negotiate shipping rates with freight carriers.",
+        "Arrange for special transport of sensitive cargoes, such as livestock, food, or medical supplies.",
+        "Arrange for applicable duties, taxes, or paperwork for customs clearance.",
+        "Inform clients of factors such as shipping options, timelines, transfers, or regulations affecting shipments.",
+        "Prepare shipping documentation, such as bills of lading, packing lists, dock receipts, or certificates of origin.",
+        "Complete customs paperwork.",
+        "Prepare invoices or cost quotations for freight transportation.",
+        "Select shipment routes, based on nature of goods shipped, transit times, or security needs.",
+        "Calculate weight, volume, or cost of goods to be moved.",
+        "Arrange delivery or storage of goods at destinations.",
+        "Arrange for transport, using a variety of modes, such as rail, short sea shipping, air, or roadways, to minimize carbon emissions or other environmental impacts.",
+        "Determine efficient and cost-effective methods of moving goods from one location to another.",
+        "Pay or arrange for payment of freight or insurance fees or other charges.",
+        "Monitor or record locations of goods in transit.",
+        "Keep records of goods dispatched or received.",
+        "Reserve necessary space on ships, aircraft, trains, or trucks.",
+        "Obtain or arrange cargo insurance.",
+        "Consolidate loads with a common destination to reduce costs to individual shippers.",
+        "Provide detailed port information to importers or exporters.",
+        "Provide shipment status notification to exporters, consignees, or insurers.",
+        "Verify proper packaging and labeling of exported goods.",
+        "Verify adherence of documentation to customs, insurance, or regulatory requirements.",
+        "Maintain current knowledge of relevant legislation, political situations, or other factors that could affect freight shipping.",
+        "Recommend or arrange appropriate merchandise packing methods, according to climate, terrain, weight, nature of goods, or costs.",
+        "Refer exporters to experts in areas such as trade financing, international marketing, government export requirements, international banking, or marine insurance.",
+        "Make arrangements with customs brokers to facilitate the passage of goods through customs.",
+        "Recommend shipping solutions to minimize cost or environmental impacts.",
+        "Review the environmental records of freight carriers to inform shipping decisions.",
+        "Analyze shipping routes to determine how to minimize environmental impact.",
+        "Consider environmental sustainability factors when determining merchandise packing methods.",
+        "Assist clients in obtaining insurance reimbursements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-5011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-5011.01",
+        "locator": "evidence/onet-31.0/occupations/43-5011.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-5011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

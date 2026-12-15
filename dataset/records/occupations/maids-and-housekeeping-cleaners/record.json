@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Keep storage areas and carts well-stocked, clean, and tidy.",
+        "Carry linens, towels, toilet items, and cleaning supplies, using wheeled carts.",
+        "Clean rooms, hallways, lobbies, lounges, restrooms, corridors, elevators, stairways, locker rooms, and other work areas so that health standards are met.",
+        "Empty wastebaskets, empty and clean ashtrays, and transport other trash and waste to disposal areas.",
+        "Sweep, scrub, wax, or polish floors, using brooms, mops, or powered scrubbing and waxing machines.",
+        "Replenish supplies, such as drinking glasses, linens, writing supplies, and bathroom items.",
+        "Clean rugs, carpets, upholstered furniture, and draperies, using vacuum cleaners and shampooers.",
+        "Wash windows, walls, ceilings, and woodwork, waxing and polishing as necessary.",
+        "Dust and polish furniture and equipment.",
+        "Disinfect equipment and supplies, using germicides or steam-operated sterilizers.",
+        "Observe precautions required to protect hotel and guest property and report damage, theft, and found articles to supervisors.",
+        "Sort, count, and mark clean linens and store them in linen closets.",
+        "Sort clothing and other articles, load washing machines, and iron and fold dried items.",
+        "Move and arrange furniture and turn mattresses.",
+        "Replace light bulbs.",
+        "Deliver television sets, ironing boards, baby cribs, and rollaway beds to guests' rooms.",
+        "Hang draperies and dust window blinds.",
+        "Request repair services and wait for repair workers to arrive.",
+        "Prepare rooms for meetings and arrange decorations, media equipment, and furniture for social or business functions.",
+        "Polish silver accessories and metalwork, such as fixtures and fittings."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 37-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "37-2012.00",
+        "locator": "evidence/onet-31.0/occupations/37-2012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 37-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

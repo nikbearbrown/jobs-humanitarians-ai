@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Oversee the preparation and care of the remains of people who have died.",
+        "Obtain information needed to complete legal documents, such as death certificates or burial permits.",
+        "Perform embalming duties, as necessary.",
+        "Consult with families or friends of the deceased to arrange funeral details, such as obituary notice wording, casket selection, or plans for services.",
+        "Remove deceased remains from place of death.",
+        "Contact cemeteries to schedule the opening and closing of graves.",
+        "Plan, schedule, or coordinate funerals, burials, or cremations, arranging details such as floral delivery or the time and place of services.",
+        "Close caskets and lead funeral corteges to churches or burial sites.",
+        "Provide information on funeral service options, products, or merchandise, and maintain a casket display area.",
+        "Offer counsel and comfort to bereaved families or friends.",
+        "Direct preparations and shipment of bodies for out-of-state burial.",
+        "Discuss and negotiate prearranged funerals with clients.",
+        "Maintain financial records, order merchandise, or prepare accounts.",
+        "Provide or arrange transportation between sites for the remains, mourners, pallbearers, clergy, or flowers.",
+        "Arrange for clergy members to perform needed services.",
+        "Plan placement of caskets at funeral sites or place or adjust lights, fixtures, or floral displays.",
+        "Clean funeral home facilities and grounds.",
+        "Manage funeral home operations, including the hiring, training, or supervision of embalmers, funeral attendants, or other staff.",
+        "Inform survivors of benefits for which they may be eligible.",
+        "Arrange for pallbearers or inform pallbearers or honorary groups of their duties.",
+        "Receive or usher people to their seats for services.",
+        "Participate in community activities for funeral home promotion or other purposes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 73.23% selected “Associate's Degree or other 2-year degree” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 39-4031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +127,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.04% selected “None” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 39-4031.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-4031.00",
+        "locator": "evidence/onet-31.0/occupations/39-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

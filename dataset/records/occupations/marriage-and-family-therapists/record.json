@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Ask questions that will help clients identify their feelings and behaviors.",
+        "Encourage individuals and family members to develop and use skills and strategies for confronting their problems in a constructive manner.",
+        "Develop and implement individualized treatment plans addressing family relationship problems, destructive patterns of behavior, and other personal issues.",
+        "Maintain case files that include activities, progress notes, evaluations, and recommendations.",
+        "Counsel clients on concerns, such as unsatisfactory relationships, divorce and separation, child rearing, home management, or financial difficulties.",
+        "Determine whether clients should be counseled or referred to other specialists in such fields as medicine, psychiatry, or legal aid.",
+        "Supervise other counselors, social service staff, and assistants.",
+        "Confer with other counselors, doctors, and professionals to analyze individual cases and to coordinate counseling services.",
+        "Diagnose mental and emotional disorders in clients.",
+        "Confer with clients to develop plans for posttreatment activities.",
+        "Collect information about clients, using techniques such as testing, interviewing, discussion, or observation.",
+        "Gather information from doctors, schools, social workers, juvenile counselors, law enforcement personnel, and others to make recommendations to courts for resolution of child custody or visitation disputes.",
+        "Provide family counseling and treatment services to inmates participating in substance abuse programs.",
+        "Provide public education and consultation to other professionals or groups regarding counseling services, issues, and methods.",
+        "Follow up on results of counseling programs and clients' adjustments to determine effectiveness of programs.",
+        "Write evaluations of parents and children for use by courts deciding divorce and custody cases, testifying in court if necessary.",
+        "Provide instructions to clients on how to obtain help with legal, financial, and other personal issues."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-1013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-1013.00",
+        "locator": "evidence/onet-31.0/occupations/21-1013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-1013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

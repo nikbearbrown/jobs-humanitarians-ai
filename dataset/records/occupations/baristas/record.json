@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean or sanitize work areas, utensils, or equipment.",
+        "Receive and process customer payments.",
+        "Prepare or serve hot or cold beverages, such as coffee, espresso drinks, blended coffees, or teas.",
+        "Take customer orders and convey them to other employees for preparation.",
+        "Clean service or seating areas.",
+        "Prepare or serve menu items, such as sandwiches or salads.",
+        "Wrap, label, or date food items for sale.",
+        "Check temperatures of freezers, refrigerators, or heating equipment to ensure proper functioning.",
+        "Take out garbage.",
+        "Describe menu items to customers, or suggest products that might appeal to them.",
+        "Demonstrate the use of retail equipment, such as espresso machines.",
+        "Order, receive, or stock supplies or retail products.",
+        "Serve prepared foods, such as muffins, biscotti, or bagels.",
+        "Stock customer service stations with paper products or beverage preparation items.",
+        "Provide customers with product details, such as coffee blend or preparation descriptions.",
+        "Set up or restock product displays.",
+        "Weigh, grind, or pack coffee beans for customers.",
+        "Create signs to advertise store products or events.",
+        "Slice fruits, vegetables, desserts, or meats for use in food service."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-3023.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +119,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.71% selected “None” (n=19, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 35-3023.01; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-3023.01",
+        "locator": "evidence/onet-31.0/occupations/35-3023.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-3023.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

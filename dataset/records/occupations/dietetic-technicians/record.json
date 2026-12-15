@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Observe and monitor patient food intake and body weight, and report changes, progress, and dietary problems to dietician.",
+        "Conduct nutritional assessments of individuals, including obtaining and evaluating individuals' dietary histories, to plan nutritional programs.",
+        "Prepare a major meal, following recipes and determining group food quantities.",
+        "Supervise food production or service or assist dietitians or nutritionists in food service supervision or planning.",
+        "Plan menus or diets or guide individuals or families in food selection, preparation, or menu planning, based upon nutritional needs and established guidelines.",
+        "Develop job specifications, job descriptions, or work schedules.",
+        "Attend interdisciplinary meetings with other health care professionals to discuss patient care.",
+        "Provide dietitians with assistance researching food, nutrition, or food service systems.",
+        "Select, schedule, or conduct orientation or in-service education programs.",
+        "Analyze menus or recipes, standardize recipes, or test new products.",
+        "Determine food and beverage costs and assist in implementing cost control procedures.",
+        "Refer patients to other relevant services to provide continuity of care.",
+        "Deliver speeches on diet, nutrition, or health to promote healthy eating habits and illness prevention and treatment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +127,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2051.00",
+        "locator": "evidence/onet-31.0/occupations/29-2051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +155,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

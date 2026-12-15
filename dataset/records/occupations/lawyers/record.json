@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Interpret laws, rulings and regulations for individuals and businesses.",
+        "Analyze the probable outcomes of cases, using knowledge of legal precedents.",
+        "Gather evidence to formulate defense or to initiate legal actions by such means as interviewing clients and witnesses to ascertain the facts of a case.",
+        "Represent clients in court or before government agencies.",
+        "Evaluate findings and develop strategies and arguments in preparation for presentation of cases.",
+        "Advise clients concerning business transactions, claim liability, advisability of prosecuting or defending lawsuits, or legal rights and obligations.",
+        "Examine legal data to determine advisability of defending or prosecuting lawsuit.",
+        "Prepare, draft, and review legal documents, such as wills, deeds, patent applications, mortgages, leases, and contracts.",
+        "Study Constitution, statutes, decisions, regulations, and ordinances of quasi-judicial bodies to determine ramifications for cases.",
+        "Negotiate settlements of civil disputes.",
+        "Supervise legal assistants.",
+        "Negotiate contractual agreements.",
+        "Confer with colleagues with specialties in appropriate areas of legal issue to establish and verify bases for legal proceedings.",
+        "Search for and examine public and other legal records to write opinions or establish ownership.",
+        "Perform administrative and management functions related to the practice of law.",
+        "Present and summarize cases to judges and juries.",
+        "Select jurors, argue motions, meet with judges, and question witnesses during the course of a trial.",
+        "Present evidence to defend clients or prosecute defendants in criminal or civil litigation.",
+        "Probate wills and represent and advise executors and administrators of estates.",
+        "Prepare legal briefs and opinions, and file appeals in state and federal courts of appeal.",
+        "Act as agent, trustee, guardian, or executor for businesses or individuals.",
+        "Help develop federal and state programs, draft and interpret laws and legislation, and establish enforcement procedures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 23-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 77.19% selected “Doctoral Degree” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 23-1011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "23-1011.00",
+        "locator": "evidence/onet-31.0/occupations/23-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 23-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

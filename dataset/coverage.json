@@ -816,20 +816,25 @@
       "not_researched": 1016
     },
     "facts.ratings_ref": {
-      "unknown": 910,
+      "populated": 910,
       "not_researched": 106
     },
     "facts.tasks": {
-      "not_researched": 1016
+      "populated": 923,
+      "not_researched": 93
     },
     "facts.tools": {
       "not_researched": 1016
     },
     "facts.typical_entry_education": {
-      "not_researched": 1016
+      "not_researched": 258,
+      "populated": 407,
+      "unknown": 351
     },
     "facts.typical_experience": {
-      "not_researched": 1016
+      "unknown": 805,
+      "populated": 96,
+      "not_researched": 115
     },
     "facts.work_settings": {
       "not_researched": 1016

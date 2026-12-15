@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Document test results, using cameras, spreadsheets, documents, or other tools.",
+        "Set up mechanical, hydraulic, or electric test equipment in accordance with engineering specifications, standards, or test procedures.",
+        "Read and interpret blueprints, schematics, work specifications, drawings, or charts.",
+        "Inspect or test parts to determine nature or cause of defects or malfunctions.",
+        "Monitor computer-controlled test equipment, according to written or verbal instructions.",
+        "Analyze test data for automotive systems, subsystems, or component parts.",
+        "Install equipment, such as instrumentation, test equipment, engines, or aftermarket products, to ensure proper interfaces.",
+        "Perform or execute manual or automated tests of automotive system or component performance, efficiency, or durability.",
+        "Maintain test equipment in operational condition by performing routine maintenance or making minor repairs or adjustments as needed.",
+        "Analyze performance of vehicles or components that have been redesigned to increase fuel efficiency, such as camless or dual-clutch engines or alternative types of air-conditioning systems.",
+        "Improve fuel efficiency by testing vehicles or components that use lighter materials, such as aluminum, magnesium alloy, or plastic.",
+        "Fabricate new or modify existing prototype components or fixtures.",
+        "Order new test equipment, supplies, or replacement parts.",
+        "Recommend product or component design improvements, based on test data or observations.",
+        "Recommend tests or testing conditions in accordance with designs, customer requirements, or industry standards to ensure test validity.",
+        "Test performance of vehicles that use alternative fuels, such as alcohol blends, natural gas, liquefied petroleum gas, biodiesel, nano diesel, or alternative power methods, such as solar energy or hydrogen fuel cells.",
+        "Participate in research or testing of computerized automotive applications, such as telemetrics, intelligent transportation systems, artificial intelligence, or automatic control.",
+        "Build instrumentation or laboratory test equipment for special purposes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3027.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3027.01",
+        "locator": "evidence/onet-31.0/occupations/17-3027.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3027.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

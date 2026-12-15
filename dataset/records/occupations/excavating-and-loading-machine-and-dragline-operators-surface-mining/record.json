@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Move levers, depress foot pedals, and turn dials to operate power machinery, such as power shovels, stripping shovels, scraper loaders, or backhoes.",
+        "Set up or inspect equipment prior to operation.",
+        "Become familiar with digging plans, machine capabilities and limitations, and efficient and safe digging procedures in a given application.",
+        "Observe hand signals, grade stakes, or other markings when operating machines so that work can be performed to specifications.",
+        "Operate machinery to perform activities such as backfilling excavations, vibrating or breaking rock or concrete, or making winter roads.",
+        "Receive written or oral instructions regarding material movement or excavation.",
+        "Move materials over short distances, such as around a construction site, factory, or warehouse.",
+        "Create or maintain inclines or ramps.",
+        "Lubricate, adjust, or repair machinery and replace parts, such as gears, bearings, or bucket teeth.",
+        "Handle slides, mud, or pit cleanings or maintenance.",
+        "Direct workers engaged in placing blocks or outriggers to prevent capsizing of machines when lifting heavy loads.",
+        "Measure and verify levels of rock or gravel, bases, or other excavated material.",
+        "Direct ground workers engaged in activities such as moving stakes or markers, or changing positions of towers.",
+        "Adjust dig face angles for varying overburden depths and set lengths.",
+        "Drive machines to work sites.",
+        "Perform manual labor to prepare or finish sites, such as shoveling materials by hand."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-5022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 71.12% selected “High School Diploma or the equivalent (such as a GED)” (n=27, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-5022.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-5022.00",
+        "locator": "evidence/onet-31.0/occupations/47-5022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-5022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

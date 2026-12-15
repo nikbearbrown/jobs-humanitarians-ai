@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Protect the security of medical records to ensure that confidentiality is maintained.",
+        "Review records for completeness, accuracy, and compliance with regulations.",
+        "Scan patients' health records into electronic formats.",
+        "Release information to persons or agencies according to regulations.",
+        "Enter data, such as demographic characteristics, history and extent of disease, diagnostic procedures, or treatment into computer.",
+        "Maintain or operate a variety of health record indexes or storage and retrieval systems to collect, classify, store, or analyze information.",
+        "Process patient admission or discharge documents.",
+        "Retrieve patient medical records for physicians, technicians, or other medical personnel.",
+        "Resolve or clarify codes or diagnoses with conflicting, missing, or unclear information by consulting with doctors or others or by participating in the coding team's regular meetings.",
+        "Compile and maintain patients' medical records to document condition and treatment and to provide data for research or cost control and care improvement efforts.",
+        "Identify, compile, abstract, and code patient data, using standard classification systems.",
+        "Assign the patient to diagnosis-related groups (DRGs), using appropriate computer software.",
+        "Process and prepare business or government forms.",
+        "Consult classification manuals to locate information about disease processes.",
+        "Transcribe medical reports.",
+        "Schedule medical appointments for patients."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2072.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2072.00",
+        "locator": "evidence/onet-31.0/occupations/29-2072.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2072.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

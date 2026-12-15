@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide care for park program animals.",
+        "Conduct field trips to point out scientific, historic, and natural features of parks, forests, historic sites, or other attractions.",
+        "Provide visitor services, such as explaining regulations, answering visitor requests, needs and complaints, and providing information about the park and surrounding areas.",
+        "Prepare and present illustrated lectures and interpretive talks about park features.",
+        "Plan and organize public events at the park.",
+        "Assist with operations of general facilities, such as visitor centers.",
+        "Train staff and volunteers on park programs.",
+        "Plan, organize and direct activities of seasonal staff members.",
+        "Develop environmental educational programs and curricula for schools.",
+        "Confer with park staff to determine subjects and schedules for park programs.",
+        "Perform emergency duties to protect human life, government property, and natural features of park.",
+        "Survey park to determine forest conditions and distribution and abundance of fauna and flora.",
+        "Construct historical, scientific, and nature visitor-center displays.",
+        "Plan and develop audio-visual devices for public programs.",
+        "Take photographs and motion pictures for use in lectures and publications and to develop displays.",
+        "Perform routine maintenance on park structures.",
+        "Prepare brochures and write newspaper articles.",
+        "Research stories regarding the area's natural history or environment.",
+        "Compile and maintain official park photographic and information files.",
+        "Interview specialists in desired fields to obtain and develop data for park information programs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-1031.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-1031.03",
+        "locator": "evidence/onet-31.0/occupations/19-1031.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-1031.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

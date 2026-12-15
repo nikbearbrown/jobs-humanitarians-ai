@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Write reports of activities, and maintain files of impoundments and dispositions of animals.",
+        "Investigate reports of animal attacks or animal cruelty, interviewing witnesses, collecting evidence, and writing reports.",
+        "Examine animals for injuries or malnutrition, and arrange for any necessary medical treatment.",
+        "Contact animal owners to inform them that their pets are at animal holding facilities.",
+        "Educate the public about animal welfare, and animal control laws and regulations.",
+        "Remove captured animals from animal-control service vehicles and place animals in shelter cages or other enclosures.",
+        "Answer inquiries from the public concerning animal control operations.",
+        "Capture and remove stray, uncontrolled, or abused animals from undesirable conditions, using nets, nooses, or tranquilizer darts as necessary.",
+        "Prepare for prosecutions related to animal treatment, and give evidence in court.",
+        "Supply animals with food, water, and personal care.",
+        "Issue warnings or citations in connection with animal-related offenses, or contact police to report violations and request arrests.",
+        "Euthanize rabid, unclaimed, or severely injured animals.",
+        "Clean facilities and equipment such as dog pens and animal control trucks.",
+        "Organize the adoption of unclaimed animals.",
+        "Examine animal licenses, and inspect establishments housing animals for compliance with laws.",
+        "Train police officers in dog handling and training techniques for tracking, crowd control, and narcotics and bomb detection."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.38% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 33-9011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-9011.00",
+        "locator": "evidence/onet-31.0/occupations/33-9011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

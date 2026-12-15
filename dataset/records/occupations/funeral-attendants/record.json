@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Greet people at the funeral home.",
+        "Perform a variety of tasks during funerals to assist funeral directors and to ensure that services run smoothly and as planned.",
+        "Close caskets at appropriate point in services.",
+        "Direct or escort mourners to parlors or chapels in which wakes or funerals are being held.",
+        "Place caskets in parlors or chapels prior to wakes or funerals.",
+        "Offer assistance to mourners as they enter or exit limousines.",
+        "Clean funeral parlors or chapels.",
+        "Arrange floral offerings or lights around caskets.",
+        "Clean and drive funeral vehicles, such as cars or hearses, in funeral processions.",
+        "Act as pallbearers.",
+        "Supervise funeral processions and assist with cemetery parking.",
+        "Deliver floral arrangements or other items to family members of the deceased.",
+        "Carry flowers to hearses or limousines for transportation to places of interment.",
+        "Perform general maintenance tasks for funeral homes, such as maintaining equipment or caring for funeral grounds.",
+        "Issue and store funeral equipment.",
+        "Provide advice to mourners on how to make charitable donations in honor of the deceased.",
+        "Embalm, dress, cosmeticize, and casket the deceased.",
+        "Prepare obituaries for newspapers.",
+        "Obtain burial permits and register deaths.",
+        "Transport the deceased to the funeral home.",
+        "Obtain doctors' signatures on death certificate and complete other paperwork, such as insurance claims forms.",
+        "Assist with cremations and the processing and packaging of cremated remains.",
+        "Attend to the needs of the bereaved, such as by offering comfort, counseling, or after-care programs.",
+        "Perform various administrative tasks, such as typing documents or answering telephone calls."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +124,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.73% selected “None” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 39-4021.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-4021.00",
+        "locator": "evidence/onet-31.0/occupations/39-4021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

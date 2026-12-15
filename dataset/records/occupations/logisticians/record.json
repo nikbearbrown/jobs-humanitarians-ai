@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Maintain and develop positive business relationships with a customer's key personnel involved in, or directly relevant to, a logistics activity.",
+        "Develop an understanding of customers' needs and take actions to ensure that such needs are met.",
+        "Manage subcontractor activities, reviewing proposals, developing performance specifications, and serving as liaisons between subcontractors and organizations.",
+        "Develop proposals that include documentation for estimates.",
+        "Review logistics performance with customers against targets, benchmarks, and service agreements.",
+        "Direct availability and allocation of materials, supplies, and finished products.",
+        "Redesign the movement of goods to maximize value and minimize costs.",
+        "Explain proposed solutions to customers, management, or other interested parties through written proposals and oral presentations.",
+        "Direct team activities, establishing task priorities, scheduling and tracking work assignments, providing guidance, and ensuring the availability of resources.",
+        "Perform managerial duties such as hiring and training employees and overseeing facility needs or requirements.",
+        "Collaborate with other departments as necessary to meet customer requirements, to take advantage of sales opportunities or, in the case of shortages, to minimize negative impacts on a business.",
+        "Report project plans, progress, and results.",
+        "Protect and control proprietary materials.",
+        "Stay informed of logistics technology advances and apply appropriate technology to improve logistics processes.",
+        "Develop and implement technical project management tools, such as plans, schedules, and responsibility and compliance matrices.",
+        "Provide project management services, including the provision and analysis of technical data.",
+        "Manage the logistical aspects of product life cycles, including coordination or provisioning of samples, and the minimization of obsolescence.",
+        "Perform system lifecycle cost analysis and develop component studies.",
+        "Plan, organize, and execute logistics support activities, such as maintenance planning, repair analysis, and test equipment recommendations.",
+        "Participate in the assessment and review of design alternatives and design change proposal impacts.",
+        "Direct and support the compilation and analysis of technical source data necessary for product development.",
+        "Support the development of training materials and technical manuals."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75% selected “Bachelor's Degree” (n=24, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1081.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1081.00",
+        "locator": "evidence/onet-31.0/occupations/13-1081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

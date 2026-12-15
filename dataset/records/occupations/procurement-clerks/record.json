@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Track the status of requisitions, contracts, and orders.",
+        "Perform buying duties when necessary.",
+        "Prepare purchase orders and send copies to suppliers and to departments originating requests.",
+        "Calculate costs of orders, and charge or forward invoices to appropriate accounts.",
+        "Compare prices, specifications, and delivery dates to determine the best bid among potential suppliers.",
+        "Approve and pay bills.",
+        "Maintain knowledge of all organizational and governmental rules affecting purchases, and provide information about these rules to organization staff members and to vendors.",
+        "Determine if inventory quantities are sufficient for needs, ordering more materials when necessary.",
+        "Check shipments when they arrive to ensure that orders have been filled correctly and that goods meet specifications.",
+        "Contact suppliers to schedule or expedite deliveries and to resolve shortages, missed or late deliveries, and other problems.",
+        "Prepare, maintain, and review purchasing files, reports and price lists.",
+        "Review requisition orders to verify accuracy, terminology, and specifications.",
+        "Respond to customer and supplier inquiries about order status, changes, or cancellations.",
+        "Monitor in-house inventory movement and complete inventory transfer forms for bookkeeping purposes.",
+        "Compare suppliers' bills with bids and purchase orders to verify accuracy.",
+        "Locate suppliers, using sources such as catalogs and the internet, and interview them to gather information about products to be ordered.",
+        "Monitor contractor performance, recommending contract modifications when necessary.",
+        "Prepare invitation-of-bid forms, and mail forms to supplier firms or distribute forms for public posting.",
+        "Train and supervise subordinates and other staff."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-3061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-3061.00",
+        "locator": "evidence/onet-31.0/occupations/43-3061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-3061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

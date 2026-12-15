@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Establish and maintain effective working relationships with clients, government officials, and media representatives and use these relationships to develop new business opportunities.",
+        "Assign, supervise, and review the activities of public relations staff.",
+        "Identify main client groups and audiences, determine the best way to communicate publicity information to them, and develop and implement a communication plan.",
+        "Develop, implement, or maintain crisis communication plans.",
+        "Write interesting and effective press releases, prepare information for media kits, and develop and maintain company internet or intranet web pages.",
+        "Manage communications budgets.",
+        "Develop and maintain the company's corporate image and identity, which includes the use of logos and signage.",
+        "Facilitate consumer relations or the relationship between parts of the company, such as the managers and employees, or different branch offices.",
+        "Observe and report on social, economic, and political trends that might affect employers.",
+        "Draft speeches for company executives and arrange interviews and other forms of contact for them.",
+        "Formulate policies and procedures related to public information programs, working with public relations executives.",
+        "Direct activities of external agencies, establishments, or departments that develop and implement communication strategies and information programs.",
+        "Respond to requests for information about employers' activities or status.",
+        "Confer with labor relations managers to develop internal communications that keep employees informed of company activities.",
+        "Evaluate advertising and promotion programs for compatibility with public relations efforts.",
+        "Produce films and other video products, regulate their distribution, and operate film library.",
+        "Manage special events, such as sponsorship of races, parties introducing new products, or other activities the firm supports, to gain public attention through the media without advertising directly.",
+        "Design and edit promotional publications, such as brochures.",
+        "Manage in-house communication courses.",
+        "Maintain company archives."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-2032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-2032.00",
+        "locator": "evidence/onet-31.0/occupations/11-2032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-2032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

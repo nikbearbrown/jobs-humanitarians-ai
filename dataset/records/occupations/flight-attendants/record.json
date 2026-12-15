@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Verify that first aid kits and other emergency equipment, including fire extinguishers and oxygen bottles, are in working order.",
+        "Announce and demonstrate safety and emergency procedures, such as the use of oxygen masks, seat belts, and life jackets.",
+        "Monitor passenger behavior to identify threats to the safety of the crew and other passengers.",
+        "Walk aisles of planes to verify that passengers have complied with federal regulations prior to takeoffs and landings.",
+        "Direct and assist passengers in emergency procedures, such as evacuating a plane following an emergency landing.",
+        "Prepare passengers and aircraft for landing, following procedures.",
+        "Administer first aid to passengers in distress.",
+        "Determine special assistance needs of passengers, such as small children, the elderly, or persons with disabilities.",
+        "Attend preflight briefings concerning weather, altitudes, routes, emergency procedures, crew coordination, lengths of flights, food and beverage services offered, and numbers of passengers.",
+        "Reassure passengers when situations, such as turbulence, are encountered.",
+        "Check to ensure that food, beverages, blankets, reading material, emergency equipment, and other supplies are aboard and are in adequate supply.",
+        "Prepare reports showing places of departure and destination, passenger ticket numbers, meal and beverage inventories, the conditions of cabin equipment, and any problems encountered by passengers.",
+        "Announce flight delays and descent preparations.",
+        "Greet passengers boarding aircraft and direct them to assigned seats.",
+        "Assist passengers entering or disembarking the aircraft.",
+        "Conduct periodic trips through the cabin to ensure passenger comfort and to distribute reading material, headphones, pillows, playing cards, and blankets.",
+        "Inspect and clean cabins, checking for any problems and making sure that cabins are in order.",
+        "Operate audio and video systems.",
+        "Answer passengers' questions about flights, aircraft, weather, travel routes and services, arrival times, or schedules.",
+        "Collect money for meals and beverages.",
+        "Heat and serve prepared foods.",
+        "Inspect passenger tickets to verify information and to obtain destination information.",
+        "Assist passengers in placing carry-on luggage in overhead, garment, or under-seat storage.",
+        "Take inventory of headsets, alcoholic beverages, and money collected.",
+        "Sell alcoholic beverages to passengers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 70.27% selected “High School Diploma or the equivalent (such as a GED)” (n=27, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-2031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-2031.00",
+        "locator": "evidence/onet-31.0/occupations/53-2031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

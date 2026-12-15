@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Make repairs to robots or peripheral equipment, such as replacement of defective circuit boards, sensors, controllers, encoders, or servomotors.",
+        "Troubleshoot robotic systems, using knowledge of microprocessors, programmable controllers, electronics, circuit analysis, mechanics, sensor or feedback systems, hydraulics, or pneumatics.",
+        "Install, program, or repair programmable controllers, robot controllers, end-of-arm tools, or conveyors.",
+        "Maintain service records of robotic equipment or automated production systems.",
+        "Modify computer-controlled robot movements.",
+        "Perform preventive or corrective maintenance on robotic systems or components.",
+        "Align, fit, or assemble components, using hand tools, power tools, fixtures, templates, or microscopes.",
+        "Attach wires between controllers.",
+        "Evaluate the efficiency and reliability of industrial robotic systems, reprogramming or calibrating to achieve maximum quantity and quality.",
+        "Test performance of robotic assemblies, using instruments such as oscilloscopes, electronic voltmeters, or bridges.",
+        "Train customers or other personnel to install, use, or maintain robots.",
+        "Build or assemble robotic devices or systems.",
+        "Document robotics test procedures and results.",
+        "Assist engineers in the design, configuration, or application of robotic systems.",
+        "Install new robotic systems in stationary positions or on tracks.",
+        "Program complex robotic systems, such as vision systems.",
+        "Develop robotic path motions to maximize efficiency, safety, and quality.",
+        "Fabricate housings, jigs, fittings, or fixtures, using metalworking machines.",
+        "Train robots, using artificial intelligence software or interactive training techniques, to perform simple or complex tasks, such as designing and carrying out a series of iterative tests of chemical samples.",
+        "Inspect installation sites.",
+        "Maintain inventories of robotic production supplies, such as sensors or cables.",
+        "Develop three-dimensional simulations of automation systems."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3024.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +122,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.55% selected “Over 2 years, up to and including 4 years” (n=22, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 17-3024.01; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3024.01",
+        "locator": "evidence/onet-31.0/occupations/17-3024.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3024.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

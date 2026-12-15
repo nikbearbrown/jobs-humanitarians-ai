@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Consult with researchers to analyze problems, recommend technology-based solutions, or determine computational strategies.",
+        "Provide statistical and computational tools for biologically based activities, such as genetic analysis, measurement of gene expression, or gene function determination.",
+        "Analyze large molecular datasets, such as raw microarray data, genomic sequence data, or proteomics data, for clinical or basic research purposes.",
+        "Create novel computational approaches and analytical tools as required by research goals.",
+        "Compile data for use in activities, such as gene expression profiling, genome annotation, or structural bioinformatics.",
+        "Communicate research results through conference presentations, scientific publications, or project reports.",
+        "Test new and updated bioinformatics tools and software.",
+        "Design and apply bioinformatics algorithms including unsupervised and supervised machine learning, dynamic programming, or graphic algorithms.",
+        "Develop new software applications or customize existing applications to meet specific scientific project needs.",
+        "Manipulate publicly accessible, commercial, or proprietary genomic, proteomic, or post-genomic databases.",
+        "Develop data models and databases.",
+        "Keep abreast of new biochemistries, instrumentation, or software by reading scientific literature and attending professional conferences.",
+        "Direct the work of technicians and information technology staff applying bioinformatics tools or applications in areas such as proteomics, transcriptomics, metabolomics, or clinical bioinformatics.",
+        "Instruct others in the selection and use of bioinformatics tools.",
+        "Improve user interfaces to bioinformatics software and databases.",
+        "Recommend new systems and processes to improve operations.",
+        "Prepare summary statistics of information regarding human genomes.",
+        "Confer with departments, such as marketing, business development, or operations, to coordinate product development or improvement.",
+        "Collaborate with software developers in the development and modification of commercial bioinformatics software.",
+        "Create or modify web-based bioinformatics tools."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-1029.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-1029.01",
+        "locator": "evidence/onet-31.0/occupations/19-1029.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-1029.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

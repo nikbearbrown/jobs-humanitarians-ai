@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Study product characteristics or customer requirements to determine validation objectives and standards.",
+        "Analyze validation test data to determine whether systems or processes have met validation criteria or to identify root causes of production problems.",
+        "Develop validation master plans, process flow diagrams, test cases, or standard operating procedures.",
+        "Prepare detailed reports or design statements, based on results of validation and qualification tests or reviews of procedures and protocols.",
+        "Maintain validation test equipment.",
+        "Conduct validation or qualification tests of new or existing processes, equipment, or software in accordance with internal protocols or external standards.",
+        "Communicate with regulatory agencies regarding compliance documentation or validation results.",
+        "Prepare, maintain, or review validation and compliance documentation, such as engineering change notices, schematics, or protocols.",
+        "Recommend resolution of identified deviations from established product or process standards.",
+        "Design validation study features, such as sampling, testing, or analytical methodologies.",
+        "Prepare validation or performance qualification protocols for new or modified manufacturing processes, systems, or equipment for production of pharmaceuticals, electronics, or other products.",
+        "Create, populate, or maintain databases for tracking validation activities, test results, or validated systems.",
+        "Resolve testing problems by modifying testing methods or revising test objectives and standards.",
+        "Conduct audits of validation or performance qualification processes to ensure compliance with internal or regulatory requirements.",
+        "Draw samples of raw materials, intermediate products, or finished products for validation testing.",
+        "Direct validation activities, such as protocol creation or testing.",
+        "Coordinate the implementation or scheduling of validation testing with affected departments and personnel.",
+        "Participate in internal or external training programs to maintain knowledge of validation principles, industry trends, or novel technologies.",
+        "Validate or characterize sustainable or environmentally friendly products, using electronic testing platforms.",
+        "Assist in training equipment operators or other staff on validation protocols and standard operating procedures.",
+        "Devise automated lab validation test stations or other test fixtures or equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2112.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 90% selected “Bachelor's Degree” (n=20, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2112.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2112.02",
+        "locator": "evidence/onet-31.0/occupations/17-2112.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2112.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

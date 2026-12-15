@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Compute final estimation of property values, taking into account such factors as depreciation, replacement costs, value comparisons of similar properties, and income potential.",
+        "Prepare written reports that estimate property values, outline methods by which the estimations were made, and meet appraisal standards.",
+        "Photograph interiors and exteriors of properties to assist in estimating property value, substantiate findings, and complete appraisal reports.",
+        "Search public records for transactions such as sales, leases, and assessments.",
+        "Obtain county land values and sales information about nearby properties to aid in establishment of property values.",
+        "Maintain familiarity with aspects of local real estate markets.",
+        "Inspect properties, considering factors such as market value, location, and building or replacement costs to determine appraisal value.",
+        "Collect and analyze relevant data to identify real estate market trends.",
+        "Review information about transfers of property to ensure its accuracy, checking basic information on buyers, sellers, and sales prices and making corrections as necessary.",
+        "Analyze trends in sales prices, construction costs, and rents, to assess property values or determine the accuracy of assessments.",
+        "Inspect new construction and major improvements to existing structures to determine values.",
+        "Check building codes and zoning bylaws to determine any effects on the properties being appraised.",
+        "Interview persons familiar with properties and immediate surroundings, such as contractors, home owners, and realtors, to obtain pertinent information.",
+        "Verify legal descriptions of properties by comparing them to county records.",
+        "Evaluate land and neighborhoods where properties are situated, considering locations and trends or impending changes that could influence future values.",
+        "Examine the type and location of nearby services, such as shopping centers, schools, parks, and other neighborhood features, to evaluate their impact on property values.",
+        "Examine income records and operating costs of income properties.",
+        "Estimate building replacement costs, using building valuation manuals and professional cost estimators.",
+        "Draw land diagrams to be used in appraisal reports to support findings.",
+        "Conduct regular reviews of property within jurisdictions to determine changes in property due to construction or demolition.",
+        "Testify in court as to the value of a piece of real estate property.",
+        "Identify the ownership of each piece of taxable property.",
+        "Prepare and maintain current data on each parcel assessed, including maps of boundaries, inventories of land and structures, property characteristics, and any applicable exemptions.",
+        "Establish uniform and equitable systems for assessing all classes and kinds of property.",
+        "Calculate tax bills for properties by multiplying assessed values by jurisdiction tax rates.",
+        "Determine taxability of properties, using methods such as field inspection, structural measurement, calculation, sales analysis, market trend studies, and income and expense analysis.",
+        "Explain assessed values to property owners and defend appealed assessments at public hearings.",
+        "Explain real and personal property taxes to property owners."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +117,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.55% selected “Bachelor's Degree” (n=22, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-2023.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +147,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2023.00",
+        "locator": "evidence/onet-31.0/occupations/13-2023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +175,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

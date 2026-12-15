@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor sanitation practices to ensure that employees follow standards and regulations.",
+        "Instruct cooks or other workers in the preparation, cooking, garnishing, or presentation of food.",
+        "Supervise or coordinate activities of cooks or workers engaged in food preparation.",
+        "Order or requisition food or other supplies needed to ensure efficient operation.",
+        "Inspect supplies, equipment, or work areas to ensure conformance to established standards.",
+        "Check the quantity and quality of received products.",
+        "Check the quality of raw or cooked food products to ensure that standards are met.",
+        "Estimate amounts and costs of required supplies, such as food and ingredients.",
+        "Coordinate planning, budgeting, or purchasing for all the food operations within establishments such as clubs, hotels, or restaurant chains.",
+        "Analyze recipes to assign prices to menu items, based on food, labor, and overhead costs.",
+        "Plan, direct, or supervise food preparation or cooking activities of multiple kitchens or restaurants in an establishment such as a restaurant chain, hospital, or hotel.",
+        "Determine how food should be presented and create decorative food displays.",
+        "Prepare and cook foods of all types, either on a regular basis or for special guests or functions.",
+        "Determine production schedules and staff requirements necessary to ensure timely delivery of services.",
+        "Meet with customers to discuss menus for special occasions, such as weddings, parties, or banquets.",
+        "Recruit and hire staff, such as cooks and other kitchen workers.",
+        "Record production or operational data on specified forms.",
+        "Meet with sales representatives to negotiate prices or order supplies.",
+        "Arrange for equipment purchases or repairs.",
+        "Demonstrate new cooking techniques or equipment to staff.",
+        "Collaborate with other personnel to plan and develop recipes or menus, taking into account such factors as seasonal availability of ingredients or the likely number of customers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.17% selected “Associate's Degree or other 2-year degree” (n=24, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 35-1011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-1011.00",
+        "locator": "evidence/onet-31.0/occupations/35-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

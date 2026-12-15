@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Enforce safety and sanitation regulations.",
+        "Keep records of employees' attendance and hours worked.",
+        "Inspect materials, products, or equipment to detect defects or malfunctions.",
+        "Read and analyze charts, work orders, production schedules, and other records and reports to determine production requirements and to evaluate current production estimates and outputs.",
+        "Plan and establish work schedules, assignments, and production sequences to meet production goals.",
+        "Confer with other supervisors to coordinate operations and activities within or between departments.",
+        "Interpret specifications, blueprints, job orders, and company policies and procedures for workers.",
+        "Observe work and monitor gauges, dials, and other indicators to ensure that operators conform to production or processing standards.",
+        "Direct and coordinate the activities of employees engaged in the production or processing of goods, such as inspectors, machine setters, or fabricators.",
+        "Conduct employee training in equipment operations or work and safety procedures, or assign employee training to experienced workers.",
+        "Evaluate employee performance.",
+        "Confer with management or subordinates to resolve worker problems, complaints, or grievances.",
+        "Determine standards, budgets, production goals, and rates, based on company policies, equipment and labor availability, and workloads.",
+        "Calculate labor and equipment requirements and production specifications, using standard formulas.",
+        "Recommend or implement measures to motivate employees and to improve production methods, equipment performance, product quality, or efficiency.",
+        "Maintain operations data, such as time, production, and cost records, and prepare management reports of production results.",
+        "Requisition materials, supplies, equipment parts, or repair services.",
+        "Set up and adjust machines and equipment.",
+        "Recommend or execute personnel actions, such as hirings, evaluations, or promotions.",
+        "Plan and develop new products and production processes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-1011.00",
+        "locator": "evidence/onet-31.0/occupations/51-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

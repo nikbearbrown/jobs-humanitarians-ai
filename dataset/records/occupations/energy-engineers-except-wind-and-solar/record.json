@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify and recommend energy savings strategies to achieve more energy-efficient operation.",
+        "Collect data for energy conservation analyses, using jobsite observation, field inspections, or sub-metering.",
+        "Monitor and analyze energy consumption.",
+        "Prepare energy-related project reports or related documentation.",
+        "Monitor energy related design or construction issues, such as energy engineering, energy management, or sustainable design.",
+        "Conduct energy audits to evaluate energy use and to identify conservation and cost reduction measures.",
+        "Analyze, interpret, or create graphical representations of energy data, using engineering software.",
+        "Train personnel or clients on topics such as energy management.",
+        "Advise clients or colleagues on topics such as climate control systems, energy modeling, data logging, sustainable design, or energy auditing.",
+        "Perform energy modeling, measurement, verification, commissioning, or retro-commissioning.",
+        "Verify energy bills and meter readings.",
+        "Review architectural, mechanical, or electrical plans or specifications to evaluate energy efficiency.",
+        "Inspect or monitor energy systems, including heating, ventilating, and air conditioning (HVAC) or daylighting systems to determine energy use or potential energy savings.",
+        "Manage the development, design, or construction of energy conservation projects to ensure acceptability of budgets and time lines, conformance to federal and state laws, or adherence to approved specifications.",
+        "Direct the implementation of energy management projects.",
+        "Promote awareness or use of alternative or renewable energy sources.",
+        "Recommend best fuel for specific sites or circumstances.",
+        "Write or install energy management routines for building automation systems.",
+        "Research renewable or alternative energy systems or technologies, such as solar thermal or photovoltaic energy.",
+        "Review or negotiate energy purchase agreements.",
+        "Consult with construction or renovation clients or other engineers on topics such as Leadership in Energy and Environmental Design (LEED) or Green Buildings."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2199.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2199.03",
+        "locator": "evidence/onet-31.0/occupations/17-2199.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2199.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

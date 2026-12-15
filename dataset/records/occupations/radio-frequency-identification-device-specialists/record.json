@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify operational requirements for new systems to inform selection of technological solutions.",
+        "Integrate tags, readers, or software in radio frequency identification device (RFID) designs.",
+        "Perform systems analysis or programming of radio frequency identification device (RFID) technology.",
+        "Test radio frequency identification device (RFID) software to ensure proper functioning.",
+        "Select appropriate radio frequency identification device (RFID) tags and determine placement locations.",
+        "Perform site analyses to determine system configurations, processes to be impacted, or on-site obstacles to technology implementation.",
+        "Perform acceptance testing on newly installed or updated systems.",
+        "Determine means of integrating radio frequency identification device (RFID) into other applications.",
+        "Provide technical support for radio frequency identification device (RFID) technology.",
+        "Collect data about existing client hardware, software, networking, or key business processes to inform implementation of radio frequency identification device (RFID) technology.",
+        "Install, test, or maintain radio frequency identification device (RFID) systems.",
+        "Test tags or labels to ensure readability.",
+        "Determine usefulness of new radio frequency identification device (RFID) technologies.",
+        "Verify compliance of developed applications with architectural standards and established practices.",
+        "Train users in details of system operation.",
+        "Develop process flows, work instructions, or standard operating procedures for radio frequency identification device (RFID) systems.",
+        "Read current literature, attend meetings or conferences, or talk with colleagues to stay abreast of industry research about new technologies.",
+        "Document equipment or process details of radio frequency identification device (RFID) technology.",
+        "Define and compare possible radio frequency identification device (RFID) solutions to inform selection for specific projects.",
+        "Create simulations or models of radio frequency identification device (RFID) systems to provide information for selection and configuration.",
+        "Analyze radio frequency identification device (RFID)-related supply chain data."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2072.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 74.83% selected “Bachelor's Degree” (n=22, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2072.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2072.01",
+        "locator": "evidence/onet-31.0/occupations/17-2072.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2072.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

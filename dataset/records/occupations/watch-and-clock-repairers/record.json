@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean, rinse, and dry timepiece parts, using solutions and ultrasonic or mechanical watch-cleaning machines.",
+        "Adjust timing regulators, using truing calipers, watch-rate recorders, and tweezers.",
+        "Reassemble timepieces, replacing glass faces and batteries, before returning them to customers.",
+        "Disassemble timepieces and inspect them for defective, worn, misaligned, or rusty parts, using loupes.",
+        "Oil moving parts of timepieces.",
+        "Estimate repair costs and timepiece values.",
+        "Repair or replace broken, damaged, or worn parts on timepieces, using lathes, drill presses, and hand tools.",
+        "Test timepiece accuracy and performance, using meters and other electronic instruments.",
+        "Perform regular adjustment and maintenance on timepieces, watch cases, and watch bands.",
+        "Order supplies, including replacement parts, for timing instruments.",
+        "Gather information from customers about a timepiece's problems and its service history.",
+        "Test and replace batteries and other electronic components.",
+        "Record quantities and types of timepieces repaired, serial and model numbers of items, work performed, and charges for repairs.",
+        "Demagnetize mechanisms, using demagnetizing machines.",
+        "Fabricate parts for watches and clocks, using small lathes and other machines."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9064.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9064.00",
+        "locator": "evidence/onet-31.0/occupations/49-9064.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9064.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

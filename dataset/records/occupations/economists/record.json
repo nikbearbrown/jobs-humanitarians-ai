@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Study economic and statistical data in area of specialization, such as finance, labor, or agriculture.",
+        "Compile, analyze, and report data to explain economic phenomena and forecast market trends, applying mathematical models and statistical techniques.",
+        "Study the socioeconomic impacts of new public policies, such as proposed legislation, taxes, services, and regulations.",
+        "Explain economic impact of policies to the public.",
+        "Review documents written by others.",
+        "Provide advice and consultation on economic relationships to businesses, public and private agencies, and other employers.",
+        "Formulate recommendations, policies, or plans to solve economic problems or to interpret markets.",
+        "Supervise research projects and students' study projects.",
+        "Conduct research on economic issues, and disseminate research findings through technical reports or scientific articles in journals.",
+        "Develop economic guidelines and standards, and prepare points of view used in forecasting trends and formulating economic policy.",
+        "Teach theories, principles, and methods of economics.",
+        "Testify at regulatory or legislative hearings concerning the estimated effects of changes in legislation or public policy, and present recommendations based on cost-benefit analyses.",
+        "Provide litigation support, such as writing reports for expert testimony or testifying as an expert witness.",
+        "Forecast production and consumption of renewable resources and supply, consumption, and depletion of non-renewable resources."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3011.00",
+        "locator": "evidence/onet-31.0/occupations/19-3011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

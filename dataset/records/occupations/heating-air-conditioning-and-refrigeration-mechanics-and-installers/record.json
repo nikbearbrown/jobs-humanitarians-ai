@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Discuss heating or cooling system malfunctions with users to isolate problems or to verify that repairs corrected malfunctions.",
+        "Test electrical circuits or components for continuity, using electrical test equipment.",
+        "Repair or replace defective equipment, components, or wiring.",
+        "Lay out and connect electrical wiring between controls and equipment, according to wiring diagrams, using electrician's hand tools.",
+        "Schedule work with customers and initiate work orders, house requisitions, and orders from stock.",
+        "Estimate, order, pick up, deliver, and install materials and supplies needed to maintain equipment in good working condition.",
+        "Install, connect, or adjust thermostats, humidistats, or timers.",
+        "Comply with all applicable standards, policies, or procedures, such as safety procedures or the maintenance of a clean work area.",
+        "Repair or service heating, ventilating, and air conditioning (HVAC) systems to improve efficiency, such as by changing filters, cleaning ducts, and refilling non-toxic refrigerants.",
+        "Test pipes, lines, components, and connections for leaks.",
+        "Braze or solder parts to repair defective joints and leaks.",
+        "Recommend, develop, or perform preventive or general maintenance procedures, such as cleaning, power-washing, or vacuuming equipment, oiling parts, or changing filters.",
+        "Keep records of repairs and replacements made and causes of malfunctions.",
+        "Record and report time, materials, faults, deficiencies, or other unusual occurrences on work orders.",
+        "Adjust system controls to settings recommended by manufacturer to balance system.",
+        "Perform mechanical overhauls and refrigerant reclaiming.",
+        "Install expansion and control valves, using acetylene torches and wrenches.",
+        "Inspect and test systems to verify system compliance with plans and specifications or to detect and locate malfunctions.",
+        "Connect heating or air conditioning equipment to fuel, water, or refrigerant source to form complete circuit.",
+        "Mount compressor, condenser, and other components in specified locations on frames, using hand tools and acetylene welding equipment.",
+        "Study blueprints, design specifications, or manufacturers' recommendations to ascertain the configuration of heating or cooling equipment components and to ensure the proper installation of components.",
+        "Install auxiliary components to heating or cooling equipment, such as expansion or discharge valves, air ducts, pipes, blowers, dampers, flues, or stokers.",
+        "Install or repair self-contained ground source heat pumps or hybrid ground or air source heat pumps to minimize carbon-based energy consumption and reduce carbon emissions.",
+        "Install or repair air purification systems, such as specialized filters or ultraviolet (UV) light purification systems.",
+        "Supervise and instruct assistants.",
+        "Lay out reference points for installation of structural and functional components, using measuring instruments.",
+        "Measure, cut, thread, or bend pipe or tubing, using pipe fitter's tools.",
+        "Install dehumidifiers or related equipment for spaces that require cool, dry air to operate efficiently, such as computer rooms.",
+        "Lift and align components into position, using hoist or block and tackle.",
+        "Cut or drill holes in floors, walls, or roof to install equipment, using power saws or drills."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9021.00",
+        "locator": "evidence/onet-31.0/occupations/49-9021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

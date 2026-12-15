@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Maintain databases of logistics information.",
+        "Remotely monitor the flow of vehicles or inventory, using Web-based logistics information systems to track vehicles or containers.",
+        "Communicate with or monitor service providers, such as ocean carriers, air freight forwarders, global consolidators, customs brokers, or trucking companies.",
+        "Track product flow from origin to final delivery.",
+        "Interpret data on logistics elements, such as availability, maintainability, reliability, supply chain management, strategic sourcing or distribution, supplier management, or transportation.",
+        "Recommend improvements to existing or planned logistics processes.",
+        "Apply analytic methods or tools to understand, predict, or control logistics operations or processes.",
+        "Prepare reports on logistics performance measures.",
+        "Enter logistics-related data into databases.",
+        "Provide ongoing analyses in areas such as transportation costs, parts procurement, back orders, or delivery processes.",
+        "Analyze logistics data, using methods such as data mining, data modeling, or cost or benefit analysis.",
+        "Monitor inventory transactions at warehouse facilities to assess receiving, storage, shipping, or inventory integrity.",
+        "Maintain logistics records in accordance with corporate policies.",
+        "Contact carriers for rates or schedules.",
+        "Manage systems to ensure that pricing structures adequately reflect logistics costing.",
+        "Confer with logistics management teams to determine ways to optimize service levels, maintain supply-chain efficiency, or minimize cost.",
+        "Compute reporting metrics, such as on-time delivery rates, order fulfillment rates, or inventory turns.",
+        "Identify opportunities for inventory reductions.",
+        "Review procedures, such as distribution or inventory management, to ensure maximum efficiency or minimum cost.",
+        "Develop or maintain models for logistics uses, such as cost estimating or demand forecasting.",
+        "Monitor industry standards, trends, or practices to identify developments in logistics planning or execution.",
+        "Write or revise standard operating procedures for logistics processes.",
+        "Reorganize shipping schedules to consolidate loads, maximize vehicle usage, or limit the movement of empty vehicles or containers.",
+        "Contact potential vendors to determine material availability.",
+        "Develop or maintain payment systems to ensure accuracy of vendor payments.",
+        "Develop or maintain freight rate databases for use by supply chain departments to determine the most economical modes of transportation.",
+        "Route or reroute drivers in real time with remote route navigation software, satellite linkup systems, or global positioning systems (GPS) to improve operational efficiencies.",
+        "Determine packaging requirements.",
+        "Enter carbon-output or environmental-impact data into spreadsheets or environmental management or auditing software programs.",
+        "Compare locations or environmental policies of carriers or suppliers to make transportation decisions with lower environmental impact.",
+        "Arrange for sale or lease of excess storage or transport capacity to minimize losses or inefficiencies associated with empty space."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1081.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +120,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 63.64% selected “Bachelor's Degree” (n=22, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1081.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +150,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1081.02",
+        "locator": "evidence/onet-31.0/occupations/13-1081.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1081.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +178,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

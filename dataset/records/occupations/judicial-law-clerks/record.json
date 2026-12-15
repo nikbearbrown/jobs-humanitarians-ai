@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare briefs, legal memoranda, or statements of issues involved in cases, including appropriate suggestions or recommendations.",
+        "Research laws, court decisions, documents, opinions, briefs, or other information related to cases before the court.",
+        "Draft or proofread judicial opinions, decisions, or citations.",
+        "Confer with judges concerning legal questions, construction of documents, or granting of orders.",
+        "Review complaints, petitions, motions, or pleadings that have been filed to determine issues involved or basis for relief.",
+        "Keep abreast of changes in the law and inform judges when cases are affected by such changes.",
+        "Attend court sessions to hear oral arguments or record necessary case information.",
+        "Review dockets of pending litigation to ensure adequate progress.",
+        "Communicate with counsel regarding case management or procedural requirements.",
+        "Respond to questions from judicial officers or court staff on general legal issues.",
+        "Enter information into computerized court calendar, filing, or case management systems.",
+        "Verify that all files, complaints, or other papers are available and in the proper order.",
+        "Coordinate judges' meeting and appointment schedules.",
+        "Participate in conferences or discussions between trial attorneys and judges.",
+        "Prepare periodic reports on court proceedings, as required.",
+        "Supervise law students, volunteers, or other personnel assigned to the court.",
+        "Maintain judges' law libraries by assembling or updating appropriate documents.",
+        "Perform courtroom duties, including calling calendars, administering oaths, and swearing in jury panels and witnesses."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 23-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "23-1012.00",
+        "locator": "evidence/onet-31.0/occupations/23-1012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 23-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

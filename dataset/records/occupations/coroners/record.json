@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Complete death certificates, including the assignment of cause and manner of death.",
+        "Perform medicolegal examinations and autopsies, conducting preliminary examinations of the body to identify victims, locate signs of trauma, and identify factors that would indicate time of death.",
+        "Interview persons present at death scenes to obtain information useful in determining the manner of death.",
+        "Observe and record the positions and conditions of bodies and related evidence.",
+        "Provide information concerning the circumstances of death to relatives of the deceased.",
+        "Remove or supervise removal of bodies from death scenes, using the proper equipment and supplies, and arrange for transportation to morgues.",
+        "Inquire into the cause, manner, and circumstances of human deaths and establish the identities of deceased persons.",
+        "Observe, record, and preserve any objects or personal property related to deaths, including objects such as medication containers and suicide notes.",
+        "Complete reports and forms required to finalize cases.",
+        "Arrange for the next of kin to be notified of deaths.",
+        "Locate and document information regarding the next of kin, including their relationship to the deceased and the status of notification attempts.",
+        "Collect and document any pertinent medical history information.",
+        "Inventory personal effects recovered from bodies, such as jewelry or wallets.",
+        "Direct activities of workers conducting autopsies, performing pathological and toxicological analyses, and preparing documents for permanent records.",
+        "Coordinate the release of personal effects to authorized persons and facilitate the disposition of unclaimed corpses and personal effects.",
+        "Witness and certify deaths that are the result of a judicial order.",
+        "Testify at inquests, hearings, and court trials.",
+        "Confer with officials of public health and law enforcement agencies to coordinate interdepartmental activities.",
+        "Collect wills, burial instructions, and other documentation needed for investigations and for handling of the remains.",
+        "Record the disposition of minor children, as well as details of arrangements made for their care."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1041.06"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1041.06",
+        "locator": "evidence/onet-31.0/occupations/13-1041.06.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1041.06"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Supervise the work of office, administrative, or customer service employees to ensure adherence to quality standards, deadlines, and proper procedures, correcting errors or problems.",
+        "Resolve customer complaints or answer customers' questions regarding policies and procedures.",
+        "Provide employees with guidance in handling difficult or complex problems or in resolving escalated complaints or disputes.",
+        "Review records or reports pertaining to activities such as production, payroll, or shipping to verify details, monitor work activities, or evaluate performance.",
+        "Discuss job performance problems with employees to identify causes and issues and to work on resolving problems.",
+        "Prepare and issue work schedules, deadlines, and duty assignments for office or administrative staff.",
+        "Recruit, interview, and select employees.",
+        "Interpret and communicate work procedures and company policies to staff.",
+        "Evaluate employees' job performance and conformance to regulations and recommend appropriate personnel action.",
+        "Train or instruct employees in job duties or company policies or arrange for training to be provided.",
+        "Research, compile, and prepare reports, manuals, correspondence, or other information required by management or governmental agencies.",
+        "Implement corporate or departmental policies, procedures, and service standards in conjunction with management.",
+        "Compute figures such as balances, totals, or commissions.",
+        "Coordinate activities with other supervisory personnel or with other work units or departments.",
+        "Participate in the work of subordinates to facilitate productivity or to overcome difficult aspects of work.",
+        "Make recommendations to management concerning such issues as staffing decisions or procedural changes.",
+        "Develop or update procedures, policies, or standards.",
+        "Maintain records pertaining to inventory, personnel, orders, supplies, or machine maintenance.",
+        "Consult with managers or other personnel to resolve problems in areas such as equipment performance, output quality, or work schedules.",
+        "Develop work schedules according to budgets and workloads.",
+        "Analyze financial activities of establishments or departments and provide input into budget planning and preparation processes.",
+        "Design, implement, or evaluate staff training and development programs, customer service initiatives, or performance measurement criteria.",
+        "Keep informed of provisions of labor-management agreements and their effects on departmental operations.",
+        "Coordinate or perform activities associated with shipping, receiving, distribution, or transportation.",
+        "Monitor inventory levels and requisition or purchase supplies as needed.",
+        "Plan for or coordinate office services, such as equipment or supply acquisition or organization, disposal of assets, relocation, parking, maintenance, or security services.",
+        "Arrange for necessary maintenance or repair work.",
+        "Plan layouts of stockrooms, warehouses, or other storage areas, considering turnover, size, weight, or related factors pertaining to items stored."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-1011.00",
+        "locator": "evidence/onet-31.0/occupations/43-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

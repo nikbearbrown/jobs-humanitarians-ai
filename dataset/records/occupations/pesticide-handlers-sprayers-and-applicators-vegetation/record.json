@@ -39,9 +39,27 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Fill sprayer tanks with water and chemicals, according to formulas.",
+        "Record information about pesticide applications, such as the type used and amount applied.",
+        "Mix pesticides, herbicides, or fungicides for application to trees, shrubs, lawns, or botanical crops.",
+        "Start motors and engage machinery, such as sprayer agitators or pumps or portable spray equipment.",
+        "Lift, push, and swing nozzles, hoses, and tubes to direct spray over designated areas.",
+        "Establish driving routes for pesticide applications.",
+        "Clean or service machinery to ensure operating efficiency, using water, gasoline, lubricants, or hand tools.",
+        "Connect hoses and nozzles selected according to terrain, distribution pattern requirements, types of infestations, and velocities.",
+        "Cover areas to specified depths with pesticides, applying knowledge of weather conditions, droplet sizes, elevation-to-distance ratios, and obstructions.",
+        "Identify lawn or plant diseases to determine the appropriate course of treatment.",
+        "Plant grass with seed spreaders, and operate straw blowers to cover seeded areas with mixtures of asphalt and straw.",
+        "Provide driving instructions to truck drivers to ensure complete coverage of designated areas, using hand and horn signals."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 37-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +126,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "37-3012.00",
+        "locator": "evidence/onet-31.0/occupations/37-3012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 37-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +154,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

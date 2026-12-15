@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Set vertical and horizontal alignment of structures, using plumb bob, gauge line, and level.",
+        "Lay out wall patterns or foundations, using straight edge, rule, or staked lines.",
+        "Set stone or marble in place, according to layout or pattern.",
+        "Remove wedges, fill joints between stones, finish joints between stones, using a trowel, and smooth the mortar to an attractive finish, using a tuck pointer.",
+        "Clean excess mortar or grout from surface of marble, stone, or monument, using sponge, brush, water, or acid.",
+        "Shape, trim, face and cut marble or stone preparatory to setting, using power saws, cutting equipment, and hand tools.",
+        "Mix mortar or grout and pour or spread mortar or grout on marble slabs, stone, or foundation.",
+        "Construct and install prefabricated masonry units.",
+        "Smooth, polish, and bevel surfaces, using hand tools and power tools.",
+        "Lay brick to build shells of chimneys and smokestacks or to line or reline industrial furnaces, kilns, boilers and similar installations.",
+        "Replace broken or missing masonry units in walls or floors.",
+        "Remove sections of monument from truck bed, and guide stone onto foundation, using skids, hoist, or truck crane.",
+        "Drill holes in marble or ornamental stone and anchor brackets in holes.",
+        "Dig trench for foundation of monument, using pick and shovel.",
+        "Repair cracked or chipped areas of stone or marble, using blowtorch and mastic, and remove rough or defective spots from concrete, using power grinder or chisel and hammer.",
+        "Position mold along guidelines of wall, press mold in place, and remove mold and paper from wall."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2022.00",
+        "locator": "evidence/onet-31.0/occupations/47-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

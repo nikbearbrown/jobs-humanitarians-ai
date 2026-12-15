@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Take and document patients' medical histories.",
+        "Conduct tonometry or tonography tests to measure intraocular pressure.",
+        "Operate ophthalmic equipment, such as autorefractors, phoropters, tomographs, or retinoscopes.",
+        "Take anatomical or functional ocular measurements of the eye or surrounding tissue, such as axial length measurements.",
+        "Measure visual acuity, including near, distance, pinhole, or dynamic visual acuity, using appropriate tests.",
+        "Measure and record lens power, using lensometers.",
+        "Administer topical ophthalmic or oral medications.",
+        "Conduct visual field tests to measure field of vision.",
+        "Assist physicians in performing ophthalmic procedures, including surgery.",
+        "Measure corneal curvature with keratometers or ophthalmometers to aid in the diagnosis of conditions, such as astigmatism.",
+        "Conduct ocular motility tests to measure function of eye muscles.",
+        "Clean or sterilize ophthalmic or surgical instruments.",
+        "Maintain ophthalmic instruments or equipment.",
+        "Instruct patients in the care and use of contact lenses.",
+        "Assess refractive conditions of eyes, using retinoscopes.",
+        "Call patients to inquire about their post-operative status or recovery.",
+        "Assist patients to insert or remove contact lenses.",
+        "Conduct binocular disparity tests to assess depth perception.",
+        "Adjust or make minor repairs to spectacles or eyeglasses.",
+        "Assist patients to select eyewear."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2057.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 59.09% selected “High School Diploma or the equivalent (such as a GED)” (n=22, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-2057.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2057.00",
+        "locator": "evidence/onet-31.0/occupations/29-2057.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2057.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

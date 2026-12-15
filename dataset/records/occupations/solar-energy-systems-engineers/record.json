@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct engineering site audits to collect structural, electrical, and related site information for use in the design of residential or commercial solar power systems.",
+        "Create plans for solar energy system development, monitoring, and evaluation activities.",
+        "Design or coordinate design of photovoltaic (PV) or solar thermal systems, including system components, for residential and commercial buildings.",
+        "Provide technical direction or support to installation teams during installation, start-up, testing, system commissioning, or performance monitoring.",
+        "Create electrical single-line diagrams, panel schedules, or connection diagrams for solar electric systems, using computer-aided design (CAD) software.",
+        "Perform computer simulation of solar photovoltaic (PV) generation system performance or energy production to optimize efficiency.",
+        "Review specifications and recommend engineering or manufacturing changes to achieve solar design objectives.",
+        "Develop design specifications and functional requirements for residential, commercial, or industrial solar energy systems or components.",
+        "Develop standard operation procedures and quality or safety standards for solar installation work.",
+        "Create checklists for review or inspection of completed solar installation projects.",
+        "Perform thermal, stress, or cost reduction analyses for solar systems.",
+        "Test or evaluate photovoltaic (PV) cells or modules.",
+        "Design or develop vacuum tube collector systems for solar applications."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2199.11"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +102,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 55.56% selected “Bachelor's Degree” (n=27, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2199.11; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2199.11",
+        "locator": "evidence/onet-31.0/occupations/17-2199.11.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2199.11"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Fit, test, and evaluate devices on patients, and make adjustments for proper fit, function, and comfort.",
+        "Instruct patients in the use and care of orthoses and prostheses.",
+        "Maintain patients' records.",
+        "Examine, interview, and measure patients to determine their appliance needs and to identify factors that could affect appliance fit.",
+        "Select materials and components to be used, based on device design.",
+        "Design orthopedic and prosthetic devices, based on physicians' prescriptions and examination and measurement of patients.",
+        "Repair, rebuild, and modify prosthetic and orthopedic appliances.",
+        "Construct and fabricate appliances, or supervise others constructing the appliances.",
+        "Make and modify plaster casts of areas to be fitted with prostheses or orthoses to guide the device construction process.",
+        "Confer with physicians to formulate specifications and prescriptions for orthopedic or prosthetic devices.",
+        "Show and explain orthopedic and prosthetic appliances to healthcare workers.",
+        "Train and supervise support staff, such as orthopedic and prosthetic assistants and technicians.",
+        "Update skills and knowledge by attending conferences and seminars.",
+        "Research new ways to construct and use orthopedic and prosthetic devices.",
+        "Publish research findings or present them at conferences and seminars."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +104,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 90% selected “Master's Degree” (n=20, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-2091.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +120,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.38% selected “Over 1 year, up to and including 2 years” (n=21, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 29-2091.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2091.00",
+        "locator": "evidence/onet-31.0/occupations/29-2091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

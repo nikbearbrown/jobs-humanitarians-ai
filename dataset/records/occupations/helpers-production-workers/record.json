@@ -39,9 +39,49 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Lift raw materials, finished products, and packed items, manually or using hoists.",
+        "Mark or tag identification on parts.",
+        "Observe equipment operations so that malfunctions can be detected, and notify operators of any malfunctions.",
+        "Count finished products to determine if product orders are complete.",
+        "Examine products to verify conformance to quality standards.",
+        "Operate machinery used in the production process, or assist machine operators.",
+        "Load and unload items from machines, conveyors, and conveyances.",
+        "Remove products, machine attachments, or waste material from machines.",
+        "Separate products according to weight, grade, size, or composition of materials used to produce them.",
+        "Pack and store materials and products.",
+        "Wash work areas, machines, equipment, vehicles, or products.",
+        "Place products in equipment or on work surfaces for further processing, inspecting, or wrapping.",
+        "Transfer finished products, raw materials, tools, or equipment between storage and work areas of plants and warehouses, by hand or using hand trucks or powered lift trucks.",
+        "Help production workers by performing duties of lesser skill, such as supplying or holding materials or tools, or cleaning work areas and equipment.",
+        "Prepare raw materials for processing.",
+        "Read gauges or charts, and record data obtained.",
+        "Start machines or equipment to begin production processes.",
+        "Record information, such as the number of products tested, meter readings, or dates and times of product production.",
+        "Turn valves to regulate flow of liquids or air, to reverse machines, to start pumps, or to regulate equipment.",
+        "Tie products in bundles for further processing or shipment, following prescribed procedures.",
+        "Measure amounts of products, lengths of extruded articles, or weights of filled containers to ensure conformance to specifications.",
+        "Signal coworkers to direct them to move products during the production process.",
+        "Position spouts or chutes of storage bins so that containers can be filled.",
+        "Attach slings, ropes, or cables to objects such as pipes, hoses, or bundles.",
+        "Break up defective products for reprocessing.",
+        "Perform minor repairs to machines, such as replacing damaged or worn parts.",
+        "Fold products and product parts during processing.",
+        "Cut or break flashing from materials or products.",
+        "Change machine gears, using wrenches.",
+        "Clean and lubricate equipment.",
+        "Dump materials such as prepared ingredients into machine hoppers prior to mixing.",
+        "Unclamp and hoist full reels from braiding, winding, or other fabricating machines, using power hoists.",
+        "Mix ingredients according to specified procedures or formulas.",
+        "Thread ends of items such as thread, cloth, and lace through needles and rollers, and around take-up tubes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9198.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +148,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9198.00",
+        "locator": "evidence/onet-31.0/occupations/51-9198.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9198.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +176,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

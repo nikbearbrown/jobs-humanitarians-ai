@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "File and store completed documents on computer hard drive or disk, or maintain a computer filing system to store, retrieve, update, and delete documents.",
+        "Transmit work electronically to other locations.",
+        "Perform other clerical duties, such as answering telephone, sorting and distributing mail, running errands or sending faxes.",
+        "Electronically sort and compile text and numerical data, retrieving, updating, and merging documents as required.",
+        "Check completed work for spelling, grammar, punctuation, and format.",
+        "Print and make copies of work.",
+        "Search for specific sets of stored, typed characters to make changes.",
+        "Address envelopes or prepare envelope labels, using typewriter or computer.",
+        "Collate pages of reports and other documents.",
+        "Reformat documents, moving paragraphs or columns.",
+        "Type correspondence, reports, text and other written material from rough drafts, corrected copies, voice recordings, dictation, or previous versions, using a computer, word processor, or typewriter.",
+        "Keep records of work performed.",
+        "Manage schedules and set dates, times, and locations for meetings and appointments.",
+        "Adjust settings for format, page layout, line spacing, and other style requirements.",
+        "Use data entry devices, such as optical scanners, to input data into computers for revision or editing.",
+        "Operate and resupply printers and computers, changing print wheels or fluid cartridges, adding paper, and loading blank tapes, cards, or disks into equipment.",
+        "Gather, register, and arrange the material to be typed, following instructions.",
+        "Compute and verify totals on report forms, requisitions, or bills, using adding machine or calculator.",
+        "Work with technical material, preparing statistical reports, planning and typing statistical tables, and combining and rearranging material from different sources."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-9022.00",
+        "locator": "evidence/onet-31.0/occupations/43-9022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Balance and adjust gameplay experiences to ensure the critical and commercial success of the product.",
+        "Devise missions, challenges, or puzzles to be encountered in game play.",
+        "Create core game features, including storylines, role-play mechanics, and character biographies for a new video game or game franchise.",
+        "Solicit, obtain, and integrate feedback from design and technical staff into original game design.",
+        "Conduct regular design reviews throughout the game development process.",
+        "Develop and maintain design level documentation, including mechanics, guidelines, and mission outlines.",
+        "Document all aspects of formal game design, using mock-up screenshots, sample menu layouts, gameplay flowcharts, and other graphical devices.",
+        "Provide feedback to designers and other colleagues regarding game design features.",
+        "Create and manage documentation, production schedules, prototyping goals, and communication plans in collaboration with production staff.",
+        "Provide feedback to production staff regarding technical game qualities or adherence to original design.",
+        "Create gameplay prototypes for presentation to creative and technical staff and management.",
+        "Guide design discussions between development teams.",
+        "Oversee gameplay testing to ensure intended gaming experience and game adherence to original vision.",
+        "Present new game design concepts to management and technical colleagues, including artists, animators, and programmers.",
+        "Prepare two-dimensional concept layouts or three-dimensional mock-ups.",
+        "Keep abreast of game design technology and techniques, industry trends, or audience interests, reactions, and needs by reviewing current literature, talking with colleagues, participating in educational programs, attending meetings or workshops, or participating in professional organizations or conferences.",
+        "Review or evaluate competitive products, film, music, television, and other art forms to generate new game design ideas.",
+        "Collaborate with artists to achieve appropriate visual style.",
+        "Write or supervise the writing of game text and dialogue.",
+        "Consult with multiple stakeholders to define requirements and implement online features.",
+        "Determine supplementary virtual features, such as currency, item catalog, menu design, and audio direction.",
+        "Prepare and revise initial game sketches using two- and three-dimensional graphical design software.",
+        "Create gameplay test plans for internal and external test groups.",
+        "Provide test specifications to quality assurance staff."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1255.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +113,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 55% selected “Bachelor's Degree” (n=20, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-1255.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1255.01",
+        "locator": "evidence/onet-31.0/occupations/15-1255.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1255.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

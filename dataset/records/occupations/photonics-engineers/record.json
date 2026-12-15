@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze system performance or operational requirements.",
+        "Develop optical or imaging systems, such as optical imaging products, optical components, image processes, signal process technologies, or optical systems.",
+        "Develop or test photonic prototypes or models.",
+        "Design, integrate, or test photonics systems or components.",
+        "Assist in the transition of photonic prototypes to production.",
+        "Read current literature, talk with colleagues, continue education, or participate in professional organizations or conferences to keep abreast of developments in the field.",
+        "Write reports or proposals related to photonics research or development projects.",
+        "Conduct testing to determine functionality or optimization or to establish limits of photonics systems or components.",
+        "Determine applications of photonics appropriate to meet product objectives or features.",
+        "Conduct research on new photonics technologies.",
+        "Design electro-optical sensing or imaging systems.",
+        "Document photonics system or component design processes, including objectives, issues, or outcomes.",
+        "Design photonics products, such as light sources, displays, or photovoltaics, to achieve increased energy efficiency.",
+        "Train operators, engineers, or other personnel.",
+        "Analyze, fabricate, or test fiber-optic links.",
+        "Design gas lasers, solid state lasers, infrared, or other light emitting or light sensitive devices.",
+        "Create or maintain photonic design histories.",
+        "Oversee or provide expertise on manufacturing, assembly, or fabrication processes.",
+        "Determine commercial, industrial, scientific, or other uses for electro-optical applications or devices.",
+        "Design solar energy photonics or other materials or devices to generate energy.",
+        "Design or redesign optical fibers to minimize energy loss.",
+        "Develop photonics sensing or manufacturing technologies to improve the efficiency of manufacturing or related processes.",
+        "Develop laser-processed designs, such as laser-cut medical devices.",
+        "Design or develop new crystals for photonics applications.",
+        "Design laser machining equipment for purposes such as high-speed ablation.",
+        "Select, purchase, set up, operate, or troubleshoot state-of-the-art laser cutting equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2199.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.38% selected “Bachelor's Degree” (n=21, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2199.07; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2199.07",
+        "locator": "evidence/onet-31.0/occupations/17-2199.07.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2199.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

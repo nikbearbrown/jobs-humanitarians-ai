@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Make and confirm reservations.",
+        "Greet, register, and assign rooms to guests of hotels or motels.",
+        "Verify customers' credit, and establish how the customer will pay for the accommodation.",
+        "Post charges, such as those for rooms, food, liquor, or telephone calls, to ledgers, manually or by using computers.",
+        "Issue room keys and escort instructions to bellhops.",
+        "Advise housekeeping staff when rooms have been vacated and are ready for cleaning.",
+        "Transmit and receive messages, using telephones or telephone switchboards.",
+        "Record guest comments or complaints, referring customers to managers as necessary.",
+        "Keep records of room availability and guests' accounts, manually or using computers.",
+        "Perform bookkeeping activities, such as balancing accounts and conducting nightly audits.",
+        "Compute bills, collect payments, and make change for guests.",
+        "Review accounts and charges with guests during the check out process.",
+        "Contact housekeeping or maintenance staff when guests report problems.",
+        "Clean and maintain lobby and common areas, such as restocking supplies and watering plants.",
+        "Date-stamp, sort, and rack incoming mail and messages.",
+        "Answer inquiries pertaining to hotel services, guest registration, and travel directions, or make recommendations regarding shopping, dining, or entertainment.",
+        "Deposit guests' valuables in hotel safes or safe-deposit boxes.",
+        "Prepare for basic food service, such as setting up continental breakfast or coffee and tea supplies.",
+        "Plan, schedule or supervise the work of other employees.",
+        "Arrange tours, taxis, or restaurant reservations for customers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75.03% selected “High School Diploma or the equivalent (such as a GED)” (n=44, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 43-4081.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +125,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 51.87% selected “None” (n=44, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 43-4081.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4081.00",
+        "locator": "evidence/onet-31.0/occupations/43-4081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Collect payments from customers.",
+        "Check patrons' identification to ensure that they meet minimum age requirements for consumption of alcoholic beverages.",
+        "Write patrons' food orders on order slips, memorize orders, or enter orders into computers for transmittal to kitchen staff.",
+        "Check with customers to ensure that they are enjoying their meals, and take action to correct any problems.",
+        "Take orders from patrons for food or beverages.",
+        "Prepare checks that itemize and total meal costs and sales taxes.",
+        "Remove dishes and glasses from tables or counters, and take them to kitchen for cleaning.",
+        "Clean tables or counters after patrons have finished dining.",
+        "Serve food or beverages to patrons, and prepare or serve specialty dishes at tables as required.",
+        "Perform cleaning duties, such as sweeping and mopping floors, vacuuming carpet, tidying up server station, taking out trash, or checking and cleaning bathroom.",
+        "Present menus to patrons and answer questions about menu items, making recommendations upon request.",
+        "Prepare tables for meals, including setting up items such as linens, silverware, and glassware.",
+        "Stock service areas with supplies such as coffee, food, tableware, and linens.",
+        "Roll silverware, set up food stations, or set up dining areas to prepare for the next shift or for large parties.",
+        "Inform customers of daily specials.",
+        "Explain how various menu items are prepared, describing ingredients and cooking methods.",
+        "Assist host or hostess by answering phones to take reservations or to-go orders, and by greeting, seating, and thanking guests.",
+        "Fill salt, pepper, sugar, cream, condiment, and napkin containers.",
+        "Perform food preparation duties, such as preparing salads, appetizers, and cold dishes, portioning desserts, and brewing coffee.",
+        "Prepare hot, cold, and mixed drinks for patrons, and chill bottles of wine.",
+        "Escort customers to their tables.",
+        "Provide guests with information about local areas, including directions.",
+        "Garnish and decorate dishes in preparation for serving.",
+        "Bring wine selections to tables with appropriate glasses, and pour the wines for customers.",
+        "Describe and recommend wines to customers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 35-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.57% selected “High School Diploma or the equivalent (such as a GED)” (n=35, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 35-3031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +130,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 55.64% selected “None” (n=35, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 35-3031.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "35-3031.00",
+        "locator": "evidence/onet-31.0/occupations/35-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 35-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

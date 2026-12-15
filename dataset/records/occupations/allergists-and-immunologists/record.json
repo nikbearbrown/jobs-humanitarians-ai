@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Diagnose or treat allergic or immunologic conditions.",
+        "Educate patients about diagnoses, prognoses, or treatments.",
+        "Order or perform diagnostic tests such as skin pricks and intradermal, patch, or delayed hypersensitivity tests.",
+        "Prescribe medication such as antihistamines, antibiotics, and nasal, oral, topical, or inhaled glucocorticosteroids.",
+        "Interpret diagnostic test results to make appropriate differential diagnoses.",
+        "Document patients' medical histories.",
+        "Develop individualized treatment plans for patients, considering patient preferences, clinical data, or the risks and benefits of therapies.",
+        "Provide therapies, such as allergen immunotherapy or immunoglobin therapy, to treat immune conditions.",
+        "Conduct physical examinations of patients.",
+        "Assess the risks and benefits of therapies for allergic and immunologic disorders.",
+        "Coordinate the care of patients with other health care professionals or support staff.",
+        "Perform allergen provocation tests such as nasal, conjunctival, bronchial, oral, food, or medication challenges.",
+        "Engage in self-directed learning and continuing education activities.",
+        "Provide allergy or immunology consultation or education to physicians or other health care providers.",
+        "Conduct laboratory or clinical research on allergy or immunology topics.",
+        "Present research findings at national meetings or in peer-reviewed journals."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1229.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.95% selected “Post-Doctoral Training” (n=22, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1229.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1229.01",
+        "locator": "evidence/onet-31.0/occupations/29-1229.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1229.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

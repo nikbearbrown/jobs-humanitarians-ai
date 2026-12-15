@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Start presses and pull proofs to check for ink coverage and density, alignment, and registration.",
+        "Examine job orders to determine quantities to be printed, stock specifications, colors, or special printing instructions.",
+        "Adjust ink fountain flow rates.",
+        "Verify that paper and ink meet the specifications for a given job.",
+        "Collect and inspect random samples during print runs to identify any necessary adjustments.",
+        "Feed paper through press cylinders and adjust feed and tension controls.",
+        "Monitor automated press operation systems and respond to fault, error, or alert messages.",
+        "Load presses with paper and make necessary adjustments, according to paper size.",
+        "Secure printing plates to printing units and adjust tolerances.",
+        "Clean ink fountains, plates, or printing unit cylinders when press runs are completed.",
+        "Change press plates, blankets, or cylinders, as required.",
+        "Obtain or mix inks and fill ink fountains.",
+        "Input production job settings into workstation terminals that control automated printing systems.",
+        "Clean or oil presses or make minor repairs, using hand tools.",
+        "Maintain time or production records.",
+        "Monitor inventory levels on a regular basis, ordering or requesting additional supplies, as necessary.",
+        "Monitor environmental factors, such as humidity and temperature, that may impact equipment performance and make necessary adjustments.",
+        "Download or scan files to be printed, using printing production software.",
+        "Adjust digital files to alter print elements, such as fonts, graphics, or color separations.",
+        "Direct or monitor work of press crews.",
+        "Download completed jobs to archive media so that questions can be answered or jobs replicated.",
+        "Control workflow scheduling or job tracking, using computer database software.",
+        "Set up or operate auxiliary equipment, such as cutting, folding, plate-making, drilling, or laminating machines."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-5112.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 73.17% selected “High School Diploma or the equivalent (such as a GED)” (n=25, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-5112.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-5112.00",
+        "locator": "evidence/onet-31.0/occupations/51-5112.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-5112.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

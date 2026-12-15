@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Formulate, direct, or coordinate marketing activities or policies to promote products or services, working with advertising or promotion managers.",
+        "Use sales forecasting or strategic planning to ensure the sale and profitability of products, lines, or services, analyzing business developments and monitoring market trends.",
+        "Identify, develop, or evaluate marketing strategy, based on knowledge of establishment objectives, market characteristics, and cost and markup factors.",
+        "Direct the hiring, training, or performance evaluations of marketing or sales staff and oversee their daily activities.",
+        "Evaluate the financial aspects of product development, such as budgets, expenditures, research and development appropriations, or return-on-investment and profit-loss projections.",
+        "Develop pricing strategies, balancing firm objectives and customer satisfaction.",
+        "Initiate market research studies, or analyze their findings.",
+        "Compile lists describing product or service offerings.",
+        "Consult with product development personnel on product specifications, such as design, color, or packaging.",
+        "Recommend modifications to products, packaging, production processes, or other characteristics to improve the environmental soundness or sustainability of products.",
+        "Conduct economic or commercial surveys to identify potential markets for products or services.",
+        "Coordinate or participate in promotional activities or trade shows, working with developers, advertisers, or production managers, to market products or services.",
+        "Consult with buying personnel to gain advice regarding the types of products or services expected to be in demand.",
+        "Negotiate contracts with vendors or distributors to manage product distribution, establishing distribution networks or developing distribution strategies.",
+        "Confer with legal staff to resolve problems, such as copyright infringement or royalty sharing with outside producers or distributors.",
+        "Consult with buying personnel to gain advice regarding environmentally sound or sustainable products.",
+        "Advise business or other groups on local, national, or international factors affecting the buying or selling of products or services.",
+        "Select products or accessories to be displayed at trade or special production shows.",
+        "Integrate environmental information into product or company marketing strategies, policies, or activities.",
+        "Develop business cases for environmental marketing strategies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-2021.00",
+        "locator": "evidence/onet-31.0/occupations/11-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

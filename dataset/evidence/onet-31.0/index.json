@@ -1,0 +1,4485 @@
+{
+  "source_id": "onet-31",
+  "release": "31.0",
+  "archive_sha256": "6883548adf5fde64cf6f801b35d15519c9225f2732c3cab0e281c652d16b23a9",
+  "occupation_profiles": 1016,
+  "occupations_with_sidecar": 923,
+  "occupations_without_sidecar": 93,
+  "rows_by_table": {
+    "essential_skills": 18200,
+    "transferable_skills": 45500,
+    "knowledge": 60060,
+    "abilities": 94640,
+    "tasks": 18838,
+    "education": 11495,
+    "training_and_experience": 26812,
+    "job_zones": 923
+  },
+  "ratings_value_status": {
+    "reported": 199784,
+    "not_relevant": 13457,
+    "suppressed": 5159
+  },
+  "occupations_with": {
+    "tasks": 923,
+    "education": 901,
+    "training_and_experience": 901,
+    "job_zone": 923,
+    "ratings": 910,
+    "typical_experience": 96,
+    "typical_entry_education": 407
+  },
+  "scales": {
+    "IM": {
+      "name": "Importance",
+      "minimum": 1.0,
+      "maximum": 5.0
+    },
+    "LV": {
+      "name": "Level",
+      "minimum": 0.0,
+      "maximum": 7.0
+    },
+    "OJ": {
+      "name": "On-The-Job Training (Categories 1-9)",
+      "minimum": 0.0,
+      "maximum": 100.0
+    },
+    "PT": {
+      "name": "On-Site Or In-Plant Training (Categories 1-9)",
+      "minimum": 0.0,
+      "maximum": 100.0
+    },
+    "RL": {
+      "name": "Required Level Of Education (Categories 1-12)",
+      "minimum": 0.0,
+      "maximum": 100.0
+    },
+    "RQ": {
+      "name": "Required Level Of Education (Categories 1-12)",
+      "minimum": 0.0,
+      "maximum": 100.0
+    },
+    "RW": {
+      "name": "Related Work Experience (Categories 1-11)",
+      "minimum": 0.0,
+      "maximum": 100.0
+    }
+  },
+  "descriptors": {
+    "1.A.1.a.2": {
+      "name": "Written Comprehension",
+      "record_id": "ability-written-comprehension",
+      "type": "ability",
+      "record_path": "abilities/ability-written-comprehension/record.json"
+    },
+    "1.A.2.a.1": {
+      "name": "Arm-Hand Steadiness",
+      "record_id": "arm-hand-steadiness",
+      "type": "ability",
+      "record_path": "abilities/arm-hand-steadiness/record.json"
+    },
+    "1.A.4.b.2": {
+      "name": "Auditory Attention",
+      "record_id": "auditory-attention",
+      "type": "ability",
+      "record_path": "abilities/auditory-attention/record.json"
+    },
+    "1.A.1.b.7": {
+      "name": "Category Flexibility",
+      "record_id": "category-flexibility",
+      "type": "ability",
+      "record_path": "abilities/category-flexibility/record.json"
+    },
+    "1.A.2.b.1": {
+      "name": "Control Precision",
+      "record_id": "control-precision",
+      "type": "ability",
+      "record_path": "abilities/control-precision/record.json"
+    },
+    "1.A.1.b.4": {
+      "name": "Deductive Reasoning",
+      "record_id": "deductive-reasoning",
+      "type": "ability",
+      "record_path": "abilities/deductive-reasoning/record.json"
+    },
+    "1.A.4.a.6": {
+      "name": "Depth Perception",
+      "record_id": "depth-perception",
+      "type": "ability",
+      "record_path": "abilities/depth-perception/record.json"
+    },
+    "1.A.3.c.2": {
+      "name": "Dynamic Flexibility",
+      "record_id": "dynamic-flexibility",
+      "type": "ability",
+      "record_path": "abilities/dynamic-flexibility/record.json"
+    },
+    "1.A.3.a.3": {
+      "name": "Dynamic Strength",
+      "record_id": "dynamic-strength",
+      "type": "ability",
+      "record_path": "abilities/dynamic-strength/record.json"
+    },
+    "1.A.3.a.2": {
+      "name": "Explosive Strength",
+      "record_id": "explosive-strength",
+      "type": "ability",
+      "record_path": "abilities/explosive-strength/record.json"
+    },
+    "1.A.3.c.1": {
+      "name": "Extent Flexibility",
+      "record_id": "extent-flexibility",
+      "type": "ability",
+      "record_path": "abilities/extent-flexibility/record.json"
+    },
+    "1.A.4.a.2": {
+      "name": "Far Vision",
+      "record_id": "far-vision",
+      "type": "ability",
+      "record_path": "abilities/far-vision/record.json"
+    },
+    "1.A.2.a.3": {
+      "name": "Finger Dexterity",
+      "record_id": "finger-dexterity",
+      "type": "ability",
+      "record_path": "abilities/finger-dexterity/record.json"
+    },
+    "1.A.1.e.2": {
+      "name": "Flexibility of Closure",
+      "record_id": "flexibility-of-closure",
+      "type": "ability",
+      "record_path": "abilities/flexibility-of-closure/record.json"
+    },
+    "1.A.1.b.1": {
+      "name": "Fluency of Ideas",
+      "record_id": "fluency-of-ideas",
+      "type": "ability",
+      "record_path": "abilities/fluency-of-ideas/record.json"
+    },
+    "1.A.4.a.7": {
+      "name": "Glare Sensitivity",
+      "record_id": "glare-sensitivity",
+      "type": "ability",
+      "record_path": "abilities/glare-sensitivity/record.json"
+    },
+    "1.A.3.c.3": {
+      "name": "Gross Body Coordination",
+      "record_id": "gross-body-coordination",
+      "type": "ability",
+      "record_path": "abilities/gross-body-coordination/record.json"
+    },
+    "1.A.3.c.4": {
+      "name": "Gross Body Equilibrium",
+      "record_id": "gross-body-equilibrium",
+      "type": "ability",
+      "record_path": "abilities/gross-body-equilibrium/record.json"
+    },
+    "1.A.4.b.1": {
+      "name": "Hearing Sensitivity",
+      "record_id": "hearing-sensitivity",
+      "type": "ability",
+      "record_path": "abilities/hearing-sensitivity/record.json"
+    },
+    "1.A.1.b.5": {
+      "name": "Inductive Reasoning",
+      "record_id": "inductive-reasoning",
+      "type": "ability",
+      "record_path": "abilities/inductive-reasoning/record.json"
+    },
+    "1.A.1.b.6": {
+      "name": "Information Ordering",
+      "record_id": "information-ordering",
+      "type": "ability",
+      "record_path": "abilities/information-ordering/record.json"
+    },
+    "1.A.2.a.2": {
+      "name": "Manual Dexterity",
+      "record_id": "manual-dexterity",
+      "type": "ability",
+      "record_path": "abilities/manual-dexterity/record.json"
+    },
+    "1.A.1.c.1": {
+      "name": "Mathematical Reasoning",
+      "record_id": "mathematical-reasoning",
+      "type": "ability",
+      "record_path": "abilities/mathematical-reasoning/record.json"
+    },
+    "1.A.1.d.1": {
+      "name": "Memorization",
+      "record_id": "memorization",
+      "type": "ability",
+      "record_path": "abilities/memorization/record.json"
+    },
+    "1.A.2.b.2": {
+      "name": "Multilimb Coordination",
+      "record_id": "multilimb-coordination",
+      "type": "ability",
+      "record_path": "abilities/multilimb-coordination/record.json"
+    },
+    "1.A.4.a.1": {
+      "name": "Near Vision",
+      "record_id": "near-vision",
+      "type": "ability",
+      "record_path": "abilities/near-vision/record.json"
+    },
+    "1.A.4.a.4": {
+      "name": "Night Vision",
+      "record_id": "night-vision",
+      "type": "ability",
+      "record_path": "abilities/night-vision/record.json"
+    },
+    "1.A.1.c.2": {
+      "name": "Number Facility",
+      "record_id": "number-facility",
+      "type": "ability",
+      "record_path": "abilities/number-facility/record.json"
+    },
+    "1.A.1.a.1": {
+      "name": "Oral Comprehension",
+      "record_id": "oral-comprehension",
+      "type": "ability",
+      "record_path": "abilities/oral-comprehension/record.json"
+    },
+    "1.A.1.a.3": {
+      "name": "Oral Expression",
+      "record_id": "oral-expression",
+      "type": "ability",
+      "record_path": "abilities/oral-expression/record.json"
+    },
+    "1.A.1.b.2": {
+      "name": "Originality",
+      "record_id": "originality",
+      "type": "ability",
+      "record_path": "abilities/originality/record.json"
+    },
+    "1.A.1.e.3": {
+      "name": "Perceptual Speed",
+      "record_id": "perceptual-speed",
+      "type": "ability",
+      "record_path": "abilities/perceptual-speed/record.json"
+    },
+    "1.A.4.a.5": {
+      "name": "Peripheral Vision",
+      "record_id": "peripheral-vision",
+      "type": "ability",
+      "record_path": "abilities/peripheral-vision/record.json"
+    },
+    "1.A.1.b.3": {
+      "name": "Problem Sensitivity",
+      "record_id": "problem-sensitivity",
+      "type": "ability",
+      "record_path": "abilities/problem-sensitivity/record.json"
+    },
+    "1.A.2.b.4": {
+      "name": "Rate Control",
+      "record_id": "rate-control",
+      "type": "ability",
+      "record_path": "abilities/rate-control/record.json"
+    },
+    "1.A.2.c.1": {
+      "name": "Reaction Time",
+      "record_id": "reaction-time",
+      "type": "ability",
+      "record_path": "abilities/reaction-time/record.json"
+    },
+    "1.A.2.b.3": {
+      "name": "Response Orientation",
+      "record_id": "response-orientation",
+      "type": "ability",
+      "record_path": "abilities/response-orientation/record.json"
+    },
+    "1.A.1.g.1": {
+      "name": "Selective Attention",
+      "record_id": "selective-attention",
+      "type": "ability",
+      "record_path": "abilities/selective-attention/record.json"
+    },
+    "1.A.4.b.3": {
+      "name": "Sound Localization",
+      "record_id": "sound-localization",
+      "type": "ability",
+      "record_path": "abilities/sound-localization/record.json"
+    },
+    "1.A.1.f.1": {
+      "name": "Spatial Orientation",
+      "record_id": "spatial-orientation",
+      "type": "ability",
+      "record_path": "abilities/spatial-orientation/record.json"
+    },
+    "1.A.4.b.5": {
+      "name": "Speech Clarity",
+      "record_id": "speech-clarity",
+      "type": "ability",
+      "record_path": "abilities/speech-clarity/record.json"
+    },
+    "1.A.4.b.4": {
+      "name": "Speech Recognition",
+      "record_id": "speech-recognition",
+      "type": "ability",
+      "record_path": "abilities/speech-recognition/record.json"
+    },
+    "1.A.1.e.1": {
+      "name": "Speed of Closure",
+      "record_id": "speed-of-closure",
+      "type": "ability",
+      "record_path": "abilities/speed-of-closure/record.json"
+    },
+    "1.A.2.c.3": {
+      "name": "Speed of Limb Movement",
+      "record_id": "speed-of-limb-movement",
+      "type": "ability",
+      "record_path": "abilities/speed-of-limb-movement/record.json"
+    },
+    "1.A.3.b.1": {
+      "name": "Stamina",
+      "record_id": "stamina",
+      "type": "ability",
+      "record_path": "abilities/stamina/record.json"
+    },
+    "1.A.3.a.1": {
+      "name": "Static Strength",
+      "record_id": "static-strength",
+      "type": "ability",
+      "record_path": "abilities/static-strength/record.json"
+    },
+    "1.A.1.g.2": {
+      "name": "Time Sharing",
+      "record_id": "time-sharing",
+      "type": "ability",
+      "record_path": "abilities/time-sharing/record.json"
+    },
+    "1.A.3.a.4": {
+      "name": "Trunk Strength",
+      "record_id": "trunk-strength",
+      "type": "ability",
+      "record_path": "abilities/trunk-strength/record.json"
+    },
+    "1.A.4.a.3": {
+      "name": "Visual Color Discrimination",
+      "record_id": "visual-color-discrimination",
+      "type": "ability",
+      "record_path": "abilities/visual-color-discrimination/record.json"
+    },
+    "1.A.1.f.2": {
+      "name": "Visualization",
+      "record_id": "visualization",
+      "type": "ability",
+      "record_path": "abilities/visualization/record.json"
+    },
+    "1.A.2.c.2": {
+      "name": "Wrist-Finger Speed",
+      "record_id": "wrist-finger-speed",
+      "type": "ability",
+      "record_path": "abilities/wrist-finger-speed/record.json"
+    },
+    "1.A.1.a.4": {
+      "name": "Written Expression",
+      "record_id": "written-expression",
+      "type": "ability",
+      "record_path": "abilities/written-expression/record.json"
+    },
+    "2.C.1.a": {
+      "name": "Administration and Management",
+      "record_id": "administration-and-management",
+      "type": "knowledge",
+      "record_path": "knowledge/administration-and-management/record.json"
+    },
+    "2.C.1.b": {
+      "name": "Administrative",
+      "record_id": "administrative",
+      "type": "knowledge",
+      "record_path": "knowledge/administrative/record.json"
+    },
+    "2.C.4.d": {
+      "name": "Biology",
+      "record_id": "biology",
+      "type": "knowledge",
+      "record_path": "knowledge/biology/record.json"
+    },
+    "2.C.3.d": {
+      "name": "Building and Construction",
+      "record_id": "building-and-construction",
+      "type": "knowledge",
+      "record_path": "knowledge/building-and-construction/record.json"
+    },
+    "2.C.4.c": {
+      "name": "Chemistry",
+      "record_id": "chemistry",
+      "type": "knowledge",
+      "record_path": "knowledge/chemistry/record.json"
+    },
+    "2.C.9.b": {
+      "name": "Communications and Media",
+      "record_id": "communications-and-media",
+      "type": "knowledge",
+      "record_path": "knowledge/communications-and-media/record.json"
+    },
+    "2.C.3.a": {
+      "name": "Computers and Electronics",
+      "record_id": "computers-and-electronics",
+      "type": "knowledge",
+      "record_path": "knowledge/computers-and-electronics/record.json"
+    },
+    "2.C.1.e": {
+      "name": "Customer and Personal Service",
+      "record_id": "customer-and-personal-service",
+      "type": "knowledge",
+      "record_path": "knowledge/customer-and-personal-service/record.json"
+    },
+    "2.C.3.c": {
+      "name": "Design",
+      "record_id": "design",
+      "type": "knowledge",
+      "record_path": "knowledge/design/record.json"
+    },
+    "2.C.1.c": {
+      "name": "Economics and Accounting",
+      "record_id": "economics-and-accounting",
+      "type": "knowledge",
+      "record_path": "knowledge/economics-and-accounting/record.json"
+    },
+    "2.C.6": {
+      "name": "Education and Training",
+      "record_id": "education-and-training",
+      "type": "knowledge",
+      "record_path": "knowledge/education-and-training/record.json"
+    },
+    "2.C.3.b": {
+      "name": "Engineering and Technology",
+      "record_id": "engineering-and-technology",
+      "type": "knowledge",
+      "record_path": "knowledge/engineering-and-technology/record.json"
+    },
+    "2.C.7.a": {
+      "name": "English Language",
+      "record_id": "english-language",
+      "type": "knowledge",
+      "record_path": "knowledge/english-language/record.json"
+    },
+    "2.C.7.c": {
+      "name": "Fine Arts",
+      "record_id": "fine-arts",
+      "type": "knowledge",
+      "record_path": "knowledge/fine-arts/record.json"
+    },
+    "2.C.2.b": {
+      "name": "Food Production",
+      "record_id": "food-production",
+      "type": "knowledge",
+      "record_path": "knowledge/food-production/record.json"
+    },
+    "2.C.7.b": {
+      "name": "Foreign Language",
+      "record_id": "foreign-language",
+      "type": "knowledge",
+      "record_path": "knowledge/foreign-language/record.json"
+    },
+    "2.C.4.g": {
+      "name": "Geography",
+      "record_id": "geography",
+      "type": "knowledge",
+      "record_path": "knowledge/geography/record.json"
+    },
+    "2.C.7.d": {
+      "name": "History and Archeology",
+      "record_id": "history-and-archeology",
+      "type": "knowledge",
+      "record_path": "knowledge/history-and-archeology/record.json"
+    },
+    "2.C.4.a": {
+      "name": "Mathematics",
+      "record_id": "knowledge-mathematics",
+      "type": "knowledge",
+      "record_path": "knowledge/knowledge-mathematics/record.json"
+    },
+    "2.C.8.b": {
+      "name": "Law and Government",
+      "record_id": "law-and-government",
+      "type": "knowledge",
+      "record_path": "knowledge/law-and-government/record.json"
+    },
+    "2.C.3.e": {
+      "name": "Mechanical",
+      "record_id": "mechanical",
+      "type": "knowledge",
+      "record_path": "knowledge/mechanical/record.json"
+    },
+    "2.C.5.a": {
+      "name": "Medicine and Dentistry",
+      "record_id": "medicine-and-dentistry",
+      "type": "knowledge",
+      "record_path": "knowledge/medicine-and-dentistry/record.json"
+    },
+    "2.C.1.f": {
+      "name": "Personnel and Human Resources",
+      "record_id": "personnel-and-human-resources",
+      "type": "knowledge",
+      "record_path": "knowledge/personnel-and-human-resources/record.json"
+    },
+    "2.C.7.e": {
+      "name": "Philosophy and Theology",
+      "record_id": "philosophy-and-theology",
+      "type": "knowledge",
+      "record_path": "knowledge/philosophy-and-theology/record.json"
+    },
+    "2.C.4.b": {
+      "name": "Physics",
+      "record_id": "physics",
+      "type": "knowledge",
+      "record_path": "knowledge/physics/record.json"
+    },
+    "2.C.2.a": {
+      "name": "Production and Processing",
+      "record_id": "production-and-processing",
+      "type": "knowledge",
+      "record_path": "knowledge/production-and-processing/record.json"
+    },
+    "2.C.4.e": {
+      "name": "Psychology",
+      "record_id": "psychology",
+      "type": "knowledge",
+      "record_path": "knowledge/psychology/record.json"
+    },
+    "2.C.8.a": {
+      "name": "Public Safety and Security",
+      "record_id": "public-safety-and-security",
+      "type": "knowledge",
+      "record_path": "knowledge/public-safety-and-security/record.json"
+    },
+    "2.C.1.d": {
+      "name": "Sales and Marketing",
+      "record_id": "sales-and-marketing",
+      "type": "knowledge",
+      "record_path": "knowledge/sales-and-marketing/record.json"
+    },
+    "2.C.4.f": {
+      "name": "Sociology and Anthropology",
+      "record_id": "sociology-and-anthropology",
+      "type": "knowledge",
+      "record_path": "knowledge/sociology-and-anthropology/record.json"
+    },
+    "2.C.9.a": {
+      "name": "Telecommunications",
+      "record_id": "telecommunications",
+      "type": "knowledge",
+      "record_path": "knowledge/telecommunications/record.json"
+    },
+    "2.C.5.b": {
+      "name": "Therapy and Counseling",
+      "record_id": "therapy-and-counseling",
+      "type": "knowledge",
+      "record_path": "knowledge/therapy-and-counseling/record.json"
+    },
+    "2.C.10": {
+      "name": "Transportation",
+      "record_id": "transportation",
+      "type": "knowledge",
+      "record_path": "knowledge/transportation/record.json"
+    },
+    "2.A.2.b": {
+      "name": "Active Learning",
+      "record_id": "active-learning",
+      "type": "skill",
+      "record_path": "skills/active-learning/record.json"
+    },
+    "2.A.1.b": {
+      "name": "Active Listening",
+      "record_id": "active-listening",
+      "type": "skill",
+      "record_path": "skills/active-listening/record.json"
+    },
+    "2.B.2.i": {
+      "name": "Complex Problem Solving",
+      "record_id": "complex-problem-solving",
+      "type": "skill",
+      "record_path": "skills/complex-problem-solving/record.json"
+    },
+    "2.B.1.b": {
+      "name": "Coordination",
+      "record_id": "coordination",
+      "type": "skill",
+      "record_path": "skills/coordination/record.json"
+    },
+    "2.A.2.a": {
+      "name": "Critical Thinking",
+      "record_id": "critical-thinking",
+      "type": "skill",
+      "record_path": "skills/critical-thinking/record.json"
+    },
+    "2.B.3.j": {
+      "name": "Equipment Maintenance",
+      "record_id": "equipment-maintenance",
+      "type": "skill",
+      "record_path": "skills/equipment-maintenance/record.json"
+    },
+    "2.B.3.c": {
+      "name": "Equipment Selection",
+      "record_id": "equipment-selection",
+      "type": "skill",
+      "record_path": "skills/equipment-selection/record.json"
+    },
+    "2.B.3.d": {
+      "name": "Installation",
+      "record_id": "installation",
+      "type": "skill",
+      "record_path": "skills/installation/record.json"
+    },
+    "2.B.1.e": {
+      "name": "Instructing",
+      "record_id": "instructing",
+      "type": "skill",
+      "record_path": "skills/instructing/record.json"
+    },
+    "2.B.4.e": {
+      "name": "Judgment and Decision Making",
+      "record_id": "judgment-and-decision-making",
+      "type": "skill",
+      "record_path": "skills/judgment-and-decision-making/record.json"
+    },
+    "2.A.2.c": {
+      "name": "Learning Strategies",
+      "record_id": "learning-strategies",
+      "type": "skill",
+      "record_path": "skills/learning-strategies/record.json"
+    },
+    "2.B.5.b": {
+      "name": "Management of Financial Resources",
+      "record_id": "management-of-financial-resources",
+      "type": "skill",
+      "record_path": "skills/management-of-financial-resources/record.json"
+    },
+    "2.B.5.c": {
+      "name": "Management of Material Resources",
+      "record_id": "management-of-material-resources",
+      "type": "skill",
+      "record_path": "skills/management-of-material-resources/record.json"
+    },
+    "2.B.5.d": {
+      "name": "Management of Personnel Resources",
+      "record_id": "management-of-personnel-resources",
+      "type": "skill",
+      "record_path": "skills/management-of-personnel-resources/record.json"
+    },
+    "2.A.1.e": {
+      "name": "Mathematics",
+      "record_id": "mathematics",
+      "type": "skill",
+      "record_path": "skills/mathematics/record.json"
+    },
+    "2.A.2.d": {
+      "name": "Monitoring",
+      "record_id": "monitoring",
+      "type": "skill",
+      "record_path": "skills/monitoring/record.json"
+    },
+    "2.B.1.d": {
+      "name": "Negotiation",
+      "record_id": "negotiation",
+      "type": "skill",
+      "record_path": "skills/negotiation/record.json"
+    },
+    "2.B.3.h": {
+      "name": "Operation and Control",
+      "record_id": "operation-and-control",
+      "type": "skill",
+      "record_path": "skills/operation-and-control/record.json"
+    },
+    "2.B.3.a": {
+      "name": "Operations Analysis",
+      "record_id": "operations-analysis",
+      "type": "skill",
+      "record_path": "skills/operations-analysis/record.json"
+    },
+    "2.B.3.g": {
+      "name": "Operations Monitoring",
+      "record_id": "operations-monitoring",
+      "type": "skill",
+      "record_path": "skills/operations-monitoring/record.json"
+    },
+    "2.B.1.c": {
+      "name": "Persuasion",
+      "record_id": "persuasion",
+      "type": "skill",
+      "record_path": "skills/persuasion/record.json"
+    },
+    "2.B.3.e": {
+      "name": "Programming",
+      "record_id": "programming",
+      "type": "skill",
+      "record_path": "skills/programming/record.json"
+    },
+    "2.B.3.m": {
+      "name": "Quality Control Analysis",
+      "record_id": "quality-control-analysis",
+      "type": "skill",
+      "record_path": "skills/quality-control-analysis/record.json"
+    },
+    "2.A.1.a": {
+      "name": "Reading Comprehension",
+      "record_id": "reading-comprehension",
+      "type": "skill",
+      "record_path": "skills/reading-comprehension/record.json"
+    },
+    "2.B.3.l": {
+      "name": "Repairing",
+      "record_id": "repairing",
+      "type": "skill",
+      "record_path": "skills/repairing/record.json"
+    },
+    "2.A.1.f": {
+      "name": "Science",
+      "record_id": "science",
+      "type": "skill",
+      "record_path": "skills/science/record.json"
+    },
+    "2.B.1.f": {
+      "name": "Service Orientation",
+      "record_id": "service-orientation",
+      "type": "skill",
+      "record_path": "skills/service-orientation/record.json"
+    },
+    "2.B.1.a": {
+      "name": "Social Perceptiveness",
+      "record_id": "social-perceptiveness",
+      "type": "skill",
+      "record_path": "skills/social-perceptiveness/record.json"
+    },
+    "2.A.1.d": {
+      "name": "Speaking",
+      "record_id": "speaking",
+      "type": "skill",
+      "record_path": "skills/speaking/record.json"
+    },
+    "2.B.4.g": {
+      "name": "Systems Analysis",
+      "record_id": "systems-analysis",
+      "type": "skill",
+      "record_path": "skills/systems-analysis/record.json"
+    },
+    "2.B.4.h": {
+      "name": "Systems Evaluation",
+      "record_id": "systems-evaluation",
+      "type": "skill",
+      "record_path": "skills/systems-evaluation/record.json"
+    },
+    "2.B.3.b": {
+      "name": "Technology Design",
+      "record_id": "technology-design",
+      "type": "skill",
+      "record_path": "skills/technology-design/record.json"
+    },
+    "2.B.5.a": {
+      "name": "Time Management",
+      "record_id": "time-management",
+      "type": "skill",
+      "record_path": "skills/time-management/record.json"
+    },
+    "2.B.3.k": {
+      "name": "Troubleshooting",
+      "record_id": "troubleshooting",
+      "type": "skill",
+      "record_path": "skills/troubleshooting/record.json"
+    },
+    "2.A.1.c": {
+      "name": "Writing",
+      "record_id": "writing",
+      "type": "skill",
+      "record_path": "skills/writing/record.json"
+    }
+  },
+  "occupations": {
+    "11-1011.00": {
+      "path": "evidence/onet-31.0/occupations/11-1011.00.json",
+      "record_path": "occupations/chief-executives/record.json"
+    },
+    "11-1011.03": {
+      "path": "evidence/onet-31.0/occupations/11-1011.03.json",
+      "record_path": "occupations/chief-sustainability-officers/record.json"
+    },
+    "11-1021.00": {
+      "path": "evidence/onet-31.0/occupations/11-1021.00.json",
+      "record_path": "occupations/general-and-operations-managers/record.json"
+    },
+    "11-1031.00": {
+      "path": "evidence/onet-31.0/occupations/11-1031.00.json",
+      "record_path": "occupations/legislators/record.json"
+    },
+    "11-2011.00": {
+      "path": "evidence/onet-31.0/occupations/11-2011.00.json",
+      "record_path": "occupations/advertising-and-promotions-managers/record.json"
+    },
+    "11-2021.00": {
+      "path": "evidence/onet-31.0/occupations/11-2021.00.json",
+      "record_path": "occupations/marketing-managers/record.json"
+    },
+    "11-2022.00": {
+      "path": "evidence/onet-31.0/occupations/11-2022.00.json",
+      "record_path": "occupations/sales-managers/record.json"
+    },
+    "11-2032.00": {
+      "path": "evidence/onet-31.0/occupations/11-2032.00.json",
+      "record_path": "occupations/public-relations-managers/record.json"
+    },
+    "11-2033.00": {
+      "path": "evidence/onet-31.0/occupations/11-2033.00.json",
+      "record_path": "occupations/fundraising-managers/record.json"
+    },
+    "11-3012.00": {
+      "path": "evidence/onet-31.0/occupations/11-3012.00.json",
+      "record_path": "occupations/administrative-services-managers/record.json"
+    },
+    "11-3013.00": {
+      "path": "evidence/onet-31.0/occupations/11-3013.00.json",
+      "record_path": "occupations/facilities-managers/record.json"
+    },
+    "11-3013.01": {
+      "path": "evidence/onet-31.0/occupations/11-3013.01.json",
+      "record_path": "occupations/security-managers/record.json"
+    },
+    "11-3021.00": {
+      "path": "evidence/onet-31.0/occupations/11-3021.00.json",
+      "record_path": "occupations/computer-and-information-systems-managers/record.json"
+    },
+    "11-3031.00": {
+      "path": "evidence/onet-31.0/occupations/11-3031.00.json",
+      "record_path": "occupations/financial-managers/record.json"
+    },
+    "11-3031.01": {
+      "path": "evidence/onet-31.0/occupations/11-3031.01.json",
+      "record_path": "occupations/treasurers-and-controllers/record.json"
+    },
+    "11-3031.03": {
+      "path": "evidence/onet-31.0/occupations/11-3031.03.json",
+      "record_path": "occupations/investment-fund-managers/record.json"
+    },
+    "11-3051.00": {
+      "path": "evidence/onet-31.0/occupations/11-3051.00.json",
+      "record_path": "occupations/industrial-production-managers/record.json"
+    },
+    "11-3051.01": {
+      "path": "evidence/onet-31.0/occupations/11-3051.01.json",
+      "record_path": "occupations/quality-control-systems-managers/record.json"
+    },
+    "11-3051.02": {
+      "path": "evidence/onet-31.0/occupations/11-3051.02.json",
+      "record_path": "occupations/geothermal-production-managers/record.json"
+    },
+    "11-3051.03": {
+      "path": "evidence/onet-31.0/occupations/11-3051.03.json",
+      "record_path": "occupations/biofuels-production-managers/record.json"
+    },
+    "11-3051.04": {
+      "path": "evidence/onet-31.0/occupations/11-3051.04.json",
+      "record_path": "occupations/biomass-power-plant-managers/record.json"
+    },
+    "11-3051.06": {
+      "path": "evidence/onet-31.0/occupations/11-3051.06.json",
+      "record_path": "occupations/hydroelectric-production-managers/record.json"
+    },
+    "11-3061.00": {
+      "path": "evidence/onet-31.0/occupations/11-3061.00.json",
+      "record_path": "occupations/purchasing-managers/record.json"
+    },
+    "11-3071.00": {
+      "path": "evidence/onet-31.0/occupations/11-3071.00.json",
+      "record_path": "occupations/transportation-storage-and-distribution-managers/record.json"
+    },
+    "11-3071.04": {
+      "path": "evidence/onet-31.0/occupations/11-3071.04.json",
+      "record_path": "occupations/supply-chain-managers/record.json"
+    },
+    "11-3111.00": {
+      "path": "evidence/onet-31.0/occupations/11-3111.00.json",
+      "record_path": "occupations/compensation-and-benefits-managers/record.json"
+    },
+    "11-3121.00": {
+      "path": "evidence/onet-31.0/occupations/11-3121.00.json",
+      "record_path": "occupations/human-resources-managers/record.json"
+    },
+    "11-3131.00": {
+      "path": "evidence/onet-31.0/occupations/11-3131.00.json",
+      "record_path": "occupations/training-and-development-managers/record.json"
+    },
+    "11-9013.00": {
+      "path": "evidence/onet-31.0/occupations/11-9013.00.json",
+      "record_path": "occupations/farmers-ranchers-and-other-agricultural-managers/record.json"
+    },
+    "11-9021.00": {
+      "path": "evidence/onet-31.0/occupations/11-9021.00.json",
+      "record_path": "occupations/construction-managers/record.json"
+    },
+    "11-9031.00": {
+      "path": "evidence/onet-31.0/occupations/11-9031.00.json",
+      "record_path": "occupations/education-and-childcare-administrators-preschool-and-daycare/record.json"
+    },
+    "11-9032.00": {
+      "path": "evidence/onet-31.0/occupations/11-9032.00.json",
+      "record_path": "occupations/education-administrators-kindergarten-through-secondary/record.json"
+    },
+    "11-9033.00": {
+      "path": "evidence/onet-31.0/occupations/11-9033.00.json",
+      "record_path": "occupations/education-administrators-postsecondary/record.json"
+    },
+    "11-9041.00": {
+      "path": "evidence/onet-31.0/occupations/11-9041.00.json",
+      "record_path": "occupations/architectural-and-engineering-managers/record.json"
+    },
+    "11-9041.01": {
+      "path": "evidence/onet-31.0/occupations/11-9041.01.json",
+      "record_path": "occupations/biofuels-biodiesel-technology-and-product-development-managers/record.json"
+    },
+    "11-9051.00": {
+      "path": "evidence/onet-31.0/occupations/11-9051.00.json",
+      "record_path": "occupations/food-service-managers/record.json"
+    },
+    "11-9071.00": {
+      "path": "evidence/onet-31.0/occupations/11-9071.00.json",
+      "record_path": "occupations/gambling-managers/record.json"
+    },
+    "11-9072.00": {
+      "path": "evidence/onet-31.0/occupations/11-9072.00.json",
+      "record_path": "occupations/entertainment-and-recreation-managers-except-gambling/record.json"
+    },
+    "11-9081.00": {
+      "path": "evidence/onet-31.0/occupations/11-9081.00.json",
+      "record_path": "occupations/lodging-managers/record.json"
+    },
+    "11-9111.00": {
+      "path": "evidence/onet-31.0/occupations/11-9111.00.json",
+      "record_path": "occupations/medical-and-health-services-managers/record.json"
+    },
+    "11-9121.00": {
+      "path": "evidence/onet-31.0/occupations/11-9121.00.json",
+      "record_path": "occupations/natural-sciences-managers/record.json"
+    },
+    "11-9121.01": {
+      "path": "evidence/onet-31.0/occupations/11-9121.01.json",
+      "record_path": "occupations/clinical-research-coordinators/record.json"
+    },
+    "11-9121.02": {
+      "path": "evidence/onet-31.0/occupations/11-9121.02.json",
+      "record_path": "occupations/water-resource-specialists/record.json"
+    },
+    "11-9131.00": {
+      "path": "evidence/onet-31.0/occupations/11-9131.00.json",
+      "record_path": "occupations/postmasters-and-mail-superintendents/record.json"
+    },
+    "11-9141.00": {
+      "path": "evidence/onet-31.0/occupations/11-9141.00.json",
+      "record_path": "occupations/property-real-estate-and-community-association-managers/record.json"
+    },
+    "11-9151.00": {
+      "path": "evidence/onet-31.0/occupations/11-9151.00.json",
+      "record_path": "occupations/social-and-community-service-managers/record.json"
+    },
+    "11-9161.00": {
+      "path": "evidence/onet-31.0/occupations/11-9161.00.json",
+      "record_path": "occupations/emergency-management-directors/record.json"
+    },
+    "11-9171.00": {
+      "path": "evidence/onet-31.0/occupations/11-9171.00.json",
+      "record_path": "occupations/funeral-home-managers/record.json"
+    },
+    "11-9179.01": {
+      "path": "evidence/onet-31.0/occupations/11-9179.01.json",
+      "record_path": "occupations/fitness-and-wellness-coordinators/record.json"
+    },
+    "11-9179.02": {
+      "path": "evidence/onet-31.0/occupations/11-9179.02.json",
+      "record_path": "occupations/spa-managers/record.json"
+    },
+    "11-9199.01": {
+      "path": "evidence/onet-31.0/occupations/11-9199.01.json",
+      "record_path": "occupations/regulatory-affairs-managers/record.json"
+    },
+    "11-9199.02": {
+      "path": "evidence/onet-31.0/occupations/11-9199.02.json",
+      "record_path": "occupations/compliance-managers/record.json"
+    },
+    "11-9199.08": {
+      "path": "evidence/onet-31.0/occupations/11-9199.08.json",
+      "record_path": "occupations/loss-prevention-managers/record.json"
+    },
+    "11-9199.09": {
+      "path": "evidence/onet-31.0/occupations/11-9199.09.json",
+      "record_path": "occupations/wind-energy-operations-managers/record.json"
+    },
+    "11-9199.10": {
+      "path": "evidence/onet-31.0/occupations/11-9199.10.json",
+      "record_path": "occupations/wind-energy-development-managers/record.json"
+    },
+    "11-9199.11": {
+      "path": "evidence/onet-31.0/occupations/11-9199.11.json",
+      "record_path": "occupations/brownfield-redevelopment-specialists-and-site-managers/record.json"
+    },
+    "13-1011.00": {
+      "path": "evidence/onet-31.0/occupations/13-1011.00.json",
+      "record_path": "occupations/agents-and-business-managers-of-artists-performers-and-athletes/record.json"
+    },
+    "13-1021.00": {
+      "path": "evidence/onet-31.0/occupations/13-1021.00.json",
+      "record_path": "occupations/buyers-and-purchasing-agents-farm-products/record.json"
+    },
+    "13-1022.00": {
+      "path": "evidence/onet-31.0/occupations/13-1022.00.json",
+      "record_path": "occupations/wholesale-and-retail-buyers-except-farm-products/record.json"
+    },
+    "13-1023.00": {
+      "path": "evidence/onet-31.0/occupations/13-1023.00.json",
+      "record_path": "occupations/purchasing-agents-except-wholesale-retail-and-farm-products/record.json"
+    },
+    "13-1031.00": {
+      "path": "evidence/onet-31.0/occupations/13-1031.00.json",
+      "record_path": "occupations/claims-adjusters-examiners-and-investigators/record.json"
+    },
+    "13-1032.00": {
+      "path": "evidence/onet-31.0/occupations/13-1032.00.json",
+      "record_path": "occupations/insurance-appraisers-auto-damage/record.json"
+    },
+    "13-1041.00": {
+      "path": "evidence/onet-31.0/occupations/13-1041.00.json",
+      "record_path": "occupations/compliance-officers/record.json"
+    },
+    "13-1041.01": {
+      "path": "evidence/onet-31.0/occupations/13-1041.01.json",
+      "record_path": "occupations/environmental-compliance-inspectors/record.json"
+    },
+    "13-1041.03": {
+      "path": "evidence/onet-31.0/occupations/13-1041.03.json",
+      "record_path": "occupations/equal-opportunity-representatives-and-officers/record.json"
+    },
+    "13-1041.04": {
+      "path": "evidence/onet-31.0/occupations/13-1041.04.json",
+      "record_path": "occupations/government-property-inspectors-and-investigators/record.json"
+    },
+    "13-1041.06": {
+      "path": "evidence/onet-31.0/occupations/13-1041.06.json",
+      "record_path": "occupations/coroners/record.json"
+    },
+    "13-1041.07": {
+      "path": "evidence/onet-31.0/occupations/13-1041.07.json",
+      "record_path": "occupations/regulatory-affairs-specialists/record.json"
+    },
+    "13-1041.08": {
+      "path": "evidence/onet-31.0/occupations/13-1041.08.json",
+      "record_path": "occupations/customs-brokers/record.json"
+    },
+    "13-1051.00": {
+      "path": "evidence/onet-31.0/occupations/13-1051.00.json",
+      "record_path": "occupations/cost-estimators/record.json"
+    },
+    "13-1071.00": {
+      "path": "evidence/onet-31.0/occupations/13-1071.00.json",
+      "record_path": "occupations/human-resources-specialists/record.json"
+    },
+    "13-1074.00": {
+      "path": "evidence/onet-31.0/occupations/13-1074.00.json",
+      "record_path": "occupations/farm-labor-contractors/record.json"
+    },
+    "13-1075.00": {
+      "path": "evidence/onet-31.0/occupations/13-1075.00.json",
+      "record_path": "occupations/labor-relations-specialists/record.json"
+    },
+    "13-1081.00": {
+      "path": "evidence/onet-31.0/occupations/13-1081.00.json",
+      "record_path": "occupations/logisticians/record.json"
+    },
+    "13-1081.01": {
+      "path": "evidence/onet-31.0/occupations/13-1081.01.json",
+      "record_path": "occupations/logistics-engineers/record.json"
+    },
+    "13-1081.02": {
+      "path": "evidence/onet-31.0/occupations/13-1081.02.json",
+      "record_path": "occupations/logistics-analysts/record.json"
+    },
+    "13-1082.00": {
+      "path": "evidence/onet-31.0/occupations/13-1082.00.json",
+      "record_path": "occupations/project-management-specialists/record.json"
+    },
+    "13-1111.00": {
+      "path": "evidence/onet-31.0/occupations/13-1111.00.json",
+      "record_path": "occupations/management-analysts/record.json"
+    },
+    "13-1121.00": {
+      "path": "evidence/onet-31.0/occupations/13-1121.00.json",
+      "record_path": "occupations/meeting-convention-and-event-planners/record.json"
+    },
+    "13-1131.00": {
+      "path": "evidence/onet-31.0/occupations/13-1131.00.json",
+      "record_path": "occupations/fundraisers/record.json"
+    },
+    "13-1141.00": {
+      "path": "evidence/onet-31.0/occupations/13-1141.00.json",
+      "record_path": "occupations/compensation-benefits-and-job-analysis-specialists/record.json"
+    },
+    "13-1151.00": {
+      "path": "evidence/onet-31.0/occupations/13-1151.00.json",
+      "record_path": "occupations/training-and-development-specialists/record.json"
+    },
+    "13-1161.00": {
+      "path": "evidence/onet-31.0/occupations/13-1161.00.json",
+      "record_path": "occupations/market-research-analysts-and-marketing-specialists/record.json"
+    },
+    "13-1161.01": {
+      "path": "evidence/onet-31.0/occupations/13-1161.01.json",
+      "record_path": "occupations/search-marketing-strategists/record.json"
+    },
+    "13-1199.04": {
+      "path": "evidence/onet-31.0/occupations/13-1199.04.json",
+      "record_path": "occupations/business-continuity-planners/record.json"
+    },
+    "13-1199.05": {
+      "path": "evidence/onet-31.0/occupations/13-1199.05.json",
+      "record_path": "occupations/sustainability-specialists/record.json"
+    },
+    "13-1199.06": {
+      "path": "evidence/onet-31.0/occupations/13-1199.06.json",
+      "record_path": "occupations/online-merchants/record.json"
+    },
+    "13-1199.07": {
+      "path": "evidence/onet-31.0/occupations/13-1199.07.json",
+      "record_path": "occupations/security-management-specialists/record.json"
+    },
+    "13-2011.00": {
+      "path": "evidence/onet-31.0/occupations/13-2011.00.json",
+      "record_path": "occupations/accountants-and-auditors/record.json"
+    },
+    "13-2022.00": {
+      "path": "evidence/onet-31.0/occupations/13-2022.00.json",
+      "record_path": "occupations/appraisers-of-personal-and-business-property/record.json"
+    },
+    "13-2023.00": {
+      "path": "evidence/onet-31.0/occupations/13-2023.00.json",
+      "record_path": "occupations/appraisers-and-assessors-of-real-estate/record.json"
+    },
+    "13-2031.00": {
+      "path": "evidence/onet-31.0/occupations/13-2031.00.json",
+      "record_path": "occupations/budget-analysts/record.json"
+    },
+    "13-2041.00": {
+      "path": "evidence/onet-31.0/occupations/13-2041.00.json",
+      "record_path": "occupations/credit-analysts/record.json"
+    },
+    "13-2051.00": {
+      "path": "evidence/onet-31.0/occupations/13-2051.00.json",
+      "record_path": "occupations/financial-and-investment-analysts/record.json"
+    },
+    "13-2052.00": {
+      "path": "evidence/onet-31.0/occupations/13-2052.00.json",
+      "record_path": "occupations/personal-financial-advisors/record.json"
+    },
+    "13-2053.00": {
+      "path": "evidence/onet-31.0/occupations/13-2053.00.json",
+      "record_path": "occupations/insurance-underwriters/record.json"
+    },
+    "13-2054.00": {
+      "path": "evidence/onet-31.0/occupations/13-2054.00.json",
+      "record_path": "occupations/financial-risk-specialists/record.json"
+    },
+    "13-2061.00": {
+      "path": "evidence/onet-31.0/occupations/13-2061.00.json",
+      "record_path": "occupations/financial-examiners/record.json"
+    },
+    "13-2071.00": {
+      "path": "evidence/onet-31.0/occupations/13-2071.00.json",
+      "record_path": "occupations/credit-counselors/record.json"
+    },
+    "13-2072.00": {
+      "path": "evidence/onet-31.0/occupations/13-2072.00.json",
+      "record_path": "occupations/loan-officers/record.json"
+    },
+    "13-2081.00": {
+      "path": "evidence/onet-31.0/occupations/13-2081.00.json",
+      "record_path": "occupations/tax-examiners-and-collectors-and-revenue-agents/record.json"
+    },
+    "13-2082.00": {
+      "path": "evidence/onet-31.0/occupations/13-2082.00.json",
+      "record_path": "occupations/tax-preparers/record.json"
+    },
+    "13-2099.01": {
+      "path": "evidence/onet-31.0/occupations/13-2099.01.json",
+      "record_path": "occupations/financial-quantitative-analysts/record.json"
+    },
+    "13-2099.04": {
+      "path": "evidence/onet-31.0/occupations/13-2099.04.json",
+      "record_path": "occupations/fraud-examiners-investigators-and-analysts/record.json"
+    },
+    "15-1211.00": {
+      "path": "evidence/onet-31.0/occupations/15-1211.00.json",
+      "record_path": "occupations/computer-systems-analysts/record.json"
+    },
+    "15-1211.01": {
+      "path": "evidence/onet-31.0/occupations/15-1211.01.json",
+      "record_path": "occupations/health-informatics-specialists/record.json"
+    },
+    "15-1212.00": {
+      "path": "evidence/onet-31.0/occupations/15-1212.00.json",
+      "record_path": "occupations/information-security-analysts/record.json"
+    },
+    "15-1221.00": {
+      "path": "evidence/onet-31.0/occupations/15-1221.00.json",
+      "record_path": "occupations/computer-and-information-research-scientists/record.json"
+    },
+    "15-1231.00": {
+      "path": "evidence/onet-31.0/occupations/15-1231.00.json",
+      "record_path": "occupations/computer-network-support-specialists/record.json"
+    },
+    "15-1232.00": {
+      "path": "evidence/onet-31.0/occupations/15-1232.00.json",
+      "record_path": "occupations/computer-user-support-specialists/record.json"
+    },
+    "15-1241.00": {
+      "path": "evidence/onet-31.0/occupations/15-1241.00.json",
+      "record_path": "occupations/computer-network-architects/record.json"
+    },
+    "15-1241.01": {
+      "path": "evidence/onet-31.0/occupations/15-1241.01.json",
+      "record_path": "occupations/telecommunications-engineering-specialists/record.json"
+    },
+    "15-1242.00": {
+      "path": "evidence/onet-31.0/occupations/15-1242.00.json",
+      "record_path": "occupations/database-administrators/record.json"
+    },
+    "15-1243.00": {
+      "path": "evidence/onet-31.0/occupations/15-1243.00.json",
+      "record_path": "occupations/database-architects/record.json"
+    },
+    "15-1243.01": {
+      "path": "evidence/onet-31.0/occupations/15-1243.01.json",
+      "record_path": "occupations/data-warehousing-specialists/record.json"
+    },
+    "15-1244.00": {
+      "path": "evidence/onet-31.0/occupations/15-1244.00.json",
+      "record_path": "occupations/network-and-computer-systems-administrators/record.json"
+    },
+    "15-1251.00": {
+      "path": "evidence/onet-31.0/occupations/15-1251.00.json",
+      "record_path": "occupations/computer-programmers/record.json"
+    },
+    "15-1252.00": {
+      "path": "evidence/onet-31.0/occupations/15-1252.00.json",
+      "record_path": "occupations/software-developers/record.json"
+    },
+    "15-1253.00": {
+      "path": "evidence/onet-31.0/occupations/15-1253.00.json",
+      "record_path": "occupations/software-quality-assurance-analysts-and-testers/record.json"
+    },
+    "15-1254.00": {
+      "path": "evidence/onet-31.0/occupations/15-1254.00.json",
+      "record_path": "occupations/web-developers/record.json"
+    },
+    "15-1255.00": {
+      "path": "evidence/onet-31.0/occupations/15-1255.00.json",
+      "record_path": "occupations/web-and-digital-interface-designers/record.json"
+    },
+    "15-1255.01": {
+      "path": "evidence/onet-31.0/occupations/15-1255.01.json",
+      "record_path": "occupations/video-game-designers/record.json"
+    },
+    "15-1299.01": {
+      "path": "evidence/onet-31.0/occupations/15-1299.01.json",
+      "record_path": "occupations/web-administrators/record.json"
+    },
+    "15-1299.02": {
+      "path": "evidence/onet-31.0/occupations/15-1299.02.json",
+      "record_path": "occupations/geographic-information-systems-technologists-and-technicians/record.json"
+    },
+    "15-1299.03": {
+      "path": "evidence/onet-31.0/occupations/15-1299.03.json",
+      "record_path": "occupations/document-management-specialists/record.json"
+    },
+    "15-1299.04": {
+      "path": "evidence/onet-31.0/occupations/15-1299.04.json",
+      "record_path": "occupations/penetration-testers/record.json"
+    },
+    "15-1299.05": {
+      "path": "evidence/onet-31.0/occupations/15-1299.05.json",
+      "record_path": "occupations/information-security-engineers/record.json"
+    },
+    "15-1299.06": {
+      "path": "evidence/onet-31.0/occupations/15-1299.06.json",
+      "record_path": "occupations/digital-forensics-analysts/record.json"
+    },
+    "15-1299.07": {
+      "path": "evidence/onet-31.0/occupations/15-1299.07.json",
+      "record_path": "occupations/blockchain-engineers/record.json"
+    },
+    "15-1299.08": {
+      "path": "evidence/onet-31.0/occupations/15-1299.08.json",
+      "record_path": "occupations/computer-systems-engineers-architects/record.json"
+    },
+    "15-1299.09": {
+      "path": "evidence/onet-31.0/occupations/15-1299.09.json",
+      "record_path": "occupations/information-technology-project-managers/record.json"
+    },
+    "15-2011.00": {
+      "path": "evidence/onet-31.0/occupations/15-2011.00.json",
+      "record_path": "occupations/actuaries/record.json"
+    },
+    "15-2021.00": {
+      "path": "evidence/onet-31.0/occupations/15-2021.00.json",
+      "record_path": "occupations/mathematicians/record.json"
+    },
+    "15-2031.00": {
+      "path": "evidence/onet-31.0/occupations/15-2031.00.json",
+      "record_path": "occupations/operations-research-analysts/record.json"
+    },
+    "15-2041.00": {
+      "path": "evidence/onet-31.0/occupations/15-2041.00.json",
+      "record_path": "occupations/statisticians/record.json"
+    },
+    "15-2041.01": {
+      "path": "evidence/onet-31.0/occupations/15-2041.01.json",
+      "record_path": "occupations/biostatisticians/record.json"
+    },
+    "15-2051.00": {
+      "path": "evidence/onet-31.0/occupations/15-2051.00.json",
+      "record_path": "occupations/data-scientists/record.json"
+    },
+    "15-2051.01": {
+      "path": "evidence/onet-31.0/occupations/15-2051.01.json",
+      "record_path": "occupations/business-intelligence-analysts/record.json"
+    },
+    "15-2051.02": {
+      "path": "evidence/onet-31.0/occupations/15-2051.02.json",
+      "record_path": "occupations/clinical-data-managers/record.json"
+    },
+    "15-2099.01": {
+      "path": "evidence/onet-31.0/occupations/15-2099.01.json",
+      "record_path": "occupations/bioinformatics-technicians/record.json"
+    },
+    "17-1011.00": {
+      "path": "evidence/onet-31.0/occupations/17-1011.00.json",
+      "record_path": "occupations/architects-except-landscape-and-naval/record.json"
+    },
+    "17-1012.00": {
+      "path": "evidence/onet-31.0/occupations/17-1012.00.json",
+      "record_path": "occupations/landscape-architects/record.json"
+    },
+    "17-1021.00": {
+      "path": "evidence/onet-31.0/occupations/17-1021.00.json",
+      "record_path": "occupations/cartographers-and-photogrammetrists/record.json"
+    },
+    "17-1022.00": {
+      "path": "evidence/onet-31.0/occupations/17-1022.00.json",
+      "record_path": "occupations/surveyors/record.json"
+    },
+    "17-1022.01": {
+      "path": "evidence/onet-31.0/occupations/17-1022.01.json",
+      "record_path": "occupations/geodetic-surveyors/record.json"
+    },
+    "17-2011.00": {
+      "path": "evidence/onet-31.0/occupations/17-2011.00.json",
+      "record_path": "occupations/aerospace-engineers/record.json"
+    },
+    "17-2021.00": {
+      "path": "evidence/onet-31.0/occupations/17-2021.00.json",
+      "record_path": "occupations/agricultural-engineers/record.json"
+    },
+    "17-2031.00": {
+      "path": "evidence/onet-31.0/occupations/17-2031.00.json",
+      "record_path": "occupations/bioengineers-and-biomedical-engineers/record.json"
+    },
+    "17-2041.00": {
+      "path": "evidence/onet-31.0/occupations/17-2041.00.json",
+      "record_path": "occupations/chemical-engineers/record.json"
+    },
+    "17-2051.00": {
+      "path": "evidence/onet-31.0/occupations/17-2051.00.json",
+      "record_path": "occupations/civil-engineers/record.json"
+    },
+    "17-2051.01": {
+      "path": "evidence/onet-31.0/occupations/17-2051.01.json",
+      "record_path": "occupations/transportation-engineers/record.json"
+    },
+    "17-2051.02": {
+      "path": "evidence/onet-31.0/occupations/17-2051.02.json",
+      "record_path": "occupations/water-wastewater-engineers/record.json"
+    },
+    "17-2061.00": {
+      "path": "evidence/onet-31.0/occupations/17-2061.00.json",
+      "record_path": "occupations/computer-hardware-engineers/record.json"
+    },
+    "17-2071.00": {
+      "path": "evidence/onet-31.0/occupations/17-2071.00.json",
+      "record_path": "occupations/electrical-engineers/record.json"
+    },
+    "17-2072.00": {
+      "path": "evidence/onet-31.0/occupations/17-2072.00.json",
+      "record_path": "occupations/electronics-engineers-except-computer/record.json"
+    },
+    "17-2072.01": {
+      "path": "evidence/onet-31.0/occupations/17-2072.01.json",
+      "record_path": "occupations/radio-frequency-identification-device-specialists/record.json"
+    },
+    "17-2081.00": {
+      "path": "evidence/onet-31.0/occupations/17-2081.00.json",
+      "record_path": "occupations/environmental-engineers/record.json"
+    },
+    "17-2111.00": {
+      "path": "evidence/onet-31.0/occupations/17-2111.00.json",
+      "record_path": "occupations/health-and-safety-engineers-except-mining-safety-engineers-and-inspectors/record.json"
+    },
+    "17-2111.02": {
+      "path": "evidence/onet-31.0/occupations/17-2111.02.json",
+      "record_path": "occupations/fire-prevention-and-protection-engineers/record.json"
+    },
+    "17-2112.00": {
+      "path": "evidence/onet-31.0/occupations/17-2112.00.json",
+      "record_path": "occupations/industrial-engineers/record.json"
+    },
+    "17-2112.01": {
+      "path": "evidence/onet-31.0/occupations/17-2112.01.json",
+      "record_path": "occupations/human-factors-engineers-and-ergonomists/record.json"
+    },
+    "17-2112.02": {
+      "path": "evidence/onet-31.0/occupations/17-2112.02.json",
+      "record_path": "occupations/validation-engineers/record.json"
+    },
+    "17-2112.03": {
+      "path": "evidence/onet-31.0/occupations/17-2112.03.json",
+      "record_path": "occupations/manufacturing-engineers/record.json"
+    },
+    "17-2121.00": {
+      "path": "evidence/onet-31.0/occupations/17-2121.00.json",
+      "record_path": "occupations/marine-engineers-and-naval-architects/record.json"
+    },
+    "17-2131.00": {
+      "path": "evidence/onet-31.0/occupations/17-2131.00.json",
+      "record_path": "occupations/materials-engineers/record.json"
+    },
+    "17-2141.00": {
+      "path": "evidence/onet-31.0/occupations/17-2141.00.json",
+      "record_path": "occupations/mechanical-engineers/record.json"
+    },
+    "17-2141.01": {
+      "path": "evidence/onet-31.0/occupations/17-2141.01.json",
+      "record_path": "occupations/fuel-cell-engineers/record.json"
+    },
+    "17-2141.02": {
+      "path": "evidence/onet-31.0/occupations/17-2141.02.json",
+      "record_path": "occupations/automotive-engineers/record.json"
+    },
+    "17-2151.00": {
+      "path": "evidence/onet-31.0/occupations/17-2151.00.json",
+      "record_path": "occupations/mining-and-geological-engineers-including-mining-safety-engineers/record.json"
+    },
+    "17-2161.00": {
+      "path": "evidence/onet-31.0/occupations/17-2161.00.json",
+      "record_path": "occupations/nuclear-engineers/record.json"
+    },
+    "17-2171.00": {
+      "path": "evidence/onet-31.0/occupations/17-2171.00.json",
+      "record_path": "occupations/petroleum-engineers/record.json"
+    },
+    "17-2199.03": {
+      "path": "evidence/onet-31.0/occupations/17-2199.03.json",
+      "record_path": "occupations/energy-engineers-except-wind-and-solar/record.json"
+    },
+    "17-2199.05": {
+      "path": "evidence/onet-31.0/occupations/17-2199.05.json",
+      "record_path": "occupations/mechatronics-engineers/record.json"
+    },
+    "17-2199.06": {
+      "path": "evidence/onet-31.0/occupations/17-2199.06.json",
+      "record_path": "occupations/microsystems-engineers/record.json"
+    },
+    "17-2199.07": {
+      "path": "evidence/onet-31.0/occupations/17-2199.07.json",
+      "record_path": "occupations/photonics-engineers/record.json"
+    },
+    "17-2199.08": {
+      "path": "evidence/onet-31.0/occupations/17-2199.08.json",
+      "record_path": "occupations/robotics-engineers/record.json"
+    },
+    "17-2199.09": {
+      "path": "evidence/onet-31.0/occupations/17-2199.09.json",
+      "record_path": "occupations/nanosystems-engineers/record.json"
+    },
+    "17-2199.10": {
+      "path": "evidence/onet-31.0/occupations/17-2199.10.json",
+      "record_path": "occupations/wind-energy-engineers/record.json"
+    },
+    "17-2199.11": {
+      "path": "evidence/onet-31.0/occupations/17-2199.11.json",
+      "record_path": "occupations/solar-energy-systems-engineers/record.json"
+    },
+    "17-3011.00": {
+      "path": "evidence/onet-31.0/occupations/17-3011.00.json",
+      "record_path": "occupations/architectural-and-civil-drafters/record.json"
+    },
+    "17-3012.00": {
+      "path": "evidence/onet-31.0/occupations/17-3012.00.json",
+      "record_path": "occupations/electrical-and-electronics-drafters/record.json"
+    },
+    "17-3013.00": {
+      "path": "evidence/onet-31.0/occupations/17-3013.00.json",
+      "record_path": "occupations/mechanical-drafters/record.json"
+    },
+    "17-3021.00": {
+      "path": "evidence/onet-31.0/occupations/17-3021.00.json",
+      "record_path": "occupations/aerospace-engineering-and-operations-technologists-and-technicians/record.json"
+    },
+    "17-3022.00": {
+      "path": "evidence/onet-31.0/occupations/17-3022.00.json",
+      "record_path": "occupations/civil-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3023.00": {
+      "path": "evidence/onet-31.0/occupations/17-3023.00.json",
+      "record_path": "occupations/electrical-and-electronic-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3024.00": {
+      "path": "evidence/onet-31.0/occupations/17-3024.00.json",
+      "record_path": "occupations/electro-mechanical-and-mechatronics-technologists-and-technicians/record.json"
+    },
+    "17-3024.01": {
+      "path": "evidence/onet-31.0/occupations/17-3024.01.json",
+      "record_path": "occupations/robotics-technicians/record.json"
+    },
+    "17-3025.00": {
+      "path": "evidence/onet-31.0/occupations/17-3025.00.json",
+      "record_path": "occupations/environmental-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3026.00": {
+      "path": "evidence/onet-31.0/occupations/17-3026.00.json",
+      "record_path": "occupations/industrial-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3026.01": {
+      "path": "evidence/onet-31.0/occupations/17-3026.01.json",
+      "record_path": "occupations/nanotechnology-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3027.00": {
+      "path": "evidence/onet-31.0/occupations/17-3027.00.json",
+      "record_path": "occupations/mechanical-engineering-technologists-and-technicians/record.json"
+    },
+    "17-3027.01": {
+      "path": "evidence/onet-31.0/occupations/17-3027.01.json",
+      "record_path": "occupations/automotive-engineering-technicians/record.json"
+    },
+    "17-3028.00": {
+      "path": "evidence/onet-31.0/occupations/17-3028.00.json",
+      "record_path": "occupations/calibration-technologists-and-technicians/record.json"
+    },
+    "17-3029.01": {
+      "path": "evidence/onet-31.0/occupations/17-3029.01.json",
+      "record_path": "occupations/non-destructive-testing-specialists/record.json"
+    },
+    "17-3029.08": {
+      "path": "evidence/onet-31.0/occupations/17-3029.08.json",
+      "record_path": "occupations/photonics-technicians/record.json"
+    },
+    "17-3031.00": {
+      "path": "evidence/onet-31.0/occupations/17-3031.00.json",
+      "record_path": "occupations/surveying-and-mapping-technicians/record.json"
+    },
+    "19-1011.00": {
+      "path": "evidence/onet-31.0/occupations/19-1011.00.json",
+      "record_path": "occupations/animal-scientists/record.json"
+    },
+    "19-1012.00": {
+      "path": "evidence/onet-31.0/occupations/19-1012.00.json",
+      "record_path": "occupations/food-scientists-and-technologists/record.json"
+    },
+    "19-1013.00": {
+      "path": "evidence/onet-31.0/occupations/19-1013.00.json",
+      "record_path": "occupations/soil-and-plant-scientists/record.json"
+    },
+    "19-1021.00": {
+      "path": "evidence/onet-31.0/occupations/19-1021.00.json",
+      "record_path": "occupations/biochemists-and-biophysicists/record.json"
+    },
+    "19-1022.00": {
+      "path": "evidence/onet-31.0/occupations/19-1022.00.json",
+      "record_path": "occupations/microbiologists/record.json"
+    },
+    "19-1023.00": {
+      "path": "evidence/onet-31.0/occupations/19-1023.00.json",
+      "record_path": "occupations/zoologists-and-wildlife-biologists/record.json"
+    },
+    "19-1029.01": {
+      "path": "evidence/onet-31.0/occupations/19-1029.01.json",
+      "record_path": "occupations/bioinformatics-scientists/record.json"
+    },
+    "19-1029.02": {
+      "path": "evidence/onet-31.0/occupations/19-1029.02.json",
+      "record_path": "occupations/molecular-and-cellular-biologists/record.json"
+    },
+    "19-1029.03": {
+      "path": "evidence/onet-31.0/occupations/19-1029.03.json",
+      "record_path": "occupations/geneticists/record.json"
+    },
+    "19-1029.04": {
+      "path": "evidence/onet-31.0/occupations/19-1029.04.json",
+      "record_path": "occupations/biologists/record.json"
+    },
+    "19-1031.00": {
+      "path": "evidence/onet-31.0/occupations/19-1031.00.json",
+      "record_path": "occupations/conservation-scientists/record.json"
+    },
+    "19-1031.02": {
+      "path": "evidence/onet-31.0/occupations/19-1031.02.json",
+      "record_path": "occupations/range-managers/record.json"
+    },
+    "19-1031.03": {
+      "path": "evidence/onet-31.0/occupations/19-1031.03.json",
+      "record_path": "occupations/park-naturalists/record.json"
+    },
+    "19-1032.00": {
+      "path": "evidence/onet-31.0/occupations/19-1032.00.json",
+      "record_path": "occupations/foresters/record.json"
+    },
+    "19-1041.00": {
+      "path": "evidence/onet-31.0/occupations/19-1041.00.json",
+      "record_path": "occupations/epidemiologists/record.json"
+    },
+    "19-1042.00": {
+      "path": "evidence/onet-31.0/occupations/19-1042.00.json",
+      "record_path": "occupations/medical-scientists-except-epidemiologists/record.json"
+    },
+    "19-2011.00": {
+      "path": "evidence/onet-31.0/occupations/19-2011.00.json",
+      "record_path": "occupations/astronomers/record.json"
+    },
+    "19-2012.00": {
+      "path": "evidence/onet-31.0/occupations/19-2012.00.json",
+      "record_path": "occupations/physicists/record.json"
+    },
+    "19-2021.00": {
+      "path": "evidence/onet-31.0/occupations/19-2021.00.json",
+      "record_path": "occupations/atmospheric-and-space-scientists/record.json"
+    },
+    "19-2031.00": {
+      "path": "evidence/onet-31.0/occupations/19-2031.00.json",
+      "record_path": "occupations/chemists/record.json"
+    },
+    "19-2032.00": {
+      "path": "evidence/onet-31.0/occupations/19-2032.00.json",
+      "record_path": "occupations/materials-scientists/record.json"
+    },
+    "19-2041.00": {
+      "path": "evidence/onet-31.0/occupations/19-2041.00.json",
+      "record_path": "occupations/environmental-scientists-and-specialists-including-health/record.json"
+    },
+    "19-2041.01": {
+      "path": "evidence/onet-31.0/occupations/19-2041.01.json",
+      "record_path": "occupations/climate-change-policy-analysts/record.json"
+    },
+    "19-2041.02": {
+      "path": "evidence/onet-31.0/occupations/19-2041.02.json",
+      "record_path": "occupations/environmental-restoration-planners/record.json"
+    },
+    "19-2041.03": {
+      "path": "evidence/onet-31.0/occupations/19-2041.03.json",
+      "record_path": "occupations/industrial-ecologists/record.json"
+    },
+    "19-2042.00": {
+      "path": "evidence/onet-31.0/occupations/19-2042.00.json",
+      "record_path": "occupations/geoscientists-except-hydrologists-and-geographers/record.json"
+    },
+    "19-2043.00": {
+      "path": "evidence/onet-31.0/occupations/19-2043.00.json",
+      "record_path": "occupations/hydrologists/record.json"
+    },
+    "19-2099.01": {
+      "path": "evidence/onet-31.0/occupations/19-2099.01.json",
+      "record_path": "occupations/remote-sensing-scientists-and-technologists/record.json"
+    },
+    "19-3011.00": {
+      "path": "evidence/onet-31.0/occupations/19-3011.00.json",
+      "record_path": "occupations/economists/record.json"
+    },
+    "19-3011.01": {
+      "path": "evidence/onet-31.0/occupations/19-3011.01.json",
+      "record_path": "occupations/environmental-economists/record.json"
+    },
+    "19-3022.00": {
+      "path": "evidence/onet-31.0/occupations/19-3022.00.json",
+      "record_path": "occupations/survey-researchers/record.json"
+    },
+    "19-3032.00": {
+      "path": "evidence/onet-31.0/occupations/19-3032.00.json",
+      "record_path": "occupations/industrial-organizational-psychologists/record.json"
+    },
+    "19-3033.00": {
+      "path": "evidence/onet-31.0/occupations/19-3033.00.json",
+      "record_path": "occupations/clinical-and-counseling-psychologists/record.json"
+    },
+    "19-3034.00": {
+      "path": "evidence/onet-31.0/occupations/19-3034.00.json",
+      "record_path": "occupations/school-psychologists/record.json"
+    },
+    "19-3039.02": {
+      "path": "evidence/onet-31.0/occupations/19-3039.02.json",
+      "record_path": "occupations/neuropsychologists/record.json"
+    },
+    "19-3039.03": {
+      "path": "evidence/onet-31.0/occupations/19-3039.03.json",
+      "record_path": "occupations/clinical-neuropsychologists/record.json"
+    },
+    "19-3041.00": {
+      "path": "evidence/onet-31.0/occupations/19-3041.00.json",
+      "record_path": "occupations/sociologists/record.json"
+    },
+    "19-3051.00": {
+      "path": "evidence/onet-31.0/occupations/19-3051.00.json",
+      "record_path": "occupations/urban-and-regional-planners/record.json"
+    },
+    "19-3091.00": {
+      "path": "evidence/onet-31.0/occupations/19-3091.00.json",
+      "record_path": "occupations/anthropologists-and-archeologists/record.json"
+    },
+    "19-3092.00": {
+      "path": "evidence/onet-31.0/occupations/19-3092.00.json",
+      "record_path": "occupations/geographers/record.json"
+    },
+    "19-3093.00": {
+      "path": "evidence/onet-31.0/occupations/19-3093.00.json",
+      "record_path": "occupations/historians/record.json"
+    },
+    "19-3094.00": {
+      "path": "evidence/onet-31.0/occupations/19-3094.00.json",
+      "record_path": "occupations/political-scientists/record.json"
+    },
+    "19-3099.01": {
+      "path": "evidence/onet-31.0/occupations/19-3099.01.json",
+      "record_path": "occupations/transportation-planners/record.json"
+    },
+    "19-4012.00": {
+      "path": "evidence/onet-31.0/occupations/19-4012.00.json",
+      "record_path": "occupations/agricultural-technicians/record.json"
+    },
+    "19-4012.01": {
+      "path": "evidence/onet-31.0/occupations/19-4012.01.json",
+      "record_path": "occupations/precision-agriculture-technicians/record.json"
+    },
+    "19-4013.00": {
+      "path": "evidence/onet-31.0/occupations/19-4013.00.json",
+      "record_path": "occupations/food-science-technicians/record.json"
+    },
+    "19-4021.00": {
+      "path": "evidence/onet-31.0/occupations/19-4021.00.json",
+      "record_path": "occupations/biological-technicians/record.json"
+    },
+    "19-4031.00": {
+      "path": "evidence/onet-31.0/occupations/19-4031.00.json",
+      "record_path": "occupations/chemical-technicians/record.json"
+    },
+    "19-4042.00": {
+      "path": "evidence/onet-31.0/occupations/19-4042.00.json",
+      "record_path": "occupations/environmental-science-and-protection-technicians-including-health/record.json"
+    },
+    "19-4043.00": {
+      "path": "evidence/onet-31.0/occupations/19-4043.00.json",
+      "record_path": "occupations/geological-technicians-except-hydrologic-technicians/record.json"
+    },
+    "19-4044.00": {
+      "path": "evidence/onet-31.0/occupations/19-4044.00.json",
+      "record_path": "occupations/hydrologic-technicians/record.json"
+    },
+    "19-4051.00": {
+      "path": "evidence/onet-31.0/occupations/19-4051.00.json",
+      "record_path": "occupations/nuclear-technicians/record.json"
+    },
+    "19-4051.02": {
+      "path": "evidence/onet-31.0/occupations/19-4051.02.json",
+      "record_path": "occupations/nuclear-monitoring-technicians/record.json"
+    },
+    "19-4061.00": {
+      "path": "evidence/onet-31.0/occupations/19-4061.00.json",
+      "record_path": "occupations/social-science-research-assistants/record.json"
+    },
+    "19-4071.00": {
+      "path": "evidence/onet-31.0/occupations/19-4071.00.json",
+      "record_path": "occupations/forest-and-conservation-technicians/record.json"
+    },
+    "19-4092.00": {
+      "path": "evidence/onet-31.0/occupations/19-4092.00.json",
+      "record_path": "occupations/forensic-science-technicians/record.json"
+    },
+    "19-4099.01": {
+      "path": "evidence/onet-31.0/occupations/19-4099.01.json",
+      "record_path": "occupations/quality-control-analysts/record.json"
+    },
+    "19-4099.03": {
+      "path": "evidence/onet-31.0/occupations/19-4099.03.json",
+      "record_path": "occupations/remote-sensing-technicians/record.json"
+    },
+    "19-5011.00": {
+      "path": "evidence/onet-31.0/occupations/19-5011.00.json",
+      "record_path": "occupations/occupational-health-and-safety-specialists/record.json"
+    },
+    "19-5012.00": {
+      "path": "evidence/onet-31.0/occupations/19-5012.00.json",
+      "record_path": "occupations/occupational-health-and-safety-technicians/record.json"
+    },
+    "21-1011.00": {
+      "path": "evidence/onet-31.0/occupations/21-1011.00.json",
+      "record_path": "occupations/substance-abuse-and-behavioral-disorder-counselors/record.json"
+    },
+    "21-1012.00": {
+      "path": "evidence/onet-31.0/occupations/21-1012.00.json",
+      "record_path": "occupations/educational-guidance-and-career-counselors-and-advisors/record.json"
+    },
+    "21-1013.00": {
+      "path": "evidence/onet-31.0/occupations/21-1013.00.json",
+      "record_path": "occupations/marriage-and-family-therapists/record.json"
+    },
+    "21-1014.00": {
+      "path": "evidence/onet-31.0/occupations/21-1014.00.json",
+      "record_path": "occupations/mental-health-counselors/record.json"
+    },
+    "21-1015.00": {
+      "path": "evidence/onet-31.0/occupations/21-1015.00.json",
+      "record_path": "occupations/rehabilitation-counselors/record.json"
+    },
+    "21-1021.00": {
+      "path": "evidence/onet-31.0/occupations/21-1021.00.json",
+      "record_path": "occupations/child-family-and-school-social-workers/record.json"
+    },
+    "21-1022.00": {
+      "path": "evidence/onet-31.0/occupations/21-1022.00.json",
+      "record_path": "occupations/healthcare-social-workers/record.json"
+    },
+    "21-1023.00": {
+      "path": "evidence/onet-31.0/occupations/21-1023.00.json",
+      "record_path": "occupations/mental-health-and-substance-abuse-social-workers/record.json"
+    },
+    "21-1091.00": {
+      "path": "evidence/onet-31.0/occupations/21-1091.00.json",
+      "record_path": "occupations/health-education-specialists/record.json"
+    },
+    "21-1092.00": {
+      "path": "evidence/onet-31.0/occupations/21-1092.00.json",
+      "record_path": "occupations/probation-officers-and-correctional-treatment-specialists/record.json"
+    },
+    "21-1093.00": {
+      "path": "evidence/onet-31.0/occupations/21-1093.00.json",
+      "record_path": "occupations/social-and-human-service-assistants/record.json"
+    },
+    "21-1094.00": {
+      "path": "evidence/onet-31.0/occupations/21-1094.00.json",
+      "record_path": "occupations/community-health-workers/record.json"
+    },
+    "21-2011.00": {
+      "path": "evidence/onet-31.0/occupations/21-2011.00.json",
+      "record_path": "occupations/clergy/record.json"
+    },
+    "21-2021.00": {
+      "path": "evidence/onet-31.0/occupations/21-2021.00.json",
+      "record_path": "occupations/directors-religious-activities-and-education/record.json"
+    },
+    "23-1011.00": {
+      "path": "evidence/onet-31.0/occupations/23-1011.00.json",
+      "record_path": "occupations/lawyers/record.json"
+    },
+    "23-1012.00": {
+      "path": "evidence/onet-31.0/occupations/23-1012.00.json",
+      "record_path": "occupations/judicial-law-clerks/record.json"
+    },
+    "23-1021.00": {
+      "path": "evidence/onet-31.0/occupations/23-1021.00.json",
+      "record_path": "occupations/administrative-law-judges-adjudicators-and-hearing-officers/record.json"
+    },
+    "23-1022.00": {
+      "path": "evidence/onet-31.0/occupations/23-1022.00.json",
+      "record_path": "occupations/arbitrators-mediators-and-conciliators/record.json"
+    },
+    "23-1023.00": {
+      "path": "evidence/onet-31.0/occupations/23-1023.00.json",
+      "record_path": "occupations/judges-magistrate-judges-and-magistrates/record.json"
+    },
+    "23-2011.00": {
+      "path": "evidence/onet-31.0/occupations/23-2011.00.json",
+      "record_path": "occupations/paralegals-and-legal-assistants/record.json"
+    },
+    "23-2093.00": {
+      "path": "evidence/onet-31.0/occupations/23-2093.00.json",
+      "record_path": "occupations/title-examiners-abstractors-and-searchers/record.json"
+    },
+    "25-1011.00": {
+      "path": "evidence/onet-31.0/occupations/25-1011.00.json",
+      "record_path": "occupations/business-teachers-postsecondary/record.json"
+    },
+    "25-1021.00": {
+      "path": "evidence/onet-31.0/occupations/25-1021.00.json",
+      "record_path": "occupations/computer-science-teachers-postsecondary/record.json"
+    },
+    "25-1022.00": {
+      "path": "evidence/onet-31.0/occupations/25-1022.00.json",
+      "record_path": "occupations/mathematical-science-teachers-postsecondary/record.json"
+    },
+    "25-1031.00": {
+      "path": "evidence/onet-31.0/occupations/25-1031.00.json",
+      "record_path": "occupations/architecture-teachers-postsecondary/record.json"
+    },
+    "25-1032.00": {
+      "path": "evidence/onet-31.0/occupations/25-1032.00.json",
+      "record_path": "occupations/engineering-teachers-postsecondary/record.json"
+    },
+    "25-1041.00": {
+      "path": "evidence/onet-31.0/occupations/25-1041.00.json",
+      "record_path": "occupations/agricultural-sciences-teachers-postsecondary/record.json"
+    },
+    "25-1042.00": {
+      "path": "evidence/onet-31.0/occupations/25-1042.00.json",
+      "record_path": "occupations/biological-science-teachers-postsecondary/record.json"
+    },
+    "25-1043.00": {
+      "path": "evidence/onet-31.0/occupations/25-1043.00.json",
+      "record_path": "occupations/forestry-and-conservation-science-teachers-postsecondary/record.json"
+    },
+    "25-1051.00": {
+      "path": "evidence/onet-31.0/occupations/25-1051.00.json",
+      "record_path": "occupations/atmospheric-earth-marine-and-space-sciences-teachers-postsecondary/record.json"
+    },
+    "25-1052.00": {
+      "path": "evidence/onet-31.0/occupations/25-1052.00.json",
+      "record_path": "occupations/chemistry-teachers-postsecondary/record.json"
+    },
+    "25-1053.00": {
+      "path": "evidence/onet-31.0/occupations/25-1053.00.json",
+      "record_path": "occupations/environmental-science-teachers-postsecondary/record.json"
+    },
+    "25-1054.00": {
+      "path": "evidence/onet-31.0/occupations/25-1054.00.json",
+      "record_path": "occupations/physics-teachers-postsecondary/record.json"
+    },
+    "25-1061.00": {
+      "path": "evidence/onet-31.0/occupations/25-1061.00.json",
+      "record_path": "occupations/anthropology-and-archeology-teachers-postsecondary/record.json"
+    },
+    "25-1062.00": {
+      "path": "evidence/onet-31.0/occupations/25-1062.00.json",
+      "record_path": "occupations/area-ethnic-and-cultural-studies-teachers-postsecondary/record.json"
+    },
+    "25-1063.00": {
+      "path": "evidence/onet-31.0/occupations/25-1063.00.json",
+      "record_path": "occupations/economics-teachers-postsecondary/record.json"
+    },
+    "25-1064.00": {
+      "path": "evidence/onet-31.0/occupations/25-1064.00.json",
+      "record_path": "occupations/geography-teachers-postsecondary/record.json"
+    },
+    "25-1065.00": {
+      "path": "evidence/onet-31.0/occupations/25-1065.00.json",
+      "record_path": "occupations/political-science-teachers-postsecondary/record.json"
+    },
+    "25-1066.00": {
+      "path": "evidence/onet-31.0/occupations/25-1066.00.json",
+      "record_path": "occupations/psychology-teachers-postsecondary/record.json"
+    },
+    "25-1067.00": {
+      "path": "evidence/onet-31.0/occupations/25-1067.00.json",
+      "record_path": "occupations/sociology-teachers-postsecondary/record.json"
+    },
+    "25-1071.00": {
+      "path": "evidence/onet-31.0/occupations/25-1071.00.json",
+      "record_path": "occupations/health-specialties-teachers-postsecondary/record.json"
+    },
+    "25-1072.00": {
+      "path": "evidence/onet-31.0/occupations/25-1072.00.json",
+      "record_path": "occupations/nursing-instructors-and-teachers-postsecondary/record.json"
+    },
+    "25-1081.00": {
+      "path": "evidence/onet-31.0/occupations/25-1081.00.json",
+      "record_path": "occupations/education-teachers-postsecondary/record.json"
+    },
+    "25-1082.00": {
+      "path": "evidence/onet-31.0/occupations/25-1082.00.json",
+      "record_path": "occupations/library-science-teachers-postsecondary/record.json"
+    },
+    "25-1111.00": {
+      "path": "evidence/onet-31.0/occupations/25-1111.00.json",
+      "record_path": "occupations/criminal-justice-and-law-enforcement-teachers-postsecondary/record.json"
+    },
+    "25-1112.00": {
+      "path": "evidence/onet-31.0/occupations/25-1112.00.json",
+      "record_path": "occupations/law-teachers-postsecondary/record.json"
+    },
+    "25-1113.00": {
+      "path": "evidence/onet-31.0/occupations/25-1113.00.json",
+      "record_path": "occupations/social-work-teachers-postsecondary/record.json"
+    },
+    "25-1121.00": {
+      "path": "evidence/onet-31.0/occupations/25-1121.00.json",
+      "record_path": "occupations/art-drama-and-music-teachers-postsecondary/record.json"
+    },
+    "25-1122.00": {
+      "path": "evidence/onet-31.0/occupations/25-1122.00.json",
+      "record_path": "occupations/communications-teachers-postsecondary/record.json"
+    },
+    "25-1123.00": {
+      "path": "evidence/onet-31.0/occupations/25-1123.00.json",
+      "record_path": "occupations/english-language-and-literature-teachers-postsecondary/record.json"
+    },
+    "25-1124.00": {
+      "path": "evidence/onet-31.0/occupations/25-1124.00.json",
+      "record_path": "occupations/foreign-language-and-literature-teachers-postsecondary/record.json"
+    },
+    "25-1125.00": {
+      "path": "evidence/onet-31.0/occupations/25-1125.00.json",
+      "record_path": "occupations/history-teachers-postsecondary/record.json"
+    },
+    "25-1126.00": {
+      "path": "evidence/onet-31.0/occupations/25-1126.00.json",
+      "record_path": "occupations/philosophy-and-religion-teachers-postsecondary/record.json"
+    },
+    "25-1192.00": {
+      "path": "evidence/onet-31.0/occupations/25-1192.00.json",
+      "record_path": "occupations/family-and-consumer-sciences-teachers-postsecondary/record.json"
+    },
+    "25-1193.00": {
+      "path": "evidence/onet-31.0/occupations/25-1193.00.json",
+      "record_path": "occupations/recreation-and-fitness-studies-teachers-postsecondary/record.json"
+    },
+    "25-1194.00": {
+      "path": "evidence/onet-31.0/occupations/25-1194.00.json",
+      "record_path": "occupations/career-technical-education-teachers-postsecondary/record.json"
+    },
+    "25-2011.00": {
+      "path": "evidence/onet-31.0/occupations/25-2011.00.json",
+      "record_path": "occupations/preschool-teachers-except-special-education/record.json"
+    },
+    "25-2012.00": {
+      "path": "evidence/onet-31.0/occupations/25-2012.00.json",
+      "record_path": "occupations/kindergarten-teachers-except-special-education/record.json"
+    },
+    "25-2021.00": {
+      "path": "evidence/onet-31.0/occupations/25-2021.00.json",
+      "record_path": "occupations/elementary-school-teachers-except-special-education/record.json"
+    },
+    "25-2022.00": {
+      "path": "evidence/onet-31.0/occupations/25-2022.00.json",
+      "record_path": "occupations/middle-school-teachers-except-special-and-career-technical-education/record.json"
+    },
+    "25-2023.00": {
+      "path": "evidence/onet-31.0/occupations/25-2023.00.json",
+      "record_path": "occupations/career-technical-education-teachers-middle-school/record.json"
+    },
+    "25-2031.00": {
+      "path": "evidence/onet-31.0/occupations/25-2031.00.json",
+      "record_path": "occupations/secondary-school-teachers-except-special-and-career-technical-education/record.json"
+    },
+    "25-2032.00": {
+      "path": "evidence/onet-31.0/occupations/25-2032.00.json",
+      "record_path": "occupations/career-technical-education-teachers-secondary-school/record.json"
+    },
+    "25-2051.00": {
+      "path": "evidence/onet-31.0/occupations/25-2051.00.json",
+      "record_path": "occupations/special-education-teachers-preschool/record.json"
+    },
+    "25-2055.00": {
+      "path": "evidence/onet-31.0/occupations/25-2055.00.json",
+      "record_path": "occupations/special-education-teachers-kindergarten/record.json"
+    },
+    "25-2056.00": {
+      "path": "evidence/onet-31.0/occupations/25-2056.00.json",
+      "record_path": "occupations/special-education-teachers-elementary-school/record.json"
+    },
+    "25-2057.00": {
+      "path": "evidence/onet-31.0/occupations/25-2057.00.json",
+      "record_path": "occupations/special-education-teachers-middle-school/record.json"
+    },
+    "25-2058.00": {
+      "path": "evidence/onet-31.0/occupations/25-2058.00.json",
+      "record_path": "occupations/special-education-teachers-secondary-school/record.json"
+    },
+    "25-2059.01": {
+      "path": "evidence/onet-31.0/occupations/25-2059.01.json",
+      "record_path": "occupations/adapted-physical-education-specialists/record.json"
+    },
+    "25-3011.00": {
+      "path": "evidence/onet-31.0/occupations/25-3011.00.json",
+      "record_path": "occupations/adult-basic-education-adult-secondary-education-and-english-as-a-second-language-instructors/record.json"
+    },
+    "25-3021.00": {
+      "path": "evidence/onet-31.0/occupations/25-3021.00.json",
+      "record_path": "occupations/self-enrichment-teachers/record.json"
+    },
+    "25-3031.00": {
+      "path": "evidence/onet-31.0/occupations/25-3031.00.json",
+      "record_path": "occupations/substitute-teachers-short-term/record.json"
+    },
+    "25-3041.00": {
+      "path": "evidence/onet-31.0/occupations/25-3041.00.json",
+      "record_path": "occupations/tutors/record.json"
+    },
+    "25-4011.00": {
+      "path": "evidence/onet-31.0/occupations/25-4011.00.json",
+      "record_path": "occupations/archivists/record.json"
+    },
+    "25-4012.00": {
+      "path": "evidence/onet-31.0/occupations/25-4012.00.json",
+      "record_path": "occupations/curators/record.json"
+    },
+    "25-4013.00": {
+      "path": "evidence/onet-31.0/occupations/25-4013.00.json",
+      "record_path": "occupations/museum-technicians-and-conservators/record.json"
+    },
+    "25-4022.00": {
+      "path": "evidence/onet-31.0/occupations/25-4022.00.json",
+      "record_path": "occupations/librarians-and-media-collections-specialists/record.json"
+    },
+    "25-4031.00": {
+      "path": "evidence/onet-31.0/occupations/25-4031.00.json",
+      "record_path": "occupations/library-technicians/record.json"
+    },
+    "25-9021.00": {
+      "path": "evidence/onet-31.0/occupations/25-9021.00.json",
+      "record_path": "occupations/farm-and-home-management-educators/record.json"
+    },
+    "25-9031.00": {
+      "path": "evidence/onet-31.0/occupations/25-9031.00.json",
+      "record_path": "occupations/instructional-coordinators/record.json"
+    },
+    "25-9042.00": {
+      "path": "evidence/onet-31.0/occupations/25-9042.00.json",
+      "record_path": "occupations/teaching-assistants-preschool-elementary-middle-and-secondary-school-except-special-education/record.json"
+    },
+    "25-9043.00": {
+      "path": "evidence/onet-31.0/occupations/25-9043.00.json",
+      "record_path": "occupations/teaching-assistants-special-education/record.json"
+    },
+    "25-9044.00": {
+      "path": "evidence/onet-31.0/occupations/25-9044.00.json",
+      "record_path": "occupations/teaching-assistants-postsecondary/record.json"
+    },
+    "27-1011.00": {
+      "path": "evidence/onet-31.0/occupations/27-1011.00.json",
+      "record_path": "occupations/art-directors/record.json"
+    },
+    "27-1012.00": {
+      "path": "evidence/onet-31.0/occupations/27-1012.00.json",
+      "record_path": "occupations/craft-artists/record.json"
+    },
+    "27-1013.00": {
+      "path": "evidence/onet-31.0/occupations/27-1013.00.json",
+      "record_path": "occupations/fine-artists-including-painters-sculptors-and-illustrators/record.json"
+    },
+    "27-1014.00": {
+      "path": "evidence/onet-31.0/occupations/27-1014.00.json",
+      "record_path": "occupations/special-effects-artists-and-animators/record.json"
+    },
+    "27-1021.00": {
+      "path": "evidence/onet-31.0/occupations/27-1021.00.json",
+      "record_path": "occupations/commercial-and-industrial-designers/record.json"
+    },
+    "27-1022.00": {
+      "path": "evidence/onet-31.0/occupations/27-1022.00.json",
+      "record_path": "occupations/fashion-designers/record.json"
+    },
+    "27-1023.00": {
+      "path": "evidence/onet-31.0/occupations/27-1023.00.json",
+      "record_path": "occupations/floral-designers/record.json"
+    },
+    "27-1024.00": {
+      "path": "evidence/onet-31.0/occupations/27-1024.00.json",
+      "record_path": "occupations/graphic-designers/record.json"
+    },
+    "27-1025.00": {
+      "path": "evidence/onet-31.0/occupations/27-1025.00.json",
+      "record_path": "occupations/interior-designers/record.json"
+    },
+    "27-1026.00": {
+      "path": "evidence/onet-31.0/occupations/27-1026.00.json",
+      "record_path": "occupations/merchandise-displayers-and-window-trimmers/record.json"
+    },
+    "27-1027.00": {
+      "path": "evidence/onet-31.0/occupations/27-1027.00.json",
+      "record_path": "occupations/set-and-exhibit-designers/record.json"
+    },
+    "27-2011.00": {
+      "path": "evidence/onet-31.0/occupations/27-2011.00.json",
+      "record_path": "occupations/actors/record.json"
+    },
+    "27-2012.00": {
+      "path": "evidence/onet-31.0/occupations/27-2012.00.json",
+      "record_path": "occupations/producers-and-directors/record.json"
+    },
+    "27-2012.03": {
+      "path": "evidence/onet-31.0/occupations/27-2012.03.json",
+      "record_path": "occupations/media-programming-directors/record.json"
+    },
+    "27-2012.04": {
+      "path": "evidence/onet-31.0/occupations/27-2012.04.json",
+      "record_path": "occupations/talent-directors/record.json"
+    },
+    "27-2012.05": {
+      "path": "evidence/onet-31.0/occupations/27-2012.05.json",
+      "record_path": "occupations/media-technical-directors-managers/record.json"
+    },
+    "27-2021.00": {
+      "path": "evidence/onet-31.0/occupations/27-2021.00.json",
+      "record_path": "occupations/athletes-and-sports-competitors/record.json"
+    },
+    "27-2022.00": {
+      "path": "evidence/onet-31.0/occupations/27-2022.00.json",
+      "record_path": "occupations/coaches-and-scouts/record.json"
+    },
+    "27-2023.00": {
+      "path": "evidence/onet-31.0/occupations/27-2023.00.json",
+      "record_path": "occupations/umpires-referees-and-other-sports-officials/record.json"
+    },
+    "27-2031.00": {
+      "path": "evidence/onet-31.0/occupations/27-2031.00.json",
+      "record_path": "occupations/dancers/record.json"
+    },
+    "27-2032.00": {
+      "path": "evidence/onet-31.0/occupations/27-2032.00.json",
+      "record_path": "occupations/choreographers/record.json"
+    },
+    "27-2041.00": {
+      "path": "evidence/onet-31.0/occupations/27-2041.00.json",
+      "record_path": "occupations/music-directors-and-composers/record.json"
+    },
+    "27-2042.00": {
+      "path": "evidence/onet-31.0/occupations/27-2042.00.json",
+      "record_path": "occupations/musicians-and-singers/record.json"
+    },
+    "27-2091.00": {
+      "path": "evidence/onet-31.0/occupations/27-2091.00.json",
+      "record_path": "occupations/disc-jockeys-except-radio/record.json"
+    },
+    "27-3011.00": {
+      "path": "evidence/onet-31.0/occupations/27-3011.00.json",
+      "record_path": "occupations/broadcast-announcers-and-radio-disc-jockeys/record.json"
+    },
+    "27-3023.00": {
+      "path": "evidence/onet-31.0/occupations/27-3023.00.json",
+      "record_path": "occupations/news-analysts-reporters-and-journalists/record.json"
+    },
+    "27-3031.00": {
+      "path": "evidence/onet-31.0/occupations/27-3031.00.json",
+      "record_path": "occupations/public-relations-specialists/record.json"
+    },
+    "27-3041.00": {
+      "path": "evidence/onet-31.0/occupations/27-3041.00.json",
+      "record_path": "occupations/editors/record.json"
+    },
+    "27-3042.00": {
+      "path": "evidence/onet-31.0/occupations/27-3042.00.json",
+      "record_path": "occupations/technical-writers/record.json"
+    },
+    "27-3043.00": {
+      "path": "evidence/onet-31.0/occupations/27-3043.00.json",
+      "record_path": "occupations/writers-and-authors/record.json"
+    },
+    "27-3043.05": {
+      "path": "evidence/onet-31.0/occupations/27-3043.05.json",
+      "record_path": "occupations/poets-lyricists-and-creative-writers/record.json"
+    },
+    "27-3091.00": {
+      "path": "evidence/onet-31.0/occupations/27-3091.00.json",
+      "record_path": "occupations/interpreters-and-translators/record.json"
+    },
+    "27-3092.00": {
+      "path": "evidence/onet-31.0/occupations/27-3092.00.json",
+      "record_path": "occupations/court-reporters-and-simultaneous-captioners/record.json"
+    },
+    "27-4011.00": {
+      "path": "evidence/onet-31.0/occupations/27-4011.00.json",
+      "record_path": "occupations/audio-and-video-technicians/record.json"
+    },
+    "27-4012.00": {
+      "path": "evidence/onet-31.0/occupations/27-4012.00.json",
+      "record_path": "occupations/broadcast-technicians/record.json"
+    },
+    "27-4014.00": {
+      "path": "evidence/onet-31.0/occupations/27-4014.00.json",
+      "record_path": "occupations/sound-engineering-technicians/record.json"
+    },
+    "27-4015.00": {
+      "path": "evidence/onet-31.0/occupations/27-4015.00.json",
+      "record_path": "occupations/lighting-technicians/record.json"
+    },
+    "27-4021.00": {
+      "path": "evidence/onet-31.0/occupations/27-4021.00.json",
+      "record_path": "occupations/photographers/record.json"
+    },
+    "27-4031.00": {
+      "path": "evidence/onet-31.0/occupations/27-4031.00.json",
+      "record_path": "occupations/camera-operators-television-video-and-film/record.json"
+    },
+    "27-4032.00": {
+      "path": "evidence/onet-31.0/occupations/27-4032.00.json",
+      "record_path": "occupations/film-and-video-editors/record.json"
+    },
+    "29-1011.00": {
+      "path": "evidence/onet-31.0/occupations/29-1011.00.json",
+      "record_path": "occupations/chiropractors/record.json"
+    },
+    "29-1021.00": {
+      "path": "evidence/onet-31.0/occupations/29-1021.00.json",
+      "record_path": "occupations/dentists-general/record.json"
+    },
+    "29-1022.00": {
+      "path": "evidence/onet-31.0/occupations/29-1022.00.json",
+      "record_path": "occupations/oral-and-maxillofacial-surgeons/record.json"
+    },
+    "29-1023.00": {
+      "path": "evidence/onet-31.0/occupations/29-1023.00.json",
+      "record_path": "occupations/orthodontists/record.json"
+    },
+    "29-1024.00": {
+      "path": "evidence/onet-31.0/occupations/29-1024.00.json",
+      "record_path": "occupations/prosthodontists/record.json"
+    },
+    "29-1031.00": {
+      "path": "evidence/onet-31.0/occupations/29-1031.00.json",
+      "record_path": "occupations/dietitians-and-nutritionists/record.json"
+    },
+    "29-1041.00": {
+      "path": "evidence/onet-31.0/occupations/29-1041.00.json",
+      "record_path": "occupations/optometrists/record.json"
+    },
+    "29-1051.00": {
+      "path": "evidence/onet-31.0/occupations/29-1051.00.json",
+      "record_path": "occupations/pharmacists/record.json"
+    },
+    "29-1071.00": {
+      "path": "evidence/onet-31.0/occupations/29-1071.00.json",
+      "record_path": "occupations/physician-assistants/record.json"
+    },
+    "29-1071.01": {
+      "path": "evidence/onet-31.0/occupations/29-1071.01.json",
+      "record_path": "occupations/anesthesiologist-assistants/record.json"
+    },
+    "29-1081.00": {
+      "path": "evidence/onet-31.0/occupations/29-1081.00.json",
+      "record_path": "occupations/podiatrists/record.json"
+    },
+    "29-1122.00": {
+      "path": "evidence/onet-31.0/occupations/29-1122.00.json",
+      "record_path": "occupations/occupational-therapists/record.json"
+    },
+    "29-1122.01": {
+      "path": "evidence/onet-31.0/occupations/29-1122.01.json",
+      "record_path": "occupations/low-vision-therapists-orientation-and-mobility-specialists-and-vision-rehabilitation-therapists/record.json"
+    },
+    "29-1123.00": {
+      "path": "evidence/onet-31.0/occupations/29-1123.00.json",
+      "record_path": "occupations/physical-therapists/record.json"
+    },
+    "29-1124.00": {
+      "path": "evidence/onet-31.0/occupations/29-1124.00.json",
+      "record_path": "occupations/radiation-therapists/record.json"
+    },
+    "29-1125.00": {
+      "path": "evidence/onet-31.0/occupations/29-1125.00.json",
+      "record_path": "occupations/recreational-therapists/record.json"
+    },
+    "29-1126.00": {
+      "path": "evidence/onet-31.0/occupations/29-1126.00.json",
+      "record_path": "occupations/respiratory-therapists/record.json"
+    },
+    "29-1127.00": {
+      "path": "evidence/onet-31.0/occupations/29-1127.00.json",
+      "record_path": "occupations/speech-language-pathologists/record.json"
+    },
+    "29-1128.00": {
+      "path": "evidence/onet-31.0/occupations/29-1128.00.json",
+      "record_path": "occupations/exercise-physiologists/record.json"
+    },
+    "29-1129.01": {
+      "path": "evidence/onet-31.0/occupations/29-1129.01.json",
+      "record_path": "occupations/art-therapists/record.json"
+    },
+    "29-1129.02": {
+      "path": "evidence/onet-31.0/occupations/29-1129.02.json",
+      "record_path": "occupations/music-therapists/record.json"
+    },
+    "29-1131.00": {
+      "path": "evidence/onet-31.0/occupations/29-1131.00.json",
+      "record_path": "occupations/veterinarians/record.json"
+    },
+    "29-1141.00": {
+      "path": "evidence/onet-31.0/occupations/29-1141.00.json",
+      "record_path": "occupations/registered-nurses/record.json"
+    },
+    "29-1141.01": {
+      "path": "evidence/onet-31.0/occupations/29-1141.01.json",
+      "record_path": "occupations/acute-care-nurses/record.json"
+    },
+    "29-1141.02": {
+      "path": "evidence/onet-31.0/occupations/29-1141.02.json",
+      "record_path": "occupations/advanced-practice-psychiatric-nurses/record.json"
+    },
+    "29-1141.03": {
+      "path": "evidence/onet-31.0/occupations/29-1141.03.json",
+      "record_path": "occupations/critical-care-nurses/record.json"
+    },
+    "29-1141.04": {
+      "path": "evidence/onet-31.0/occupations/29-1141.04.json",
+      "record_path": "occupations/clinical-nurse-specialists/record.json"
+    },
+    "29-1151.00": {
+      "path": "evidence/onet-31.0/occupations/29-1151.00.json",
+      "record_path": "occupations/nurse-anesthetists/record.json"
+    },
+    "29-1161.00": {
+      "path": "evidence/onet-31.0/occupations/29-1161.00.json",
+      "record_path": "occupations/nurse-midwives/record.json"
+    },
+    "29-1171.00": {
+      "path": "evidence/onet-31.0/occupations/29-1171.00.json",
+      "record_path": "occupations/nurse-practitioners/record.json"
+    },
+    "29-1181.00": {
+      "path": "evidence/onet-31.0/occupations/29-1181.00.json",
+      "record_path": "occupations/audiologists/record.json"
+    },
+    "29-1211.00": {
+      "path": "evidence/onet-31.0/occupations/29-1211.00.json",
+      "record_path": "occupations/anesthesiologists/record.json"
+    },
+    "29-1212.00": {
+      "path": "evidence/onet-31.0/occupations/29-1212.00.json",
+      "record_path": "occupations/cardiologists/record.json"
+    },
+    "29-1213.00": {
+      "path": "evidence/onet-31.0/occupations/29-1213.00.json",
+      "record_path": "occupations/dermatologists/record.json"
+    },
+    "29-1214.00": {
+      "path": "evidence/onet-31.0/occupations/29-1214.00.json",
+      "record_path": "occupations/emergency-medicine-physicians/record.json"
+    },
+    "29-1215.00": {
+      "path": "evidence/onet-31.0/occupations/29-1215.00.json",
+      "record_path": "occupations/family-medicine-physicians/record.json"
+    },
+    "29-1216.00": {
+      "path": "evidence/onet-31.0/occupations/29-1216.00.json",
+      "record_path": "occupations/general-internal-medicine-physicians/record.json"
+    },
+    "29-1217.00": {
+      "path": "evidence/onet-31.0/occupations/29-1217.00.json",
+      "record_path": "occupations/neurologists/record.json"
+    },
+    "29-1218.00": {
+      "path": "evidence/onet-31.0/occupations/29-1218.00.json",
+      "record_path": "occupations/obstetricians-and-gynecologists/record.json"
+    },
+    "29-1221.00": {
+      "path": "evidence/onet-31.0/occupations/29-1221.00.json",
+      "record_path": "occupations/pediatricians-general/record.json"
+    },
+    "29-1222.00": {
+      "path": "evidence/onet-31.0/occupations/29-1222.00.json",
+      "record_path": "occupations/physicians-pathologists/record.json"
+    },
+    "29-1223.00": {
+      "path": "evidence/onet-31.0/occupations/29-1223.00.json",
+      "record_path": "occupations/psychiatrists/record.json"
+    },
+    "29-1224.00": {
+      "path": "evidence/onet-31.0/occupations/29-1224.00.json",
+      "record_path": "occupations/radiologists/record.json"
+    },
+    "29-1229.01": {
+      "path": "evidence/onet-31.0/occupations/29-1229.01.json",
+      "record_path": "occupations/allergists-and-immunologists/record.json"
+    },
+    "29-1229.02": {
+      "path": "evidence/onet-31.0/occupations/29-1229.02.json",
+      "record_path": "occupations/hospitalists/record.json"
+    },
+    "29-1229.03": {
+      "path": "evidence/onet-31.0/occupations/29-1229.03.json",
+      "record_path": "occupations/urologists/record.json"
+    },
+    "29-1229.04": {
+      "path": "evidence/onet-31.0/occupations/29-1229.04.json",
+      "record_path": "occupations/physical-medicine-and-rehabilitation-physicians/record.json"
+    },
+    "29-1229.05": {
+      "path": "evidence/onet-31.0/occupations/29-1229.05.json",
+      "record_path": "occupations/preventive-medicine-physicians/record.json"
+    },
+    "29-1229.06": {
+      "path": "evidence/onet-31.0/occupations/29-1229.06.json",
+      "record_path": "occupations/sports-medicine-physicians/record.json"
+    },
+    "29-1241.00": {
+      "path": "evidence/onet-31.0/occupations/29-1241.00.json",
+      "record_path": "occupations/ophthalmologists-except-pediatric/record.json"
+    },
+    "29-1242.00": {
+      "path": "evidence/onet-31.0/occupations/29-1242.00.json",
+      "record_path": "occupations/orthopedic-surgeons-except-pediatric/record.json"
+    },
+    "29-1243.00": {
+      "path": "evidence/onet-31.0/occupations/29-1243.00.json",
+      "record_path": "occupations/pediatric-surgeons/record.json"
+    },
+    "29-1291.00": {
+      "path": "evidence/onet-31.0/occupations/29-1291.00.json",
+      "record_path": "occupations/acupuncturists/record.json"
+    },
+    "29-1292.00": {
+      "path": "evidence/onet-31.0/occupations/29-1292.00.json",
+      "record_path": "occupations/dental-hygienists/record.json"
+    },
+    "29-1299.01": {
+      "path": "evidence/onet-31.0/occupations/29-1299.01.json",
+      "record_path": "occupations/naturopathic-physicians/record.json"
+    },
+    "29-1299.02": {
+      "path": "evidence/onet-31.0/occupations/29-1299.02.json",
+      "record_path": "occupations/orthoptists/record.json"
+    },
+    "29-2011.00": {
+      "path": "evidence/onet-31.0/occupations/29-2011.00.json",
+      "record_path": "occupations/medical-and-clinical-laboratory-technologists/record.json"
+    },
+    "29-2011.01": {
+      "path": "evidence/onet-31.0/occupations/29-2011.01.json",
+      "record_path": "occupations/cytogenetic-technologists/record.json"
+    },
+    "29-2011.02": {
+      "path": "evidence/onet-31.0/occupations/29-2011.02.json",
+      "record_path": "occupations/cytotechnologists/record.json"
+    },
+    "29-2011.04": {
+      "path": "evidence/onet-31.0/occupations/29-2011.04.json",
+      "record_path": "occupations/histotechnologists/record.json"
+    },
+    "29-2012.00": {
+      "path": "evidence/onet-31.0/occupations/29-2012.00.json",
+      "record_path": "occupations/medical-and-clinical-laboratory-technicians/record.json"
+    },
+    "29-2012.01": {
+      "path": "evidence/onet-31.0/occupations/29-2012.01.json",
+      "record_path": "occupations/histology-technicians/record.json"
+    },
+    "29-2031.00": {
+      "path": "evidence/onet-31.0/occupations/29-2031.00.json",
+      "record_path": "occupations/cardiovascular-technologists-and-technicians/record.json"
+    },
+    "29-2032.00": {
+      "path": "evidence/onet-31.0/occupations/29-2032.00.json",
+      "record_path": "occupations/diagnostic-medical-sonographers/record.json"
+    },
+    "29-2033.00": {
+      "path": "evidence/onet-31.0/occupations/29-2033.00.json",
+      "record_path": "occupations/nuclear-medicine-technologists/record.json"
+    },
+    "29-2034.00": {
+      "path": "evidence/onet-31.0/occupations/29-2034.00.json",
+      "record_path": "occupations/radiologic-technologists-and-technicians/record.json"
+    },
+    "29-2035.00": {
+      "path": "evidence/onet-31.0/occupations/29-2035.00.json",
+      "record_path": "occupations/magnetic-resonance-imaging-technologists/record.json"
+    },
+    "29-2036.00": {
+      "path": "evidence/onet-31.0/occupations/29-2036.00.json",
+      "record_path": "occupations/medical-dosimetrists/record.json"
+    },
+    "29-2042.00": {
+      "path": "evidence/onet-31.0/occupations/29-2042.00.json",
+      "record_path": "occupations/emergency-medical-technicians/record.json"
+    },
+    "29-2043.00": {
+      "path": "evidence/onet-31.0/occupations/29-2043.00.json",
+      "record_path": "occupations/paramedics/record.json"
+    },
+    "29-2051.00": {
+      "path": "evidence/onet-31.0/occupations/29-2051.00.json",
+      "record_path": "occupations/dietetic-technicians/record.json"
+    },
+    "29-2052.00": {
+      "path": "evidence/onet-31.0/occupations/29-2052.00.json",
+      "record_path": "occupations/pharmacy-technicians/record.json"
+    },
+    "29-2053.00": {
+      "path": "evidence/onet-31.0/occupations/29-2053.00.json",
+      "record_path": "occupations/psychiatric-technicians/record.json"
+    },
+    "29-2055.00": {
+      "path": "evidence/onet-31.0/occupations/29-2055.00.json",
+      "record_path": "occupations/surgical-technologists/record.json"
+    },
+    "29-2056.00": {
+      "path": "evidence/onet-31.0/occupations/29-2056.00.json",
+      "record_path": "occupations/veterinary-technologists-and-technicians/record.json"
+    },
+    "29-2057.00": {
+      "path": "evidence/onet-31.0/occupations/29-2057.00.json",
+      "record_path": "occupations/ophthalmic-medical-technicians/record.json"
+    },
+    "29-2061.00": {
+      "path": "evidence/onet-31.0/occupations/29-2061.00.json",
+      "record_path": "occupations/licensed-practical-and-licensed-vocational-nurses/record.json"
+    },
+    "29-2072.00": {
+      "path": "evidence/onet-31.0/occupations/29-2072.00.json",
+      "record_path": "occupations/medical-records-specialists/record.json"
+    },
+    "29-2081.00": {
+      "path": "evidence/onet-31.0/occupations/29-2081.00.json",
+      "record_path": "occupations/opticians-dispensing/record.json"
+    },
+    "29-2091.00": {
+      "path": "evidence/onet-31.0/occupations/29-2091.00.json",
+      "record_path": "occupations/orthotists-and-prosthetists/record.json"
+    },
+    "29-2092.00": {
+      "path": "evidence/onet-31.0/occupations/29-2092.00.json",
+      "record_path": "occupations/hearing-aid-specialists/record.json"
+    },
+    "29-2099.01": {
+      "path": "evidence/onet-31.0/occupations/29-2099.01.json",
+      "record_path": "occupations/neurodiagnostic-technologists/record.json"
+    },
+    "29-2099.05": {
+      "path": "evidence/onet-31.0/occupations/29-2099.05.json",
+      "record_path": "occupations/ophthalmic-medical-technologists/record.json"
+    },
+    "29-2099.08": {
+      "path": "evidence/onet-31.0/occupations/29-2099.08.json",
+      "record_path": "occupations/patient-representatives/record.json"
+    },
+    "29-9021.00": {
+      "path": "evidence/onet-31.0/occupations/29-9021.00.json",
+      "record_path": "occupations/health-information-technologists-and-medical-registrars/record.json"
+    },
+    "29-9091.00": {
+      "path": "evidence/onet-31.0/occupations/29-9091.00.json",
+      "record_path": "occupations/athletic-trainers/record.json"
+    },
+    "29-9092.00": {
+      "path": "evidence/onet-31.0/occupations/29-9092.00.json",
+      "record_path": "occupations/genetic-counselors/record.json"
+    },
+    "29-9093.00": {
+      "path": "evidence/onet-31.0/occupations/29-9093.00.json",
+      "record_path": "occupations/surgical-assistants/record.json"
+    },
+    "29-9099.01": {
+      "path": "evidence/onet-31.0/occupations/29-9099.01.json",
+      "record_path": "occupations/midwives/record.json"
+    },
+    "31-1121.00": {
+      "path": "evidence/onet-31.0/occupations/31-1121.00.json",
+      "record_path": "occupations/home-health-aides/record.json"
+    },
+    "31-1122.00": {
+      "path": "evidence/onet-31.0/occupations/31-1122.00.json",
+      "record_path": "occupations/personal-care-aides/record.json"
+    },
+    "31-1131.00": {
+      "path": "evidence/onet-31.0/occupations/31-1131.00.json",
+      "record_path": "occupations/nursing-assistants/record.json"
+    },
+    "31-1132.00": {
+      "path": "evidence/onet-31.0/occupations/31-1132.00.json",
+      "record_path": "occupations/orderlies/record.json"
+    },
+    "31-1133.00": {
+      "path": "evidence/onet-31.0/occupations/31-1133.00.json",
+      "record_path": "occupations/psychiatric-aides/record.json"
+    },
+    "31-2011.00": {
+      "path": "evidence/onet-31.0/occupations/31-2011.00.json",
+      "record_path": "occupations/occupational-therapy-assistants/record.json"
+    },
+    "31-2012.00": {
+      "path": "evidence/onet-31.0/occupations/31-2012.00.json",
+      "record_path": "occupations/occupational-therapy-aides/record.json"
+    },
+    "31-2021.00": {
+      "path": "evidence/onet-31.0/occupations/31-2021.00.json",
+      "record_path": "occupations/physical-therapist-assistants/record.json"
+    },
+    "31-2022.00": {
+      "path": "evidence/onet-31.0/occupations/31-2022.00.json",
+      "record_path": "occupations/physical-therapist-aides/record.json"
+    },
+    "31-9011.00": {
+      "path": "evidence/onet-31.0/occupations/31-9011.00.json",
+      "record_path": "occupations/massage-therapists/record.json"
+    },
+    "31-9091.00": {
+      "path": "evidence/onet-31.0/occupations/31-9091.00.json",
+      "record_path": "occupations/dental-assistants/record.json"
+    },
+    "31-9092.00": {
+      "path": "evidence/onet-31.0/occupations/31-9092.00.json",
+      "record_path": "occupations/medical-assistants/record.json"
+    },
+    "31-9093.00": {
+      "path": "evidence/onet-31.0/occupations/31-9093.00.json",
+      "record_path": "occupations/medical-equipment-preparers/record.json"
+    },
+    "31-9094.00": {
+      "path": "evidence/onet-31.0/occupations/31-9094.00.json",
+      "record_path": "occupations/medical-transcriptionists/record.json"
+    },
+    "31-9095.00": {
+      "path": "evidence/onet-31.0/occupations/31-9095.00.json",
+      "record_path": "occupations/pharmacy-aides/record.json"
+    },
+    "31-9096.00": {
+      "path": "evidence/onet-31.0/occupations/31-9096.00.json",
+      "record_path": "occupations/veterinary-assistants-and-laboratory-animal-caretakers/record.json"
+    },
+    "31-9097.00": {
+      "path": "evidence/onet-31.0/occupations/31-9097.00.json",
+      "record_path": "occupations/phlebotomists/record.json"
+    },
+    "31-9099.01": {
+      "path": "evidence/onet-31.0/occupations/31-9099.01.json",
+      "record_path": "occupations/speech-language-pathology-assistants/record.json"
+    },
+    "31-9099.02": {
+      "path": "evidence/onet-31.0/occupations/31-9099.02.json",
+      "record_path": "occupations/endoscopy-technicians/record.json"
+    },
+    "33-1011.00": {
+      "path": "evidence/onet-31.0/occupations/33-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-correctional-officers/record.json"
+    },
+    "33-1012.00": {
+      "path": "evidence/onet-31.0/occupations/33-1012.00.json",
+      "record_path": "occupations/first-line-supervisors-of-police-and-detectives/record.json"
+    },
+    "33-1021.00": {
+      "path": "evidence/onet-31.0/occupations/33-1021.00.json",
+      "record_path": "occupations/first-line-supervisors-of-firefighting-and-prevention-workers/record.json"
+    },
+    "33-1091.00": {
+      "path": "evidence/onet-31.0/occupations/33-1091.00.json",
+      "record_path": "occupations/first-line-supervisors-of-security-workers/record.json"
+    },
+    "33-2011.00": {
+      "path": "evidence/onet-31.0/occupations/33-2011.00.json",
+      "record_path": "occupations/firefighters/record.json"
+    },
+    "33-2021.00": {
+      "path": "evidence/onet-31.0/occupations/33-2021.00.json",
+      "record_path": "occupations/fire-inspectors-and-investigators/record.json"
+    },
+    "33-2022.00": {
+      "path": "evidence/onet-31.0/occupations/33-2022.00.json",
+      "record_path": "occupations/forest-fire-inspectors-and-prevention-specialists/record.json"
+    },
+    "33-3011.00": {
+      "path": "evidence/onet-31.0/occupations/33-3011.00.json",
+      "record_path": "occupations/bailiffs/record.json"
+    },
+    "33-3012.00": {
+      "path": "evidence/onet-31.0/occupations/33-3012.00.json",
+      "record_path": "occupations/correctional-officers-and-jailers/record.json"
+    },
+    "33-3021.00": {
+      "path": "evidence/onet-31.0/occupations/33-3021.00.json",
+      "record_path": "occupations/detectives-and-criminal-investigators/record.json"
+    },
+    "33-3021.02": {
+      "path": "evidence/onet-31.0/occupations/33-3021.02.json",
+      "record_path": "occupations/police-identification-and-records-officers/record.json"
+    },
+    "33-3021.06": {
+      "path": "evidence/onet-31.0/occupations/33-3021.06.json",
+      "record_path": "occupations/intelligence-analysts/record.json"
+    },
+    "33-3031.00": {
+      "path": "evidence/onet-31.0/occupations/33-3031.00.json",
+      "record_path": "occupations/fish-and-game-wardens/record.json"
+    },
+    "33-3041.00": {
+      "path": "evidence/onet-31.0/occupations/33-3041.00.json",
+      "record_path": "occupations/parking-enforcement-workers/record.json"
+    },
+    "33-3051.00": {
+      "path": "evidence/onet-31.0/occupations/33-3051.00.json",
+      "record_path": "occupations/police-and-sheriff-s-patrol-officers/record.json"
+    },
+    "33-3051.04": {
+      "path": "evidence/onet-31.0/occupations/33-3051.04.json",
+      "record_path": "occupations/customs-and-border-protection-officers/record.json"
+    },
+    "33-3052.00": {
+      "path": "evidence/onet-31.0/occupations/33-3052.00.json",
+      "record_path": "occupations/transit-and-railroad-police/record.json"
+    },
+    "33-9011.00": {
+      "path": "evidence/onet-31.0/occupations/33-9011.00.json",
+      "record_path": "occupations/animal-control-workers/record.json"
+    },
+    "33-9021.00": {
+      "path": "evidence/onet-31.0/occupations/33-9021.00.json",
+      "record_path": "occupations/private-detectives-and-investigators/record.json"
+    },
+    "33-9031.00": {
+      "path": "evidence/onet-31.0/occupations/33-9031.00.json",
+      "record_path": "occupations/gambling-surveillance-officers-and-gambling-investigators/record.json"
+    },
+    "33-9032.00": {
+      "path": "evidence/onet-31.0/occupations/33-9032.00.json",
+      "record_path": "occupations/security-guards/record.json"
+    },
+    "33-9091.00": {
+      "path": "evidence/onet-31.0/occupations/33-9091.00.json",
+      "record_path": "occupations/crossing-guards-and-flaggers/record.json"
+    },
+    "33-9092.00": {
+      "path": "evidence/onet-31.0/occupations/33-9092.00.json",
+      "record_path": "occupations/lifeguards-ski-patrol-and-other-recreational-protective-service-workers/record.json"
+    },
+    "33-9093.00": {
+      "path": "evidence/onet-31.0/occupations/33-9093.00.json",
+      "record_path": "occupations/transportation-security-screeners/record.json"
+    },
+    "33-9094.00": {
+      "path": "evidence/onet-31.0/occupations/33-9094.00.json",
+      "record_path": "occupations/school-bus-monitors/record.json"
+    },
+    "33-9099.02": {
+      "path": "evidence/onet-31.0/occupations/33-9099.02.json",
+      "record_path": "occupations/retail-loss-prevention-specialists/record.json"
+    },
+    "35-1011.00": {
+      "path": "evidence/onet-31.0/occupations/35-1011.00.json",
+      "record_path": "occupations/chefs-and-head-cooks/record.json"
+    },
+    "35-1012.00": {
+      "path": "evidence/onet-31.0/occupations/35-1012.00.json",
+      "record_path": "occupations/first-line-supervisors-of-food-preparation-and-serving-workers/record.json"
+    },
+    "35-2011.00": {
+      "path": "evidence/onet-31.0/occupations/35-2011.00.json",
+      "record_path": "occupations/cooks-fast-food/record.json"
+    },
+    "35-2012.00": {
+      "path": "evidence/onet-31.0/occupations/35-2012.00.json",
+      "record_path": "occupations/cooks-institution-and-cafeteria/record.json"
+    },
+    "35-2013.00": {
+      "path": "evidence/onet-31.0/occupations/35-2013.00.json",
+      "record_path": "occupations/cooks-private-household/record.json"
+    },
+    "35-2014.00": {
+      "path": "evidence/onet-31.0/occupations/35-2014.00.json",
+      "record_path": "occupations/cooks-restaurant/record.json"
+    },
+    "35-2015.00": {
+      "path": "evidence/onet-31.0/occupations/35-2015.00.json",
+      "record_path": "occupations/cooks-short-order/record.json"
+    },
+    "35-2021.00": {
+      "path": "evidence/onet-31.0/occupations/35-2021.00.json",
+      "record_path": "occupations/food-preparation-workers/record.json"
+    },
+    "35-3011.00": {
+      "path": "evidence/onet-31.0/occupations/35-3011.00.json",
+      "record_path": "occupations/bartenders/record.json"
+    },
+    "35-3023.00": {
+      "path": "evidence/onet-31.0/occupations/35-3023.00.json",
+      "record_path": "occupations/fast-food-and-counter-workers/record.json"
+    },
+    "35-3023.01": {
+      "path": "evidence/onet-31.0/occupations/35-3023.01.json",
+      "record_path": "occupations/baristas/record.json"
+    },
+    "35-3031.00": {
+      "path": "evidence/onet-31.0/occupations/35-3031.00.json",
+      "record_path": "occupations/waiters-and-waitresses/record.json"
+    },
+    "35-3041.00": {
+      "path": "evidence/onet-31.0/occupations/35-3041.00.json",
+      "record_path": "occupations/food-servers-nonrestaurant/record.json"
+    },
+    "35-9011.00": {
+      "path": "evidence/onet-31.0/occupations/35-9011.00.json",
+      "record_path": "occupations/dining-room-and-cafeteria-attendants-and-bartender-helpers/record.json"
+    },
+    "35-9021.00": {
+      "path": "evidence/onet-31.0/occupations/35-9021.00.json",
+      "record_path": "occupations/dishwashers/record.json"
+    },
+    "35-9031.00": {
+      "path": "evidence/onet-31.0/occupations/35-9031.00.json",
+      "record_path": "occupations/hosts-and-hostesses-restaurant-lounge-and-coffee-shop/record.json"
+    },
+    "37-1011.00": {
+      "path": "evidence/onet-31.0/occupations/37-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-housekeeping-and-janitorial-workers/record.json"
+    },
+    "37-1012.00": {
+      "path": "evidence/onet-31.0/occupations/37-1012.00.json",
+      "record_path": "occupations/first-line-supervisors-of-landscaping-lawn-service-and-groundskeeping-workers/record.json"
+    },
+    "37-2011.00": {
+      "path": "evidence/onet-31.0/occupations/37-2011.00.json",
+      "record_path": "occupations/janitors-and-cleaners-except-maids-and-housekeeping-cleaners/record.json"
+    },
+    "37-2012.00": {
+      "path": "evidence/onet-31.0/occupations/37-2012.00.json",
+      "record_path": "occupations/maids-and-housekeeping-cleaners/record.json"
+    },
+    "37-2021.00": {
+      "path": "evidence/onet-31.0/occupations/37-2021.00.json",
+      "record_path": "occupations/pest-control-workers/record.json"
+    },
+    "37-3011.00": {
+      "path": "evidence/onet-31.0/occupations/37-3011.00.json",
+      "record_path": "occupations/landscaping-and-groundskeeping-workers/record.json"
+    },
+    "37-3012.00": {
+      "path": "evidence/onet-31.0/occupations/37-3012.00.json",
+      "record_path": "occupations/pesticide-handlers-sprayers-and-applicators-vegetation/record.json"
+    },
+    "37-3013.00": {
+      "path": "evidence/onet-31.0/occupations/37-3013.00.json",
+      "record_path": "occupations/tree-trimmers-and-pruners/record.json"
+    },
+    "39-1013.00": {
+      "path": "evidence/onet-31.0/occupations/39-1013.00.json",
+      "record_path": "occupations/first-line-supervisors-of-gambling-services-workers/record.json"
+    },
+    "39-1014.00": {
+      "path": "evidence/onet-31.0/occupations/39-1014.00.json",
+      "record_path": "occupations/first-line-supervisors-of-entertainment-and-recreation-workers-except-gambling-services/record.json"
+    },
+    "39-1022.00": {
+      "path": "evidence/onet-31.0/occupations/39-1022.00.json",
+      "record_path": "occupations/first-line-supervisors-of-personal-service-workers/record.json"
+    },
+    "39-2011.00": {
+      "path": "evidence/onet-31.0/occupations/39-2011.00.json",
+      "record_path": "occupations/animal-trainers/record.json"
+    },
+    "39-2021.00": {
+      "path": "evidence/onet-31.0/occupations/39-2021.00.json",
+      "record_path": "occupations/animal-caretakers/record.json"
+    },
+    "39-3011.00": {
+      "path": "evidence/onet-31.0/occupations/39-3011.00.json",
+      "record_path": "occupations/gambling-dealers/record.json"
+    },
+    "39-3012.00": {
+      "path": "evidence/onet-31.0/occupations/39-3012.00.json",
+      "record_path": "occupations/gambling-and-sports-book-writers-and-runners/record.json"
+    },
+    "39-3021.00": {
+      "path": "evidence/onet-31.0/occupations/39-3021.00.json",
+      "record_path": "occupations/motion-picture-projectionists/record.json"
+    },
+    "39-3031.00": {
+      "path": "evidence/onet-31.0/occupations/39-3031.00.json",
+      "record_path": "occupations/ushers-lobby-attendants-and-ticket-takers/record.json"
+    },
+    "39-3091.00": {
+      "path": "evidence/onet-31.0/occupations/39-3091.00.json",
+      "record_path": "occupations/amusement-and-recreation-attendants/record.json"
+    },
+    "39-3092.00": {
+      "path": "evidence/onet-31.0/occupations/39-3092.00.json",
+      "record_path": "occupations/costume-attendants/record.json"
+    },
+    "39-3093.00": {
+      "path": "evidence/onet-31.0/occupations/39-3093.00.json",
+      "record_path": "occupations/locker-room-coatroom-and-dressing-room-attendants/record.json"
+    },
+    "39-4011.00": {
+      "path": "evidence/onet-31.0/occupations/39-4011.00.json",
+      "record_path": "occupations/embalmers/record.json"
+    },
+    "39-4012.00": {
+      "path": "evidence/onet-31.0/occupations/39-4012.00.json",
+      "record_path": "occupations/crematory-operators/record.json"
+    },
+    "39-4021.00": {
+      "path": "evidence/onet-31.0/occupations/39-4021.00.json",
+      "record_path": "occupations/funeral-attendants/record.json"
+    },
+    "39-4031.00": {
+      "path": "evidence/onet-31.0/occupations/39-4031.00.json",
+      "record_path": "occupations/morticians-undertakers-and-funeral-arrangers/record.json"
+    },
+    "39-5011.00": {
+      "path": "evidence/onet-31.0/occupations/39-5011.00.json",
+      "record_path": "occupations/barbers/record.json"
+    },
+    "39-5012.00": {
+      "path": "evidence/onet-31.0/occupations/39-5012.00.json",
+      "record_path": "occupations/hairdressers-hairstylists-and-cosmetologists/record.json"
+    },
+    "39-5091.00": {
+      "path": "evidence/onet-31.0/occupations/39-5091.00.json",
+      "record_path": "occupations/makeup-artists-theatrical-and-performance/record.json"
+    },
+    "39-5092.00": {
+      "path": "evidence/onet-31.0/occupations/39-5092.00.json",
+      "record_path": "occupations/manicurists-and-pedicurists/record.json"
+    },
+    "39-5093.00": {
+      "path": "evidence/onet-31.0/occupations/39-5093.00.json",
+      "record_path": "occupations/shampooers/record.json"
+    },
+    "39-5094.00": {
+      "path": "evidence/onet-31.0/occupations/39-5094.00.json",
+      "record_path": "occupations/skincare-specialists/record.json"
+    },
+    "39-6011.00": {
+      "path": "evidence/onet-31.0/occupations/39-6011.00.json",
+      "record_path": "occupations/baggage-porters-and-bellhops/record.json"
+    },
+    "39-6012.00": {
+      "path": "evidence/onet-31.0/occupations/39-6012.00.json",
+      "record_path": "occupations/concierges/record.json"
+    },
+    "39-7011.00": {
+      "path": "evidence/onet-31.0/occupations/39-7011.00.json",
+      "record_path": "occupations/tour-guides-and-escorts/record.json"
+    },
+    "39-7012.00": {
+      "path": "evidence/onet-31.0/occupations/39-7012.00.json",
+      "record_path": "occupations/travel-guides/record.json"
+    },
+    "39-9011.00": {
+      "path": "evidence/onet-31.0/occupations/39-9011.00.json",
+      "record_path": "occupations/childcare-workers/record.json"
+    },
+    "39-9011.01": {
+      "path": "evidence/onet-31.0/occupations/39-9011.01.json",
+      "record_path": "occupations/nannies/record.json"
+    },
+    "39-9031.00": {
+      "path": "evidence/onet-31.0/occupations/39-9031.00.json",
+      "record_path": "occupations/exercise-trainers-and-group-fitness-instructors/record.json"
+    },
+    "39-9032.00": {
+      "path": "evidence/onet-31.0/occupations/39-9032.00.json",
+      "record_path": "occupations/recreation-workers/record.json"
+    },
+    "39-9041.00": {
+      "path": "evidence/onet-31.0/occupations/39-9041.00.json",
+      "record_path": "occupations/residential-advisors/record.json"
+    },
+    "41-1011.00": {
+      "path": "evidence/onet-31.0/occupations/41-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-retail-sales-workers/record.json"
+    },
+    "41-1012.00": {
+      "path": "evidence/onet-31.0/occupations/41-1012.00.json",
+      "record_path": "occupations/first-line-supervisors-of-non-retail-sales-workers/record.json"
+    },
+    "41-2011.00": {
+      "path": "evidence/onet-31.0/occupations/41-2011.00.json",
+      "record_path": "occupations/cashiers/record.json"
+    },
+    "41-2012.00": {
+      "path": "evidence/onet-31.0/occupations/41-2012.00.json",
+      "record_path": "occupations/gambling-change-persons-and-booth-cashiers/record.json"
+    },
+    "41-2021.00": {
+      "path": "evidence/onet-31.0/occupations/41-2021.00.json",
+      "record_path": "occupations/counter-and-rental-clerks/record.json"
+    },
+    "41-2022.00": {
+      "path": "evidence/onet-31.0/occupations/41-2022.00.json",
+      "record_path": "occupations/parts-salespersons/record.json"
+    },
+    "41-2031.00": {
+      "path": "evidence/onet-31.0/occupations/41-2031.00.json",
+      "record_path": "occupations/retail-salespersons/record.json"
+    },
+    "41-3011.00": {
+      "path": "evidence/onet-31.0/occupations/41-3011.00.json",
+      "record_path": "occupations/advertising-sales-agents/record.json"
+    },
+    "41-3021.00": {
+      "path": "evidence/onet-31.0/occupations/41-3021.00.json",
+      "record_path": "occupations/insurance-sales-agents/record.json"
+    },
+    "41-3031.00": {
+      "path": "evidence/onet-31.0/occupations/41-3031.00.json",
+      "record_path": "occupations/securities-commodities-and-financial-services-sales-agents/record.json"
+    },
+    "41-3041.00": {
+      "path": "evidence/onet-31.0/occupations/41-3041.00.json",
+      "record_path": "occupations/travel-agents/record.json"
+    },
+    "41-3091.00": {
+      "path": "evidence/onet-31.0/occupations/41-3091.00.json",
+      "record_path": "occupations/sales-representatives-of-services-except-advertising-insurance-financial-services-and-travel/record.json"
+    },
+    "41-4011.00": {
+      "path": "evidence/onet-31.0/occupations/41-4011.00.json",
+      "record_path": "occupations/sales-representatives-wholesale-and-manufacturing-technical-and-scientific-products/record.json"
+    },
+    "41-4011.07": {
+      "path": "evidence/onet-31.0/occupations/41-4011.07.json",
+      "record_path": "occupations/solar-sales-representatives-and-assessors/record.json"
+    },
+    "41-4012.00": {
+      "path": "evidence/onet-31.0/occupations/41-4012.00.json",
+      "record_path": "occupations/sales-representatives-wholesale-and-manufacturing-except-technical-and-scientific-products/record.json"
+    },
+    "41-9011.00": {
+      "path": "evidence/onet-31.0/occupations/41-9011.00.json",
+      "record_path": "occupations/demonstrators-and-product-promoters/record.json"
+    },
+    "41-9012.00": {
+      "path": "evidence/onet-31.0/occupations/41-9012.00.json",
+      "record_path": "occupations/models/record.json"
+    },
+    "41-9021.00": {
+      "path": "evidence/onet-31.0/occupations/41-9021.00.json",
+      "record_path": "occupations/real-estate-brokers/record.json"
+    },
+    "41-9022.00": {
+      "path": "evidence/onet-31.0/occupations/41-9022.00.json",
+      "record_path": "occupations/real-estate-sales-agents/record.json"
+    },
+    "41-9031.00": {
+      "path": "evidence/onet-31.0/occupations/41-9031.00.json",
+      "record_path": "occupations/sales-engineers/record.json"
+    },
+    "41-9041.00": {
+      "path": "evidence/onet-31.0/occupations/41-9041.00.json",
+      "record_path": "occupations/telemarketers/record.json"
+    },
+    "41-9091.00": {
+      "path": "evidence/onet-31.0/occupations/41-9091.00.json",
+      "record_path": "occupations/door-to-door-sales-workers-news-and-street-vendors-and-related-workers/record.json"
+    },
+    "43-1011.00": {
+      "path": "evidence/onet-31.0/occupations/43-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-office-and-administrative-support-workers/record.json"
+    },
+    "43-2011.00": {
+      "path": "evidence/onet-31.0/occupations/43-2011.00.json",
+      "record_path": "occupations/switchboard-operators-including-answering-service/record.json"
+    },
+    "43-2021.00": {
+      "path": "evidence/onet-31.0/occupations/43-2021.00.json",
+      "record_path": "occupations/telephone-operators/record.json"
+    },
+    "43-3011.00": {
+      "path": "evidence/onet-31.0/occupations/43-3011.00.json",
+      "record_path": "occupations/bill-and-account-collectors/record.json"
+    },
+    "43-3021.00": {
+      "path": "evidence/onet-31.0/occupations/43-3021.00.json",
+      "record_path": "occupations/billing-and-posting-clerks/record.json"
+    },
+    "43-3031.00": {
+      "path": "evidence/onet-31.0/occupations/43-3031.00.json",
+      "record_path": "occupations/bookkeeping-accounting-and-auditing-clerks/record.json"
+    },
+    "43-3041.00": {
+      "path": "evidence/onet-31.0/occupations/43-3041.00.json",
+      "record_path": "occupations/gambling-cage-workers/record.json"
+    },
+    "43-3051.00": {
+      "path": "evidence/onet-31.0/occupations/43-3051.00.json",
+      "record_path": "occupations/payroll-and-timekeeping-clerks/record.json"
+    },
+    "43-3061.00": {
+      "path": "evidence/onet-31.0/occupations/43-3061.00.json",
+      "record_path": "occupations/procurement-clerks/record.json"
+    },
+    "43-3071.00": {
+      "path": "evidence/onet-31.0/occupations/43-3071.00.json",
+      "record_path": "occupations/tellers/record.json"
+    },
+    "43-4011.00": {
+      "path": "evidence/onet-31.0/occupations/43-4011.00.json",
+      "record_path": "occupations/brokerage-clerks/record.json"
+    },
+    "43-4021.00": {
+      "path": "evidence/onet-31.0/occupations/43-4021.00.json",
+      "record_path": "occupations/correspondence-clerks/record.json"
+    },
+    "43-4031.00": {
+      "path": "evidence/onet-31.0/occupations/43-4031.00.json",
+      "record_path": "occupations/court-municipal-and-license-clerks/record.json"
+    },
+    "43-4041.00": {
+      "path": "evidence/onet-31.0/occupations/43-4041.00.json",
+      "record_path": "occupations/credit-authorizers-checkers-and-clerks/record.json"
+    },
+    "43-4051.00": {
+      "path": "evidence/onet-31.0/occupations/43-4051.00.json",
+      "record_path": "occupations/customer-service-representatives/record.json"
+    },
+    "43-4061.00": {
+      "path": "evidence/onet-31.0/occupations/43-4061.00.json",
+      "record_path": "occupations/eligibility-interviewers-government-programs/record.json"
+    },
+    "43-4071.00": {
+      "path": "evidence/onet-31.0/occupations/43-4071.00.json",
+      "record_path": "occupations/file-clerks/record.json"
+    },
+    "43-4081.00": {
+      "path": "evidence/onet-31.0/occupations/43-4081.00.json",
+      "record_path": "occupations/hotel-motel-and-resort-desk-clerks/record.json"
+    },
+    "43-4111.00": {
+      "path": "evidence/onet-31.0/occupations/43-4111.00.json",
+      "record_path": "occupations/interviewers-except-eligibility-and-loan/record.json"
+    },
+    "43-4121.00": {
+      "path": "evidence/onet-31.0/occupations/43-4121.00.json",
+      "record_path": "occupations/library-assistants-clerical/record.json"
+    },
+    "43-4131.00": {
+      "path": "evidence/onet-31.0/occupations/43-4131.00.json",
+      "record_path": "occupations/loan-interviewers-and-clerks/record.json"
+    },
+    "43-4141.00": {
+      "path": "evidence/onet-31.0/occupations/43-4141.00.json",
+      "record_path": "occupations/new-accounts-clerks/record.json"
+    },
+    "43-4151.00": {
+      "path": "evidence/onet-31.0/occupations/43-4151.00.json",
+      "record_path": "occupations/order-clerks/record.json"
+    },
+    "43-4161.00": {
+      "path": "evidence/onet-31.0/occupations/43-4161.00.json",
+      "record_path": "occupations/human-resources-assistants-except-payroll-and-timekeeping/record.json"
+    },
+    "43-4171.00": {
+      "path": "evidence/onet-31.0/occupations/43-4171.00.json",
+      "record_path": "occupations/receptionists-and-information-clerks/record.json"
+    },
+    "43-4181.00": {
+      "path": "evidence/onet-31.0/occupations/43-4181.00.json",
+      "record_path": "occupations/reservation-and-transportation-ticket-agents-and-travel-clerks/record.json"
+    },
+    "43-5011.00": {
+      "path": "evidence/onet-31.0/occupations/43-5011.00.json",
+      "record_path": "occupations/cargo-and-freight-agents/record.json"
+    },
+    "43-5011.01": {
+      "path": "evidence/onet-31.0/occupations/43-5011.01.json",
+      "record_path": "occupations/freight-forwarders/record.json"
+    },
+    "43-5021.00": {
+      "path": "evidence/onet-31.0/occupations/43-5021.00.json",
+      "record_path": "occupations/couriers-and-messengers/record.json"
+    },
+    "43-5031.00": {
+      "path": "evidence/onet-31.0/occupations/43-5031.00.json",
+      "record_path": "occupations/public-safety-telecommunicators/record.json"
+    },
+    "43-5032.00": {
+      "path": "evidence/onet-31.0/occupations/43-5032.00.json",
+      "record_path": "occupations/dispatchers-except-police-fire-and-ambulance/record.json"
+    },
+    "43-5041.00": {
+      "path": "evidence/onet-31.0/occupations/43-5041.00.json",
+      "record_path": "occupations/meter-readers-utilities/record.json"
+    },
+    "43-5051.00": {
+      "path": "evidence/onet-31.0/occupations/43-5051.00.json",
+      "record_path": "occupations/postal-service-clerks/record.json"
+    },
+    "43-5052.00": {
+      "path": "evidence/onet-31.0/occupations/43-5052.00.json",
+      "record_path": "occupations/postal-service-mail-carriers/record.json"
+    },
+    "43-5053.00": {
+      "path": "evidence/onet-31.0/occupations/43-5053.00.json",
+      "record_path": "occupations/postal-service-mail-sorters-processors-and-processing-machine-operators/record.json"
+    },
+    "43-5061.00": {
+      "path": "evidence/onet-31.0/occupations/43-5061.00.json",
+      "record_path": "occupations/production-planning-and-expediting-clerks/record.json"
+    },
+    "43-5071.00": {
+      "path": "evidence/onet-31.0/occupations/43-5071.00.json",
+      "record_path": "occupations/shipping-receiving-and-inventory-clerks/record.json"
+    },
+    "43-5111.00": {
+      "path": "evidence/onet-31.0/occupations/43-5111.00.json",
+      "record_path": "occupations/weighers-measurers-checkers-and-samplers-recordkeeping/record.json"
+    },
+    "43-6011.00": {
+      "path": "evidence/onet-31.0/occupations/43-6011.00.json",
+      "record_path": "occupations/executive-secretaries-and-executive-administrative-assistants/record.json"
+    },
+    "43-6012.00": {
+      "path": "evidence/onet-31.0/occupations/43-6012.00.json",
+      "record_path": "occupations/legal-secretaries-and-administrative-assistants/record.json"
+    },
+    "43-6013.00": {
+      "path": "evidence/onet-31.0/occupations/43-6013.00.json",
+      "record_path": "occupations/medical-secretaries-and-administrative-assistants/record.json"
+    },
+    "43-6014.00": {
+      "path": "evidence/onet-31.0/occupations/43-6014.00.json",
+      "record_path": "occupations/secretaries-and-administrative-assistants-except-legal-medical-and-executive/record.json"
+    },
+    "43-9021.00": {
+      "path": "evidence/onet-31.0/occupations/43-9021.00.json",
+      "record_path": "occupations/data-entry-keyers/record.json"
+    },
+    "43-9022.00": {
+      "path": "evidence/onet-31.0/occupations/43-9022.00.json",
+      "record_path": "occupations/word-processors-and-typists/record.json"
+    },
+    "43-9031.00": {
+      "path": "evidence/onet-31.0/occupations/43-9031.00.json",
+      "record_path": "occupations/desktop-publishers/record.json"
+    },
+    "43-9041.00": {
+      "path": "evidence/onet-31.0/occupations/43-9041.00.json",
+      "record_path": "occupations/insurance-claims-and-policy-processing-clerks/record.json"
+    },
+    "43-9051.00": {
+      "path": "evidence/onet-31.0/occupations/43-9051.00.json",
+      "record_path": "occupations/mail-clerks-and-mail-machine-operators-except-postal-service/record.json"
+    },
+    "43-9061.00": {
+      "path": "evidence/onet-31.0/occupations/43-9061.00.json",
+      "record_path": "occupations/office-clerks-general/record.json"
+    },
+    "43-9071.00": {
+      "path": "evidence/onet-31.0/occupations/43-9071.00.json",
+      "record_path": "occupations/office-machine-operators-except-computer/record.json"
+    },
+    "43-9081.00": {
+      "path": "evidence/onet-31.0/occupations/43-9081.00.json",
+      "record_path": "occupations/proofreaders-and-copy-markers/record.json"
+    },
+    "43-9111.00": {
+      "path": "evidence/onet-31.0/occupations/43-9111.00.json",
+      "record_path": "occupations/statistical-assistants/record.json"
+    },
+    "45-1011.00": {
+      "path": "evidence/onet-31.0/occupations/45-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-farming-fishing-and-forestry-workers/record.json"
+    },
+    "45-2011.00": {
+      "path": "evidence/onet-31.0/occupations/45-2011.00.json",
+      "record_path": "occupations/agricultural-inspectors/record.json"
+    },
+    "45-2021.00": {
+      "path": "evidence/onet-31.0/occupations/45-2021.00.json",
+      "record_path": "occupations/animal-breeders/record.json"
+    },
+    "45-2041.00": {
+      "path": "evidence/onet-31.0/occupations/45-2041.00.json",
+      "record_path": "occupations/graders-and-sorters-agricultural-products/record.json"
+    },
+    "45-2091.00": {
+      "path": "evidence/onet-31.0/occupations/45-2091.00.json",
+      "record_path": "occupations/agricultural-equipment-operators/record.json"
+    },
+    "45-2092.00": {
+      "path": "evidence/onet-31.0/occupations/45-2092.00.json",
+      "record_path": "occupations/farmworkers-and-laborers-crop-nursery-and-greenhouse/record.json"
+    },
+    "45-2093.00": {
+      "path": "evidence/onet-31.0/occupations/45-2093.00.json",
+      "record_path": "occupations/farmworkers-farm-ranch-and-aquacultural-animals/record.json"
+    },
+    "45-3031.00": {
+      "path": "evidence/onet-31.0/occupations/45-3031.00.json",
+      "record_path": "occupations/fishing-and-hunting-workers/record.json"
+    },
+    "45-4011.00": {
+      "path": "evidence/onet-31.0/occupations/45-4011.00.json",
+      "record_path": "occupations/forest-and-conservation-workers/record.json"
+    },
+    "45-4021.00": {
+      "path": "evidence/onet-31.0/occupations/45-4021.00.json",
+      "record_path": "occupations/fallers/record.json"
+    },
+    "45-4022.00": {
+      "path": "evidence/onet-31.0/occupations/45-4022.00.json",
+      "record_path": "occupations/logging-equipment-operators/record.json"
+    },
+    "45-4023.00": {
+      "path": "evidence/onet-31.0/occupations/45-4023.00.json",
+      "record_path": "occupations/log-graders-and-scalers/record.json"
+    },
+    "47-1011.00": {
+      "path": "evidence/onet-31.0/occupations/47-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-construction-trades-and-extraction-workers/record.json"
+    },
+    "47-1011.03": {
+      "path": "evidence/onet-31.0/occupations/47-1011.03.json",
+      "record_path": "occupations/solar-energy-installation-managers/record.json"
+    },
+    "47-2011.00": {
+      "path": "evidence/onet-31.0/occupations/47-2011.00.json",
+      "record_path": "occupations/boilermakers/record.json"
+    },
+    "47-2021.00": {
+      "path": "evidence/onet-31.0/occupations/47-2021.00.json",
+      "record_path": "occupations/brickmasons-and-blockmasons/record.json"
+    },
+    "47-2022.00": {
+      "path": "evidence/onet-31.0/occupations/47-2022.00.json",
+      "record_path": "occupations/stonemasons/record.json"
+    },
+    "47-2031.00": {
+      "path": "evidence/onet-31.0/occupations/47-2031.00.json",
+      "record_path": "occupations/carpenters/record.json"
+    },
+    "47-2041.00": {
+      "path": "evidence/onet-31.0/occupations/47-2041.00.json",
+      "record_path": "occupations/carpet-installers/record.json"
+    },
+    "47-2042.00": {
+      "path": "evidence/onet-31.0/occupations/47-2042.00.json",
+      "record_path": "occupations/floor-layers-except-carpet-wood-and-hard-tiles/record.json"
+    },
+    "47-2043.00": {
+      "path": "evidence/onet-31.0/occupations/47-2043.00.json",
+      "record_path": "occupations/floor-sanders-and-finishers/record.json"
+    },
+    "47-2044.00": {
+      "path": "evidence/onet-31.0/occupations/47-2044.00.json",
+      "record_path": "occupations/tile-and-stone-setters/record.json"
+    },
+    "47-2051.00": {
+      "path": "evidence/onet-31.0/occupations/47-2051.00.json",
+      "record_path": "occupations/cement-masons-and-concrete-finishers/record.json"
+    },
+    "47-2053.00": {
+      "path": "evidence/onet-31.0/occupations/47-2053.00.json",
+      "record_path": "occupations/terrazzo-workers-and-finishers/record.json"
+    },
+    "47-2061.00": {
+      "path": "evidence/onet-31.0/occupations/47-2061.00.json",
+      "record_path": "occupations/construction-laborers/record.json"
+    },
+    "47-2071.00": {
+      "path": "evidence/onet-31.0/occupations/47-2071.00.json",
+      "record_path": "occupations/paving-surfacing-and-tamping-equipment-operators/record.json"
+    },
+    "47-2072.00": {
+      "path": "evidence/onet-31.0/occupations/47-2072.00.json",
+      "record_path": "occupations/pile-driver-operators/record.json"
+    },
+    "47-2073.00": {
+      "path": "evidence/onet-31.0/occupations/47-2073.00.json",
+      "record_path": "occupations/operating-engineers-and-other-construction-equipment-operators/record.json"
+    },
+    "47-2081.00": {
+      "path": "evidence/onet-31.0/occupations/47-2081.00.json",
+      "record_path": "occupations/drywall-and-ceiling-tile-installers/record.json"
+    },
+    "47-2082.00": {
+      "path": "evidence/onet-31.0/occupations/47-2082.00.json",
+      "record_path": "occupations/tapers/record.json"
+    },
+    "47-2111.00": {
+      "path": "evidence/onet-31.0/occupations/47-2111.00.json",
+      "record_path": "occupations/electricians/record.json"
+    },
+    "47-2121.00": {
+      "path": "evidence/onet-31.0/occupations/47-2121.00.json",
+      "record_path": "occupations/glaziers/record.json"
+    },
+    "47-2131.00": {
+      "path": "evidence/onet-31.0/occupations/47-2131.00.json",
+      "record_path": "occupations/insulation-workers-floor-ceiling-and-wall/record.json"
+    },
+    "47-2132.00": {
+      "path": "evidence/onet-31.0/occupations/47-2132.00.json",
+      "record_path": "occupations/insulation-workers-mechanical/record.json"
+    },
+    "47-2141.00": {
+      "path": "evidence/onet-31.0/occupations/47-2141.00.json",
+      "record_path": "occupations/painters-construction-and-maintenance/record.json"
+    },
+    "47-2142.00": {
+      "path": "evidence/onet-31.0/occupations/47-2142.00.json",
+      "record_path": "occupations/paperhangers/record.json"
+    },
+    "47-2151.00": {
+      "path": "evidence/onet-31.0/occupations/47-2151.00.json",
+      "record_path": "occupations/pipelayers/record.json"
+    },
+    "47-2152.00": {
+      "path": "evidence/onet-31.0/occupations/47-2152.00.json",
+      "record_path": "occupations/plumbers-pipefitters-and-steamfitters/record.json"
+    },
+    "47-2152.04": {
+      "path": "evidence/onet-31.0/occupations/47-2152.04.json",
+      "record_path": "occupations/solar-thermal-installers-and-technicians/record.json"
+    },
+    "47-2161.00": {
+      "path": "evidence/onet-31.0/occupations/47-2161.00.json",
+      "record_path": "occupations/plasterers-and-stucco-masons/record.json"
+    },
+    "47-2171.00": {
+      "path": "evidence/onet-31.0/occupations/47-2171.00.json",
+      "record_path": "occupations/reinforcing-iron-and-rebar-workers/record.json"
+    },
+    "47-2181.00": {
+      "path": "evidence/onet-31.0/occupations/47-2181.00.json",
+      "record_path": "occupations/roofers/record.json"
+    },
+    "47-2211.00": {
+      "path": "evidence/onet-31.0/occupations/47-2211.00.json",
+      "record_path": "occupations/sheet-metal-workers/record.json"
+    },
+    "47-2221.00": {
+      "path": "evidence/onet-31.0/occupations/47-2221.00.json",
+      "record_path": "occupations/structural-iron-and-steel-workers/record.json"
+    },
+    "47-2231.00": {
+      "path": "evidence/onet-31.0/occupations/47-2231.00.json",
+      "record_path": "occupations/solar-photovoltaic-installers/record.json"
+    },
+    "47-3011.00": {
+      "path": "evidence/onet-31.0/occupations/47-3011.00.json",
+      "record_path": "occupations/helpers-brickmasons-blockmasons-stonemasons-and-tile-and-marble-setters/record.json"
+    },
+    "47-3012.00": {
+      "path": "evidence/onet-31.0/occupations/47-3012.00.json",
+      "record_path": "occupations/helpers-carpenters/record.json"
+    },
+    "47-3013.00": {
+      "path": "evidence/onet-31.0/occupations/47-3013.00.json",
+      "record_path": "occupations/helpers-electricians/record.json"
+    },
+    "47-3014.00": {
+      "path": "evidence/onet-31.0/occupations/47-3014.00.json",
+      "record_path": "occupations/helpers-painters-paperhangers-plasterers-and-stucco-masons/record.json"
+    },
+    "47-3015.00": {
+      "path": "evidence/onet-31.0/occupations/47-3015.00.json",
+      "record_path": "occupations/helpers-pipelayers-plumbers-pipefitters-and-steamfitters/record.json"
+    },
+    "47-3016.00": {
+      "path": "evidence/onet-31.0/occupations/47-3016.00.json",
+      "record_path": "occupations/helpers-roofers/record.json"
+    },
+    "47-4011.00": {
+      "path": "evidence/onet-31.0/occupations/47-4011.00.json",
+      "record_path": "occupations/construction-and-building-inspectors/record.json"
+    },
+    "47-4011.01": {
+      "path": "evidence/onet-31.0/occupations/47-4011.01.json",
+      "record_path": "occupations/energy-auditors/record.json"
+    },
+    "47-4021.00": {
+      "path": "evidence/onet-31.0/occupations/47-4021.00.json",
+      "record_path": "occupations/elevator-and-escalator-installers-and-repairers/record.json"
+    },
+    "47-4031.00": {
+      "path": "evidence/onet-31.0/occupations/47-4031.00.json",
+      "record_path": "occupations/fence-erectors/record.json"
+    },
+    "47-4041.00": {
+      "path": "evidence/onet-31.0/occupations/47-4041.00.json",
+      "record_path": "occupations/hazardous-materials-removal-workers/record.json"
+    },
+    "47-4051.00": {
+      "path": "evidence/onet-31.0/occupations/47-4051.00.json",
+      "record_path": "occupations/highway-maintenance-workers/record.json"
+    },
+    "47-4061.00": {
+      "path": "evidence/onet-31.0/occupations/47-4061.00.json",
+      "record_path": "occupations/rail-track-laying-and-maintenance-equipment-operators/record.json"
+    },
+    "47-4071.00": {
+      "path": "evidence/onet-31.0/occupations/47-4071.00.json",
+      "record_path": "occupations/septic-tank-servicers-and-sewer-pipe-cleaners/record.json"
+    },
+    "47-4091.00": {
+      "path": "evidence/onet-31.0/occupations/47-4091.00.json",
+      "record_path": "occupations/segmental-pavers/record.json"
+    },
+    "47-4099.03": {
+      "path": "evidence/onet-31.0/occupations/47-4099.03.json",
+      "record_path": "occupations/weatherization-installers-and-technicians/record.json"
+    },
+    "47-5011.00": {
+      "path": "evidence/onet-31.0/occupations/47-5011.00.json",
+      "record_path": "occupations/derrick-operators-oil-and-gas/record.json"
+    },
+    "47-5012.00": {
+      "path": "evidence/onet-31.0/occupations/47-5012.00.json",
+      "record_path": "occupations/rotary-drill-operators-oil-and-gas/record.json"
+    },
+    "47-5013.00": {
+      "path": "evidence/onet-31.0/occupations/47-5013.00.json",
+      "record_path": "occupations/service-unit-operators-oil-and-gas/record.json"
+    },
+    "47-5022.00": {
+      "path": "evidence/onet-31.0/occupations/47-5022.00.json",
+      "record_path": "occupations/excavating-and-loading-machine-and-dragline-operators-surface-mining/record.json"
+    },
+    "47-5023.00": {
+      "path": "evidence/onet-31.0/occupations/47-5023.00.json",
+      "record_path": "occupations/earth-drillers-except-oil-and-gas/record.json"
+    },
+    "47-5032.00": {
+      "path": "evidence/onet-31.0/occupations/47-5032.00.json",
+      "record_path": "occupations/explosives-workers-ordnance-handling-experts-and-blasters/record.json"
+    },
+    "47-5041.00": {
+      "path": "evidence/onet-31.0/occupations/47-5041.00.json",
+      "record_path": "occupations/continuous-mining-machine-operators/record.json"
+    },
+    "47-5043.00": {
+      "path": "evidence/onet-31.0/occupations/47-5043.00.json",
+      "record_path": "occupations/roof-bolters-mining/record.json"
+    },
+    "47-5044.00": {
+      "path": "evidence/onet-31.0/occupations/47-5044.00.json",
+      "record_path": "occupations/loading-and-moving-machine-operators-underground-mining/record.json"
+    },
+    "47-5051.00": {
+      "path": "evidence/onet-31.0/occupations/47-5051.00.json",
+      "record_path": "occupations/rock-splitters-quarry/record.json"
+    },
+    "47-5071.00": {
+      "path": "evidence/onet-31.0/occupations/47-5071.00.json",
+      "record_path": "occupations/roustabouts-oil-and-gas/record.json"
+    },
+    "47-5081.00": {
+      "path": "evidence/onet-31.0/occupations/47-5081.00.json",
+      "record_path": "occupations/helpers-extraction-workers/record.json"
+    },
+    "49-1011.00": {
+      "path": "evidence/onet-31.0/occupations/49-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-mechanics-installers-and-repairers/record.json"
+    },
+    "49-2011.00": {
+      "path": "evidence/onet-31.0/occupations/49-2011.00.json",
+      "record_path": "occupations/computer-automated-teller-and-office-machine-repairers/record.json"
+    },
+    "49-2021.00": {
+      "path": "evidence/onet-31.0/occupations/49-2021.00.json",
+      "record_path": "occupations/radio-cellular-and-tower-equipment-installers-and-repairers/record.json"
+    },
+    "49-2022.00": {
+      "path": "evidence/onet-31.0/occupations/49-2022.00.json",
+      "record_path": "occupations/telecommunications-equipment-installers-and-repairers-except-line-installers/record.json"
+    },
+    "49-2091.00": {
+      "path": "evidence/onet-31.0/occupations/49-2091.00.json",
+      "record_path": "occupations/avionics-technicians/record.json"
+    },
+    "49-2092.00": {
+      "path": "evidence/onet-31.0/occupations/49-2092.00.json",
+      "record_path": "occupations/electric-motor-power-tool-and-related-repairers/record.json"
+    },
+    "49-2093.00": {
+      "path": "evidence/onet-31.0/occupations/49-2093.00.json",
+      "record_path": "occupations/electrical-and-electronics-installers-and-repairers-transportation-equipment/record.json"
+    },
+    "49-2094.00": {
+      "path": "evidence/onet-31.0/occupations/49-2094.00.json",
+      "record_path": "occupations/electrical-and-electronics-repairers-commercial-and-industrial-equipment/record.json"
+    },
+    "49-2095.00": {
+      "path": "evidence/onet-31.0/occupations/49-2095.00.json",
+      "record_path": "occupations/electrical-and-electronics-repairers-powerhouse-substation-and-relay/record.json"
+    },
+    "49-2096.00": {
+      "path": "evidence/onet-31.0/occupations/49-2096.00.json",
+      "record_path": "occupations/electronic-equipment-installers-and-repairers-motor-vehicles/record.json"
+    },
+    "49-2097.00": {
+      "path": "evidence/onet-31.0/occupations/49-2097.00.json",
+      "record_path": "occupations/audiovisual-equipment-installers-and-repairers/record.json"
+    },
+    "49-2098.00": {
+      "path": "evidence/onet-31.0/occupations/49-2098.00.json",
+      "record_path": "occupations/security-and-fire-alarm-systems-installers/record.json"
+    },
+    "49-3011.00": {
+      "path": "evidence/onet-31.0/occupations/49-3011.00.json",
+      "record_path": "occupations/aircraft-mechanics-and-service-technicians/record.json"
+    },
+    "49-3021.00": {
+      "path": "evidence/onet-31.0/occupations/49-3021.00.json",
+      "record_path": "occupations/automotive-body-and-related-repairers/record.json"
+    },
+    "49-3022.00": {
+      "path": "evidence/onet-31.0/occupations/49-3022.00.json",
+      "record_path": "occupations/automotive-glass-installers-and-repairers/record.json"
+    },
+    "49-3023.00": {
+      "path": "evidence/onet-31.0/occupations/49-3023.00.json",
+      "record_path": "occupations/automotive-service-technicians-and-mechanics/record.json"
+    },
+    "49-3031.00": {
+      "path": "evidence/onet-31.0/occupations/49-3031.00.json",
+      "record_path": "occupations/bus-and-truck-mechanics-and-diesel-engine-specialists/record.json"
+    },
+    "49-3041.00": {
+      "path": "evidence/onet-31.0/occupations/49-3041.00.json",
+      "record_path": "occupations/farm-equipment-mechanics-and-service-technicians/record.json"
+    },
+    "49-3042.00": {
+      "path": "evidence/onet-31.0/occupations/49-3042.00.json",
+      "record_path": "occupations/mobile-heavy-equipment-mechanics-except-engines/record.json"
+    },
+    "49-3043.00": {
+      "path": "evidence/onet-31.0/occupations/49-3043.00.json",
+      "record_path": "occupations/rail-car-repairers/record.json"
+    },
+    "49-3051.00": {
+      "path": "evidence/onet-31.0/occupations/49-3051.00.json",
+      "record_path": "occupations/motorboat-mechanics-and-service-technicians/record.json"
+    },
+    "49-3052.00": {
+      "path": "evidence/onet-31.0/occupations/49-3052.00.json",
+      "record_path": "occupations/motorcycle-mechanics/record.json"
+    },
+    "49-3053.00": {
+      "path": "evidence/onet-31.0/occupations/49-3053.00.json",
+      "record_path": "occupations/outdoor-power-equipment-and-other-small-engine-mechanics/record.json"
+    },
+    "49-3091.00": {
+      "path": "evidence/onet-31.0/occupations/49-3091.00.json",
+      "record_path": "occupations/bicycle-repairers/record.json"
+    },
+    "49-3092.00": {
+      "path": "evidence/onet-31.0/occupations/49-3092.00.json",
+      "record_path": "occupations/recreational-vehicle-service-technicians/record.json"
+    },
+    "49-3093.00": {
+      "path": "evidence/onet-31.0/occupations/49-3093.00.json",
+      "record_path": "occupations/tire-repairers-and-changers/record.json"
+    },
+    "49-9011.00": {
+      "path": "evidence/onet-31.0/occupations/49-9011.00.json",
+      "record_path": "occupations/mechanical-door-repairers/record.json"
+    },
+    "49-9012.00": {
+      "path": "evidence/onet-31.0/occupations/49-9012.00.json",
+      "record_path": "occupations/control-and-valve-installers-and-repairers-except-mechanical-door/record.json"
+    },
+    "49-9021.00": {
+      "path": "evidence/onet-31.0/occupations/49-9021.00.json",
+      "record_path": "occupations/heating-air-conditioning-and-refrigeration-mechanics-and-installers/record.json"
+    },
+    "49-9031.00": {
+      "path": "evidence/onet-31.0/occupations/49-9031.00.json",
+      "record_path": "occupations/home-appliance-repairers/record.json"
+    },
+    "49-9041.00": {
+      "path": "evidence/onet-31.0/occupations/49-9041.00.json",
+      "record_path": "occupations/industrial-machinery-mechanics/record.json"
+    },
+    "49-9043.00": {
+      "path": "evidence/onet-31.0/occupations/49-9043.00.json",
+      "record_path": "occupations/maintenance-workers-machinery/record.json"
+    },
+    "49-9044.00": {
+      "path": "evidence/onet-31.0/occupations/49-9044.00.json",
+      "record_path": "occupations/millwrights/record.json"
+    },
+    "49-9045.00": {
+      "path": "evidence/onet-31.0/occupations/49-9045.00.json",
+      "record_path": "occupations/refractory-materials-repairers-except-brickmasons/record.json"
+    },
+    "49-9051.00": {
+      "path": "evidence/onet-31.0/occupations/49-9051.00.json",
+      "record_path": "occupations/electrical-power-line-installers-and-repairers/record.json"
+    },
+    "49-9052.00": {
+      "path": "evidence/onet-31.0/occupations/49-9052.00.json",
+      "record_path": "occupations/telecommunications-line-installers-and-repairers/record.json"
+    },
+    "49-9061.00": {
+      "path": "evidence/onet-31.0/occupations/49-9061.00.json",
+      "record_path": "occupations/camera-and-photographic-equipment-repairers/record.json"
+    },
+    "49-9062.00": {
+      "path": "evidence/onet-31.0/occupations/49-9062.00.json",
+      "record_path": "occupations/medical-equipment-repairers/record.json"
+    },
+    "49-9063.00": {
+      "path": "evidence/onet-31.0/occupations/49-9063.00.json",
+      "record_path": "occupations/musical-instrument-repairers-and-tuners/record.json"
+    },
+    "49-9064.00": {
+      "path": "evidence/onet-31.0/occupations/49-9064.00.json",
+      "record_path": "occupations/watch-and-clock-repairers/record.json"
+    },
+    "49-9071.00": {
+      "path": "evidence/onet-31.0/occupations/49-9071.00.json",
+      "record_path": "occupations/maintenance-and-repair-workers-general/record.json"
+    },
+    "49-9081.00": {
+      "path": "evidence/onet-31.0/occupations/49-9081.00.json",
+      "record_path": "occupations/wind-turbine-service-technicians/record.json"
+    },
+    "49-9091.00": {
+      "path": "evidence/onet-31.0/occupations/49-9091.00.json",
+      "record_path": "occupations/coin-vending-and-amusement-machine-servicers-and-repairers/record.json"
+    },
+    "49-9092.00": {
+      "path": "evidence/onet-31.0/occupations/49-9092.00.json",
+      "record_path": "occupations/commercial-divers/record.json"
+    },
+    "49-9094.00": {
+      "path": "evidence/onet-31.0/occupations/49-9094.00.json",
+      "record_path": "occupations/locksmiths-and-safe-repairers/record.json"
+    },
+    "49-9095.00": {
+      "path": "evidence/onet-31.0/occupations/49-9095.00.json",
+      "record_path": "occupations/manufactured-building-and-mobile-home-installers/record.json"
+    },
+    "49-9096.00": {
+      "path": "evidence/onet-31.0/occupations/49-9096.00.json",
+      "record_path": "occupations/riggers/record.json"
+    },
+    "49-9097.00": {
+      "path": "evidence/onet-31.0/occupations/49-9097.00.json",
+      "record_path": "occupations/signal-and-track-switch-repairers/record.json"
+    },
+    "49-9098.00": {
+      "path": "evidence/onet-31.0/occupations/49-9098.00.json",
+      "record_path": "occupations/helpers-installation-maintenance-and-repair-workers/record.json"
+    },
+    "49-9099.01": {
+      "path": "evidence/onet-31.0/occupations/49-9099.01.json",
+      "record_path": "occupations/geothermal-technicians/record.json"
+    },
+    "51-1011.00": {
+      "path": "evidence/onet-31.0/occupations/51-1011.00.json",
+      "record_path": "occupations/first-line-supervisors-of-production-and-operating-workers/record.json"
+    },
+    "51-2011.00": {
+      "path": "evidence/onet-31.0/occupations/51-2011.00.json",
+      "record_path": "occupations/aircraft-structure-surfaces-rigging-and-systems-assemblers/record.json"
+    },
+    "51-2021.00": {
+      "path": "evidence/onet-31.0/occupations/51-2021.00.json",
+      "record_path": "occupations/coil-winders-tapers-and-finishers/record.json"
+    },
+    "51-2022.00": {
+      "path": "evidence/onet-31.0/occupations/51-2022.00.json",
+      "record_path": "occupations/electrical-and-electronic-equipment-assemblers/record.json"
+    },
+    "51-2023.00": {
+      "path": "evidence/onet-31.0/occupations/51-2023.00.json",
+      "record_path": "occupations/electromechanical-equipment-assemblers/record.json"
+    },
+    "51-2031.00": {
+      "path": "evidence/onet-31.0/occupations/51-2031.00.json",
+      "record_path": "occupations/engine-and-other-machine-assemblers/record.json"
+    },
+    "51-2041.00": {
+      "path": "evidence/onet-31.0/occupations/51-2041.00.json",
+      "record_path": "occupations/structural-metal-fabricators-and-fitters/record.json"
+    },
+    "51-2051.00": {
+      "path": "evidence/onet-31.0/occupations/51-2051.00.json",
+      "record_path": "occupations/fiberglass-laminators-and-fabricators/record.json"
+    },
+    "51-2061.00": {
+      "path": "evidence/onet-31.0/occupations/51-2061.00.json",
+      "record_path": "occupations/timing-device-assemblers-and-adjusters/record.json"
+    },
+    "51-2092.00": {
+      "path": "evidence/onet-31.0/occupations/51-2092.00.json",
+      "record_path": "occupations/team-assemblers/record.json"
+    },
+    "51-3011.00": {
+      "path": "evidence/onet-31.0/occupations/51-3011.00.json",
+      "record_path": "occupations/bakers/record.json"
+    },
+    "51-3021.00": {
+      "path": "evidence/onet-31.0/occupations/51-3021.00.json",
+      "record_path": "occupations/butchers-and-meat-cutters/record.json"
+    },
+    "51-3022.00": {
+      "path": "evidence/onet-31.0/occupations/51-3022.00.json",
+      "record_path": "occupations/meat-poultry-and-fish-cutters-and-trimmers/record.json"
+    },
+    "51-3023.00": {
+      "path": "evidence/onet-31.0/occupations/51-3023.00.json",
+      "record_path": "occupations/slaughterers-and-meat-packers/record.json"
+    },
+    "51-3091.00": {
+      "path": "evidence/onet-31.0/occupations/51-3091.00.json",
+      "record_path": "occupations/food-and-tobacco-roasting-baking-and-drying-machine-operators-and-tenders/record.json"
+    },
+    "51-3092.00": {
+      "path": "evidence/onet-31.0/occupations/51-3092.00.json",
+      "record_path": "occupations/food-batchmakers/record.json"
+    },
+    "51-3093.00": {
+      "path": "evidence/onet-31.0/occupations/51-3093.00.json",
+      "record_path": "occupations/food-cooking-machine-operators-and-tenders/record.json"
+    },
+    "51-4021.00": {
+      "path": "evidence/onet-31.0/occupations/51-4021.00.json",
+      "record_path": "occupations/extruding-and-drawing-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4022.00": {
+      "path": "evidence/onet-31.0/occupations/51-4022.00.json",
+      "record_path": "occupations/forging-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4023.00": {
+      "path": "evidence/onet-31.0/occupations/51-4023.00.json",
+      "record_path": "occupations/rolling-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4031.00": {
+      "path": "evidence/onet-31.0/occupations/51-4031.00.json",
+      "record_path": "occupations/cutting-punching-and-press-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4032.00": {
+      "path": "evidence/onet-31.0/occupations/51-4032.00.json",
+      "record_path": "occupations/drilling-and-boring-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4033.00": {
+      "path": "evidence/onet-31.0/occupations/51-4033.00.json",
+      "record_path": "occupations/grinding-lapping-polishing-and-buffing-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4034.00": {
+      "path": "evidence/onet-31.0/occupations/51-4034.00.json",
+      "record_path": "occupations/lathe-and-turning-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4035.00": {
+      "path": "evidence/onet-31.0/occupations/51-4035.00.json",
+      "record_path": "occupations/milling-and-planing-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4041.00": {
+      "path": "evidence/onet-31.0/occupations/51-4041.00.json",
+      "record_path": "occupations/machinists/record.json"
+    },
+    "51-4051.00": {
+      "path": "evidence/onet-31.0/occupations/51-4051.00.json",
+      "record_path": "occupations/metal-refining-furnace-operators-and-tenders/record.json"
+    },
+    "51-4052.00": {
+      "path": "evidence/onet-31.0/occupations/51-4052.00.json",
+      "record_path": "occupations/pourers-and-casters-metal/record.json"
+    },
+    "51-4061.00": {
+      "path": "evidence/onet-31.0/occupations/51-4061.00.json",
+      "record_path": "occupations/model-makers-metal-and-plastic/record.json"
+    },
+    "51-4062.00": {
+      "path": "evidence/onet-31.0/occupations/51-4062.00.json",
+      "record_path": "occupations/patternmakers-metal-and-plastic/record.json"
+    },
+    "51-4071.00": {
+      "path": "evidence/onet-31.0/occupations/51-4071.00.json",
+      "record_path": "occupations/foundry-mold-and-coremakers/record.json"
+    },
+    "51-4072.00": {
+      "path": "evidence/onet-31.0/occupations/51-4072.00.json",
+      "record_path": "occupations/molding-coremaking-and-casting-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4081.00": {
+      "path": "evidence/onet-31.0/occupations/51-4081.00.json",
+      "record_path": "occupations/multiple-machine-tool-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4111.00": {
+      "path": "evidence/onet-31.0/occupations/51-4111.00.json",
+      "record_path": "occupations/tool-and-die-makers/record.json"
+    },
+    "51-4121.00": {
+      "path": "evidence/onet-31.0/occupations/51-4121.00.json",
+      "record_path": "occupations/welders-cutters-solderers-and-brazers/record.json"
+    },
+    "51-4122.00": {
+      "path": "evidence/onet-31.0/occupations/51-4122.00.json",
+      "record_path": "occupations/welding-soldering-and-brazing-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-4191.00": {
+      "path": "evidence/onet-31.0/occupations/51-4191.00.json",
+      "record_path": "occupations/heat-treating-equipment-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4192.00": {
+      "path": "evidence/onet-31.0/occupations/51-4192.00.json",
+      "record_path": "occupations/layout-workers-metal-and-plastic/record.json"
+    },
+    "51-4193.00": {
+      "path": "evidence/onet-31.0/occupations/51-4193.00.json",
+      "record_path": "occupations/plating-machine-setters-operators-and-tenders-metal-and-plastic/record.json"
+    },
+    "51-4194.00": {
+      "path": "evidence/onet-31.0/occupations/51-4194.00.json",
+      "record_path": "occupations/tool-grinders-filers-and-sharpeners/record.json"
+    },
+    "51-5111.00": {
+      "path": "evidence/onet-31.0/occupations/51-5111.00.json",
+      "record_path": "occupations/prepress-technicians-and-workers/record.json"
+    },
+    "51-5112.00": {
+      "path": "evidence/onet-31.0/occupations/51-5112.00.json",
+      "record_path": "occupations/printing-press-operators/record.json"
+    },
+    "51-5113.00": {
+      "path": "evidence/onet-31.0/occupations/51-5113.00.json",
+      "record_path": "occupations/print-binding-and-finishing-workers/record.json"
+    },
+    "51-6011.00": {
+      "path": "evidence/onet-31.0/occupations/51-6011.00.json",
+      "record_path": "occupations/laundry-and-dry-cleaning-workers/record.json"
+    },
+    "51-6021.00": {
+      "path": "evidence/onet-31.0/occupations/51-6021.00.json",
+      "record_path": "occupations/pressers-textile-garment-and-related-materials/record.json"
+    },
+    "51-6031.00": {
+      "path": "evidence/onet-31.0/occupations/51-6031.00.json",
+      "record_path": "occupations/sewing-machine-operators/record.json"
+    },
+    "51-6041.00": {
+      "path": "evidence/onet-31.0/occupations/51-6041.00.json",
+      "record_path": "occupations/shoe-and-leather-workers-and-repairers/record.json"
+    },
+    "51-6042.00": {
+      "path": "evidence/onet-31.0/occupations/51-6042.00.json",
+      "record_path": "occupations/shoe-machine-operators-and-tenders/record.json"
+    },
+    "51-6051.00": {
+      "path": "evidence/onet-31.0/occupations/51-6051.00.json",
+      "record_path": "occupations/sewers-hand/record.json"
+    },
+    "51-6052.00": {
+      "path": "evidence/onet-31.0/occupations/51-6052.00.json",
+      "record_path": "occupations/tailors-dressmakers-and-custom-sewers/record.json"
+    },
+    "51-6061.00": {
+      "path": "evidence/onet-31.0/occupations/51-6061.00.json",
+      "record_path": "occupations/textile-bleaching-and-dyeing-machine-operators-and-tenders/record.json"
+    },
+    "51-6062.00": {
+      "path": "evidence/onet-31.0/occupations/51-6062.00.json",
+      "record_path": "occupations/textile-cutting-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-6063.00": {
+      "path": "evidence/onet-31.0/occupations/51-6063.00.json",
+      "record_path": "occupations/textile-knitting-and-weaving-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-6064.00": {
+      "path": "evidence/onet-31.0/occupations/51-6064.00.json",
+      "record_path": "occupations/textile-winding-twisting-and-drawing-out-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-6091.00": {
+      "path": "evidence/onet-31.0/occupations/51-6091.00.json",
+      "record_path": "occupations/extruding-and-forming-machine-setters-operators-and-tenders-synthetic-and-glass-fibers/record.json"
+    },
+    "51-6092.00": {
+      "path": "evidence/onet-31.0/occupations/51-6092.00.json",
+      "record_path": "occupations/fabric-and-apparel-patternmakers/record.json"
+    },
+    "51-6093.00": {
+      "path": "evidence/onet-31.0/occupations/51-6093.00.json",
+      "record_path": "occupations/upholsterers/record.json"
+    },
+    "51-7011.00": {
+      "path": "evidence/onet-31.0/occupations/51-7011.00.json",
+      "record_path": "occupations/cabinetmakers-and-bench-carpenters/record.json"
+    },
+    "51-7021.00": {
+      "path": "evidence/onet-31.0/occupations/51-7021.00.json",
+      "record_path": "occupations/furniture-finishers/record.json"
+    },
+    "51-7031.00": {
+      "path": "evidence/onet-31.0/occupations/51-7031.00.json",
+      "record_path": "occupations/model-makers-wood/record.json"
+    },
+    "51-7032.00": {
+      "path": "evidence/onet-31.0/occupations/51-7032.00.json",
+      "record_path": "occupations/patternmakers-wood/record.json"
+    },
+    "51-7041.00": {
+      "path": "evidence/onet-31.0/occupations/51-7041.00.json",
+      "record_path": "occupations/sawing-machine-setters-operators-and-tenders-wood/record.json"
+    },
+    "51-7042.00": {
+      "path": "evidence/onet-31.0/occupations/51-7042.00.json",
+      "record_path": "occupations/woodworking-machine-setters-operators-and-tenders-except-sawing/record.json"
+    },
+    "51-8011.00": {
+      "path": "evidence/onet-31.0/occupations/51-8011.00.json",
+      "record_path": "occupations/nuclear-power-reactor-operators/record.json"
+    },
+    "51-8012.00": {
+      "path": "evidence/onet-31.0/occupations/51-8012.00.json",
+      "record_path": "occupations/power-distributors-and-dispatchers/record.json"
+    },
+    "51-8013.00": {
+      "path": "evidence/onet-31.0/occupations/51-8013.00.json",
+      "record_path": "occupations/power-plant-operators/record.json"
+    },
+    "51-8013.03": {
+      "path": "evidence/onet-31.0/occupations/51-8013.03.json",
+      "record_path": "occupations/biomass-plant-technicians/record.json"
+    },
+    "51-8013.04": {
+      "path": "evidence/onet-31.0/occupations/51-8013.04.json",
+      "record_path": "occupations/hydroelectric-plant-technicians/record.json"
+    },
+    "51-8021.00": {
+      "path": "evidence/onet-31.0/occupations/51-8021.00.json",
+      "record_path": "occupations/stationary-engineers-and-boiler-operators/record.json"
+    },
+    "51-8031.00": {
+      "path": "evidence/onet-31.0/occupations/51-8031.00.json",
+      "record_path": "occupations/water-and-wastewater-treatment-plant-and-system-operators/record.json"
+    },
+    "51-8091.00": {
+      "path": "evidence/onet-31.0/occupations/51-8091.00.json",
+      "record_path": "occupations/chemical-plant-and-system-operators/record.json"
+    },
+    "51-8092.00": {
+      "path": "evidence/onet-31.0/occupations/51-8092.00.json",
+      "record_path": "occupations/gas-plant-operators/record.json"
+    },
+    "51-8093.00": {
+      "path": "evidence/onet-31.0/occupations/51-8093.00.json",
+      "record_path": "occupations/petroleum-pump-system-operators-refinery-operators-and-gaugers/record.json"
+    },
+    "51-8099.01": {
+      "path": "evidence/onet-31.0/occupations/51-8099.01.json",
+      "record_path": "occupations/biofuels-processing-technicians/record.json"
+    },
+    "51-9011.00": {
+      "path": "evidence/onet-31.0/occupations/51-9011.00.json",
+      "record_path": "occupations/chemical-equipment-operators-and-tenders/record.json"
+    },
+    "51-9012.00": {
+      "path": "evidence/onet-31.0/occupations/51-9012.00.json",
+      "record_path": "occupations/separating-filtering-clarifying-precipitating-and-still-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9021.00": {
+      "path": "evidence/onet-31.0/occupations/51-9021.00.json",
+      "record_path": "occupations/crushing-grinding-and-polishing-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9022.00": {
+      "path": "evidence/onet-31.0/occupations/51-9022.00.json",
+      "record_path": "occupations/grinding-and-polishing-workers-hand/record.json"
+    },
+    "51-9023.00": {
+      "path": "evidence/onet-31.0/occupations/51-9023.00.json",
+      "record_path": "occupations/mixing-and-blending-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9031.00": {
+      "path": "evidence/onet-31.0/occupations/51-9031.00.json",
+      "record_path": "occupations/cutters-and-trimmers-hand/record.json"
+    },
+    "51-9032.00": {
+      "path": "evidence/onet-31.0/occupations/51-9032.00.json",
+      "record_path": "occupations/cutting-and-slicing-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9041.00": {
+      "path": "evidence/onet-31.0/occupations/51-9041.00.json",
+      "record_path": "occupations/extruding-forming-pressing-and-compacting-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9051.00": {
+      "path": "evidence/onet-31.0/occupations/51-9051.00.json",
+      "record_path": "occupations/furnace-kiln-oven-drier-and-kettle-operators-and-tenders/record.json"
+    },
+    "51-9061.00": {
+      "path": "evidence/onet-31.0/occupations/51-9061.00.json",
+      "record_path": "occupations/inspectors-testers-sorters-samplers-and-weighers/record.json"
+    },
+    "51-9071.00": {
+      "path": "evidence/onet-31.0/occupations/51-9071.00.json",
+      "record_path": "occupations/jewelers-and-precious-stone-and-metal-workers/record.json"
+    },
+    "51-9071.06": {
+      "path": "evidence/onet-31.0/occupations/51-9071.06.json",
+      "record_path": "occupations/gem-and-diamond-workers/record.json"
+    },
+    "51-9081.00": {
+      "path": "evidence/onet-31.0/occupations/51-9081.00.json",
+      "record_path": "occupations/dental-laboratory-technicians/record.json"
+    },
+    "51-9082.00": {
+      "path": "evidence/onet-31.0/occupations/51-9082.00.json",
+      "record_path": "occupations/medical-appliance-technicians/record.json"
+    },
+    "51-9083.00": {
+      "path": "evidence/onet-31.0/occupations/51-9083.00.json",
+      "record_path": "occupations/ophthalmic-laboratory-technicians/record.json"
+    },
+    "51-9111.00": {
+      "path": "evidence/onet-31.0/occupations/51-9111.00.json",
+      "record_path": "occupations/packaging-and-filling-machine-operators-and-tenders/record.json"
+    },
+    "51-9123.00": {
+      "path": "evidence/onet-31.0/occupations/51-9123.00.json",
+      "record_path": "occupations/painting-coating-and-decorating-workers/record.json"
+    },
+    "51-9124.00": {
+      "path": "evidence/onet-31.0/occupations/51-9124.00.json",
+      "record_path": "occupations/coating-painting-and-spraying-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9141.00": {
+      "path": "evidence/onet-31.0/occupations/51-9141.00.json",
+      "record_path": "occupations/semiconductor-processing-technicians/record.json"
+    },
+    "51-9151.00": {
+      "path": "evidence/onet-31.0/occupations/51-9151.00.json",
+      "record_path": "occupations/photographic-process-workers-and-processing-machine-operators/record.json"
+    },
+    "51-9161.00": {
+      "path": "evidence/onet-31.0/occupations/51-9161.00.json",
+      "record_path": "occupations/computer-numerically-controlled-tool-operators/record.json"
+    },
+    "51-9162.00": {
+      "path": "evidence/onet-31.0/occupations/51-9162.00.json",
+      "record_path": "occupations/computer-numerically-controlled-tool-programmers/record.json"
+    },
+    "51-9191.00": {
+      "path": "evidence/onet-31.0/occupations/51-9191.00.json",
+      "record_path": "occupations/adhesive-bonding-machine-operators-and-tenders/record.json"
+    },
+    "51-9192.00": {
+      "path": "evidence/onet-31.0/occupations/51-9192.00.json",
+      "record_path": "occupations/cleaning-washing-and-metal-pickling-equipment-operators-and-tenders/record.json"
+    },
+    "51-9193.00": {
+      "path": "evidence/onet-31.0/occupations/51-9193.00.json",
+      "record_path": "occupations/cooling-and-freezing-equipment-operators-and-tenders/record.json"
+    },
+    "51-9194.00": {
+      "path": "evidence/onet-31.0/occupations/51-9194.00.json",
+      "record_path": "occupations/etchers-and-engravers/record.json"
+    },
+    "51-9195.00": {
+      "path": "evidence/onet-31.0/occupations/51-9195.00.json",
+      "record_path": "occupations/molders-shapers-and-casters-except-metal-and-plastic/record.json"
+    },
+    "51-9195.03": {
+      "path": "evidence/onet-31.0/occupations/51-9195.03.json",
+      "record_path": "occupations/stone-cutters-and-carvers-manufacturing/record.json"
+    },
+    "51-9195.04": {
+      "path": "evidence/onet-31.0/occupations/51-9195.04.json",
+      "record_path": "occupations/glass-blowers-molders-benders-and-finishers/record.json"
+    },
+    "51-9195.05": {
+      "path": "evidence/onet-31.0/occupations/51-9195.05.json",
+      "record_path": "occupations/potters-manufacturing/record.json"
+    },
+    "51-9196.00": {
+      "path": "evidence/onet-31.0/occupations/51-9196.00.json",
+      "record_path": "occupations/paper-goods-machine-setters-operators-and-tenders/record.json"
+    },
+    "51-9197.00": {
+      "path": "evidence/onet-31.0/occupations/51-9197.00.json",
+      "record_path": "occupations/tire-builders/record.json"
+    },
+    "51-9198.00": {
+      "path": "evidence/onet-31.0/occupations/51-9198.00.json",
+      "record_path": "occupations/helpers-production-workers/record.json"
+    },
+    "53-1041.00": {
+      "path": "evidence/onet-31.0/occupations/53-1041.00.json",
+      "record_path": "occupations/aircraft-cargo-handling-supervisors/record.json"
+    },
+    "53-1042.00": {
+      "path": "evidence/onet-31.0/occupations/53-1042.00.json",
+      "record_path": "occupations/first-line-supervisors-of-helpers-laborers-and-material-movers-hand/record.json"
+    },
+    "53-1042.01": {
+      "path": "evidence/onet-31.0/occupations/53-1042.01.json",
+      "record_path": "occupations/recycling-coordinators/record.json"
+    },
+    "53-1043.00": {
+      "path": "evidence/onet-31.0/occupations/53-1043.00.json",
+      "record_path": "occupations/first-line-supervisors-of-material-moving-machine-and-vehicle-operators/record.json"
+    },
+    "53-1044.00": {
+      "path": "evidence/onet-31.0/occupations/53-1044.00.json",
+      "record_path": "occupations/first-line-supervisors-of-passenger-attendants/record.json"
+    },
+    "53-2011.00": {
+      "path": "evidence/onet-31.0/occupations/53-2011.00.json",
+      "record_path": "occupations/airline-pilots-copilots-and-flight-engineers/record.json"
+    },
+    "53-2012.00": {
+      "path": "evidence/onet-31.0/occupations/53-2012.00.json",
+      "record_path": "occupations/commercial-pilots/record.json"
+    },
+    "53-2021.00": {
+      "path": "evidence/onet-31.0/occupations/53-2021.00.json",
+      "record_path": "occupations/air-traffic-controllers/record.json"
+    },
+    "53-2022.00": {
+      "path": "evidence/onet-31.0/occupations/53-2022.00.json",
+      "record_path": "occupations/airfield-operations-specialists/record.json"
+    },
+    "53-2031.00": {
+      "path": "evidence/onet-31.0/occupations/53-2031.00.json",
+      "record_path": "occupations/flight-attendants/record.json"
+    },
+    "53-3011.00": {
+      "path": "evidence/onet-31.0/occupations/53-3011.00.json",
+      "record_path": "occupations/ambulance-drivers-and-attendants-except-emergency-medical-technicians/record.json"
+    },
+    "53-3031.00": {
+      "path": "evidence/onet-31.0/occupations/53-3031.00.json",
+      "record_path": "occupations/driver-sales-workers/record.json"
+    },
+    "53-3032.00": {
+      "path": "evidence/onet-31.0/occupations/53-3032.00.json",
+      "record_path": "occupations/heavy-and-tractor-trailer-truck-drivers/record.json"
+    },
+    "53-3033.00": {
+      "path": "evidence/onet-31.0/occupations/53-3033.00.json",
+      "record_path": "occupations/light-truck-drivers/record.json"
+    },
+    "53-3051.00": {
+      "path": "evidence/onet-31.0/occupations/53-3051.00.json",
+      "record_path": "occupations/bus-drivers-school/record.json"
+    },
+    "53-3052.00": {
+      "path": "evidence/onet-31.0/occupations/53-3052.00.json",
+      "record_path": "occupations/bus-drivers-transit-and-intercity/record.json"
+    },
+    "53-3053.00": {
+      "path": "evidence/onet-31.0/occupations/53-3053.00.json",
+      "record_path": "occupations/shuttle-drivers-and-chauffeurs/record.json"
+    },
+    "53-3054.00": {
+      "path": "evidence/onet-31.0/occupations/53-3054.00.json",
+      "record_path": "occupations/taxi-drivers/record.json"
+    },
+    "53-4011.00": {
+      "path": "evidence/onet-31.0/occupations/53-4011.00.json",
+      "record_path": "occupations/locomotive-engineers/record.json"
+    },
+    "53-4013.00": {
+      "path": "evidence/onet-31.0/occupations/53-4013.00.json",
+      "record_path": "occupations/rail-yard-engineers-dinkey-operators-and-hostlers/record.json"
+    },
+    "53-4022.00": {
+      "path": "evidence/onet-31.0/occupations/53-4022.00.json",
+      "record_path": "occupations/railroad-brake-signal-and-switch-operators-and-locomotive-firers/record.json"
+    },
+    "53-4031.00": {
+      "path": "evidence/onet-31.0/occupations/53-4031.00.json",
+      "record_path": "occupations/railroad-conductors-and-yardmasters/record.json"
+    },
+    "53-4041.00": {
+      "path": "evidence/onet-31.0/occupations/53-4041.00.json",
+      "record_path": "occupations/subway-and-streetcar-operators/record.json"
+    },
+    "53-5011.00": {
+      "path": "evidence/onet-31.0/occupations/53-5011.00.json",
+      "record_path": "occupations/sailors-and-marine-oilers/record.json"
+    },
+    "53-5021.00": {
+      "path": "evidence/onet-31.0/occupations/53-5021.00.json",
+      "record_path": "occupations/captains-mates-and-pilots-of-water-vessels/record.json"
+    },
+    "53-5022.00": {
+      "path": "evidence/onet-31.0/occupations/53-5022.00.json",
+      "record_path": "occupations/motorboat-operators/record.json"
+    },
+    "53-5031.00": {
+      "path": "evidence/onet-31.0/occupations/53-5031.00.json",
+      "record_path": "occupations/ship-engineers/record.json"
+    },
+    "53-6011.00": {
+      "path": "evidence/onet-31.0/occupations/53-6011.00.json",
+      "record_path": "occupations/bridge-and-lock-tenders/record.json"
+    },
+    "53-6021.00": {
+      "path": "evidence/onet-31.0/occupations/53-6021.00.json",
+      "record_path": "occupations/parking-attendants/record.json"
+    },
+    "53-6031.00": {
+      "path": "evidence/onet-31.0/occupations/53-6031.00.json",
+      "record_path": "occupations/automotive-and-watercraft-service-attendants/record.json"
+    },
+    "53-6032.00": {
+      "path": "evidence/onet-31.0/occupations/53-6032.00.json",
+      "record_path": "occupations/aircraft-service-attendants/record.json"
+    },
+    "53-6041.00": {
+      "path": "evidence/onet-31.0/occupations/53-6041.00.json",
+      "record_path": "occupations/traffic-technicians/record.json"
+    },
+    "53-6051.00": {
+      "path": "evidence/onet-31.0/occupations/53-6051.00.json",
+      "record_path": "occupations/transportation-inspectors/record.json"
+    },
+    "53-6051.01": {
+      "path": "evidence/onet-31.0/occupations/53-6051.01.json",
+      "record_path": "occupations/aviation-inspectors/record.json"
+    },
+    "53-6051.07": {
+      "path": "evidence/onet-31.0/occupations/53-6051.07.json",
+      "record_path": "occupations/transportation-vehicle-equipment-and-systems-inspectors-except-aviation/record.json"
+    },
+    "53-6061.00": {
+      "path": "evidence/onet-31.0/occupations/53-6061.00.json",
+      "record_path": "occupations/passenger-attendants/record.json"
+    },
+    "53-7011.00": {
+      "path": "evidence/onet-31.0/occupations/53-7011.00.json",
+      "record_path": "occupations/conveyor-operators-and-tenders/record.json"
+    },
+    "53-7021.00": {
+      "path": "evidence/onet-31.0/occupations/53-7021.00.json",
+      "record_path": "occupations/crane-and-tower-operators/record.json"
+    },
+    "53-7031.00": {
+      "path": "evidence/onet-31.0/occupations/53-7031.00.json",
+      "record_path": "occupations/dredge-operators/record.json"
+    },
+    "53-7041.00": {
+      "path": "evidence/onet-31.0/occupations/53-7041.00.json",
+      "record_path": "occupations/hoist-and-winch-operators/record.json"
+    },
+    "53-7051.00": {
+      "path": "evidence/onet-31.0/occupations/53-7051.00.json",
+      "record_path": "occupations/industrial-truck-and-tractor-operators/record.json"
+    },
+    "53-7061.00": {
+      "path": "evidence/onet-31.0/occupations/53-7061.00.json",
+      "record_path": "occupations/cleaners-of-vehicles-and-equipment/record.json"
+    },
+    "53-7062.00": {
+      "path": "evidence/onet-31.0/occupations/53-7062.00.json",
+      "record_path": "occupations/laborers-and-freight-stock-and-material-movers-hand/record.json"
+    },
+    "53-7062.04": {
+      "path": "evidence/onet-31.0/occupations/53-7062.04.json",
+      "record_path": "occupations/recycling-and-reclamation-workers/record.json"
+    },
+    "53-7063.00": {
+      "path": "evidence/onet-31.0/occupations/53-7063.00.json",
+      "record_path": "occupations/machine-feeders-and-offbearers/record.json"
+    },
+    "53-7064.00": {
+      "path": "evidence/onet-31.0/occupations/53-7064.00.json",
+      "record_path": "occupations/packers-and-packagers-hand/record.json"
+    },
+    "53-7065.00": {
+      "path": "evidence/onet-31.0/occupations/53-7065.00.json",
+      "record_path": "occupations/stockers-and-order-fillers/record.json"
+    },
+    "53-7071.00": {
+      "path": "evidence/onet-31.0/occupations/53-7071.00.json",
+      "record_path": "occupations/gas-compressor-and-gas-pumping-station-operators/record.json"
+    },
+    "53-7072.00": {
+      "path": "evidence/onet-31.0/occupations/53-7072.00.json",
+      "record_path": "occupations/pump-operators-except-wellhead-pumpers/record.json"
+    },
+    "53-7073.00": {
+      "path": "evidence/onet-31.0/occupations/53-7073.00.json",
+      "record_path": "occupations/wellhead-pumpers/record.json"
+    },
+    "53-7081.00": {
+      "path": "evidence/onet-31.0/occupations/53-7081.00.json",
+      "record_path": "occupations/refuse-and-recyclable-material-collectors/record.json"
+    },
+    "53-7121.00": {
+      "path": "evidence/onet-31.0/occupations/53-7121.00.json",
+      "record_path": "occupations/tank-car-truck-and-ship-loaders/record.json"
+    }
+  }
+}

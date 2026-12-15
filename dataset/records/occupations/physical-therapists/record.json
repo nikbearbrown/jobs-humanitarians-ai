@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan, prepare, or carry out individually designed programs of physical treatment to maintain, improve, or restore physical functioning, alleviate pain, or prevent physical dysfunction in patients.",
+        "Perform and document an initial exam, evaluating data to identify problems and determine a diagnosis prior to intervention.",
+        "Record prognosis, treatment, response, and progress in patient's chart or enter information into computer.",
+        "Instruct patient and family in treatment procedures to be continued at home.",
+        "Evaluate effects of treatment at various stages and adjust treatments to achieve maximum benefit.",
+        "Confer with the patient, medical practitioners, or appropriate others to plan, implement, or assess the intervention program.",
+        "Administer manual exercises, massage, or traction to help relieve pain, increase patient strength, or decrease or prevent deformity or crippling.",
+        "Obtain patients' informed consent to proposed interventions.",
+        "Test and measure patient's strength, motor development and function, sensory perception, functional capacity, or respiratory or circulatory efficiency and record data.",
+        "Direct, supervise, assess, and communicate with supportive personnel.",
+        "Review physician's referral and patient's medical records to help determine diagnosis and physical therapy treatment required.",
+        "Identify and document goals, anticipated progress, and plans for reevaluation.",
+        "Provide information to the patient about the proposed intervention, its material risks and expected benefits, and any reasonable alternatives.",
+        "Provide educational information about physical therapy or physical therapists, injury prevention, ergonomics, or ways to promote health.",
+        "Inform patients and refer to appropriate practitioners when diagnosis reveals findings outside physical therapy.",
+        "Discharge patient from physical therapy when goals or projected outcomes have been attained and provide for appropriate follow-up care or referrals.",
+        "Administer treatment involving application of physical agents, using equipment, moist packs, ultraviolet or infrared lamps, or ultrasound machines.",
+        "Refer clients to community resources or services.",
+        "Construct, maintain, or repair medical supportive devices.",
+        "Evaluate, fit, or adjust prosthetic or orthotic devices or recommend modification to orthotist.",
+        "Teach physical therapy students or those in other health professions.",
+        "Conduct or support research and apply research findings to practice.",
+        "Participate in community or community agency activities or help to formulate public policy.",
+        "Direct group rehabilitation activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1123.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1123.00",
+        "locator": "evidence/onet-31.0/occupations/29-1123.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1123.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

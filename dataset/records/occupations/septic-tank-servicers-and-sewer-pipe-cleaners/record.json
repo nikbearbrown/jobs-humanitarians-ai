@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Communicate with supervisors and other workers, using equipment such as wireless phones, pagers, or radio telephones.",
+        "Drive trucks to transport crews, materials, and equipment.",
+        "Inspect manholes to locate sewer line stoppages.",
+        "Operate sewer cleaning equipment, including power rodders, high-velocity water jets, sewer flushers, bucket machines, wayne balls, and vac-alls.",
+        "Prepare and keep records of actions taken, including maintenance and repair work.",
+        "Clean and repair septic tanks, sewer lines, or related structures such as manholes, culverts, and catch basins.",
+        "Measure excavation sites, using plumbers' snakes, tapelines, or lengths of cutting heads within sewers, and mark areas for digging.",
+        "Service, adjust, and make minor repairs to equipment, machines, and attachments.",
+        "Locate problems, using specially designed equipment, and mark where digging must occur to reach damaged tanks or pipes.",
+        "Dig out sewer lines manually, using shovels.",
+        "Clean and disinfect domestic basements and other areas flooded by sewer stoppages.",
+        "Withdraw cables from pipes and examine them for evidence of mud, roots, grease, and other deposits indicating broken or clogged sewer lines.",
+        "Ensure that repaired sewer line joints are tightly sealed before backfilling begins.",
+        "Rotate cleaning rods manually, using turning pins.",
+        "Install rotary knives on flexible cables mounted on machine reels, according to the diameters of pipes to be cleaned.",
+        "Start machines to feed revolving cables or rods into openings, stopping machines and changing knives to conform to pipe sizes.",
+        "Update sewer maps and manhole charts.",
+        "Cover repaired pipes with dirt, and pack backfilled excavations, using air and gasoline tampers.",
+        "Cut damaged sections of pipe with cutters, remove broken sections from ditches, and replace pipe sections, using pipe sleeves.",
+        "Requisition or order tools and equipment.",
+        "Break asphalt and other pavement so that pipes can be accessed, using airhammers, picks, and shovels.",
+        "Tap mainline sewers to install sewer saddles."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4071.00",
+        "locator": "evidence/onet-31.0/occupations/47-4071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

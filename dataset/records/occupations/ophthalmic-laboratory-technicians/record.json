@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Mount and secure lens blanks or optical lenses in holding tools or chucks of cutting, polishing, grinding, or coating machines.",
+        "Inspect lens blanks to detect flaws, verify smoothness of surface, and ensure thickness of coating on lenses.",
+        "Set up machines to polish, bevel, edge, or grind lenses, flats, blanks, or other precision optical elements.",
+        "Inspect, weigh, and measure mounted or unmounted lenses after completion to verify alignment and conformance to specifications, using precision instruments.",
+        "Shape lenses appropriately so that they can be inserted into frames.",
+        "Clean finished lenses and eyeglasses, using cloths and solvents.",
+        "Mount, secure, and align finished lenses in frames or optical assemblies, using precision hand tools.",
+        "Examine prescriptions, work orders, or broken or used eyeglasses to determine specifications for lenses, contact lenses, or other optical elements.",
+        "Adjust lenses and frames to correct alignment.",
+        "Select lens blanks, molds, tools, and polishing or grinding wheels, according to production specifications.",
+        "Position and adjust cutting tools to specified curvature, dimensions, and depth of cut.",
+        "Assemble eyeglass frames and attach shields, nose pads, and temple pieces, using pliers, screwdrivers, and drills.",
+        "Set dials and start machines to polish lenses or hold lenses against rotating wheels to polish them manually.",
+        "Repair broken parts, using precision hand tools and soldering irons.",
+        "Immerse eyeglass frames in solutions to harden, soften, or dye frames.",
+        "Lay out lenses and trace lens outlines on glass, using templates.",
+        "Control equipment that coats lenses to alter their reflective qualities.",
+        "Remove lenses from molds and separate lenses in containers for further processing or storage."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9083.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.4% selected “High School Diploma or the equivalent (such as a GED)” (n=32, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-9083.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9083.00",
+        "locator": "evidence/onet-31.0/occupations/51-9083.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9083.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

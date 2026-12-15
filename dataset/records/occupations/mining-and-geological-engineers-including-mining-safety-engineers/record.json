@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare technical reports for use by mining, engineering, and management personnel.",
+        "Inspect mining areas for unsafe structures, equipment, and working conditions.",
+        "Select or develop mineral location, extraction, and production methods, based on factors such as safety, cost, and deposit characteristics.",
+        "Select locations and plan underground or surface mining operations, specifying processes, labor usage, and equipment that will result in safe, economical, and environmentally sound extraction of minerals and ores.",
+        "Prepare schedules, reports, and estimates of the costs involved in developing and operating mines.",
+        "Monitor mine production rates to assess operational effectiveness.",
+        "Supervise, train, and evaluate technicians, technologists, survey personnel, engineers, scientists or other mine personnel.",
+        "Examine maps, deposits, drilling locations, or mines to determine the location, size, accessibility, contents, value, and potential profitability of mineral, oil, and gas deposits.",
+        "Design, implement, and monitor the development of mines, facilities, systems, or equipment.",
+        "Test air to detect toxic gases and recommend measures to remove them, such as installation of ventilation shafts.",
+        "Implement and coordinate mine safety programs, including the design and maintenance of protective and rescue equipment and safety devices.",
+        "Devise solutions to problems of land reclamation and water and air pollution, such as methods of storing excavated soil and returning exhausted mine sites to natural states.",
+        "Lay out, direct, and supervise mine construction operations, such as the construction of shafts and tunnels.",
+        "Design, develop, and implement computer applications for use in mining operations such as mine design, modeling, or mapping or for monitoring mine conditions.",
+        "Select or devise materials-handling methods and equipment to transport ore, waste materials, and mineral products efficiently and economically.",
+        "Evaluate data to develop new mining products, equipment, or processes.",
+        "Design mining and mineral treatment equipment and machinery in collaboration with other engineering specialists.",
+        "Conduct or direct mining experiments to test or prove research findings."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 79.05% selected “Bachelor's Degree” (n=20, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2151.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2151.00",
+        "locator": "evidence/onet-31.0/occupations/17-2151.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2151.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

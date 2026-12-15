@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Create debt management plans, spending plans, or budgets to assist clients to meet financial goals.",
+        "Assess clients' overall financial situations by reviewing income, assets, debts, expenses, credit reports, or other financial information.",
+        "Calculate clients' available monthly income to meet debt obligations.",
+        "Recommend strategies for clients to meet their financial goals, such as borrowing money through loans or loan programs, declaring bankruptcy, making budget adjustments, or enrolling in debt management plans.",
+        "Advise clients or respond to inquiries about financial matters in person or via phone, email, Web site, or Internet chat.",
+        "Explain general financial topics to clients, such as credit report ratings, bankruptcy laws, consumer protection laws, wage attachments, or collection actions.",
+        "Interview clients by telephone or in person to gather financial information.",
+        "Maintain or update records of client account activity, including financial transactions, counseling session notes, correspondence, document images, or client inquiries.",
+        "Estimate time for debt repayment, given amount of debt, interest rates, and available funds.",
+        "Prioritize client debt repayment to avoid dire consequences, such as bankruptcy or foreclosure or to reduce overall costs, such as by paying high-interest or short-term loans first.",
+        "Recommend educational materials or resources to clients on matters, such as financial planning, budgeting, or credit.",
+        "Review changes to financial, family, or employment situations to determine whether changes to existing debt management plans, spending plans, or budgets are needed.",
+        "Prepare written documents to establish contracts with or communicate financial recommendations to clients.",
+        "Explain services or policies to clients, such as debt management program rules, advantages and disadvantages of using services, or creditor concession policies.",
+        "Teach courses or seminars on topics, such as budgeting, management of personal finances, or financial literacy.",
+        "Advise clients on housing matters, such as housing rental, homeownership, mortgage delinquency, or foreclosure prevention.",
+        "Refer clients to social service or community resources for needs beyond those of credit or debt counseling.",
+        "Explain loan information to clients, such as available loan types, eligibility requirements, or loan restrictions.",
+        "Create action plans to assist clients in obtaining permanent housing via rent or mortgage programs.",
+        "Negotiate with creditors on behalf of clients to arrange for payment adjustments, interest rate reductions, time extensions, or payment plans.",
+        "Conduct research to help clients avoid repossessions or foreclosures or remove levies or wage garnishments.",
+        "Disburse funds from client accounts to creditors.",
+        "Investigate missing checks, payment histories, held funds, returned checks, or other related issues to resolve client or creditor problems."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2071.00",
+        "locator": "evidence/onet-31.0/occupations/13-2071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

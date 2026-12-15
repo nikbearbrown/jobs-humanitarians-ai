@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and review operational reports and schedules to ensure accuracy and efficiency.",
+        "Set goals and deadlines for the department.",
+        "Acquire, distribute and store supplies.",
+        "Analyze internal processes and recommend and implement procedural or policy changes to improve operations, such as supply changes or the disposal of records.",
+        "Conduct classes to teach procedures to staff.",
+        "Plan, administer, and control budgets for contracts, equipment, and supplies.",
+        "Hire and terminate clerical and administrative personnel.",
+        "Direct or coordinate the supportive services department of a business, agency, or organization.",
+        "Communicate with and provide guidance for external vendors and service providers to ensure the organization, department, or work unit's business needs are met.",
+        "Develop operational standards and procedures for the work unit or department.",
+        "Establish work procedures or schedules to organize the daily work of administrative staff.",
+        "Learn to operate new office technologies as they are developed and implemented.",
+        "Manage paper or electronic filing systems by recording information, updating paperwork, or maintaining documents, such as attendance records or correspondence.",
+        "Meet with other departmental leaders to establish organizational goals, strategic plans, and objectives, as well as make decisions about personnel, resources, and space or equipment needs.",
+        "Oversee payroll functions, such as maintaining timekeeping information and processing and submitting payroll.",
+        "Read through contracts, regulations, and procedural guidelines to ensure comprehension and compliance.",
+        "Represent work unit at meetings or conferences and serve as liaison for requests or complaints.",
+        "Supervise administrative staff and provide training and orientation to new staff."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-3012.00",
+        "locator": "evidence/onet-31.0/occupations/11-3012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

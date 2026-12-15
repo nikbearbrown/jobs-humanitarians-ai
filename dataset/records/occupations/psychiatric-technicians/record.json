@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide nursing, psychiatric, or personal care to patients with cognitive, intellectual, or developmental disabilities.",
+        "Encourage patients to develop work skills and to participate in social, recreational, or other therapeutic activities that enhance interpersonal skills or develop social relationships.",
+        "Restrain violent, potentially violent, or suicidal patients by verbal or physical means as required.",
+        "Lead prescribed individual or group therapy sessions as part of specific therapeutic procedures.",
+        "Monitor patients' physical and emotional well-being and report unusual behavior or physical ailments to medical staff.",
+        "Take and record measures of patients' physical condition, using devices such as thermometers or blood pressure gauges.",
+        "Observe and influence patients' behavior, communicating and interacting with them and teaching, counseling, or befriending them.",
+        "Aid patients in performing tasks, such as bathing or keeping beds, clothing, or living areas clean.",
+        "Collaborate with or assist doctors, psychologists, or rehabilitation therapists in working with patients with cognitive, intellectual, or developmental disabilities to treat, rehabilitate, and return patients to the community.",
+        "Develop or teach strategies to promote client wellness and independence.",
+        "Train or instruct new employees on procedures to follow with psychiatric patients.",
+        "Escort patients to medical appointments.",
+        "Administer oral medications or hypodermic injections, following physician's prescriptions and hospital procedures.",
+        "Issue medications from dispensary and maintain records in accordance with specified procedures.",
+        "Interview new patients to complete admission forms, to assess their mental health status, or to obtain their mental health and treatment history.",
+        "Contact patients' relatives to arrange family conferences."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2053.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2053.00",
+        "locator": "evidence/onet-31.0/occupations/29-2053.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2053.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

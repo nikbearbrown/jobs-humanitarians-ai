@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Instruct children in safe behavior, such as seeking adult assistance when crossing the street and avoiding contact with unsafe objects.",
+        "Remove hazards and develop appropriate boundaries and rules to create a safe environment for children.",
+        "Perform first aid or cardiopulmonary resuscitation (CPR) when required.",
+        "Instruct and assist children in the development of health and personal habits, such as eating, resting, and toilet behavior.",
+        "Regulate children's rest periods and nap schedules.",
+        "Teach and perform age-appropriate activities, such as lap play, reading, and arts and crafts, to encourage intellectual development of children.",
+        "Help prepare and serve nutritionally balanced meals and snacks for children.",
+        "Model appropriate social behaviors and encourage concern for others to cultivate development of interpersonal relationships and communication skills.",
+        "Organize and conduct age-appropriate recreational activities, such as games, arts and crafts, sports, walks, and play dates.",
+        "Assign appropriate chores and praise targeted behaviors to encourage development of self-control, self-confidence, and responsibility.",
+        "Observe children's behavior for irregularities, take temperature, transport children to doctor, or administer medications, as directed, to maintain children's health.",
+        "Work with parents to develop and implement discipline programs to promote desirable child behavior.",
+        "Perform housekeeping and cleaning duties related to children's care.",
+        "Meet regularly with parents to discuss children's activities and development.",
+        "Supervise and assist with homework.",
+        "Transport children to schools, social outings, and medical appointments.",
+        "Keep records of play, meal schedules, and bill payment.",
+        "Help develop or monitor family schedule.",
+        "Shop for groceries, clothing, and other items needed for children's care."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-9011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60% selected “High School Diploma or the equivalent (such as a GED)” (n=25, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 39-9011.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-9011.01",
+        "locator": "evidence/onet-31.0/occupations/39-9011.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-9011.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

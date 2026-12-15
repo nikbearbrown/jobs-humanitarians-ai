@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide advice on best practices and implementation for selection.",
+        "Develop and implement employee selection or placement programs.",
+        "Analyze data, using statistical methods and applications, to evaluate the outcomes and effectiveness of workplace programs.",
+        "Develop interview techniques, rating scales, and psychological tests used to assess skills, abilities, and interests for the purpose of employee selection, placement, or promotion.",
+        "Observe and interview workers to obtain information about the physical, mental, and educational requirements of jobs, as well as information about aspects such as job satisfaction.",
+        "Facilitate organizational development and change.",
+        "Analyze job requirements and content to establish criteria for classification, selection, training, and other related personnel functions.",
+        "Advise management concerning personnel, managerial, and marketing policies and practices and their potential effects on organizational effectiveness and efficiency.",
+        "Conduct presentations on research findings for clients or at research meetings.",
+        "Coach senior executives and managers on leadership and performance.",
+        "Conduct individual assessments, including interpreting measures and providing feedback for selection, placement, or promotion.",
+        "Train clients to administer human resources functions, including testing, selection, and performance management.",
+        "Assess employee performance.",
+        "Identify training and development needs.",
+        "Formulate and implement training programs, applying principles of learning and individual differences.",
+        "Study organizational effectiveness, productivity, and efficiency, including the nature of workplace supervision and leadership.",
+        "Provide expert testimony in employment lawsuits.",
+        "Conduct research studies of physical work environments, organizational structures, communication systems, group interactions, morale, or motivation to assess organizational functioning.",
+        "Develop new business by contacting potential clients, making sales presentations, and writing proposals.",
+        "Write reports on research findings and implications to contribute to general knowledge or to suggest potential changes in organizational functioning.",
+        "Write articles, white papers, or reports to share research findings and educate others.",
+        "Review research literature to remain current on psychological science issues.",
+        "Counsel workers about job and career-related issues.",
+        "Participate in mediation and dispute resolution.",
+        "Study consumers' reactions to new products and package designs, and to advertising efforts, using surveys and tests."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.69% selected “Master's Degree” (n=26, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-3032.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3032.00",
+        "locator": "evidence/onet-31.0/occupations/19-3032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

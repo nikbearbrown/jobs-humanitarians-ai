@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Control machinery to open and close canal locks and dams, railroad or highway drawbridges, or horizontally or vertically adjustable bridges.",
+        "Direct movements of vessels in locks or bridge areas, using signals, telecommunication equipment, or loudspeakers.",
+        "Observe position and progress of vessels to ensure best use of lock spaces or bridge opening spaces.",
+        "Record names, types, and destinations of vessels passing through bridge openings or locks, and numbers of trains or vehicles crossing bridges.",
+        "Observe approaching vessels to determine size and speed, and listen for whistle signals indicating desire to pass.",
+        "Move levers to activate traffic signals, navigation lights, and alarms.",
+        "Write and submit maintenance work requisitions.",
+        "Log data, such as water levels and weather conditions.",
+        "Prepare accident reports.",
+        "Perform maintenance duties, such as sweeping, painting, and yard work to keep facilities clean and in order.",
+        "Turn valves to increase or decrease water levels in locks.",
+        "Check that bridges are clear of vehicles and pedestrians prior to opening.",
+        "Stop automobile and pedestrian traffic on bridges, and lower automobile gates prior to moving bridges.",
+        "Raise drawbridges and observe passage of water traffic or lower drawbridges and raise automobile gates.",
+        "Maintain and guard stations in bridges to check waterways for boat traffic.",
+        "Clean and lubricate equipment, and make minor repairs and adjustments.",
+        "Inspect canal and bridge equipment, and areas, such as roadbeds, for damage or defects, reporting problems to supervisors as necessary.",
+        "Attach ropes or cable lines to bitts on lock decks or wharfs to secure vessels."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65% selected “High School Diploma or the equivalent (such as a GED)” (n=20, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-6011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-6011.00",
+        "locator": "evidence/onet-31.0/occupations/53-6011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-6011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

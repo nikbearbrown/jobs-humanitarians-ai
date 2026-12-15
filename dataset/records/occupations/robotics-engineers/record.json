@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Review or approve designs, calculations, or cost estimates.",
+        "Process or interpret signals or sensor data.",
+        "Debug robotics programs.",
+        "Build, configure, or test robots or robotic applications.",
+        "Create back-ups of robot programs or parameters.",
+        "Provide technical support for robotic systems.",
+        "Design end-of-arm tooling.",
+        "Design robotic systems, such as automatic vehicle control, autonomous vehicles, advanced displays, advanced sensing, robotic platforms, computer vision, or telematics systems.",
+        "Supervise technologists, technicians, or other engineers.",
+        "Design software to control robotic systems for applications, such as military defense or manufacturing.",
+        "Conduct research on robotic technology to create new robotic systems or system capabilities.",
+        "Investigate mechanical failures or unexpected maintenance problems.",
+        "Integrate robotics with peripherals, such as welders, controllers, or other equipment.",
+        "Evaluate robotic systems or prototypes.",
+        "Install, calibrate, operate, or maintain robots.",
+        "Conduct research into the feasibility, design, operation, or performance of robotic mechanisms, components, or systems, such as planetary rovers, multiple mobile robots, reconfigurable robots, or man-machine interactions.",
+        "Document robotic application development, maintenance, or changes.",
+        "Design automated robotic systems to increase production volume or precision in high-throughput operations, such as automated ribonucleic acid (RNA) analysis or sorting, moving, or stacking production materials.",
+        "Write algorithms or programming code for ad hoc robotic applications.",
+        "Make system device lists or event timing charts.",
+        "Design or program robotics systems for environmental clean-up applications to minimize human exposure to toxic or hazardous materials or to improve the quality or speed of clean-up operations.",
+        "Plan mobile robot paths and teach path plans to robots.",
+        "Design robotics applications for manufacturers of green products, such as wind turbines or solar panels, to increase production time, eliminate waste, or reduce costs.",
+        "Automate assays on laboratory robotics."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2199.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2199.08",
+        "locator": "evidence/onet-31.0/occupations/17-2199.08.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2199.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

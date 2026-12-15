@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate disc jockey controller and other equipment, such as microphones.",
+        "Communicate with clients or venue owners to determine event information, such as music preferences, scheduling, and anticipated attendance.",
+        "Adhere to schedules to keep events running on time.",
+        "Collect payments from customers.",
+        "Develop written contracts for bookings.",
+        "Assemble audio and video equipment.",
+        "Select and play music incorporating crowd preferences and mood.",
+        "Conduct sound checks to ensure equipment is working and appropriate for the venue.",
+        "Create tailored playlists by aligning music with event functions.",
+        "Listen to music before playing at events to ensure recordings are appropriate and meet quality standards.",
+        "Organize music libraries or playlists.",
+        "Create itemized invoices to record amounts due for services rendered.",
+        "Maintain up-to-date knowledge of music releases and trends.",
+        "Mix, cut, or sample recorded music using DJ controllers, CDJs, or DJ mixers.",
+        "Encourage guests to dance using group dances, competitions, or other party games.",
+        "Accept music requests from event guests.",
+        "Advertise services using media such as internet advertising and brochures.",
+        "Operate visual effects equipment, such as lights, fog machines, or lasers.",
+        "Lead party games, such as dance-offs or prize giveaways."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2091.00",
+        "locator": "evidence/onet-31.0/occupations/27-2091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

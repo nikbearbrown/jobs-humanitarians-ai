@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Duplicate digital evidence to use for data recovery and analysis procedures.",
+        "Preserve and maintain digital forensic evidence for analysis.",
+        "Adhere to legal policies and procedures related to handling digital media.",
+        "Write reports, sign affidavits, or give depositions for legal proceedings.",
+        "Perform forensic investigations of operating or file systems.",
+        "Create system images or capture network settings from information technology environments to preserve as evidence.",
+        "Maintain knowledge of laws, regulations, policies or other issuances pertaining to digital forensics or information privacy.",
+        "Write technical summaries to report findings.",
+        "Perform file signature analysis to verify files on storage media or discover potential hidden files.",
+        "Recover data or decrypt seized data.",
+        "Develop plans for investigating alleged computer crimes, violations, or suspicious activity.",
+        "Analyze log files or other digital information to identify the perpetrators of network intrusions.",
+        "Maintain cyber defense software or hardware to support responses to cyber incidents.",
+        "Perform web service network traffic analysis or waveform analysis to detect anomalies, such as unusual events or trends.",
+        "Develop policies or requirements for data collection, processing, or reporting.",
+        "Write cyber defense recommendations, reports, or white papers using research or experience.",
+        "Identify or develop reverse-engineering tools to improve system capabilities or detect vulnerabilities.",
+        "Conduct predictive or reactive analyses on security measures to support cyber security initiatives.",
+        "Write and execute scripts to automate tasks, such as parsing large data files.",
+        "Recommend cyber defense software or hardware to support responses to cyber incidents."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.06"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.06",
+        "locator": "evidence/onet-31.0/occupations/15-1299.06.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.06"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

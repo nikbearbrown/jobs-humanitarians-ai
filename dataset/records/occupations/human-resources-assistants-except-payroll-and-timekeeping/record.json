@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Process, verify, and maintain personnel related documentation, including staffing, recruitment, training, grievances, performance evaluations, classifications, and employee leaves of absence.",
+        "Record data for each employee, including such information as addresses, weekly earnings, absences, amount of sales or production, supervisory reports on performance, and dates of and reasons for terminations.",
+        "Explain company personnel policies, benefits, and procedures to employees or job applicants.",
+        "Provide assistance in administering employee benefit programs and worker's compensation plans.",
+        "Answer questions regarding examinations, eligibility, salaries, benefits, and other pertinent information.",
+        "Prepare and set up for new employee orientations.",
+        "Gather personnel records from other departments or employees.",
+        "Examine employee files to answer inquiries and provide information for personnel actions.",
+        "Search employee files to obtain information for authorized persons and organizations, such as credit bureaus and finance companies.",
+        "Compile and prepare reports and documents pertaining to personnel activities.",
+        "Interview job applicants to obtain and verify information used to screen and evaluate them.",
+        "Process and review employment applications to evaluate qualifications or eligibility of applicants.",
+        "Inform job applicants of their acceptance or rejection of employment.",
+        "Select applicants meeting specified job requirements and refer them to hiring personnel.",
+        "Arrange for advertising or posting of job vacancies and notify eligible workers of position availability.",
+        "Request information from law enforcement officials, previous employers, and other references to determine applicants' employment acceptability.",
+        "Administer and score applicant and employee aptitude, personality, and interest assessment instruments.",
+        "Prepare badges, passes, and identification cards, and perform other security-related duties.",
+        "Arrange for in-house and external training activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4161.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4161.00",
+        "locator": "evidence/onet-31.0/occupations/43-4161.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4161.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

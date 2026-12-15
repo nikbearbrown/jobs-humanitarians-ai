@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare insurance claim forms or related documents, and review them for completeness.",
+        "Calculate amount of claim.",
+        "Post or attach information to claim file.",
+        "Transmit claims for payment or further investigation.",
+        "Contact insured or other involved persons to obtain missing information.",
+        "Review insurance policy to determine coverage.",
+        "Process and record new insurance policies and claims.",
+        "Organize or work with detailed office or warehouse records, using computers to enter, access, search or retrieve data.",
+        "Provide customer service, such as limited instructions on proceeding with claims or referrals to auto repair facilities or local contractors.",
+        "Correspond with insured or agent to obtain information or to inform them of account status or changes.",
+        "Review and verify data, such as age, name, address, and principal sum and value of property, on insurance applications and policies.",
+        "Compare information from application to criteria for policy reinstatement, and approve reinstatement when criteria are met.",
+        "Examine letters from policyholders or agents, original insurance applications, and other company documents to determine if changes are needed and effects of changes.",
+        "Transcribe data to worksheets, and enter data into computer for use in preparing documents and adjusting accounts.",
+        "Notify insurance agent and accounting department of policy cancellation.",
+        "Pay small claims.",
+        "Process, prepare, and submit business or government forms, such as submitting applications for coverage to insurance carriers.",
+        "Collect initial premiums and issue receipts.",
+        "Interview clients and take their calls to provide customer service and obtain information on claims.",
+        "Obtain computer printout of policy cancellations, or retrieve cancellation cards from file.",
+        "Compose business correspondence for supervisors, managers, and professionals.",
+        "Calculate premiums, refunds, commissions, adjustments, or new reserve requirements, using insurance rate standards.",
+        "Enter insurance- and claims-related information into database systems.",
+        "Modify, update, or process existing policies and claims to reflect any change in beneficiary, amount of coverage, or type of insurance.",
+        "Organize or work with detailed office or warehouse records, maintaining files for each policyholder, including policies that are to be reinstated or cancelled."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.85% selected “High School Diploma or the equivalent (such as a GED)” (n=58, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 43-9041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-9041.00",
+        "locator": "evidence/onet-31.0/occupations/43-9041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

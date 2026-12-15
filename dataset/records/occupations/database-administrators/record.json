@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Modify existing databases and database management systems or direct programmers and analysts to make changes.",
+        "Plan, coordinate, and implement security measures to safeguard information in computer files against accidental or unauthorized damage, modification or disclosure.",
+        "Plan and install upgrades of database management system software to enhance database performance.",
+        "Specify users and user access levels for each segment of database.",
+        "Test changes to database applications or systems.",
+        "Test programs or databases, correct errors, and make necessary modifications.",
+        "Train users and answer questions.",
+        "Provide technical support to junior staff or clients.",
+        "Approve, schedule, plan, and supervise the installation and testing of new products and improvements to computer systems, such as the installation of new databases.",
+        "Develop standards and guidelines for the use and acquisition of software and to protect vulnerable information.",
+        "Write and code logical and physical database descriptions and specify identifiers of database to management system, or direct others in coding descriptions.",
+        "Develop data models describing data elements and how they are used, following procedures and using pen, template, or computer software.",
+        "Select and enter codes to monitor database performance and to create production databases.",
+        "Identify, evaluate and recommend hardware or software technologies to achieve desired database performance.",
+        "Review procedures in database management system manuals to make changes to database.",
+        "Identify and evaluate industry trends in database systems to serve as a source of information and advice for upper management.",
+        "Review workflow charts developed by programmer analyst to understand tasks computer will perform, such as updating records.",
+        "Revise company definition of data as defined in data dictionary."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1242.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 88.98% selected “Bachelor's Degree” (n=26, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-1242.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1242.00",
+        "locator": "evidence/onet-31.0/occupations/15-1242.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1242.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

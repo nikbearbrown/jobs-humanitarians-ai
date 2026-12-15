@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Press paper tape over joints to embed tape into sealing compound and to seal joints.",
+        "Spread and smooth cementing material over tape, using trowels or floating machines to blend joints with wall surfaces.",
+        "Spread sealing compound between boards or panels or over cracks, holes, nail heads, or screw heads, using trowels, broadknives, or spatulas.",
+        "Work on high ceilings, using scaffolding or other tools, such as stilts.",
+        "Seal joints between plasterboard or other wallboard to prepare wall surfaces for painting or papering.",
+        "Apply additional coats to fill in holes and make surfaces smooth.",
+        "Countersink nails or screws below surfaces of walls before applying sealing compounds, using hammers or screwdrivers.",
+        "Mix sealing compounds by hand or with portable electric mixers.",
+        "Sand or patch nicks or cracks in plasterboard or wallboard.",
+        "Select the correct sealing compound or tape.",
+        "Install metal molding at wall corners to secure wallboard.",
+        "Use mechanical applicators that spread compounds and embed tape in one operation.",
+        "Check adhesives to ensure that they will work and will remain durable.",
+        "Sand rough spots of dried cement between applications of compounds.",
+        "Remove extra compound after surfaces have been covered sufficiently.",
+        "Apply texturizing compounds or primers to walls or ceilings before final finishing, using trowels, brushes, rollers, or spray guns."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2082.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2082.00",
+        "locator": "evidence/onet-31.0/occupations/47-2082.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2082.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

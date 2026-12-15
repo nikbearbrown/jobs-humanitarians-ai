@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Replace defective parts of machine, or adjust clearances and alignment of moving parts.",
+        "Align machines or equipment, using hoists, jacks, hand tools, squares, rules, micrometers, lasers, or plumb bobs.",
+        "Insert shims, adjust tension on nuts and bolts, or position parts, using hand tools and measuring instruments, to set specified clearances between moving and stationary parts.",
+        "Signal crane operator to lower basic assembly units to bedplate, and align unit to centerline.",
+        "Conduct preventative maintenance and repair, and lubricate machines and equipment.",
+        "Assemble and install equipment, using hand tools and power tools.",
+        "Assemble machines, and bolt, weld, rivet, or otherwise fasten them to foundation or other structures, using hand tools and power tools.",
+        "Move machinery and equipment, using hoists, dollies, rollers, and trucks.",
+        "Level bedplate and establish centerline, using straightedge, levels, and transit.",
+        "Dismantle machines, using hammers, wrenches, crowbars, and other hand tools.",
+        "Bolt parts, such as side and deck plates, jaw plates, and journals, to basic assembly unit.",
+        "Lay out mounting holes, using measuring instruments, and drill holes with power drill.",
+        "Attach moving parts and subassemblies to basic assembly unit, using hand tools and power tools.",
+        "Weld, repair, and fabricate equipment or machinery.",
+        "Shrink-fit bushings, sleeves, rings, liners, gears, and wheels to specified items, using portable gas heating equipment.",
+        "Troubleshoot equipment, electrical components, hydraulics, or other mechanical systems.",
+        "Dismantle machinery and equipment for shipment to installation site, performing installation and maintenance work as part of team.",
+        "Connect power unit to machines or steam piping to equipment, and test unit to evaluate its mechanical operation.",
+        "Position steel beams to support bedplates of machines and equipment, using blueprints and schematic drawings to determine work procedures.",
+        "Fabricate and dismantle parts, equipment, and machines, using a cutting torch or other cutting equipment.",
+        "Construct foundation for machines, using hand tools and building materials such as wood, cement, and steel.",
+        "Operate engine lathe to grind, file, and turn machine parts to dimensional specifications.",
+        "Install robot and modify its program, using teach pendant."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9044.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9044.00",
+        "locator": "evidence/onet-31.0/occupations/49-9044.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9044.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

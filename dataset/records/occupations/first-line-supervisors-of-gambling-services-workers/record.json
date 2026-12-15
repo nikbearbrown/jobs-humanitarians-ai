@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor game operations to ensure that house rules are followed, that tribal, state, and federal regulations are adhered to, and that employees provide prompt and courteous service.",
+        "Observe gamblers' behavior for signs of cheating, such as marking, switching, or counting cards, and notify security staff of suspected cheating.",
+        "Perform paperwork required for monetary transactions.",
+        "Respond to and resolve patrons' complaints.",
+        "Greet customers and ask about the quality of service they are receiving.",
+        "Perform minor repairs or make adjustments to slot machines, resolving problems such as machine tilts and coin jams.",
+        "Maintain familiarity with the games at a facility and with strategies or tricks used by cheaters at such games.",
+        "Monitor payment of hand-delivered jackpots to ensure promptness.",
+        "Explain and interpret house rules, such as game rules or betting limits, for patrons.",
+        "Establish and maintain banks and table limits for each game.",
+        "Reset slot machines after payoffs.",
+        "Answer patrons' questions about gaming machine functions and payouts.",
+        "Record the specifics of malfunctioning machines and document malfunctions needing repair.",
+        "Monitor patrons for signs of compulsive gambling, offering assistance if necessary.",
+        "Supervise the distribution of complimentary meals, hotel rooms, discounts, or other items given to players, based on length of play and amount bet.",
+        "Report customer-related incidents occurring in gaming areas to supervisors.",
+        "Attach \"out of order\" signs to malfunctioning machines, and notify technicians when machines need to be repaired or removed.",
+        "Enforce safety rules, and report or remove safety hazards as well as guests who are underage, intoxicated, disruptive, or cheating.",
+        "Exchange currency for customers, converting currency into requested combinations of bills and coins.",
+        "Evaluate workers' performance and prepare written performance evaluations.",
+        "Monitor stations and games and move dealers from game to game to ensure adequate staffing.",
+        "Clean and maintain slot machines and surrounding areas.",
+        "Monitor functioning of slot machine coin dispensers and fill coin hoppers when necessary.",
+        "Record, issue receipts for, and pay off bets.",
+        "Determine how many gaming tables to open each day and schedule staff accordingly.",
+        "Direct workers compiling summary sheets for each race or event to record amounts wagered and amounts to be paid to winners.",
+        "Establish policies on types of gambling offered, odds, or extension of credit.",
+        "Review operational expenses, budget estimates, betting accounts, or collection reports for accuracy.",
+        "Interview and hire workers.",
+        "Train, supervise, schedule, and evaluate workers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-1013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-1013.00",
+        "locator": "evidence/onet-31.0/occupations/39-1013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-1013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

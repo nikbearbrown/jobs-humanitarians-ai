@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read blueprints, illustrations, or specifications to determine layouts, sequences of operations, or identities or relationships of parts.",
+        "Inspect or test installed units, parts, systems, or assemblies for fit, alignment, performance, defects, or compliance with standards, using measuring instruments or test equipment.",
+        "Assemble parts, fittings, or subassemblies on aircraft, using layout tools, hand tools, power tools, or fasteners, such as bolts, screws, rivets, or clamps.",
+        "Mark identifying information on tubing or cable assemblies, using etching devices, labels, rubber stamps, or other methods.",
+        "Adjust, repair, rework, or replace parts or assemblies to ensure proper operation.",
+        "Attach brackets, hinges, or clips to secure or support components or subassemblies, using bolts, screws, rivets, chemical bonding, or welding.",
+        "Assemble prefabricated parts to form subassemblies.",
+        "Clean aircraft structures, parts, or components, using aqueous, semi-aqueous, aliphatic hydrocarbon, or organic solvent cleaning products or techniques to reduce carbon or other harmful emissions.",
+        "Align, fit, assemble, connect, or install system components, using jigs, fixtures, measuring instruments, hand tools, or power tools.",
+        "Cut, trim, file, bend, or smooth parts to ensure proper fit and clearance.",
+        "Clean, oil, or coat system components, as necessary, before assembly or attachment.",
+        "Cut cables and tubing, using master templates, measuring instruments, and cable cutters or saws.",
+        "Set up or operate machines or systems to crimp, cut, bend, form, swage, flare, bead, burr, or straighten tubing, according to specifications.",
+        "Set, align, adjust, or synchronize aircraft armament or rigging or control system components to established tolerances or requirements, using sighting devices and hand tools.",
+        "Join structural assemblies, such as wings, tails, or fuselage.",
+        "Capture or segregate waste material, such as aluminum swarf, machine cutting fluid, or solvents, for recycling or environmentally responsible disposal.",
+        "Position and align subassemblies in jigs or fixtures, using measuring instruments and following blueprint lines and index points.",
+        "Layout and mark reference points and locations for installation of parts or components, using jigs, templates, or measuring and marking instruments.",
+        "Fit and fasten sheet metal coverings to surface areas or other sections of aircraft prior to welding or riveting.",
+        "Verify dimensions of cable assemblies or positions of fittings, using measuring instruments.",
+        "Fabricate parts needed for assembly or installation, using shop machinery or equipment.",
+        "Place and connect control cables to electronically controlled units, using hand tools, ring locks, cotter keys, threaded connectors, turnbuckles, or related devices.",
+        "Manually install structural assemblies or signal crane operators to position assemblies for joining.",
+        "Assemble prototypes or integrated-technology demonstrators of new or emerging environmental technologies for aircraft.",
+        "Install mechanical linkages and actuators, using tensiometers to verify tension of cables.",
+        "Swage fittings onto cables, using swaging machines."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.84% selected “High School Diploma or the equivalent (such as a GED)” (n=33, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-2011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-2011.00",
+        "locator": "evidence/onet-31.0/occupations/51-2011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

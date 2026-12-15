@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Officiate at sporting events, games, or competitions, to maintain standards of play and to ensure that game rules are observed.",
+        "Inspect game sites for compliance with regulations or safety requirements.",
+        "Resolve claims of rule infractions or complaints by participants and assess any necessary penalties, according to regulations.",
+        "Signal participants or other officials to make them aware of infractions or to otherwise regulate play or competition.",
+        "Teach and explain the rules and regulations governing a specific sport.",
+        "Inspect sporting equipment or examine participants to ensure compliance with event and safety regulations.",
+        "Report to regulating organizations regarding sporting activities, complaints made, and actions taken or needed, such as fines or other disciplinary actions.",
+        "Confer with other sporting officials, coaches, players, and facility managers to provide information, coordinate activities, and discuss problems.",
+        "Judge performances in sporting competitions to award points, impose scoring penalties, and determine results.",
+        "Verify scoring calculations before competition winners are announced.",
+        "Start races and competitions.",
+        "Compile scores and other athletic records.",
+        "Verify credentials of participants in sporting events, and make other qualifying determinations, such as starting order or handicap number.",
+        "Keep track of event times, including race times and elapsed time during game segments, starting or stopping play when necessary.",
+        "Direct participants to assigned areas, such as starting blocks or penalty areas.",
+        "Research and study players and teams to anticipate issues that might arise in future engagements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2023.00",
+        "locator": "evidence/onet-31.0/occupations/27-2023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

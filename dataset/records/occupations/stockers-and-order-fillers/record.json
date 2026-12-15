@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Take inventory or examine merchandise to identify items to be reordered or replenished.",
+        "Answer customers' questions about merchandise and advise customers on merchandise selection.",
+        "Receive and count stock items, and record data manually or on computer.",
+        "Receive, unload, open, unpack, or issue sales floor merchandise.",
+        "Stock shelves, racks, cases, bins, and tables with new or transferred merchandise.",
+        "Pack and unpack items to be stocked on shelves in stockrooms, warehouses, or storage yards.",
+        "Mark stock items, using identification tags, stamps, electric marking tools, or other labeling equipment.",
+        "Store items in an orderly and accessible manner in warehouses, tool rooms, supply rooms, or other areas.",
+        "Requisition merchandise from supplier, based on available space, merchandise on hand, customer demand, or advertised specials.",
+        "Compare merchandise invoices to items actually received to ensure that shipments are correct.",
+        "Obtain merchandise from bins or shelves.",
+        "Issue or distribute materials, products, parts, and supplies to customers or coworkers, based on information from incoming requisitions.",
+        "Read orders to ascertain catalog numbers, sizes, colors, and quantities of merchandise.",
+        "Recommend disposal of excess, defective, or obsolete stock.",
+        "Clean and maintain supplies, tools, equipment, and storage areas to ensure compliance with safety regulations.",
+        "Dispose of damaged or defective items, or return them to vendors.",
+        "Keep records on the use or damage of stock or stock-handling equipment.",
+        "Provide assistance or direction to other stockroom, warehouse, or storage yard workers.",
+        "Determine proper storage methods, identification, and stock location, based on turnover, environmental factors, and physical capabilities of facilities.",
+        "Examine and inspect stock items for wear or defects, reporting any damage to supervisors.",
+        "Clean display cases, shelves, and aisles.",
+        "Compute prices of items or groups of items.",
+        "Operate equipment such as forklifts.",
+        "Itemize and total customer merchandise selection at checkout counter, using cash register, and accept cash or charge card for purchases.",
+        "Transport packages to customers' vehicles.",
+        "Stamp, attach, or change price tags on merchandise, referring to price list.",
+        "Pack customer purchases in bags or cartons.",
+        "Design and set up advertising signs and displays of merchandise on shelves, counters, or tables to attract customers and promote sales.",
+        "Complete order receipts.",
+        "Keep records of out-going orders."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-7065.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-7065.00",
+        "locator": "evidence/onet-31.0/occupations/53-7065.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-7065.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

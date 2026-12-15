@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze monthly department budgeting and accounting reports to maintain expenditure controls.",
+        "Provide advice and technical assistance with cost analysis, fiscal allocation, and budget preparation.",
+        "Review operating budgets to analyze trends affecting budget needs.",
+        "Compile and analyze accounting records and other data to determine the financial resources required to implement a program.",
+        "Examine budget estimates for completeness, accuracy, and conformance with procedures and regulations.",
+        "Summarize budgets and submit recommendations for the approval or disapproval of funds requests.",
+        "Consult with managers to ensure that budget adjustments are made in accordance with program changes.",
+        "Direct the preparation of regular and special budget reports.",
+        "Interpret budget directives and establish policies for carrying out directives.",
+        "Perform cost-benefit analyses to compare operating programs, review financial requests, or explore alternative financing methods.",
+        "Match appropriations for specific programs with appropriations for broader programs, including items for emergency funds.",
+        "Seek new ways to improve efficiency and increase profits.",
+        "Testify before examining and fund-granting authorities, clarifying and promoting the proposed budgets."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +102,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 77.48% selected “Bachelor's Degree” (n=17, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-2031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2031.00",
+        "locator": "evidence/onet-31.0/occupations/13-2031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

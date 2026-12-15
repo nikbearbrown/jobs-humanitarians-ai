@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Measure clients' bridge and eye size, temple length, vertex distance, pupillary distance, and optical centers of eyes, using measuring devices.",
+        "Verify that finished lenses are ground to specifications.",
+        "Evaluate prescriptions in conjunction with clients' vocational and avocational visual requirements.",
+        "Recommend specific lenses, lens coatings, and frames to suit client needs.",
+        "Assist clients in selecting frames according to style and color, and ensure that frames are coordinated with facial and eye measurements and optical prescriptions.",
+        "Maintain records of customer prescriptions, work orders, and payments.",
+        "Heat, shape, or bend plastic or metal frames to adjust eyeglasses to fit clients, using pliers and hands.",
+        "Show customers how to insert, remove, and care for their contact lenses.",
+        "Determine clients' current lens prescriptions, when necessary, using lensometers or lens analyzers and clients' eyeglasses.",
+        "Prepare work orders and instructions for grinding lenses and fabricating eyeglasses.",
+        "Obtain a customer's previous record, or verify a prescription with the examining optometrist or ophthalmologist.",
+        "Sell goods such as contact lenses, spectacles, sunglasses, and goods related to eyes, in general.",
+        "Fabricate lenses to meet prescription specifications.",
+        "Perform administrative duties, such as tracking inventory and sales, submitting patient insurance information, and performing simple bookkeeping.",
+        "Assemble eyeglasses by cutting and edging lenses, and fitting the lenses into frames.",
+        "Instruct clients in how to wear and care for eyeglasses.",
+        "Supervise the training of student opticians.",
+        "Order and purchase frames and lenses.",
+        "Grind lens edges, or apply coatings to lenses.",
+        "Repair damaged frames.",
+        "Arrange and maintain displays of optical merchandise."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2081.00",
+        "locator": "evidence/onet-31.0/occupations/29-2081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

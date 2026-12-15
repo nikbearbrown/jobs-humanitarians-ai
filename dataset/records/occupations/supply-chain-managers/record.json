@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Determine appropriate equipment and staffing levels to load, unload, move, or store materials.",
+        "Manage activities related to strategic or tactical purchasing, material requirements planning, controlling inventory, warehousing, or receiving.",
+        "Select transportation routes to maximize economy by combining shipments or consolidating warehousing and distribution.",
+        "Define performance metrics for measurement, comparison, or evaluation of supply chain factors, such as product cost or quality.",
+        "Implement new or improved supply chain processes to improve efficiency or performance.",
+        "Develop procedures for coordination of supply chain management with other functional areas, such as sales, marketing, finance, production, or quality assurance.",
+        "Confer with supply chain planners to forecast demand or create supply plans that ensure availability of materials or products.",
+        "Analyze inventories to determine how to increase inventory turns, reduce waste, or optimize customer service.",
+        "Negotiate prices and terms with suppliers, vendors, or freight forwarders.",
+        "Analyze information about supplier performance or procurement program success.",
+        "Monitor suppliers' activities to assess performance in meeting quality or delivery requirements.",
+        "Design or implement supply chains that support business strategies adapted to changing market conditions, new business opportunities, or cost reduction strategies.",
+        "Meet with suppliers to discuss performance metrics, to provide performance feedback, or to discuss production forecasts or changes.",
+        "Monitor forecasts and quotas to identify changes and predict effects on supply chain activities.",
+        "Participate in the coordination of engineering changes, product line extensions, or new product launches to ensure orderly and timely transitions in material or production flow.",
+        "Identify or qualify new suppliers in collaboration with other departments, such as procurement, engineering, or quality assurance.",
+        "Design or implement plant warehousing strategies for production materials or finished products.",
+        "Design, implement, or oversee product take back or reverse logistics programs to ensure products are recycled, reused, or responsibly disposed.",
+        "Develop or implement procedures or systems to evaluate or select suppliers.",
+        "Document physical supply chain processes, such as workflows, cycle times, position responsibilities, or system flows.",
+        "Diagram supply chain models to help facilitate discussions with customers.",
+        "Evaluate and select information or other technology solutions to improve tracking and reporting of materials or products distribution, storage, or inventory.",
+        "Identify opportunities to reuse or recycle materials to minimize consumption of new materials, minimize waste, or to convert wastes to by-products.",
+        "Review or update supply chain practices in accordance with new or changing environmental policies, standards, regulations, or laws.",
+        "Design or implement supply chains that support environmental policies.",
+        "Forecast material costs or develop standard cost lists.",
+        "Locate or select biodegradable, non-toxic, or other environmentally friendly raw materials for manufacturing processes.",
+        "Appraise vendor manufacturing capabilities through on-site observations or other measurements.",
+        "Conduct or oversee the conduct of life cycle analyses to determine the environmental impacts of products, processes, or systems.",
+        "Investigate or review the carbon footprints and environmental performance records of current or potential storage and distribution service providers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-3071.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +119,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 66.67% selected “Bachelor's Degree” (n=21, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-3071.04; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-3071.04",
+        "locator": "evidence/onet-31.0/occupations/11-3071.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-3071.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

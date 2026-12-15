@@ -39,9 +39,53 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify environmental impacts caused by products, systems, or projects.",
+        "Identify or develop strategies or methods to minimize the environmental impact of industrial production processes.",
+        "Analyze changes designed to improve the environmental performance of complex systems and avoid unintended negative consequences.",
+        "Conduct environmental sustainability assessments, using material flow analysis (MFA) or substance flow analysis (SFA) techniques.",
+        "Identify sustainable alternatives to industrial or waste-management practices.",
+        "Review research literature to maintain knowledge on topics related to industrial ecology, such as physical science, technology, economy, and public policy.",
+        "Redesign linear, or open-loop, systems into cyclical, or closed-loop, systems so that waste products become inputs for new processes, modeling natural ecosystems.",
+        "Prepare technical and research reports, such as environmental impact reports, and communicate the results to individuals in industry, government, or the general public.",
+        "Examine local, regional, or global use and flow of materials or energy in industrial production processes.",
+        "Monitor the environmental impact of development activities, pollution, or land degradation.",
+        "Build and maintain databases of information about energy alternatives, pollutants, natural environments, industrial processes, and other information related to ecological change.",
+        "Perform analyses to determine how human behavior can affect, and be affected by, changes in the environment.",
+        "Recommend methods to protect the environment or minimize environmental damage from industrial production practices.",
+        "Translate the theories of industrial ecology into eco-industrial practices.",
+        "Develop alternative energy investment scenarios to compare economic and environmental costs and benefits.",
+        "Carry out environmental assessments in accordance with applicable standards, regulations, or laws.",
+        "Examine societal issues and their relationship with both technical systems and the environment.",
+        "Plan or conduct field research on topics such as industrial production, industrial ecology, population ecology, and environmental production or sustainability.",
+        "Create complex and dynamic mathematical models of population, community, or ecological systems.",
+        "Evaluate the effectiveness of industrial ecology programs, using statistical analysis and applications.",
+        "Forecast future status or condition of ecosystems, based on changing industrial practices or environmental conditions.",
+        "Review industrial practices, such as the methods and materials used in construction or production, to identify potential liabilities and environmental hazards.",
+        "Apply new or existing research about natural ecosystems to understand economic and industrial systems in the context of the environment.",
+        "Prepare plans to manage renewable resources.",
+        "Identify or compare the component parts or relationships between the parts of industrial, social, and natural systems.",
+        "Plan or conduct studies of the ecological implications of historic or projected changes in industrial processes or development.",
+        "Research sources of pollution to determine environmental impact or to develop methods of pollution abatement or control.",
+        "Perform environmentally extended input-output (EE I-O) analyses.",
+        "Promote use of environmental management systems (EMS) to reduce waste or to improve environmentally sound use of natural resources.",
+        "Investigate the impact of changed land management or land use practices on ecosystems.",
+        "Develop or test protocols to monitor ecosystem components and ecological processes.",
+        "Research environmental effects of land and water use to determine methods of improving environmental conditions or increasing outputs, such as crop yields.",
+        "Provide industrial managers with technical materials on environmental issues, regulatory guidelines, or compliance actions.",
+        "Conduct applied research on the effects of industrial processes on the protection, restoration, inventory, monitoring, or reintroduction of species to the natural environment.",
+        "Conduct scientific protection, mitigation, or restoration projects to prevent resource damage, maintain the integrity of critical habitats, and minimize the impact of human activities.",
+        "Investigate accidents affecting the environment to assess ecological impact.",
+        "Conduct analyses to determine the maximum amount of work that can be accomplished for a given amount of energy in a system, such as industrial production systems and waste treatment systems.",
+        "Investigate the adaptability of various animal and plant species to changed environmental conditions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2041.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +127,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.22% selected “Master's Degree” (n=23, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-2041.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +157,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2041.03",
+        "locator": "evidence/onet-31.0/occupations/19-2041.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2041.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +185,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

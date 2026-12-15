@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Recruit, hire, train, and evaluate primary and supplemental staff and recommend personnel actions for programs and services.",
+        "Confer with parents and staff to discuss educational activities and policies and students' behavioral or learning problems.",
+        "Teach classes or courses or provide direct care to children.",
+        "Determine allocations of funds for staff, supplies, materials, and equipment and authorize purchases.",
+        "Direct and coordinate activities of teachers or administrators at daycare centers, schools, public agencies, or institutions.",
+        "Monitor students' progress and provide students and teachers with assistance in resolving any problems.",
+        "Determine the scope of educational program offerings and prepare drafts of program schedules and descriptions to estimate staffing and facility requirements.",
+        "Review and evaluate new and current programs to determine their efficiency, effectiveness, and compliance with state, local, and federal regulations and recommend any necessary modifications.",
+        "Prepare and maintain attendance, activity, planning, accounting, or personnel reports and records for officials and agencies, or direct preparation and maintenance activities.",
+        "Review and interpret government codes and develop procedures to meet codes and to ensure facility safety, security, and maintenance.",
+        "Set educational standards and goals and help establish policies, procedures, and programs to carry them out.",
+        "Prepare and submit budget requests or grant proposals to solicit program funding.",
+        "Plan, direct, and monitor instructional methods and content of educational, vocational, or student activity programs.",
+        "Collect and analyze survey data, regulatory information, and demographic and employment trends to forecast enrollment patterns and the need for curriculum changes.",
+        "Organize and direct committees of specialists, volunteers, and staff to provide technical and advisory assistance for programs.",
+        "Write articles, manuals, and other publications and assist in the distribution of promotional literature about programs and facilities.",
+        "Inform businesses, community groups, and governmental agencies about educational needs, available programs, and program policies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9031.00",
+        "locator": "evidence/onet-31.0/occupations/11-9031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

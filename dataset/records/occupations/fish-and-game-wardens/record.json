@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Participate in search-and-rescue operations.",
+        "Compile and present evidence for court actions.",
+        "Protect and preserve native wildlife, plants, or ecosystems.",
+        "Patrol assigned areas by car, boat, airplane, horse, or on foot to enforce game, fish, or boating laws or to manage wildlife programs, lakes, or land.",
+        "Investigate hunting accidents or reports of fish or game law violations.",
+        "Provide assistance to other local law enforcement agencies as required.",
+        "Issue warnings or citations and file reports as necessary.",
+        "Provide advice or information to park or reserve visitors.",
+        "Serve warrants and make arrests.",
+        "Arrange for disposition of fish or game illegally taken or possessed.",
+        "Promote or provide hunter or trapper safety training.",
+        "Seize equipment used in fish and game law violations.",
+        "Address schools, civic groups, sporting clubs, or the media to disseminate information concerning wildlife conservation and regulations.",
+        "Recommend revisions in hunting and trapping regulations or in animal management programs so that wildlife balances or habitats can be maintained.",
+        "Issue licenses, permits, or other documentation.",
+        "Inspect commercial operations relating to fish or wildlife, recreation, or protected areas.",
+        "Design or implement control measures to prevent or counteract damage caused by wildlife or people.",
+        "Collect and report information on populations or conditions of fish and wildlife in their habitats, availability of game food or cover, or suspected pollution.",
+        "Investigate crop, property, or habitat damage or destruction or instances of water pollution to determine causes and to advise property owners of preventive measures.",
+        "Perform facilities maintenance work, such as constructing or repairing structures or controlling weeds or pests.",
+        "Survey areas and compile figures of bag counts of hunters to determine the effectiveness of control measures.",
+        "Document the extent of crop, property, or habitat damage and make financial loss estimates or compensation recommendations.",
+        "Participate in firefighting efforts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-3031.00",
+        "locator": "evidence/onet-31.0/occupations/33-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

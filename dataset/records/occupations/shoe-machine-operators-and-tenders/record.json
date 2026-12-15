@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect finished products to ensure that shoes have been completed according to specifications.",
+        "Align parts to be stitched, following seams, edges, or markings, before positioning them under needles.",
+        "Operate or tend machines to join, decorate, reinforce, or finish shoes and shoe parts.",
+        "Remove and examine shoes, shoe parts, and designs to verify conformance to specifications such as proper embedding of stitches in channels.",
+        "Switch on machines, lower pressure feet or rollers to secure parts, and start machine stitching, using hand, foot, or knee controls.",
+        "Draw thread through machine guide slots, needles, and presser feet in preparation for stitching, or load rolls of wire through machine axles.",
+        "Study work orders or shoe part tags to obtain information about workloads, specifications, and the types of materials to be used.",
+        "Perform routine equipment maintenance such as cleaning and lubricating machines or replacing broken needles.",
+        "Test machinery to ensure proper functioning before beginning production.",
+        "Select and place spools of thread or pre-wound bobbins into shuttles, or onto spindles or loupers of stitching machines.",
+        "Cut excess thread or material from shoe parts, using scissors or knives.",
+        "Turn knobs to adjust stitch length and thread tension.",
+        "Fill shuttle spools with thread from a machine's bobbin winder by pressing a foot treadle.",
+        "Staple sides of shoes, pressing a foot treadle to position and hold each shoe under the feeder of the machine.",
+        "Position dies on material in a manner that will obtain the maximum number of parts from each portion of material.",
+        "Collect shoe parts from conveyer belts or racks and place them in machinery such as ovens or on molds for dressing, returning them to conveyers or racks to send them to the next work station.",
+        "Turn setscrews on needle bars, and position required numbers of needles in stitching machines.",
+        "Turn screws to regulate size of staples.",
+        "Hammer loose staples for proper attachment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-6042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-6042.00",
+        "locator": "evidence/onet-31.0/occupations/51-6042.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-6042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

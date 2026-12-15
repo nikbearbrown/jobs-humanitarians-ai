@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design the arrangement of radiation fields to reduce exposure to critical patient structures, such as organs, using computers, manuals, and guides.",
+        "Plan the use of beam modifying devices, such as compensators, shields, and wedge filters, to ensure safe and effective delivery of radiation treatment.",
+        "Identify and outline bodily structures, using imaging procedures, such as x-ray, magnetic resonance imaging, computed tomography, or positron emission tomography.",
+        "Calculate the delivery of radiation treatment, such as the amount or extent of radiation per session, based on the prescribed course of radiation therapy.",
+        "Calculate, or verify calculations of, prescribed radiation doses.",
+        "Develop radiation treatment plans in consultation with members of the radiation oncology team.",
+        "Supervise or perform simulations for tumor localizations, using imaging methods such as magnetic resonance imaging, computed tomography, or positron emission tomography scans.",
+        "Create and transfer reference images and localization markers for treatment delivery, using image-guided radiation therapy.",
+        "Record patient information, such as radiation doses administered, in patient records.",
+        "Advise oncology team members on use of beam modifying or immobilization devices in radiation treatment plans.",
+        "Fabricate beam modifying devices, such as compensators, shields, and wedge filters.",
+        "Perform quality assurance system checks, such as calibrations, on treatment planning computers.",
+        "Fabricate patient immobilization devices, such as molds or casts, for radiation delivery.",
+        "Develop requirements for the use of patient immobilization devices and positioning aides, such as molds or casts, as part of treatment plans to ensure accurate delivery of radiation and comfort of patient.",
+        "Teach medical dosimetry, including its application, to students, radiation therapists, or residents.",
+        "Conduct radiation oncology-related research, such as improving computer treatment planning systems or developing new treatment devices.",
+        "Develop treatment plans, and calculate doses for brachytherapy procedures.",
+        "Measure the amount of radioactivity in patients or equipment, using radiation monitoring devices.",
+        "Educate patients regarding treatment plans, physiological reactions to treatment, or post-treatment care."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2036.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2036.00",
+        "locator": "evidence/onet-31.0/occupations/29-2036.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2036.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

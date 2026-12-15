@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor machine operations to determine whether adjustments are necessary, stopping machines when problems occur.",
+        "Select and mount grinding wheels on machines, according to specifications, using hand tools and applying knowledge of abrasives and grinding procedures.",
+        "Set up and operate grinding or polishing machines to grind metal workpieces, such as dies, parts, and tools.",
+        "Inspect, feel, and measure workpieces to ensure that surfaces and dimensions meet specifications.",
+        "Perform basic maintenance, such as cleaning and lubricating machine parts.",
+        "Remove finished workpieces from machines and place them in boxes or on racks, setting aside pieces that are defective.",
+        "Study blueprints or layouts of metal workpieces to determine grinding procedures, and to plan machine setups and operational sequences.",
+        "Dress grinding wheels, according to specifications.",
+        "Remove and replace worn or broken machine parts, using hand tools.",
+        "Fit parts together in pre-assembly to ensure that dimensions are accurate.",
+        "File or finish surfaces of workpieces, using prescribed hand tools.",
+        "Inspect dies to detect defects, assess wear, and verify specifications, using micrometers, steel gauge pins, and loupes.",
+        "Compute numbers, widths, and angles of cutting tools, micrometers, scales, and gauges, and adjust tools to produce specified cuts.",
+        "Turn valves to direct flow of coolant against cutting wheels and workpieces during grinding.",
+        "Attach workpieces to grinding machines and form specified sections and repair cracks, using welding or brazing equipment.",
+        "Straighten workpieces and remove dents, using straightening presses and hammers.",
+        "Place workpieces in electroplating solutions or apply pigments to surfaces of workpieces to highlight ridges and grooves.",
+        "Duplicate workpiece contours, using tracer attachments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4194.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4194.00",
+        "locator": "evidence/onet-31.0/occupations/51-4194.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4194.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

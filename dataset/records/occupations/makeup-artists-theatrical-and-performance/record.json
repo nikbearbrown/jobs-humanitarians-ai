@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean supplies such as makeup brushes.",
+        "Duplicate work precisely to replicate characters' appearances on a daily basis.",
+        "Apply makeup to enhance or alter the appearance of people appearing in productions such as movies.",
+        "Analyze a script, noting events that affect each character's appearance, so that plans can be made for each scene.",
+        "Alter or maintain makeup during productions as necessary to compensate for lighting changes or to achieve continuity of effect.",
+        "Confer with stage or motion picture officials and performers to determine desired effects.",
+        "Requisition or acquire needed materials for special effects, including wigs, beards, and special cosmetics.",
+        "Study production information, such as character descriptions, period settings, and situations, to determine makeup requirements.",
+        "Establish budgets, and work within budgetary limits.",
+        "Select desired makeup shades from stock, or mix oil, grease, and coloring to achieve specific color effects.",
+        "Write makeup sheets and take photos to document specific looks and the products used to achieve the looks.",
+        "Assess performers' skin type to ensure that makeup will not cause break-outs or skin irritations.",
+        "Attach prostheses to performers and apply makeup to create special features or effects, such as scars, aging, or illness.",
+        "Examine sketches, photographs, and plaster models to obtain desired character image depiction.",
+        "Cleanse and tone the skin to prepare it for makeup application.",
+        "Evaluate environmental characteristics, such as venue size and lighting plans, to determine makeup requirements.",
+        "Provide performers with makeup removal assistance after performances have been completed.",
+        "Design rubber or plastic prostheses that can be used to change performers' appearances.",
+        "Create character drawings or models, based upon independent research, to augment period production files.",
+        "Demonstrate products to clients, and provide instruction in makeup application.",
+        "Advise hairdressers on the hairstyles required for character parts.",
+        "Wash and reset wigs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-5091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-5091.00",
+        "locator": "evidence/onet-31.0/occupations/39-5091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-5091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

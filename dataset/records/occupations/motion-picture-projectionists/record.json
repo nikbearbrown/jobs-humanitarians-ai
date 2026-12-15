@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor operations to ensure that standards for sound and image projection quality are met.",
+        "Start projectors and open shutters to project images onto screens.",
+        "Open and close facilities according to rules and schedules.",
+        "Operate equipment to show films in a number of theaters simultaneously.",
+        "Perform regular maintenance tasks, such as rotating or replacing xenon bulbs, cleaning projectors and lenses, lubricating machinery, and keeping electrical contacts clean and tight.",
+        "Set up and adjust picture projectors and screens to achieve proper size, illumination, and focus of images, and proper volume and tone of sound.",
+        "Inspect projection equipment prior to operation to ensure proper working order.",
+        "Perform minor repairs, such as replacing worn sprockets, or notify maintenance personnel of the need for major repairs.",
+        "Set up and inspect curtain and screen controls.",
+        "Coordinate equipment operation with presentation of supplemental material, such as music, oral commentaries, or sound effects.",
+        "Clean the projection booth.",
+        "Inspect movie films to ensure that they are complete and in good condition.",
+        "Remove full take-up reels and run film through rewinding machines to rewind projected films so they may be shown again.",
+        "Install and connect auxiliary equipment, such as microphones, amplifiers, disc playback machines, and lights.",
+        "Observe projector operation to anticipate need to transfer operations from one projector to another.",
+        "Prepare film inspection reports, attendance sheets, and log books.",
+        "Splice separate film reels, advertisements, and movie trailers together to form a feature-length presentation on one continuous reel."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-3021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.11% selected “High School Diploma or the equivalent (such as a GED)” (n=25, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 39-3021.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-3021.00",
+        "locator": "evidence/onet-31.0/occupations/39-3021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-3021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Answer telephones and direct calls to appropriate staff.",
+        "Schedule and confirm patient diagnostic appointments, surgeries, or medical consultations.",
+        "Complete insurance or other claim forms.",
+        "Greet visitors, ascertain purpose of visit, and direct them to appropriate staff.",
+        "Transmit correspondence or medical records by mail, e-mail, or fax.",
+        "Maintain medical records, technical library, or correspondence files.",
+        "Receive and route messages or documents, such as laboratory results, to appropriate staff.",
+        "Interview patients to complete documents, case histories, or forms, such as intake or insurance forms.",
+        "Operate office equipment, such as voice mail messaging systems, and use word processing, spreadsheet, or other software applications to prepare reports, invoices, financial statements, letters, case histories, or medical records.",
+        "Perform bookkeeping duties, such as credits or collections, preparing and sending financial statements or bills, and keeping financial records.",
+        "Perform various clerical or administrative functions, such as ordering and maintaining an inventory of supplies.",
+        "Transcribe recorded messages or practitioners' diagnoses or recommendations into patients' medical records.",
+        "Compile and record medical charts, reports, or correspondence, using typewriter or personal computer.",
+        "Schedule tests or procedures for patients, such as lab work or x-rays, based on physician orders.",
+        "Prepare correspondence or assist physicians or medical scientists with preparation of reports, speeches, articles, or conference proceedings."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-6013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +115,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.28% selected “Over 1 year, up to and including 2 years” (n=26, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 43-6013.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-6013.00",
+        "locator": "evidence/onet-31.0/occupations/43-6013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-6013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

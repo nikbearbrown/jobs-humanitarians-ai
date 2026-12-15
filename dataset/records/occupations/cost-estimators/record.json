@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Analyze blueprints and other documentation to prepare time, cost, materials, and labor estimates.",
+        "Confer with engineers, architects, owners, contractors, and subcontractors on changes and adjustments to cost estimates.",
+        "Collect historical cost data to estimate costs for current or future products.",
+        "Assess cost effectiveness of products, projects or services, tracking actual costs relative to bids as the project develops.",
+        "Consult with clients, vendors, personnel in other departments, or construction foremen to discuss and formulate estimates and resolve issues.",
+        "Establish and maintain tendering process, and conduct negotiations.",
+        "Prepare estimates for use in selecting vendors or subcontractors.",
+        "Prepare estimates used by management for purposes such as planning, organizing, and scheduling work.",
+        "Set up cost monitoring and reporting systems and procedures.",
+        "Review material and labor requirements to decide whether it is more cost-effective to produce or purchase components.",
+        "Prepare cost and expenditure statements and other necessary documentation at regular intervals for the duration of the project.",
+        "Conduct special studies to develop and establish standard hour and related cost data or to reduce cost.",
+        "Visit site and record information about access, drainage and topography, and availability of utility services.",
+        "Prepare and maintain a directory of suppliers, contractors and subcontractors."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +103,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 81.82% selected “Bachelor's Degree” (n=22, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1051.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1051.00",
+        "locator": "evidence/onet-31.0/occupations/13-1051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

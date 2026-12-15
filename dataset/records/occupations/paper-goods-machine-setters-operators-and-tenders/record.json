@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Examine completed work to detect defects and verify conformance to work orders, and adjust machinery as necessary to correct production problems.",
+        "Observe operation of various machines to detect and correct machine malfunctions such as improper forming, glue flow, or pasteboard tension.",
+        "Start machines and move controls to regulate tension on pressure rolls, to synchronize speed of machine components, and to adjust temperatures of glue or paraffin.",
+        "Disassemble machines to maintain, repair, or replace broken or worn parts, using hand or power tools.",
+        "Install attachments to machines for gluing, folding, printing, or cutting.",
+        "Cut products to specified dimensions, using hand or power cutters.",
+        "Place rolls of paper or cardboard on machine feed tracks, and thread paper through gluing, coating, and slitting rollers.",
+        "Monitor finished cartons as they drop from forming machines into rotating hoppers and into gravity feed chutes to prevent jamming.",
+        "Adjust guide assemblies, forming bars, and folding mechanisms according to specifications, using hand tools.",
+        "Measure, space, and set saw blades, cutters, and perforators, according to product specifications.",
+        "Fill glue and paraffin reservoirs, and position rollers to dispense glue onto paperboard.",
+        "Stamp products with information such as dates, using hand stamps or automatic stamping devices.",
+        "Remove finished cores, and stack or place them on conveyors for transfer to other work areas.",
+        "Lift tote boxes of finished cartons, and dump cartons into feed hoppers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9196.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +103,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.35% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-9196.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9196.00",
+        "locator": "evidence/onet-31.0/occupations/51-9196.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9196.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

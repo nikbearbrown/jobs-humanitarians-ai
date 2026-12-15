@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and deliver lectures to undergraduate or graduate students on topics such as econometrics, price theory, and macroeconomics.",
+        "Prepare course materials, such as syllabi, homework assignments, and handouts.",
+        "Conduct research in a particular field of knowledge and publish findings in professional journals, books, or electronic media.",
+        "Keep abreast of developments in the field by reading current literature, talking with colleagues, and participating in professional conferences.",
+        "Evaluate and grade students' class work, assignments, and papers.",
+        "Plan, evaluate, and revise curricula, course content, course materials, and methods of instruction.",
+        "Compile, administer, and grade examinations, or assign this work to others.",
+        "Maintain student attendance records, grades, and other required records.",
+        "Initiate, facilitate, and moderate classroom discussions.",
+        "Supervise undergraduate or graduate teaching, internship, and research work.",
+        "Maintain regularly scheduled office hours to advise and assist students.",
+        "Advise students on academic and vocational curricula and on career issues.",
+        "Collaborate with colleagues to address teaching and research issues.",
+        "Select and obtain materials and supplies, such as textbooks.",
+        "Perform administrative duties, such as serving as department head.",
+        "Participate in student recruitment, registration, and placement activities.",
+        "Compile bibliographies of specialized materials for outside reading assignments.",
+        "Serve on academic or administrative committees that deal with institutional policies, departmental matters, and academic issues.",
+        "Write grant proposals to procure external research funding.",
+        "Provide professional consulting services to government or industry.",
+        "Participate in campus and community events.",
+        "Act as advisers to student organizations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-1063.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 80.8% selected “Doctoral Degree” (n=26, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 25-1063.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-1063.00",
+        "locator": "evidence/onet-31.0/occupations/25-1063.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-1063.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

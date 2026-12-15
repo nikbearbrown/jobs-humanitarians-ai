@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare comprehensive interpretive reports of findings.",
+        "Perform or interpret the outcomes of diagnostic imaging procedures including magnetic resonance imaging (MRI), computer tomography (CT), positron emission tomography (PET), nuclear cardiology treadmill studies, mammography, or ultrasound.",
+        "Document the performance, interpretation, or outcomes of all procedures performed.",
+        "Communicate examination results or diagnostic information to referring physicians, patients, or families.",
+        "Obtain patients' histories from electronic records, patient interviews, dictated reports, or by communicating with referring clinicians.",
+        "Review or transmit images and information using picture archiving or communications systems.",
+        "Confer with medical professionals regarding image-based diagnoses.",
+        "Recognize or treat complications during and after procedures, including blood pressure problems, pain, oversedation, or bleeding.",
+        "Develop or monitor procedures to ensure adequate quality control of images.",
+        "Provide counseling to radiologic patients to explain the processes, risks, benefits, or alternative treatments.",
+        "Establish or enforce standards for protection of patients or personnel.",
+        "Coordinate radiological services with other medical activities.",
+        "Instruct radiologic staff in desired techniques, positions, or projections.",
+        "Participate in continuing education activities to maintain and develop expertise.",
+        "Participate in quality improvement activities including discussions of areas where risk of error is high.",
+        "Perform interventional procedures such as image-guided biopsy, percutaneous transluminal angioplasty, transhepatic biliary drainage, or nephrostomy catheter placement.",
+        "Develop treatment plans for radiology patients.",
+        "Administer radioisotopes to clinical patients or research subjects.",
+        "Advise other physicians of the clinical indications, limitations, assessments, or risks of diagnostic and therapeutic applications of radioactive materials.",
+        "Calculate, measure, or prepare radioisotope dosages.",
+        "Check and approve the quality of diagnostic images before patients are discharged.",
+        "Compare nuclear medicine procedures with other types of procedures, such as computed tomography, ultrasonography, nuclear magnetic resonance imaging, and angiography.",
+        "Direct nuclear medicine technologists or technicians regarding desired dosages, techniques, positions, and projections.",
+        "Establish and enforce radiation protection standards for patients and staff.",
+        "Formulate plans and procedures for nuclear medicine departments.",
+        "Monitor handling of radioactive materials to ensure that established procedures are followed.",
+        "Prescribe radionuclides and dosages to be administered to individual patients.",
+        "Review procedure requests and patients' medical histories to determine applicability of procedures and radioisotopes to be used.",
+        "Teach nuclear medicine, diagnostic radiology, or other specialties at graduate educational level.",
+        "Test dosage evaluation instruments and survey meters to ensure they are operating properly."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1224.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +119,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.86% selected “Post-Doctoral Training” (n=22, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1224.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +135,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.8% selected “Over 4 years, up to and including 6 years” (n=22, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 29-1224.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +154,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1224.00",
+        "locator": "evidence/onet-31.0/occupations/29-1224.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1224.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +182,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

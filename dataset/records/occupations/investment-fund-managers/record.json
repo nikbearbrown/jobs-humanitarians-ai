@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Manage investment funds to maximize return on client investments.",
+        "Select specific investments or investment mixes for purchase by an investment fund.",
+        "Monitor financial or operational performance of individual investments to ensure portfolios meet risk goals.",
+        "Select or direct the execution of trades.",
+        "Develop or implement fund investment policies or strategies.",
+        "Perform or evaluate research, such as detailed company or industry analyses, to inform financial forecasting, decision making, or valuation.",
+        "Present investment information, such as product risks, fees, or fund performance statistics.",
+        "Develop, implement, or monitor security valuation policies.",
+        "Meet with investors to determine investment goals or to discuss investment strategies.",
+        "Attend investment briefings or consult financial media to stay abreast of relevant investment markets.",
+        "Prepare for and respond to regulatory inquiries.",
+        "Evaluate the potential of new product developments or market opportunities, according to factors such as business plans, technologies, or market potential.",
+        "Hire or evaluate staff.",
+        "Monitor regulatory or tax law changes to ensure fund compliance or to capitalize on development opportunities.",
+        "Develop or direct development of offering documents or marketing materials.",
+        "Analyze acquisitions to ensure conformance with strategic goals or regulatory requirements.",
+        "Verify regulatory compliance of transaction reporting.",
+        "Review offering documents or marketing materials to ensure regulatory compliance.",
+        "Identify group or individual target investors for a specific fund.",
+        "Direct activities of accounting or operations departments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-3031.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 63.33% selected “Master's Degree” (n=25, 07/2014). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-3031.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-3031.03",
+        "locator": "evidence/onet-31.0/occupations/11-3031.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-3031.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

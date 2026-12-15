@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop sustainability project goals, objectives, initiatives, or strategies in collaboration with other sustainability professionals.",
+        "Monitor or track sustainability indicators, such as energy usage, natural resource usage, waste generation, and recycling.",
+        "Assess or propose sustainability initiatives, considering factors such as cost effectiveness, technical feasibility, and acceptance.",
+        "Provide technical or administrative support for sustainability programs or issues.",
+        "Review and revise sustainability proposals or policies.",
+        "Develop reports or presentations to communicate the effectiveness of sustainability initiatives.",
+        "Create or maintain plans or other documents related to sustainability projects.",
+        "Collect information about waste stream management or green building practices to inform decision makers.",
+        "Research or review regulatory, technical, or market issues related to sustainability.",
+        "Identify or investigate violations of natural resources, waste management, recycling, or other environmental policies.",
+        "Identify or create new sustainability indicators.",
+        "Create marketing or outreach media, such as brochures or Web sites, to communicate sustainability issues, procedures, or objectives.",
+        "Identify or procure needed resources to implement sustainability programs or projects.",
+        "Write grant applications, rebate applications, or project proposals to secure funding for sustainability projects."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1199.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +103,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.17% selected “Bachelor's Degree” (n=23, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1199.05; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +119,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.17% selected “Over 2 years, up to and including 4 years” (n=23, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 13-1199.05; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1199.05",
+        "locator": "evidence/onet-31.0/occupations/13-1199.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1199.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

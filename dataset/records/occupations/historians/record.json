@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Gather historical data from sources such as archives, court records, diaries, news files, and photographs, as well as from books, pamphlets, and periodicals.",
+        "Organize data, and analyze and interpret its authenticity and relative significance.",
+        "Prepare publications and exhibits, or review those prepared by others, to ensure their historical accuracy.",
+        "Organize information for publication and for other means of dissemination, such as via storage media or the Internet.",
+        "Conduct historical research as a basis for the identification, conservation, and reconstruction of historic places and materials.",
+        "Conserve and preserve manuscripts, records, and other artifacts.",
+        "Present historical accounts in terms of individuals or social, ethnic, political, economic, or geographic groupings.",
+        "Research the history of a particular country or region, or of a specific time period.",
+        "Conduct historical research, and publish or present findings and theories.",
+        "Determine which topics to research, or pursue research topics specified by clients or employers.",
+        "Recommend actions related to historical art, such as which items to add to a collection or which items to display in an exhibit.",
+        "Research and prepare manuscripts in support of public programming and the development of exhibits at historic sites, museums, libraries, and archives.",
+        "Speak to various groups, organizations, and clubs to promote the aims and activities of historical societies.",
+        "Advise or consult with individuals and institutions regarding issues such as the historical authenticity of materials or the customs of a specific historical period.",
+        "Interview people to gather information about historical events and to record oral histories.",
+        "Trace historical development in a particular field, such as social, cultural, political, or diplomatic history.",
+        "Coordinate activities of workers engaged in cataloging and filing materials.",
+        "Collect detailed information on individuals for use in biographies.",
+        "Teach and conduct research in colleges, universities, museums, and other research agencies and schools.",
+        "Edit historical society publications.",
+        "Translate or request translation of reference materials."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3093.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 64.48% selected “Master's Degree” (n=25, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-3093.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3093.00",
+        "locator": "evidence/onet-31.0/occupations/19-3093.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3093.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

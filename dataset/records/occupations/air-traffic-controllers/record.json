@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inform pilots about nearby planes or potentially hazardous conditions, such as weather, speed and direction of wind, or visibility problems.",
+        "Monitor aircraft within a specific airspace, using radar, computer equipment, or visual references.",
+        "Monitor, direct, or sequence the movement of aircraft within an assigned air space or on the ground at airports to minimize delays and maximize safety.",
+        "Alert airport emergency services in cases of emergency or when aircraft are experiencing difficulties.",
+        "Maintain radio or telephone contact with adjacent control towers, terminal control units, or other area control centers to coordinate aircraft movement.",
+        "Transfer control of departing flights to traffic control centers and accept control of arriving flights.",
+        "Provide flight path changes or directions to emergency landing fields for pilots traveling in bad weather or in emergency situations.",
+        "Direct pilots to runways when space is available or direct them to maintain a traffic pattern until there is space for them to land.",
+        "Contact pilots by radio to provide meteorological, navigational, or other information.",
+        "Determine the timing or procedures for flight vector changes.",
+        "Issue landing and take-off authorizations or instructions.",
+        "Check conditions and traffic at different altitudes in response to pilots' requests for altitude changes.",
+        "Initiate or coordinate searches for missing aircraft.",
+        "Provide on-the-job training to new air traffic controllers.",
+        "Organize flight plans or traffic management plans to prepare for planes about to enter assigned airspace.",
+        "Compile information about flights from flight plans, pilot reports, radar, or observations.",
+        "Relay air traffic information, such as courses, altitudes, or expected arrival times, to control centers.",
+        "Conduct pre-flight briefings on weather conditions, suggested routes, altitudes, indications of turbulence, or other flight safety information.",
+        "Inspect, adjust, or control radio equipment or airport lights.",
+        "Analyze factors such as weather reports, fuel requirements, or maps to determine air routes.",
+        "Complete daily activity reports and keep records of messages from aircraft.",
+        "Direct ground traffic, including taxiing aircraft, maintenance or baggage vehicles, or airport workers.",
+        "Review records or reports for clarity and completeness and maintain records or reports, as required under federal law."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-2021.00",
+        "locator": "evidence/onet-31.0/occupations/53-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

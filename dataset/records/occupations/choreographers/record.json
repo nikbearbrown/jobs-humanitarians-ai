@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Direct rehearsals to instruct dancers in dance steps and in techniques to achieve desired effects.",
+        "Advise dancers on standing and moving properly, teaching correct dance techniques to help prevent injuries.",
+        "Teach students, dancers, and other performers about rhythm and interpretive movement.",
+        "Record dance movements and their technical aspects, using a technical understanding of the patterns and formations of choreography.",
+        "Direct and stage dance presentations for various forms of entertainment.",
+        "Choose the music, sound effects, or spoken narrative to accompany a dance.",
+        "Experiment with different types of dancers, steps, dances, and placements, testing ideas informally to get feedback from dancers.",
+        "Seek influences from other art forms, such as theatre, the visual arts, and architecture.",
+        "Develop ideas for creating dances, keeping notes and sketches to record influences.",
+        "Coordinate production music with music directors.",
+        "Design dances for individual dancers, dance companies, musical theatre, opera, fashion shows, film, television productions, and special events, and for dancers ranging from beginners to professionals.",
+        "Audition performers for one or more dance parts.",
+        "Assess students' dancing abilities to determine where improvement or change is needed.",
+        "Design sets, lighting, costumes, and other artistic elements of productions, in collaboration with cast members.",
+        "Train, exercise, and attend dance classes to maintain high levels of technical proficiency, physical ability, and physical fitness.",
+        "Read and study story lines and musical scores to determine how to translate ideas and moods into dance movements.",
+        "Manage dance schools, or assist in their management.",
+        "Restage traditional dances and works in dance companies' repertoires, developing new interpretations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2032.00",
+        "locator": "evidence/onet-31.0/occupations/27-2032.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2032.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

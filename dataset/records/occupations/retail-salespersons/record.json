@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Greet customers and ascertain what each customer wants or needs.",
+        "Recommend, select, and help locate or obtain merchandise based on customer needs and desires.",
+        "Compute sales prices, total purchases, and receive and process cash or credit payment.",
+        "Prepare merchandise for purchase or rental.",
+        "Answer questions regarding the store and its merchandise.",
+        "Maintain knowledge of current sales and promotions, policies regarding payment and exchanges, and security practices.",
+        "Demonstrate use or operation of merchandise.",
+        "Describe merchandise and explain use, operation, and care of merchandise to customers.",
+        "Ticket, arrange, and display merchandise to promote sales.",
+        "Inventory stock and requisition new stock.",
+        "Exchange merchandise for customers and accept returns.",
+        "Watch for and recognize security risks and thefts and know how to prevent or handle these situations.",
+        "Place special orders or call other stores to find desired items.",
+        "Clean shelves, counters, and tables.",
+        "Maintain records related to sales.",
+        "Open and close cash registers, performing tasks such as counting money, separating charge slips, coupons, and vouchers, balancing cash drawers, and making deposits.",
+        "Prepare sales slips or sales contracts.",
+        "Estimate and quote trade-in allowances.",
+        "Bag or package purchases and wrap gifts.",
+        "Help customers try on or fit merchandise.",
+        "Sell or arrange for delivery, insurance, financing, or service contracts for merchandise.",
+        "Estimate quantity and cost of merchandise required, such as paint or floor covering.",
+        "Rent merchandise to customers.",
+        "Estimate cost of repair or alteration of merchandise."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +113,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 63.45% selected “High School Diploma or the equivalent (such as a GED)” (n=30, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 41-2031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-2031.00",
+        "locator": "evidence/onet-31.0/occupations/41-2031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

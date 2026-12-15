@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect, test, and adjust completed units to ensure that units meet specifications, tolerances, and customer order requirements.",
+        "Position, align, and adjust parts for proper fit and assembly.",
+        "Assemble parts or units, and position, align, and fasten units to assemblies, subassemblies, or frames, using hand tools and power tools.",
+        "Connect cables, tubes, and wiring, according to specifications.",
+        "Measure parts to determine tolerances, using precision measuring instruments such as micrometers, calipers, and verniers.",
+        "Read blueprints and specifications to determine component parts and assembly sequences of electromechanical units.",
+        "Attach name plates and mark identifying information on parts.",
+        "Disassemble units to replace parts or to crate them for shipping.",
+        "File, lap, and buff parts to fit, using hand and power tools.",
+        "Clean and lubricate parts and subassemblies, using grease paddles or oilcans.",
+        "Operate or tend automated assembling equipment, such as robotics and fixed automation equipment.",
+        "Drill, tap, ream, countersink, and spot-face bolt holes in parts, using drill presses and portable power drills.",
+        "Operate small cranes to transport or position large parts.",
+        "Pack or fold insulation between panels."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-2023.00",
+        "locator": "evidence/onet-31.0/occupations/51-2023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-2023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

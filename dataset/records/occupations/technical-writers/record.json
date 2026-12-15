@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Organize material and complete writing assignment according to set standards regarding order, clarity, conciseness, style, and terminology.",
+        "Maintain records and files of work and revisions.",
+        "Edit, standardize, or make changes to material prepared by other writers or establishment personnel.",
+        "Analyze developments in specific field to determine need for revisions in previously published materials and development of new material.",
+        "Review published materials and recommend revisions or changes in scope, format, content, and methods of reproduction and binding.",
+        "Select photographs, drawings, sketches, diagrams, and charts to illustrate material.",
+        "Confer with customer representatives, vendors, plant executives, or publisher to establish technical specifications and to determine subject material to be developed for publication.",
+        "Assist in laying out material for publication.",
+        "Study drawings, specifications, mockups, and product samples to integrate and delineate technology, operating procedure, and production sequence and detail.",
+        "Arrange for typing, duplication, and distribution of material.",
+        "Develop or maintain online help documentation.",
+        "Review manufacturer's and trade catalogs, drawings and other data relative to operation, maintenance, and service of equipment.",
+        "Interview production and engineering personnel and read journals and other material to become familiar with product technologies and production methods.",
+        "Observe production, developmental, and experimental activities to determine operating procedure and detail.",
+        "Draw sketches to illustrate specified materials or assembly sequence."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3042.00",
+        "locator": "evidence/onet-31.0/occupations/27-3042.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

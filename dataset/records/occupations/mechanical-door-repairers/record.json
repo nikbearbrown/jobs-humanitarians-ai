@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Wind large springs with upward motion of arm.",
+        "Complete required paperwork, such as work orders, according to services performed or required.",
+        "Repair or replace worn or broken door parts, using hand tools.",
+        "Fasten angle iron back-hangers to ceilings and tracks, using fasteners or welding equipment.",
+        "Order replacement springs, sections, or slats.",
+        "Carry springs to tops of doors, using ladders or scaffolding, and attach springs to tracks to install spring systems.",
+        "Install door frames, rails, steel rolling curtains, electronic-eye mechanisms, or electric door openers and closers, using power tools, hand tools, and electronic test equipment.",
+        "Adjust doors to open or close with the correct amount of effort, or make simple adjustments to electric openers.",
+        "Set doors into place or stack hardware sections into openings after rail or track installation.",
+        "Assemble and fasten tracks to structures or bucks, using impact wrenches or welding equipment.",
+        "Inspect job sites, assessing headroom, side room, or other conditions to determine appropriateness of door for a given location.",
+        "Collect payment upon job completion.",
+        "Prepare doors for hardware installation, such as drilling holes to install locks.",
+        "Cut door stops or angle irons to fit openings.",
+        "Remove or disassemble defective automatic mechanical door closers, using hand tools.",
+        "Run low voltage wiring on ceiling surfaces, using insulated staples.",
+        "Operate lifts, winches, or chain falls to move heavy curtain doors.",
+        "Install dock seals, bumpers, or shelters.",
+        "Study blueprints and schematic diagrams to determine appropriate methods of installing or repairing automated door openers.",
+        "Lubricate door closer oil chambers, and pack spindles with leather washers.",
+        "Bore or cut holes in flooring as required for installation, using hand or power tools.",
+        "Clean door closer parts, using caustic soda, rotary brushes, or grinding wheels.",
+        "Set in and secure floor treadles for door-activating mechanisms, and connect power packs and electrical panelboards to treadles.",
+        "Fabricate replacements for worn or broken parts, using welders, lathes, drill presses, or shaping or milling machines.",
+        "Cover treadles with carpeting or other floor covering materials, and test systems by operating treadles."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9011.00",
+        "locator": "evidence/onet-31.0/occupations/49-9011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

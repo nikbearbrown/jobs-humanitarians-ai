@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Confer with producers, performers, and others to determine and achieve the desired sound for a production, such as a musical recording or a film.",
+        "Regulate volume level and sound quality during recording sessions, using control consoles.",
+        "Record speech, music, and other sounds on recording media, using recording equipment.",
+        "Separate instruments, vocals, and other sounds, and combine sounds during the mixing or postproduction stage.",
+        "Set up, test, and adjust recording equipment for recording sessions and live performances.",
+        "Report equipment problems and ensure that required repairs are made.",
+        "Prepare for recording sessions by performing such activities as selecting and setting up microphones.",
+        "Mix and edit voices, music, and taped sound effects for live performances and for prerecorded events, using sound mixing boards.",
+        "Keep logs of recordings.",
+        "Tear down equipment after event completion.",
+        "Synchronize and equalize prerecorded dialogue, music, and sound effects with visual action of motion pictures or television productions, using control consoles.",
+        "Reproduce and duplicate sound recordings from original recording media, using sound editing and duplication equipment.",
+        "Convert video and audio recordings into digital formats for editing or archiving.",
+        "Create musical instrument digital interface programs for music projects, commercials, or film postproduction."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-4014.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +114,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60% selected “Over 1 year, up to and including 2 years” (n=25, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 27-4014.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-4014.00",
+        "locator": "evidence/onet-31.0/occupations/27-4014.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-4014.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

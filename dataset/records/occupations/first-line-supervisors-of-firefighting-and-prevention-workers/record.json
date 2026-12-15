@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Provide emergency medical services as required, and perform light to heavy rescue functions at emergencies.",
+        "Maintain fire suppression equipment in good condition, checking equipment periodically to ensure that it is ready for use.",
+        "Assign firefighters to jobs at strategic locations to facilitate rescue of persons and maximize application of extinguishing agents.",
+        "Communicate fire details to superiors, subordinates, or interagency dispatch centers, using two-way radios.",
+        "Serve as a working leader of an engine, hand, helicopter, or prescribed fire crew of three or more firefighters.",
+        "Evaluate size, location, and condition of fires.",
+        "Instruct and drill fire department personnel in assigned duties, including firefighting, medical care, hazardous materials response, fire prevention, and related subjects.",
+        "Recruit or hire firefighting personnel.",
+        "Assess nature and extent of fire, condition of building, danger to adjacent buildings, and water supply status to determine crew or company requirements.",
+        "Monitor fire suppression expenditures to ensure that they are necessary and reasonable.",
+        "Direct the training of firefighters, assigning of instructors to training classes, and providing of supervisors with reports on training progress and status.",
+        "Perform maintenance and minor repairs on firefighting equipment, including vehicles, and write and submit proposals to modify, replace, and repair equipment.",
+        "Evaluate the performance of assigned firefighting personnel.",
+        "Perform administrative duties, such as compiling and maintaining records, completing forms, preparing reports, or composing correspondence.",
+        "Recommend personnel actions related to disciplinary procedures, performance, leaves of absence, and grievances.",
+        "Direct firefighters in station maintenance duties, and participate in these duties.",
+        "Evaluate fire station procedures to ensure efficiency and enforcement of departmental regulations.",
+        "Maintain knowledge of fire laws and fire prevention techniques and tactics.",
+        "Inspect stations, uniforms, equipment, or recreation areas to ensure compliance with safety standards, taking corrective action as necessary.",
+        "Inspect and test new and existing fire protection systems, fire detection systems, and fire safety equipment to ensure that they are operating properly.",
+        "Recommend equipment modifications or new equipment purchases.",
+        "Direct investigation of cases of suspected arson, hazards, and false alarms and submit reports outlining findings.",
+        "Maintain required maps and records.",
+        "Schedule employee work assignments and set work priorities.",
+        "Participate in creating fire safety guidelines and evacuation schemes for nonresidential buildings.",
+        "Drive crew carriers to transport firefighters to fire sites.",
+        "Analyze burn conditions and results, and prepare postburn reports.",
+        "Supervise and participate in the inspection of properties to ensure that they are in compliance with applicable fire codes, ordinances, laws, regulations, and standards.",
+        "Plan, direct, and supervise prescribed burn projects.",
+        "Study and interpret fire safety codes to establish procedures for issuing permits to handle hazardous or flammable substances."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-1021.00",
+        "locator": "evidence/onet-31.0/occupations/33-1021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

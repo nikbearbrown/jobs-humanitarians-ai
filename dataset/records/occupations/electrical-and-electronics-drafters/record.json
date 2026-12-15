@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Draft detail and assembly drawings of design components, circuitry or printed circuit boards, using computer-assisted equipment or standard drafting techniques and devices.",
+        "Draft working drawings, wiring diagrams, wiring connection specifications, or cross-sections of underground cables, as required for instructions to installation crew.",
+        "Assemble documentation packages and produce drawing sets to be checked by an engineer or an architect.",
+        "Review completed construction drawings and cost estimates for accuracy and conformity to standards and regulations.",
+        "Consult with engineers to discuss or interpret design concepts, or determine requirements of detailed working drawings.",
+        "Confer with engineering staff and other personnel to resolve problems.",
+        "Measure factors that affect installation and arrangement of equipment, such as distances to be spanned by wire and cable.",
+        "Design electrical systems, such as lighting systems.",
+        "Draw master sketches to scale showing relation of proposed installations to existing facilities and exact specifications and dimensions.",
+        "Review work orders or procedural manuals and confer with vendors or design staff to resolve problems or modify design.",
+        "Locate files relating to specified design project in database library, load program into computer, and record completed job data.",
+        "Examine electronic schematics and supporting documents to develop, compute, and verify specifications for drafting data, such as configuration of parts, dimensions, or tolerances.",
+        "Compare logic element configuration on display screen with engineering schematics and calculate figures to convert, redesign, or modify element.",
+        "Review blueprints to determine customer requirements and consult with assembler regarding schematics, wiring procedures, or conductor paths.",
+        "Study work order requests to determine type of service, such as lighting or power, demanded by installation.",
+        "Explain drawings to production or construction teams and provide adjustments, as necessary.",
+        "Reproduce working drawings on copy machines or trace drawings in ink.",
+        "Generate computer tapes of final layout design to produce layered photo masks or photo plotting design onto film.",
+        "Determine the order of work and the method of presentation, such as orthographic or isometric drawing.",
+        "Visit proposed installation sites and draw rough sketches of location.",
+        "Key and program specified commands and engineering specifications into computer system to change functions and test final layout.",
+        "Copy drawings of printed circuit board fabrication using print machine or blueprinting procedure.",
+        "Select drill size to drill test head, according to test design and specifications, and submit guide layout to designated department.",
+        "Plot electrical test points on layout sheets and draw schematics for wiring test fixture heads to frames.",
+        "Write technical reports and draw charts that display statistics and data.",
+        "Supervise and coordinate work activities of workers engaged in drafting, designing layouts, assembling, or testing printed circuit boards.",
+        "Train students to use drafting machines and to prepare schematic diagrams, block diagrams, control drawings, logic diagrams, integrated circuit drawings, or interconnection diagrams.",
+        "Prepare and interpret specifications, calculating weights, volumes, or stress factors.",
+        "Supervise or train other technologists, technicians, or drafters.",
+        "Use computer-aided drafting equipment or conventional drafting stations, technical handbooks, tables, calculators, or traditional drafting tools, such as boards, pencils, protractors, or T-squares."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3012.00",
+        "locator": "evidence/onet-31.0/occupations/17-3012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

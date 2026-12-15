@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate and maintain on-air and production audio equipment.",
+        "Check completed program logs for accuracy and conformance with Federal Communications Commission (FCC) rules and regulations and resolve program log inaccuracies.",
+        "Read news, read or record public service and promotional announcements, or perform other on-air duties.",
+        "Direct and coordinate activities of personnel engaged in broadcast news, sports, or programming.",
+        "Monitor and review programming to ensure that schedules are met, guidelines are adhered to, and performances are of adequate quality.",
+        "Prepare copy and edit tape so that material is ready for broadcasting.",
+        "Coordinate activities between departments, such as news and programming.",
+        "Perform personnel duties, such as hiring staff and evaluating work performance.",
+        "Establish work schedules and assign work to staff members.",
+        "Develop promotions for current programs and specials.",
+        "Plan and schedule programming and event coverage, based on broadcast length, time availability, and other factors, such as community needs, ratings data, and viewer demographics.",
+        "Monitor network transmissions for advisories concerning daily program schedules, program content, special feeds, or program changes.",
+        "Develop ideas for programs and features that a station could produce.",
+        "Select, acquire, and maintain programs, music, films, and other needed materials and obtain legal clearances for their use as necessary.",
+        "Evaluate new and existing programming to assess suitability and the need for changes, using information such as audience surveys and feedback.",
+        "Conduct interviews for broadcasts.",
+        "Confer with directors and production staff to discuss issues, such as production and casting problems, budgets, policies, and news coverage.",
+        "Review information about programs and schedules to ensure accuracy and provide such information to local media outlets.",
+        "Direct setup of remote facilities and install or cancel programs at remote stations.",
+        "Develop budgets for programming and broadcasting activities and monitor expenditures to ensure that they remain within budgetary limits.",
+        "Cue announcers, actors, performers, and guests.",
+        "Act as a liaison between talent and directors, providing information that performers or guests need to prepare for appearances and communicating relevant information from guests, performers, or staff to directors.",
+        "Participate in the planning and execution of fundraising activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2012.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52% selected “Bachelor's Degree” (n=19, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-2012.03; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2012.03",
+        "locator": "evidence/onet-31.0/occupations/27-2012.03.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2012.03"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

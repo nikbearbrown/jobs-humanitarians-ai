@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Report incidences of child or elder abuse, neglect, or threats of harm to authorities, as required.",
+        "Monitor nutrition of children, elderly, or other high-risk groups.",
+        "Maintain updated client records with plans, notes, appropriate forms, or related information.",
+        "Contact clients in person, by phone, or in writing to ensure they have completed required or recommended actions.",
+        "Advise clients or community groups on issues related to self-care, such as diabetes management.",
+        "Refer community members to needed health services.",
+        "Advise clients or community groups on issues related to improving general health, such as diet or exercise.",
+        "Develop plans or formal contracts for individuals, families, or community groups to improve overall health.",
+        "Advocate for individual or community health needs with government agencies or health service providers.",
+        "Identify the particular health care needs of individuals in a community or target area.",
+        "Advise clients or community groups on issues related to risk or prevention of conditions, such as lead poisoning, human immunodeficiency virus (HIV), prenatal substance abuse, or domestic violence.",
+        "Attend community meetings or health fairs to understand community issues or build relationships with community members.",
+        "Provide feedback to health service providers regarding improving service accessibility or acceptability.",
+        "Distribute flyers, brochures, or other informational or educational documents to inform members of a targeted community.",
+        "Perform basic diagnostic procedures, such as blood pressure screening, breast cancer screening, or communicable disease screening.",
+        "Identify or contact members of high-risk or otherwise targeted groups, such as members of minority populations, low-income populations, or pregnant women.",
+        "Advise clients or community groups on issues related to sanitation or hygiene, such as flossing or hand washing.",
+        "Advise clients or community groups on issues related to diagnostic screenings, such as breast cancer screening, pap smears, glaucoma tests, or diabetes screenings.",
+        "Advise clients or community groups on issues related to social or intellectual development, such as education, childcare, or problem solving.",
+        "Conduct home visits for pregnant women, newborn infants, or other high-risk individuals to monitor their progress or assess their needs.",
+        "Teach appropriate parenting behaviors to individuals or families.",
+        "Assist families to apply for social services, including Medicaid or Women, Infants, and Children (WIC).",
+        "Teach classes or otherwise disseminate medical or dental health information to school groups, community groups, or targeted families or individuals, in a manner consistent with cultural norms.",
+        "Advise clients or community groups to ensure parental understanding of the importance of childhood immunizations and how to access immunization services.",
+        "Administer immunizations or other basic preventive treatments.",
+        "Provide basic health services, such as first aid.",
+        "Collect information from individuals to compile vital statistics about the general health of community members.",
+        "Interpret, translate, or provide cultural mediation related to health services or information for community members.",
+        "Transport or accompany clients to scheduled health appointments or referral sites."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-1094.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-1094.00",
+        "locator": "evidence/onet-31.0/occupations/21-1094.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-1094.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

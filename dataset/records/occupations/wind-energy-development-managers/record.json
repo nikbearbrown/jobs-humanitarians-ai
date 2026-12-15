@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Coordinate or direct development, energy assessment, engineering, or construction activities to ensure that wind project needs and objectives are met.",
+        "Manage wind project costs to stay within budget limits.",
+        "Lead or support negotiations involving tax agreements or abatements, power purchase agreements, land use, or interconnection agreements.",
+        "Create wind energy project plans, including project scope, goals, tasks, resources, schedules, costs, contingencies, or other project information.",
+        "Supervise the work of subcontractors or consultants to ensure quality and conformance to specifications or budgets.",
+        "Develop scope of work for wind project functions, such as design, site assessment, environmental studies, surveying, or field support services.",
+        "Provide verbal or written project status reports to project teams, management, subcontractors, customers, or owners.",
+        "Update schedules, estimates, forecasts, or budgets for wind projects.",
+        "Prepare or assist in the preparation of applications for environmental, building, or other required permits.",
+        "Review or evaluate proposals or bids to make recommendations regarding awarding of contracts.",
+        "Manage site assessments or environmental studies for wind fields.",
+        "Prepare wind project documentation, including diagrams or layouts.",
+        "Review civil design, engineering, or construction technical documentation to ensure compliance with applicable government or industrial codes, standards, requirements, or regulations.",
+        "Prepare requests for proposals (RFPs) for wind project construction or equipment acquisition.",
+        "Provide technical support for the design, construction, or commissioning of wind farm projects."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.10"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +104,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 66.85% selected “Bachelor's Degree” (n=16, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9199.10; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.10",
+        "locator": "evidence/onet-31.0/occupations/11-9199.10.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.10"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

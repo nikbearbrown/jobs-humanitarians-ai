@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare course materials, such as syllabi, homework assignments, and handouts.",
+        "Prepare and deliver lectures to undergraduate or graduate students on topics such as ancient history, postwar civilizations, and the history of third-world countries.",
+        "Initiate, facilitate, and moderate classroom discussions.",
+        "Keep abreast of developments in the field by reading current literature, talking with colleagues, and participating in professional conferences.",
+        "Conduct research in a particular field of knowledge and publish findings in professional journals, books, or electronic media.",
+        "Compile, administer, and grade examinations, or assign this work to others.",
+        "Evaluate and grade students' class work, assignments, and papers.",
+        "Maintain student attendance records, grades, and other required records.",
+        "Plan, evaluate, and revise curricula, course content, course materials, and methods of instruction.",
+        "Select and obtain materials and supplies, such as textbooks.",
+        "Maintain regularly scheduled office hours to advise and assist students.",
+        "Review books and journal articles for potential publication.",
+        "Supervise undergraduate or graduate teaching, internship, and research work.",
+        "Perform administrative duties, such as serving as department head.",
+        "Serve on academic or administrative committees that deal with institutional policies, departmental matters, and academic issues.",
+        "Collaborate with colleagues to address teaching and research issues.",
+        "Advise students on academic and vocational curricula and on career issues.",
+        "Participate in student recruitment, registration, and placement activities.",
+        "Write grant proposals to procure external research funding.",
+        "Compile bibliographies of specialized materials for outside reading assignments.",
+        "Develop, maintain, and teach online courses.",
+        "Participate in campus and community events.",
+        "Act as advisers to student organizations.",
+        "Teach community courses and speak to local groups and organizations.",
+        "Provide professional consulting services to government, educational institutions, or industry."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-1125.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-1125.00",
+        "locator": "evidence/onet-31.0/occupations/25-1125.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-1125.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

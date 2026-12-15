@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Interview loan applicants to obtain personal and financial data and to assist in completing applications.",
+        "Answer questions and advise customers regarding loans and transactions.",
+        "Submit loan applications with recommendation for underwriting approval.",
+        "Verify and examine information and accuracy of loan application and closing documents.",
+        "Record applications for loan and credit, loan information, and disbursements of funds, using computers.",
+        "Check value of customer collateral to be held as loan security.",
+        "Contact customers by mail, telephone, or in person concerning acceptance or rejection of applications.",
+        "Prepare and type loan applications, closing documents, legal documents, letters, forms, government notices, and checks, using computers.",
+        "Order property insurance or mortgage insurance policies to ensure protection against loss on mortgaged property.",
+        "Accept payment on accounts.",
+        "Present loan and repayment schedules to customers.",
+        "Assemble and compile documents for loan closings, such as title abstracts, insurance forms, loan forms, and tax receipts.",
+        "Schedule and conduct closings of mortgage transactions.",
+        "Review customer accounts to determine whether payments are made on time and that other loan terms are being followed.",
+        "Establish credit limits and grant extensions of credit on overdue accounts.",
+        "Calculate, review, and correct errors on interest, principal, payment, and closing costs, using computers or calculators.",
+        "File and maintain loan records.",
+        "Contact credit bureaus, employers, and other sources to check applicants' credit and personal references."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4131.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4131.00",
+        "locator": "evidence/onet-31.0/occupations/43-4131.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4131.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

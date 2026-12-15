@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Service, clean, or supply restrooms.",
+        "Gather and empty trash.",
+        "Clean building floors by sweeping, mopping, scrubbing, or vacuuming.",
+        "Monitor building security and safety by performing tasks such as locking doors after operating hours or checking electrical appliance use to ensure that hazards are not created.",
+        "Notify managers concerning the need for major repairs or additions to building operating systems.",
+        "Follow procedures for the use of chemical cleaners and power equipment to prevent damage to floors and fixtures.",
+        "Mix water and detergents or acids in containers to prepare cleaning solutions, according to specifications.",
+        "Clean windows, glass partitions, or mirrors, using soapy water or other cleaners, sponges, or squeegees.",
+        "Requisition supplies or equipment needed for cleaning and maintenance duties.",
+        "Dust furniture, walls, machines, or equipment.",
+        "Clean and polish furniture and fixtures.",
+        "Move heavy furniture, equipment, or supplies, either manually or with hand trucks.",
+        "Strip, seal, finish, and polish floors.",
+        "Remove snow from sidewalks, driveways, or parking areas, using snowplows, snow blowers, or snow shovels, or spread snow-melting chemicals.",
+        "Make adjustments or minor repairs to heating, cooling, ventilating, plumbing, or electrical systems.",
+        "Drive vans, industrial trucks, or other vehicles required to travel to, or to perform, cleaning work.",
+        "Spray insecticides or fumigants to prevent insect or rodent infestation.",
+        "Set up, arrange, or remove decorations, tables, chairs, ladders, or scaffolding to prepare facilities for events, such as banquets or meetings.",
+        "Clean chimneys, flues, and connecting pipes, using power or hand tools.",
+        "Mow or trim lawns or shrubbery, using mowers or hand or power trimmers, and clear debris from grounds.",
+        "Steam-clean or shampoo carpets."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 37-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "37-2011.00",
+        "locator": "evidence/onet-31.0/occupations/37-2011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 37-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

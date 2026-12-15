@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Conduct or supervise tests on raw materials or finished products to ensure their quality.",
+        "Review new product plans, and make recommendations for material selection, based on design objectives such as strength, weight, heat resistance, electrical conductivity, and cost.",
+        "Evaluate technical specifications and economic factors relating to process or product design objectives.",
+        "Solve problems in a number of engineering fields, such as mechanical, chemical, electrical, civil, nuclear, and aerospace.",
+        "Plan and implement laboratory operations to develop material and fabrication procedures that meet cost, product specification, and performance standards.",
+        "Analyze product failure data and laboratory test results to determine causes of problems and develop solutions.",
+        "Determine appropriate methods for fabricating and joining materials.",
+        "Guide technical staff in developing materials for specific uses in projected products or devices.",
+        "Design and direct the testing or control of processing procedures.",
+        "Plan and evaluate new projects, consulting with other engineers and corporate executives, as necessary.",
+        "Supervise the work of technologists, technicians, and other engineers and scientists.",
+        "Supervise production and testing processes in industrial settings, such as metal refining facilities, smelting or foundry operations, or nonmetallic materials production operations.",
+        "Perform managerial functions, such as preparing proposals and budgets, analyzing labor costs, and writing reports.",
+        "Monitor material performance, and evaluate its deterioration.",
+        "Replicate the characteristics of materials and their components, using computers.",
+        "Conduct training sessions on new material products, applications, or manufacturing methods for customers and their employees.",
+        "Modify properties of metal alloys, using thermal and mechanical treatments.",
+        "Teach in colleges and universities.",
+        "Design processing plants and equipment.",
+        "Present technical information at conferences.",
+        "Write for technical magazines, journals, and trade association publications."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2131.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 80% selected “Bachelor's Degree” (n=25, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2131.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2131.00",
+        "locator": "evidence/onet-31.0/occupations/17-2131.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2131.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

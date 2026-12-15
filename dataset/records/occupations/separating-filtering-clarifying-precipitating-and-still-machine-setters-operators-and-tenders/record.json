@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor material flow or instruments, such as temperature or pressure gauges, indicators, or meters, to ensure optimal processing conditions.",
+        "Inspect machines or equipment for hazards, operating efficiency, malfunctions, wear, or leaks.",
+        "Set up or adjust machine controls to regulate conditions such as material flow, temperature, or pressure.",
+        "Collect samples of materials or products for laboratory analysis.",
+        "Operate machines to process materials in compliance with applicable safety, energy, or environmental regulations.",
+        "Test samples to determine viscosity, acidity, specific gravity, or degree of concentration, using test equipment such as viscometers, pH meters, or hydrometers.",
+        "Maintain logs of instrument readings, test results, or shift production for entry in computer databases.",
+        "Communicate processing instructions to other workers.",
+        "Clean or sterilize tanks, screens, inflow pipes, production areas, or equipment, using hoses, brushes, scrapers, or chemical solutions.",
+        "Examine samples to verify qualities such as clarity, cleanliness, consistency, dryness, or texture.",
+        "Measure or weigh materials to be refined, mixed, transferred, stored, or otherwise processed.",
+        "Dump, pour, or load specified amounts of refined or unrefined materials into equipment or containers for further processing or storage.",
+        "Assemble fittings, valves, bowls, plates, disks, impeller shafts, or other parts to prepare equipment for operation.",
+        "Turn valves to pump sterilizing solutions or rinse water through pipes or equipment or to spray vats with atomizers.",
+        "Turn valves or move controls to admit, drain, separate, filter, clarify, mix, or transfer materials.",
+        "Remove clogs, defects, or impurities from machines, tanks, conveyors, screens, or other processing equipment.",
+        "Start agitators, shakers, conveyors, pumps, or centrifuge machines.",
+        "Install, maintain, or repair hoses, pumps, filters, or screens to maintain processing equipment, using hand tools.",
+        "Connect pipes between vats and processing equipment.",
+        "Remove full containers from discharge outlets and replace them with empty containers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9012.00",
+        "locator": "evidence/onet-31.0/occupations/51-9012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

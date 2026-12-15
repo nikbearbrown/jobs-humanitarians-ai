@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Set out and recover stakes, marks, or other monumentation.",
+        "Search for section corners, property irons, or survey points.",
+        "Calculate latitudes, longitudes, angles, areas, or other information for mapmaking, using survey field notes or reference tables.",
+        "Enter Global Positioning System (GPS) data, legal deeds, field notes, or land survey reports into geographic information system (GIS) workstations so that information can be transformed into graphic land descriptions, such as maps and drawings.",
+        "Adjust and operate surveying instruments such as prisms, theodolites, electronic distance measuring equipment, or electronic data collectors.",
+        "Check all layers of maps to ensure accuracy, identifying and marking errors and making corrections.",
+        "Collect information needed to carry out new surveys, using source maps, previous survey data, photographs, computer records, or other relevant information.",
+        "Record survey measurements or descriptive data, using notes, drawings, sketches, or inked tracings.",
+        "Conduct surveys to ascertain the locations of natural features and man-made structures on the Earth's surface, underground, and underwater, using electronic distance-measuring equipment, such as GPS, and other surveying instruments.",
+        "Prepare topographic or contour maps of land surveyed, including site features and other relevant information, such as charts, drawings, and survey notes.",
+        "Supervise or coordinate activities of workers engaged in surveying, plotting data, drafting maps, or producing blueprints, photostats, or photographs.",
+        "Compile information necessary to stake projects for construction, using engineering plans.",
+        "Identify and compile database information to create requested maps.",
+        "Monitor mapping work or the updating of maps to ensure accuracy, inclusion of new or changed information, or compliance with rules and regulations.",
+        "Complete detailed source and method notes describing the location of routine or complex land parcels.",
+        "Position and hold the vertical rods, or targets, that theodolite operators use for sighting to measure angles, distances, and elevations.",
+        "Design or develop information databases that include geographic or topographic data.",
+        "Research and combine existing property information to describe property boundaries in relation to adjacent properties, taking into account parcel splits, combinations, or land boundary adjustments.",
+        "Perform calculations to determine earth curvature corrections, atmospheric impacts on measurements, traverse closures or adjustments, azimuths, level runs, or placement of markers.",
+        "Compare survey computations with applicable standards to determine adequacy of data.",
+        "Provide assistance in the development of methods and procedures for conducting field surveys.",
+        "Answer questions and provide information to the public or to staff members regarding assessment maps, surveys, boundaries, easements, property ownership, roads, zoning, or similar matters.",
+        "Compare topographical features or contour lines with images from aerial photographs, old maps, or other reference materials to verify the accuracy of their identification.",
+        "Operate and manage land-information computer systems, performing tasks such as storing data, making inquiries, and producing plots and reports.",
+        "Produce or update overlay maps to show information boundaries, water locations, or topographic features on various base maps or at different scales.",
+        "Trace contours or topographic details to generate maps that denote specific land or property locations or geographic attributes.",
+        "Analyze aerial photographs to detect and interpret significant military, industrial, resource, or topographical data.",
+        "Determine scales, line sizes, or colors to be used for hard copies of computerized maps, using plotters.",
+        "Trim, align, and join prints to form photographic mosaics, maintaining scaled distances between reference points.",
+        "Prepare cost estimates for mapping projects."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3031.00",
+        "locator": "evidence/onet-31.0/occupations/17-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

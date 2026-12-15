@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design, or supervise the design of, systems, processes, or equipment for control, management, or remediation of water, air, or soil quality.",
+        "Assess the existing or potential environmental impact of land use projects on air, water, or land.",
+        "Collaborate with environmental scientists, planners, hazardous waste technicians, engineers, experts in law or business, or other specialists to address environmental problems.",
+        "Advise corporations or government agencies of procedures to follow in cleaning up contaminated sites to protect people and the environment.",
+        "Develop proposed project objectives and targets and report to management on progress in attaining them.",
+        "Monitor progress of environmental improvement programs.",
+        "Prepare, review, or update environmental investigation or recommendation reports.",
+        "Prepare, maintain, or revise quality assurance documentation or procedures.",
+        "Develop site-specific health and safety protocols, such as spill contingency plans or methods for loading or transporting waste.",
+        "Provide technical support for environmental remediation or litigation projects, including remediation system design or determination of regulatory applicability.",
+        "Prepare or present public briefings on the status of environmental engineering projects.",
+        "Assist in budget implementation, forecasts, or administration.",
+        "Coordinate or manage environmental protection programs or projects, assigning or evaluating work.",
+        "Advise industries or government agencies about environmental policies and standards.",
+        "Obtain, update, or maintain plans, permits, or standard operating procedures.",
+        "Direct installation or operation of environmental monitoring devices or supervise related data collection programs.",
+        "Inspect industrial or municipal facilities or programs to evaluate operational effectiveness or ensure compliance with environmental regulations.",
+        "Request bids from suppliers or consultants.",
+        "Inform company employees or other interested parties of environmental issues.",
+        "Serve as liaison with federal, state, or local agencies or officials on issues pertaining to solid or hazardous waste program requirements.",
+        "Provide administrative support for projects by collecting data, providing project documentation, training staff, or performing other general administrative duties.",
+        "Provide environmental engineering assistance in network analysis, regulatory analysis, or planning or reviewing database development.",
+        "Develop or present environmental compliance training or orientation sessions.",
+        "Provide assistance with planning, quality assurance, safety inspection protocols, or sampling as part of a team conducting multimedia inspections at complex facilities.",
+        "Develop, implement, or manage plans or programs related to conservation or management of natural resources.",
+        "Prepare hazardous waste manifests or land disposal restriction notifications.",
+        "Attend professional conferences to share information.",
+        "Write reports or articles for Web sites or newsletters related to environmental engineering issues.",
+        "Assess, sort, characterize, or pack known or unknown materials."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +118,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.9% selected “Bachelor's Degree” (n=21, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2081.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +148,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2081.00",
+        "locator": "evidence/onet-31.0/occupations/17-2081.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2081.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +176,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

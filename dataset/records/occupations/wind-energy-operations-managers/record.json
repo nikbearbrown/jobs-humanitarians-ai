@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Supervise employees or subcontractors to ensure quality of work or adherence to safety regulations or policies.",
+        "Train or coordinate the training of employees in operations, safety, environmental issues, or technical issues.",
+        "Track and maintain records for wind operations, such as site performance, downtime events, parts usage, or substation events.",
+        "Oversee the maintenance of wind field equipment or structures, such as towers, transformers, electrical collector systems, roadways, or other site assets.",
+        "Prepare wind field operational budgets.",
+        "Develop relationships and communicate with customers, site managers, developers, land owners, authorities, utility representatives, or residents.",
+        "Maintain operations records, such as work orders, site inspection forms, or other documentation.",
+        "Recruit or select wind operations employees, contractors, or subcontractors.",
+        "Provide technical support to wind field customers, employees, or subcontractors.",
+        "Estimate costs associated with operations, including repairs or preventive maintenance.",
+        "Monitor and maintain records of daily facility operations.",
+        "Establish goals, objectives, or priorities for wind field operations.",
+        "Order parts, tools, or equipment needed to maintain, restore, or improve wind field operations.",
+        "Review, negotiate, or approve wind farm contracts.",
+        "Manage warranty repair or replacement services.",
+        "Develop processes or procedures for wind operations, including transitioning from construction to commercial operations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.09"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.09",
+        "locator": "evidence/onet-31.0/occupations/11-9199.09.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.09"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

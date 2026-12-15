@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Use masks, gloves, and safety glasses to protect patients and self from infectious diseases.",
+        "Administer anesthetics to limit the amount of pain experienced by patients during procedures.",
+        "Examine teeth, gums, and related tissues, using dental instruments, x-rays, or other diagnostic equipment, to evaluate dental health, diagnose diseases or abnormalities, and plan appropriate treatments.",
+        "Formulate plan of treatment for patient's teeth and mouth tissue.",
+        "Use dental air turbines, hand instruments, dental appliances, or surgical implements.",
+        "Design, make, or fit prosthodontic appliances, such as space maintainers, bridges, or dentures, or write fabrication instructions or prescriptions for denturists or dental technicians.",
+        "Advise or instruct patients regarding preventive dental care, the causes and treatment of dental problems, or oral health care services.",
+        "Diagnose and treat diseases, injuries, or malformations of teeth, gums, or related oral structures and provide preventive or corrective services.",
+        "Manage business aspects such as employing or supervising staff or handling paperwork or insurance claims.",
+        "Analyze or evaluate dental needs to determine changes or trends in patterns of dental disease.",
+        "Remove diseased tissue, using surgical instruments.",
+        "Write prescriptions for antibiotics or other medications.",
+        "Apply fluoride or sealants to teeth.",
+        "Eliminate irritating margins of fillings and correct occlusions, using dental instruments.",
+        "Perform oral or periodontal surgery on the jaw or mouth.",
+        "Fill pulp chamber and canal with endodontic materials.",
+        "Plan, organize, or maintain dental health programs.",
+        "Bleach, clean, or polish teeth to restore natural color.",
+        "Treat exposure of pulp by pulp capping, removal of pulp from pulp chamber, or root canal, using dental instruments.",
+        "Produce or evaluate dental health educational materials."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.86% selected “Doctoral Degree” (n=16, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1021.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1021.00",
+        "locator": "evidence/onet-31.0/occupations/29-1021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

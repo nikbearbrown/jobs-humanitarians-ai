@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read work orders or examine parts to determine parts or sections of products to be produced.",
+        "Trim or remove excess material, using scrapers, knives, or band saws.",
+        "Brush or spray mold surfaces with parting agents or insert paper into molds to ensure smoothness and prevent sticking or seepage.",
+        "Engrave or stamp identifying symbols, letters, or numbers on products.",
+        "Assemble, insert, and adjust wires, tubes, cores, fittings, rods, or patterns into molds, using hand tools and depth gauges.",
+        "Clean, finish, and lubricate molds and mold parts.",
+        "Separate models or patterns from molds and examine products for accuracy.",
+        "Set the proper operating temperature for each casting.",
+        "Load or stack filled molds in ovens, dryers, or curing boxes, or on storage racks or carts.",
+        "Align and assemble parts to produce completed products, using gauges and hand tools.",
+        "Operate and adjust controls of heating equipment to melt material or to cure, dry, or bake filled molds.",
+        "Select sizes and types of molds according to instructions.",
+        "Patch broken edges or fractures, using clay or plaster.",
+        "Withdraw cores or other loose mold members after castings solidify.",
+        "Repair mold defects, such as cracks or broken edges, using patterns, mold boxes, or hand tools.",
+        "Measure and cut products to specified dimensions, using measuring and cutting instruments.",
+        "Smooth surfaces of molds, using scraping tools or sandpaper.",
+        "Measure ingredients and mix molding, casting material, or sealing compounds to prescribed consistencies, according to formulas.",
+        "Remove excess materials and level and smooth wet mold mixtures.",
+        "Verify dimensions of products, using measuring instruments, such as calipers, vernier gauges, or protractors.",
+        "Bore holes or cut grates, risers, or pouring spouts in molds, using power tools.",
+        "Tap or tilt molds to ensure uniform distribution of materials.",
+        "Construct or form molds for use in casting clay or plaster objects, using plaster, fiberglass, rubber, casting machines, patterns, or flasks.",
+        "Pour, pack, spread, or press plaster, concrete, or other materials into or around models or molds."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9195.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9195.00",
+        "locator": "evidence/onet-31.0/occupations/51-9195.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9195.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +166,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
@@ -139,7 +174,7 @@
     "facts.typical_experience": "not_researched",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

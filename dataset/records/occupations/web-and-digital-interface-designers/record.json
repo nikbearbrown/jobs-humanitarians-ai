@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify problems uncovered by testing or customer feedback, and correct problems or refer problems to appropriate personnel for correction.",
+        "Design, build, or maintain Web sites, using authoring or scripting languages, content creation tools, management tools, and digital media.",
+        "Write supporting code for Web applications or Web sites.",
+        "Perform Web site tests according to planned schedules, or after any Web site or product revision.",
+        "Collaborate with web development professionals, such as front-end or back-end developers, to complete the full scope of Web development projects.",
+        "Develop new visual design concepts and modify concepts based on stakeholder feedback.",
+        "Maintain understanding of current Web technologies or programming practices through continuing education, reading, or participation in professional conferences, workshops, or groups.",
+        "Respond to user email inquiries, or set up automated systems to send responses.",
+        "Conduct user research to determine design requirements and analyze user feedback to improve design quality.",
+        "Perform or direct Web site updates.",
+        "Identify or maintain links to and from other Web sites and check links to ensure proper functioning.",
+        "Direct and execute pre-production activities, such as creating moodboards or storyboards and establishing a project timeline.",
+        "Communicate with network personnel or Web site hosting agencies to address hardware or software issues affecting Web sites.",
+        "Research and apply innovative solutions for product design, visuals, and user experience to meet the needs of individual Web development projects.",
+        "Develop and document style guidelines for Web site content.",
+        "Select programming languages, design tools, or applications.",
+        "Confer with management or development teams to prioritize needs, resolve conflicts, develop content criteria, or choose solutions.",
+        "Write and edit technical documentation for digital interface products and designs, such as user manuals, testing protocols, and reports.",
+        "Develop, validate, and document test routines and schedules to ensure that test cases mimic external interfaces and address all browser and device types.",
+        "Develop Web site maps, application models, image templates, or page templates that meet project goals, user needs, or industry standards.",
+        "Incorporate technical considerations into Web site design plans, such as budgets, equipment, performance requirements, or legal issues including accessibility and privacy.",
+        "Research, document, rate, or select alternatives for Web architecture or technologies.",
+        "Collaborate with management or users to develop e-commerce strategies and to integrate these strategies with Web sites.",
+        "Create Web models or prototypes that include physical, interface, logical, or data models.",
+        "Provide clear, detailed descriptions of Web site specifications, such as product features, activities, software, communication protocols, programming languages, and operating systems software and hardware.",
+        "Document technical factors such as server load, bandwidth, database performance, and browser and device types.",
+        "Develop or implement procedures for ongoing Web site revision.",
+        "Register Web sites with search engines to increase Web site traffic.",
+        "Create searchable indices for Web page content.",
+        "Develop system interaction or sequence diagrams."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1255.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1255.00",
+        "locator": "evidence/onet-31.0/occupations/15-1255.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1255.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

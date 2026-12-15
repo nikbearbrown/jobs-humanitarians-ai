@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Control generator output to match the phase, frequency, or voltage of electricity supplied to panels.",
+        "Take regulatory action, based on readings from charts, meters and gauges, at established intervals.",
+        "Control power generating equipment, including boilers, turbines, generators, or reactors, using control boards or semi-automatic equipment.",
+        "Start or stop generators, auxiliary pumping equipment, turbines, or other power plant equipment as necessary.",
+        "Monitor power plant equipment and indicators to detect evidence of operating problems.",
+        "Operate or maintain distributed power generation equipment, including fuel cells or microturbines, to produce energy on-site for manufacturing or other commercial purposes.",
+        "Open and close valves and switches in sequence to start or shut down auxiliary units.",
+        "Control or maintain auxiliary equipment, such as pumps, fans, compressors, condensers, feedwater heaters, filters, or chlorinators, to supply water, fuel, lubricants, air, or auxiliary power.",
+        "Regulate equipment operations and conditions, such as water levels, based on instrument data or from computers.",
+        "Inspect records or log book entries or communicate with plant personnel to assess equipment operating status.",
+        "Clean, lubricate, or maintain equipment, such as generators, turbines, pumps, or compressors, to prevent failure or deterioration.",
+        "Record and compile operational data by completing and maintaining forms, logs, or reports.",
+        "Make adjustments or minor repairs, such as tightening leaking gland or pipe joints.",
+        "Adjust controls to generate specified electrical power or to regulate the flow of power between generating stations and substations.",
+        "Operate, control, or monitor equipment, such as acid or gas carbon dioxide removal units, carbon dioxide compressors, or pipelines, to capture, store, or transport carbon dioxide exhaust.",
+        "Operate, control, or monitor gasifiers or related equipment, such as coolers, water quenches, water gas shifts reactors, or sulfur recovery units, to produce syngas or electricity from coal.",
+        "Communicate with systems operators to regulate and coordinate line voltages and transmission loads and frequencies.",
+        "Operate, control, or monitor integrated gasification combined cycle (IGCC) or related equipment, such as air separation units, to generate electricity from coal.",
+        "Receive outage calls and request necessary personnel during power outages or emergencies.",
+        "Collect oil, water, or electrolyte samples for laboratory analysis.",
+        "Examine and test electrical power distribution machinery and equipment, using testing devices.",
+        "Place standby emergency electrical generators on line in emergencies and monitor the temperature, output, and lubrication of the system.",
+        "Analyze the layout, instrumentation, or function of electrical generation or transmission facilities.",
+        "Diagnose or troubleshoot problems with gas collection systems.",
+        "Monitor well fields periodically to ensure proper functioning and performance.",
+        "Operate landfill gas, methane, or natural gas fueled electrical generation systems.",
+        "Prepare and submit compliance, operational, and safety forms or reports.",
+        "Repair or replace gas piping.",
+        "Trace electrical circuitry to ensure compliance of electrical systems with applicable codes or laws.",
+        "Verify that well field monitoring data conforms to applicable regulations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-8013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +119,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 59.81% selected “High School Diploma or the equivalent (such as a GED)” (n=20, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-8013.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-8013.00",
+        "locator": "evidence/onet-31.0/occupations/51-8013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-8013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

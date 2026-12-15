@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform teller duties as required.",
+        "Compile information about new accounts, enter account information into computers, and file related forms or other documents.",
+        "Collect and record customer deposits and fees and issue receipts, using computers.",
+        "Inform customers of procedures for applying for services, such as ATM cards, direct deposit of checks, and certificates of deposit.",
+        "Answer customers' questions and explain available services, such as deposit accounts, bonds, and securities.",
+        "Interview customers to obtain information needed for opening accounts or renting safe-deposit boxes.",
+        "Refer customers to appropriate bank personnel to meet their financial needs.",
+        "Investigate and correct errors upon customers' request, according to customer and bank records.",
+        "Execute wire transfers of funds.",
+        "Issue initial and replacement safe-deposit keys to customers, and admit customers to vaults.",
+        "Process loan applications.",
+        "Obtain credit records from reporting agencies.",
+        "Schedule repairs for locks on safe-deposit boxes.",
+        "Perform foreign currency transactions and sell traveler's checks.",
+        "Duplicate records for distribution to branch offices."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-4141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-4141.00",
+        "locator": "evidence/onet-31.0/occupations/43-4141.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-4141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

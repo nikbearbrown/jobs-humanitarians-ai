@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Respond to requests for information from the media or designate an appropriate spokesperson or information source.",
+        "Plan or direct development or communication of programs to maintain favorable public or stockholder perceptions of an organization's accomplishments, agenda, or environmental responsibility.",
+        "Post and update content on the company's Web site and social media outlets.",
+        "Write press releases or other media communications to promote clients.",
+        "Establish or maintain cooperative relationships with representatives of community, consumer, employee, or public interest groups.",
+        "Confer with other managers to identify trends or key group interests or concerns or to provide advice on business decisions.",
+        "Coach client representatives in effective communication with the public or with employees.",
+        "Study the objectives, promotional policies, or needs of organizations to develop public relations strategies that will influence public opinion or promote ideas, products, or services.",
+        "Prepare or edit organizational publications, such as employee newsletters or stockholders' reports, for internal or external audiences.",
+        "Arrange public appearances, lectures, contests, or exhibits for clients to increase product or service awareness or to promote goodwill.",
+        "Plan or conduct market or public opinion research to test products or determine potential for product success, communicating results to client or management.",
+        "Develop plans or materials to communicate organizational activities that are beneficial to the environment, public safety, or other important social issues.",
+        "Confer with production or support personnel to produce or coordinate production of advertisements or promotions.",
+        "Consult with advertising agencies or staff to arrange promotional campaigns in all types of media for products, organizations, or individuals.",
+        "Prepare or deliver speeches to further public relations objectives.",
+        "Coordinate public responses to environmental management incidents or conflicts.",
+        "Develop marketing campaigns for environmental technologies or services.",
+        "Purchase advertising space or time as required to promote client's product or agenda."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 90.91% selected “Bachelor's Degree” (n=22, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-3031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3031.00",
+        "locator": "evidence/onet-31.0/occupations/27-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

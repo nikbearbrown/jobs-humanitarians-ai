@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Maintain confidentiality of customers' transactions.",
+        "Follow all gaming regulations.",
+        "Maintain cage security.",
+        "Cash checks and process credit card advances for patrons.",
+        "Supply currency, coins, chips, or gaming checks to other departments as needed.",
+        "Convert gaming checks, coupons, tokens, or coins to currency for gaming patrons.",
+        "Count funds and reconcile daily summaries of transactions to balance books.",
+        "Verify accuracy of reports, such as authorization forms, transaction reconciliations, or exchange summary reports.",
+        "Determine cash requirements for windows and order all necessary currency, coins, or chips.",
+        "Perform removal and rotation of cash, coin, or chip inventories as necessary.",
+        "Provide assistance in the training and orientation of new cashiers.",
+        "Provide customers with information about casino operations.",
+        "Prepare bank deposits, balancing assigned funds as necessary.",
+        "Prepare reports, including assignment of company funds or recording of department revenues.",
+        "Record casino exchange transactions, using cash registers.",
+        "Establish new computer accounts.",
+        "Sell gambling chips, tokens, or tickets to patrons or to other workers for resale to patrons."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 43-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 84.85% selected “High School Diploma or the equivalent (such as a GED)” (n=18, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 43-3041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "43-3041.00",
+        "locator": "evidence/onet-31.0/occupations/43-3041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 43-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

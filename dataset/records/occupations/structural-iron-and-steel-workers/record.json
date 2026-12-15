@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read specifications or blueprints to determine the locations, quantities, or sizes of materials required.",
+        "Verify vertical and horizontal alignment of structural steel members, using plumb bobs, laser equipment, transits, or levels.",
+        "Erect metal or precast concrete components for structures, such as buildings, bridges, dams, towers, storage tanks, fences, or highway guard rails.",
+        "Bolt aligned structural steel members in position for permanent riveting, bolting, or welding into place.",
+        "Assemble or inspect hoisting equipment or rigging, such as cables, pulleys, or hooks, to move heavy equipment or materials.",
+        "Lift steel beams, girders, or columns using cranes or forklifts, or by signaling hoisting equipment operators to lift or position structural steel members.",
+        "Fabricate metal parts, such as steel frames, columns, beams, or girders, according to blueprints or instructions from supervisors.",
+        "Connect columns, beams, and girders with bolts, following blueprints and instructions from supervisors.",
+        "Pull, push, or pry structural steel members into approximate positions for bolting into place.",
+        "Unload and position prefabricated steel units for hoisting, as needed.",
+        "Fasten structural steel members to hoist cables, using chains, cables, or rope.",
+        "Cut, bend, or weld steel pieces, using metal shears, torches, or welding equipment.",
+        "Force structural steel members into final positions, using turnbuckles, crowbars, jacks, or hand tools.",
+        "Ride on girders or other structural steel members to position them, or use rope to guide them into position.",
+        "Drive drift pins through rivet holes to align rivet holes in structural steel members with corresponding holes in previously placed members.",
+        "Dismantle structures or equipment.",
+        "Insert sealing strips, wiring, insulating material, ladders, flanges, gauges, or valves, depending on types of structures being assembled.",
+        "Place blocks under reinforcing bars used to reinforce floors.",
+        "Hold rivets while riveters use air hammers to form heads on rivets.",
+        "Catch hot rivets in buckets and insert rivets in holes, using tongs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2221.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2221.00",
+        "locator": "evidence/onet-31.0/occupations/47-2221.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2221.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

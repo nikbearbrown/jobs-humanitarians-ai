@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Oversee recycling pick-up or drop-off programs to ensure compliance with community ordinances.",
+        "Maintain logs of recycling materials received or shipped to processing companies.",
+        "Supervise recycling technicians, community service workers, or other recycling operations employees or volunteers.",
+        "Review customer requests for service to determine service needs and deploy appropriate resources to provide service.",
+        "Provide training to recycling technicians or community service workers on topics such as safety, solid waste processing, or general recycling operations.",
+        "Identify or investigate new opportunities for materials to be collected and recycled.",
+        "Assign truck drivers or recycling technicians to routes.",
+        "Create or manage recycling operations budgets.",
+        "Prepare bills of lading, statements of shipping records, or customer receipts related to recycling or hazardous material services.",
+        "Inspect physical condition of recycling or hazardous waste facility for compliance with safety, quality, and service standards.",
+        "Negotiate contracts with waste management or other firms.",
+        "Coordinate shipments of recycling materials with shipping brokers or processing companies.",
+        "Operate recycling processing equipment, such as sorters, balers, crushers, and granulators to sort and process materials.",
+        "Operate fork lifts, skid loaders, or trucks to move or store recyclable materials.",
+        "Schedule movement of recycling materials into and out of storage areas.",
+        "Oversee campaigns to promote recycling or waste reduction programs in communities or private companies.",
+        "Coordinate recycling collection schedules to optimize service and efficiency.",
+        "Develop community or corporate recycling plans and goals to minimize waste and conform to resource constraints.",
+        "Prepare grant applications to fund recycling programs or program enhancements.",
+        "Investigate violations of solid waste or recycling ordinances.",
+        "Implement grant-funded projects, monitoring and reporting progress in accordance with sponsoring agency requirements.",
+        "Make presentations to educate the public on how to recycle or on the environmental advantages of recycling.",
+        "Design community solid and hazardous waste management programs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-1042.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-1042.01",
+        "locator": "evidence/onet-31.0/occupations/53-1042.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-1042.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

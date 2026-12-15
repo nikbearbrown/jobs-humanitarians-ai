@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Supervise employees in geothermal power plants or well fields.",
+        "Oversee geothermal plant operations, maintenance, and repairs to ensure compliance with applicable standards or regulations.",
+        "Communicate geothermal plant conditions to employees.",
+        "Identify and evaluate equipment, procedural, or conditional inefficiencies involving geothermal plant systems.",
+        "Perform or direct the performance of preventative maintenance on geothermal plant equipment.",
+        "Inspect geothermal plant or injection well fields to verify proper equipment operations.",
+        "Develop or manage budgets for geothermal operations.",
+        "Select and implement corrosion control or mitigation systems for geothermal plants.",
+        "Develop operating plans and schedules for geothermal operations.",
+        "Record, review, or maintain daily logs, reports, maintenance, and other records associated with geothermal operations.",
+        "Monitor geothermal operations, using programmable logic controllers.",
+        "Conduct well field site assessments.",
+        "Identify opportunities to improve plant electrical equipment, controls, or process control methodologies.",
+        "Prepare environmental permit applications or compliance reports.",
+        "Negotiate interconnection agreements with other utilities.",
+        "Obtain permits for constructing, upgrading, or operating geothermal power plants.",
+        "Troubleshoot and make minor repairs to geothermal plant instrumentation or electrical systems."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-3051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-3051.02",
+        "locator": "evidence/onet-31.0/occupations/11-3051.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-3051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

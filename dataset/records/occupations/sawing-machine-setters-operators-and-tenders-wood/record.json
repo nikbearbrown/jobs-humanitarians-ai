@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect and measure workpieces to mark for cuts and to verify the accuracy of cuts, using rulers, squares, or caliper rules.",
+        "Adjust saw blades, using wrenches and rulers, or by turning handwheels or pressing pedals, levers, or panel buttons.",
+        "Mount and bolt sawing blades or attachments to machine shafts.",
+        "Set up, operate, or tend saws or machines that cut or trim wood to specified dimensions, such as circular saws, band saws, multiple-blade sawing machines, scroll saws, ripsaws, or crozer machines.",
+        "Inspect stock for imperfections or to estimate grades or qualities of stock or workpieces.",
+        "Monitor sawing machines, adjusting speed and tension and clearing jams to ensure proper operation.",
+        "Sharpen blades, or replace defective or worn blades or bands, using hand tools.",
+        "Guide workpieces against saws, saw over workpieces by hand, or operate automatic feeding devices to guide cuts.",
+        "Clear machine jams, using hand tools.",
+        "Lubricate or clean machines, using wrenches, grease guns, or solvents.",
+        "Adjust bolts, clamps, stops, guides, or table angles or heights, using hand tools.",
+        "Examine logs or lumber to plan the best cuts.",
+        "Trim lumber to straighten rough edges or remove defects, using circular saws.",
+        "Count, sort, or stack finished workpieces.",
+        "Position and clamp stock on tables, conveyors, or carriages, using hoists, guides, stops, dogs, wedges, or wrenches.",
+        "Measure and mark stock for cuts.",
+        "Operate panelboards of saw or conveyor systems to move stock through processes or to cut stock to specified dimensions.",
+        "Examine blueprints, drawings, work orders, or patterns to determine equipment set-up or selection details, procedures to be used, or dimensions of final products.",
+        "Select saw blades, types or grades of stock, or cutting procedures to be used, according to work orders or supervisors' instructions.",
+        "Cut grooves, bevels, or miters, saw curved or irregular designs, and sever or shape metals, according to specifications or work orders.",
+        "Unclamp and remove finished workpieces from tables.",
+        "Dispose of waste material after completing work assignments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-7041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 59.25% selected “High School Diploma or the equivalent (such as a GED)” (n=18, 07/2013). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-7041.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-7041.00",
+        "locator": "evidence/onet-31.0/occupations/51-7041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-7041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

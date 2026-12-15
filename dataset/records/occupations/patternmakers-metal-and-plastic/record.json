@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read and interpret blueprints or drawings of parts to be cast or patterns to be made, compute dimensions, and plan operational sequences.",
+        "Verify conformance of patterns or template dimensions to specifications, using measuring instruments such as calipers, scales, and micrometers.",
+        "Assemble pattern sections, using hand tools, bolts, screws, rivets, glue, or welding equipment.",
+        "Repair and rework templates and patterns.",
+        "Clean and finish patterns or templates, using emery cloths, files, scrapers, and power grinders.",
+        "Set up and operate machine tools, such as milling machines, lathes, drill presses, and grinders, to machine castings or patterns.",
+        "Mark identification numbers or symbols onto patterns or templates.",
+        "Lay out and draw or scribe patterns onto material, using compasses, protractors, rulers, scribes, or other instruments.",
+        "Design and create templates, patterns, or coreboxes according to work orders, sample parts, or mockups.",
+        "Construct platforms, fixtures, and jigs for holding and placing patterns.",
+        "Select pattern materials such as wood, resin, and fiberglass.",
+        "Paint or lacquer patterns.",
+        "Program computerized numerical control machine tools.",
+        "Create computer models of patterns or parts, using modeling software.",
+        "Apply plastic-impregnated fabrics or coats of sealing wax or lacquer to patterns used to produce plastic."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4062.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4062.00",
+        "locator": "evidence/onet-31.0/occupations/51-4062.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4062.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

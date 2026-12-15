@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Direct engineering activities, ensuring compliance with environmental, safety, or other governmental regulations.",
+        "Manage and direct the construction, operations, or maintenance activities at project site.",
+        "Inspect project sites to monitor progress and ensure conformance to design specifications and safety or sanitation standards.",
+        "Compute load and grade requirements, water flow rates, or material stress factors to determine design specifications.",
+        "Plan and design transportation or hydraulic systems or structures, using computer-assisted design or drawing tools.",
+        "Provide technical advice to industrial or managerial personnel regarding design, construction, program modifications, or structural repairs.",
+        "Analyze survey reports, maps, drawings, blueprints, aerial photography, or other topographical or geologic data.",
+        "Direct or participate in surveying to lay out installations or establish reference points, grades, or elevations to guide construction.",
+        "Estimate quantities and cost of materials, equipment, or labor to determine project feasibility.",
+        "Prepare or present public reports on topics such as bid proposals, deeds, environmental impact statements, or property and right-of-way descriptions.",
+        "Design energy-efficient or environmentally sound civil structures.",
+        "Test soils or materials to determine the adequacy and strength of foundations, concrete, asphalt, or steel.",
+        "Identify environmental risks and develop risk management strategies for civil engineering projects.",
+        "Conduct studies of traffic patterns or environmental conditions to identify engineering problems and assess potential project impact.",
+        "Develop or implement engineering solutions to clean up industrial accidents or other contaminated sites.",
+        "Design or engineer systems to efficiently dispose of chemical, biological, or other toxic wastes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 85.71% selected “Bachelor's Degree” (n=21, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2051.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2051.00",
+        "locator": "evidence/onet-31.0/occupations/17-2051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

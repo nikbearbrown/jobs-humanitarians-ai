@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Splice cables, using hand tools, epoxy, or mechanical equipment.",
+        "Inspect or test lines or cables, recording and analyzing test results, to assess transmission characteristics and locate faults or malfunctions.",
+        "Clean or maintain tools or test equipment.",
+        "Set up service for customers, installing, connecting, testing, or adjusting equipment, such as digital subscriber line modems.",
+        "Access specific areas to string lines, or install terminal boxes, auxiliary equipment, or appliances, using bucket trucks, climbing poles or ladders, or entering tunnels, trenches, or crawl spaces.",
+        "Lay underground cable directly in trenches, or string it through conduits running through trenches.",
+        "Pull cable through ducts by hand or with winches.",
+        "Pull up cable by hand from large reels mounted on trucks.",
+        "Travel to customers' premises to install, maintain, or repair audio and visual electronic reception equipment or accessories.",
+        "Measure signal strength at utility poles, using electronic test equipment.",
+        "Place insulation over conductors, or seal splices with moisture-proof covering.",
+        "Compute impedance of wires from poles to houses to determine additional resistance needed for reducing signals to desired levels.",
+        "Explain cable service to subscribers after installation, and collect any installation fees due.",
+        "String cables between structures and lines from poles, towers, or trenches, and pull lines to proper tension.",
+        "Fill and tamp holes, using cement, earth, and tamping devices.",
+        "Dig trenches for underground wires or cables.",
+        "Install equipment such as amplifiers or repeaters to maintain the strength of communications transmissions.",
+        "Use a variety of construction equipment to complete installations, such as digger derricks, trenchers, or cable plows.",
+        "Dig holes for power poles, using power augers or shovels, set poles in place with cranes, and hoist poles upright, using winches.",
+        "Participate in the construction or removal of telecommunication towers or associated support structures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9052.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9052.00",
+        "locator": "evidence/onet-31.0/occupations/49-9052.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9052.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

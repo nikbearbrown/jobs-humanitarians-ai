@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Steer vessels and operate navigational instruments.",
+        "Remove catches from fishing equipment and measure them to ensure compliance with legal size.",
+        "Direct fishing or hunting operations, and supervise crew members.",
+        "Interpret weather and vessel conditions to determine appropriate responses.",
+        "Travel on foot, by vehicle, or by equipment such as boats, snowmobiles, helicopters, snowshoes, or skis to reach hunting areas.",
+        "Select, bait, and set traps, and lay poison along trails, according to species, size, habits, and environs of birds or animals and reasons for trapping them.",
+        "Maintain engines, fishing gear, and other on-board equipment and perform minor repairs.",
+        "Connect accessories such as floats, weights, flags, lights, or markers to nets, lines, or traps.",
+        "Wash decks, conveyors, knives, and other equipment, using brushes, detergents, and water.",
+        "Harvest marine life for human or animal consumption, using diving or dredging equipment, traps, barges, rods, reels, or tackle.",
+        "Oversee the purchase of supplies, gear, and equipment.",
+        "Load and unload vessel equipment and supplies, by hand or using hoisting equipment.",
+        "Scrape fat, blubber, or flesh from skin sides of pelts with knives or hand scrapers.",
+        "Patrol trap lines or nets to inspect settings, remove catch, and reset or relocate traps.",
+        "Locate fish, using fish-finding equipment.",
+        "Kill or stun trapped quarry, using clubs, poisons, guns, or drowning methods.",
+        "Maintain and repair trapping equipment.",
+        "Obtain permission from landowners to hunt or trap on their land.",
+        "Put fishing equipment into the water and anchor or tow equipment, according to the fishing method used.",
+        "Compute positions and plot courses on charts to navigate vessels, using instruments such as compasses, sextants, and charts.",
+        "Sort, pack, and store catch in holds with salt and ice.",
+        "Obtain required approvals for using poisons or traps, and notify persons in areas where traps and poison are set.",
+        "Track animals by checking for signs such as droppings or destruction of vegetation.",
+        "Skin quarry, using knives, and stretch pelts on frames to be cured.",
+        "Transport fish to processing plants or to buyers.",
+        "Attach nets, slings, hooks, blades, or lifting devices to cables, booms, hoists, or dredges.",
+        "Teach or guide individuals or groups unfamiliar with specific hunting methods or types of prey.",
+        "Release quarry from traps or nets and transfer to cages.",
+        "Participate in animal damage control, wildlife management, disease control, and research activities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 45-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "45-3031.00",
+        "locator": "evidence/onet-31.0/occupations/45-3031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 45-3031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

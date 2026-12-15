@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and maintain reports of investigation results, and records of convicted arsonists and arson suspects.",
+        "Testify in court cases involving fires, suspected arson, and false alarms.",
+        "Package collected pieces of evidence in securely closed containers, such as bags, crates, or boxes, to protect them.",
+        "Conduct inspections and acceptance testing of newly installed fire protection systems.",
+        "Analyze evidence and other information to determine probable cause of fire or explosion.",
+        "Photograph damage and evidence related to causes of fires or explosions to document investigation findings.",
+        "Inspect buildings to locate hazardous conditions and fire code violations, such as accumulations of combustible material, electrical wiring problems, and inadequate or non-functional fire exits.",
+        "Examine fire sites and collect evidence such as glass, metal fragments, charred wood, and accelerant residue for use in determining the cause of a fire.",
+        "Instruct children about the dangers of fire.",
+        "Conduct fire code compliance follow-ups to ensure that corrective actions have been taken in cases where violations were found.",
+        "Inspect properties that store, handle, and use hazardous materials to ensure compliance with laws, codes, and regulations, and issue hazardous materials permits to facilities found in compliance.",
+        "Write detailed reports of fire inspections performed, fire code violations observed, and corrective recommendations offered.",
+        "Identify corrective actions necessary to bring properties into compliance with applicable fire codes, laws, regulations, and standards, and explain these measures to property owners or their representatives.",
+        "Develop or review fire exit plans.",
+        "Inspect and test fire protection or fire detection systems to verify that such systems are installed in accordance with appropriate laws, codes, ordinances, regulations, and standards.",
+        "Coordinate efforts with other organizations, such as law enforcement agencies.",
+        "Attend training classes to maintain current knowledge of fire prevention, safety, and firefighting procedures.",
+        "Review blueprints and plans for new or remodeled buildings to ensure the structures meet fire safety codes.",
+        "Teach fire investigation techniques to other firefighter personnel.",
+        "Conduct fire exit drills to monitor and evaluate evacuation procedures.",
+        "Teach public education programs on fire safety and prevention.",
+        "Recommend changes to fire prevention, inspection, and fire code endorsement procedures.",
+        "Subpoena and interview witnesses, property owners, and building occupants to obtain information and sworn testimony.",
+        "Conduct internal investigation to determine negligence and violation of laws and regulations by fire department employees.",
+        "Test sites and materials to establish facts, such as burn patterns and flash points of materials, using test equipment.",
+        "Dust evidence or portions of fire scenes for latent fingerprints.",
+        "Arrange for the replacement of defective fire fighting equipment and for repair of fire alarm and sprinkler systems, making minor repairs such as servicing fire extinguishers when feasible.",
+        "Issue permits for public assemblies.",
+        "Supervise staff, training them, planning their work, and evaluating their performance.",
+        "Develop and coordinate fire prevention programs, such as false alarm billing, fire inspection reporting, and hazardous materials management."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-2021.00",
+        "locator": "evidence/onet-31.0/occupations/33-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

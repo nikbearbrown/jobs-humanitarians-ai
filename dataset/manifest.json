@@ -27,7 +27,7 @@
     "technology": 1,
     "university": 8
   },
-  "source_count": 50,
+  "source_count": 49,
   "paths": [
     "abilities/ability-written-comprehension/record.json",
     "abilities/arm-hand-steadiness/record.json",
@@ -57,6 +57,7 @@
     "abilities/near-vision/record.json",
     "abilities/night-vision/record.json",
     "abilities/number-facility/record.json",
+    "abilities/oral-comprehension/record.json",
     "abilities/oral-expression/record.json",
     "abilities/originality/record.json",
     "abilities/perceptual-speed/record.json",
@@ -79,7 +80,6 @@
     "abilities/visual-color-discrimination/record.json",
     "abilities/visualization/record.json",
     "abilities/wrist-finger-speed/record.json",
-    "abilities/written-comprehension/record.json",
     "abilities/written-expression/record.json",
     "certificates/northeastern-data-analytics-engineering/record.json",
     "certifications/aws-certified-cloud-practitioner/record.json",

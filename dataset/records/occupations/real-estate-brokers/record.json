@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Obtain agreements from property owners to place properties for sale with real estate firms.",
+        "Sell, for a fee, real estate owned by others.",
+        "Compare a property with similar properties that have recently sold to determine its competitive market price.",
+        "Act as an intermediary in negotiations between buyers and sellers over property prices and settlement details and during the closing of sales.",
+        "Generate lists of properties for sale, their locations, descriptions, and available financing options, using computers.",
+        "Maintain knowledge of real estate law, local economies, fair housing laws, types of available mortgages, financing options, and government programs.",
+        "Rent properties or manage rental properties.",
+        "Monitor fulfillment of purchase contract terms to ensure that they are handled in a timely manner.",
+        "Check work completed by loan officers, attorneys, or other professionals to ensure that it is performed properly.",
+        "Appraise property values, assessing income potential when relevant.",
+        "Arrange for financing of property purchases.",
+        "Review property details to ensure that environmental regulations are met.",
+        "Maintain awareness of current income tax regulations, local zoning, building and tax laws, and growth possibilities of a property's area.",
+        "Give buyers virtual tours of properties in which they are interested, using computers.",
+        "Arrange for title searches of properties being sold.",
+        "Manage or operate real estate offices, handling associated business details.",
+        "Develop, sell, or lease property used for industry or manufacturing.",
+        "Supervise agents who handle real estate transactions.",
+        "Maintain working knowledge of various factors that determine a farm's capacity to produce, such as agricultural variables and proximity to market centers and transportation facilities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-9021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-9021.00",
+        "locator": "evidence/onet-31.0/occupations/41-9021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-9021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

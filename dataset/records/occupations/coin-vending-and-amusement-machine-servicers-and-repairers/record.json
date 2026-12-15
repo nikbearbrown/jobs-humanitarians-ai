@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Fill machines with products, ingredients, money, and other supplies.",
+        "Inspect machines and meters to determine causes of malfunctions and fix minor problems such as jammed bills or stuck products.",
+        "Test machines to determine proper functioning.",
+        "Replace malfunctioning parts, such as worn magnetic heads on automatic teller machine (ATM) card readers.",
+        "Maintain records of machine maintenance and repair.",
+        "Clean and oil machine parts.",
+        "Order parts needed for machine repairs.",
+        "Adjust and repair coin, vending, or amusement machines and meters and replace defective mechanical and electrical parts, using hand tools, soldering irons, and diagrams.",
+        "Record transaction information on forms or logs, and notify designated personnel of discrepancies.",
+        "Keep records of merchandise distributed and money collected.",
+        "Collect coins and bills from machines, prepare invoices, and settle accounts with concessionaires.",
+        "Make service calls to maintain and repair machines.",
+        "Adjust machine pressure gauges and thermostats.",
+        "Disassemble and assemble machines, according to specifications and using hand and power tools.",
+        "Contact other repair personnel or make arrangements for the removal of machines in cases where major repairs are required.",
+        "Transport machines to installation sites.",
+        "Refer to manuals and wiring diagrams to gather information needed to repair machines.",
+        "Install machines, making the necessary water and electrical connections in compliance with codes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 91.61% selected “High School Diploma or the equivalent (such as a GED)” (n=20, 07/2017). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-9091.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9091.00",
+        "locator": "evidence/onet-31.0/occupations/49-9091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

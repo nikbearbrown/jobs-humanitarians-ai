@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Measure completed workpieces to verify conformance to specifications, using micrometers, gauges, calipers, templates, or rulers.",
+        "Examine completed workpieces for defects, such as chipped edges or marred surfaces and sort defective pieces according to types of flaws.",
+        "Read work orders or production schedules to determine specifications, such as materials to be used, locations of cutting lines, or dimensions and tolerances.",
+        "Start machines, monitor their operations, and record operational data.",
+        "Set up, operate, or tend machines to saw, cut, shear, slit, punch, crimp, notch, bend, or straighten metal or plastic material.",
+        "Test and adjust machine speeds or actions, according to product specifications, using gauges and hand tools.",
+        "Load workpieces, plastic material, or chemical solutions into machines.",
+        "Turn controls to set cutting speeds, feed rates, or table angles for specified operations.",
+        "Clean work area.",
+        "Lubricate workpieces with oil.",
+        "Install, align, and lock specified punches, dies, cutting blades, or other fixtures in rams or beds of machines, using gauges, templates, feelers, shims, and hand tools.",
+        "Adjust ram strokes of presses to specified lengths, using hand tools.",
+        "Position, align, and secure workpieces against fixtures or stops on machine beds or on dies.",
+        "Set stops on machine beds, change dies, and adjust components, such as rams or power presses, when making multiple or successive passes.",
+        "Clean and lubricate machines.",
+        "Position guides, stops, holding blocks, or other fixtures to secure and direct workpieces, using hand tools and measuring devices.",
+        "Place workpieces on cutting tables, manually or using hoists, cranes, or sledges.",
+        "Replace defective blades or wheels, using hand tools.",
+        "Plan sequences of operations, applying knowledge of physical properties of workpiece materials.",
+        "Mark identifying data on workpieces.",
+        "Turn valves to start flow of coolant against cutting areas or to start airflow that blows cuttings away from kerfs.",
+        "Hone cutters with oilstones to remove nicks.",
+        "Remove housings, feed tubes, tool holders, or other accessories to replace worn or broken parts, such as springs or bushings.",
+        "Sharpen dulled blades, using bench grinders, abrasive wheels, or lathes.",
+        "Operate forklifts to deliver materials.",
+        "Select, clean, and install spacers, rubber sleeves, or cutters on arbors.",
+        "Scribe reference lines on workpieces as guides for cutting operations, according to blueprints, templates, sample parts, or specifications.",
+        "Grind out burrs or sharp edges, using portable grinders, speed lathes, or polishing jacks.",
+        "Set blade tensions, heights, and angles to perform prescribed cuts, using wrenches.",
+        "Use equipment designed to join sheet metal, such as spot welders.",
+        "Preheat workpieces, using heating furnaces or hand torches."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +120,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 63.43% selected “High School Diploma or the equivalent (such as a GED)” (n=17, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-4031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +150,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4031.00",
+        "locator": "evidence/onet-31.0/occupations/51-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +178,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

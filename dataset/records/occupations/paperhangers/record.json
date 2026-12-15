@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Place strips or sections of paper on surfaces, aligning section edges and patterns.",
+        "Smooth strips or sections of paper with brushes or rollers to remove wrinkles and bubbles and to smooth joints.",
+        "Staple or tack advertising posters onto fences, walls, billboards, or poles.",
+        "Measure surfaces or review work orders to estimate the quantities of materials needed.",
+        "Check finished wallcoverings for proper alignment, pattern matching, and neatness of seams.",
+        "Smooth rough spots on walls and ceilings, using sandpaper.",
+        "Cover interior walls and ceilings of rooms with decorative wallpaper or fabric, using hand tools.",
+        "Trim rough edges from strips, using straightedges and trimming knives.",
+        "Apply sizing to seal surfaces and maximize adhesion of coverings to surfaces.",
+        "Set up equipment, such as pasteboards and scaffolds.",
+        "Measure and cut strips from rolls of wallpaper or fabric, using shears or razors.",
+        "Trim excess material at ceilings or baseboards, using knives.",
+        "Mix paste, using paste powder and water, and brush paste onto surfaces.",
+        "Apply adhesives to the backs of paper strips, using brushes, or dunk strips of prepasted wallcovering in water, wiping off any excess adhesive.",
+        "Apply thinned glue to waterproof porous surfaces, using brushes, rollers, or pasting machines.",
+        "Fill holes, cracks, and other surface imperfections preparatory to covering surfaces.",
+        "Mark vertical guidelines on walls to align strips, using plumb bobs and chalk lines.",
+        "Remove old paper, using water, steam machines, or solvents and scrapers.",
+        "Remove paint, varnish, dirt, and grease from surfaces, using paint remover and water soda solutions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2142.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2142.00",
+        "locator": "evidence/onet-31.0/occupations/47-2142.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2142.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

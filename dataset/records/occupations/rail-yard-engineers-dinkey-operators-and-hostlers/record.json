@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Observe and respond to wayside and cab signals, including color light signals, position signals, torpedoes, flags, and hot box detectors.",
+        "Inspect engines before and after use to ensure proper operation.",
+        "Apply and release hand brakes.",
+        "Signal crew members for movement of engines or trains, using lanterns, hand signals, radios, or telephones.",
+        "Confer with conductors and other workers via radiotelephones or computers to exchange switching information.",
+        "Inspect track for defects such as broken rails and switch malfunctions.",
+        "Observe water levels and oil, air, and steam pressure gauges to ensure proper operation of equipment.",
+        "Couple and uncouple air hoses and electrical connections between cars.",
+        "Drive engines within railroad yards or other establishments to couple, uncouple, or switch railroad cars.",
+        "Inspect the condition of stationary trains, rolling stock, and equipment.",
+        "Read switching instructions and daily car schedules to determine work to be performed, or receive orders from yard conductors.",
+        "Receive, relay, and act upon instructions and inquiries from train operations and customer service center personnel.",
+        "Spot cars for loading and unloading at customer locations.",
+        "Operate track switches, derails, automatic switches, and retarders to change routing of train or cars.",
+        "Report arrival and departure times, train delays, work order completion, and time on duty.",
+        "Perform routine repair and maintenance duties.",
+        "Drive locomotives to and from various stations in roundhouses to have locomotives cleaned, serviced, repaired, or supplied.",
+        "Pull knuckles to open them for coupling.",
+        "Provide assistance in aligning drawbars, using available equipment to lift, pull, or push on the drawbars.",
+        "Ride on moving cars by holding onto grab irons and standing on ladder steps.",
+        "Record numbers of cars available, numbers of cars sent to repair stations, and types of service needed.",
+        "Operate flatcars equipped with derricks or railcars to transport personnel or equipment.",
+        "Provide assistance in the installation or repair of rails and ties."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-4013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 82.54% selected “High School Diploma or the equivalent (such as a GED)” (n=27, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-4013.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +128,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75.03% selected “None” (n=27, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 53-4013.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +147,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-4013.00",
+        "locator": "evidence/onet-31.0/occupations/53-4013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-4013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +175,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

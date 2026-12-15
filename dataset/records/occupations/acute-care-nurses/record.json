@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Discuss illnesses and treatments with patients and family members.",
+        "Diagnose acute or chronic conditions that could result in rapid physiological deterioration or life-threatening instability.",
+        "Perform emergency medical procedures, such as basic cardiac life support (BLS), advanced cardiac life support (ACLS), and other condition-stabilizing interventions.",
+        "Assess urgent and emergent health conditions, using both physiologically and technologically derived data.",
+        "Set up, operate, or monitor invasive equipment and devices, such as colostomy or tracheotomy equipment, mechanical ventilators, catheters, gastrointestinal tubes, and central lines.",
+        "Document data related to patients' care, including assessment results, interventions, medications, patient responses, or treatment changes.",
+        "Administer blood and blood product transfusions or intravenous infusions, monitoring patients for adverse reactions.",
+        "Interpret information obtained from electrocardiograms (EKGs) or radiographs (x-rays).",
+        "Perform administrative duties that facilitate admission, transfer, or discharge of patients.",
+        "Obtain specimens or samples for laboratory work.",
+        "Manage patients' pain relief and sedation by providing pharmacologic and non-pharmacologic interventions, monitoring patients' responses, and changing care plans accordingly.",
+        "Collaborate with members of multidisciplinary health care teams to plan, manage, or assess patient treatments.",
+        "Assess the needs of patients' family members or caregivers.",
+        "Participate in patients' care meetings and conferences.",
+        "Treat wounds or superficial lacerations.",
+        "Read current literature, talk with colleagues, and participate in professional organizations or conferences to keep abreast of developments in acute care.",
+        "Provide formal and informal education to other staff members.",
+        "Collaborate with patients to plan for future health care needs or to coordinate transitions and referrals.",
+        "Analyze the indications, contraindications, risk complications, and cost-benefit tradeoffs of therapeutic interventions.",
+        "Distinguish between normal and abnormal developmental and age-related physiological and behavioral changes in acute, critical, and chronic illness.",
+        "Assess the impact of illnesses or injuries on patients' health, function, growth, development, nutrition, sleep, rest, quality of life, or family, social and educational relationships.",
+        "Participate in the development of practice protocols.",
+        "Assist patients in organizing their health care system activities.",
+        "Adjust settings on patients' assistive devices, such as temporary pacemakers.",
+        "Prescribe medications and observe patients' reactions, modifying prescriptions as needed.",
+        "Order, perform, or interpret the results of diagnostic tests and screening procedures based on assessment results, differential diagnoses, and knowledge about age, gender and health status of clients.",
+        "Refer patients for specialty consultations or treatments."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1141.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.14% selected “Bachelor's Degree” (n=21, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1141.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1141.01",
+        "locator": "evidence/onet-31.0/occupations/29-1141.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1141.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

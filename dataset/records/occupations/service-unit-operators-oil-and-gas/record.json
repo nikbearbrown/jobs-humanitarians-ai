@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Maintain and perform safety inspections on equipment and tools.",
+        "Operate controls that raise derricks or level rigs.",
+        "Listen to engines, rotary chains, or other equipment to detect faulty operations or unusual well conditions.",
+        "Prepare reports of services rendered, tools used, or time required, for billing purposes.",
+        "Install pressure-control devices onto wellheads.",
+        "Confer with others to gather information regarding pipe or tool sizes or borehole conditions in wells.",
+        "Operate pumps that circulate water, oil, or other fluids through wells to remove sand or other materials obstructing the free flow of oil.",
+        "Drive truck-mounted units to well sites.",
+        "Interpret instrument readings to ascertain the depth of obstruction.",
+        "Thread cables through derrick pulleys, using hand tools.",
+        "Select fishing methods or tools for removing obstacles such as liners, broken casing, screens, or drill pipe.",
+        "Close and seal wells no longer in use.",
+        "Direct drilling crews performing activities such as assembling and connecting pipe, applying weights to drill pipes, or drilling around lodged obstacles.",
+        "Apply green technologies or techniques, such as the use of coiled tubing, slim-hole drilling, horizontal drilling, hydraulic fracturing, or gas lift systems.",
+        "Operate specialized equipment to remove obstructions by backing off or severing pipes by chemical or explosive action.",
+        "Perforate well casings or sidewalls of boreholes with explosive charges.",
+        "Examine unserviceable wells to determine actions to be taken to improve well conditions.",
+        "Monitor sound wave-generating or detecting mechanisms to determine well fluid levels.",
+        "Insert detection instruments into wells with obstructions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-5013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-5013.00",
+        "locator": "evidence/onet-31.0/occupations/47-5013.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-5013.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

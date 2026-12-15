@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Measure designated amounts of ingredients for terrazzo or grout, according to standard formulas and specifications, using graduated containers and scales, and load ingredients into portable mixer.",
+        "Grind surfaces with a power grinder, or polish surfaces with polishing or surfacing machines.",
+        "Cut metal division strips and press them into the terrazzo base for joints or changes of color to form designs or patterns or to help prevent cracks.",
+        "Blend marble chip mixtures, place into panels, and push a roller over the surface to embed the chips.",
+        "Modify mixing, grouting, grinding, or cleaning procedures, according to type of installation or material used.",
+        "Spread, level, or smooth concrete or terrazzo mixtures to form bases or finished surfaces, using rakes, shovels, hand or power trowels, hand or power screeds, or floats.",
+        "Grind curved surfaces or areas inaccessible to surfacing machine, such as stairways or cabinet tops, with portable hand grinder.",
+        "Wash polished terrazzo surface, using cleaner and water, and apply sealer and curing agent according to manufacturer's specifications, using brush or sprayer.",
+        "Position and secure moisture membrane and wire mesh in preparation for pouring base materials for terrazzo installation.",
+        "Fill slight grinding depressions with matching grout material and hand-trowel for a smooth, uniform surface.",
+        "Clean installation site, mixing and storage areas, tools, machines, and equipment, and store materials and equipment.",
+        "Sprinkle colored marble or stone chips, powdered steel, or coloring powder over surface to produce prescribed finish.",
+        "Wet surface to prepare for bonding, fill holes and cracks with grout or slurry, and smooth with a trowel.",
+        "Mix cement, sand, and water to produce concrete, grout, or slurry, using hoe, trowel, tamper, scraper, or concrete-mixing machine.",
+        "Chip, scrape, or grind high spots, ridges, or rough projections to finish concrete, using pneumatic chisel, hand chisel, or other hand tools.",
+        "Mold expansion joints and edges, using edging tools, jointers, or straightedges.",
+        "Move terrazzo installation materials, tools, machines, or work devices to work areas, manually or using wheelbarrow.",
+        "Clean chipped area, using wire brush, and feel and observe surface to determine if it is rough or uneven.",
+        "Repair concrete by cutting out damaged areas, drilling holes for reinforcing rods, and positioning reinforcing rods, using power saw and drill.",
+        "Precast terrazzo blocks in wooden forms.",
+        "Wet concrete surface and rub with stone to smooth surface and obtain specified finish.",
+        "Build wooden molds, clamping molds around areas to be repaired, or setting up frames to the proper depth and alignment.",
+        "Spread roofing paper on surface of foundation and spread concrete onto roofing paper with trowel to form terrazzo base.",
+        "Produce rough concrete surface, using broom.",
+        "Remove frames when the foundation is dry.",
+        "Signal truck driver to position truck to facilitate pouring concrete and move chute to direct concrete on forms."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2053.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.89% selected “High School Diploma or the equivalent (such as a GED)” (n=17, 07/2015). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-2053.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2053.00",
+        "locator": "evidence/onet-31.0/occupations/47-2053.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2053.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

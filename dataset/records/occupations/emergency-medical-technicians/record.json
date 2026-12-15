@@ -39,9 +39,27 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Administer first aid treatment or life support care to sick or injured persons in prehospital settings.",
+        "Assess nature and extent of illness or injury to establish and prioritize medical procedures.",
+        "Attend training classes to maintain certification licensure, keep abreast of new developments in the field, or maintain existing knowledge.",
+        "Comfort and reassure patients.",
+        "Communicate with dispatchers or treatment center personnel to provide information about situation, to arrange reception of survivors, or to receive instructions for further treatment.",
+        "Coordinate work with other emergency medical team members or police or fire department personnel.",
+        "Decontaminate ambulance interior following treatment of patient with infectious disease, and report case to proper authorities.",
+        "Drive mobile intensive care unit to specified location, following instructions from emergency medical dispatcher.",
+        "Immobilize patient for placement on stretcher and ambulance transport, using backboard or other spinal immobilization device.",
+        "Maintain vehicles and medical and communication equipment, and replenish first aid equipment and supplies.",
+        "Observe, record, and report to physician the patient's condition or injury, the treatment provided, and reactions to drugs or treatment.",
+        "Perform emergency diagnostic and treatment procedures, such as stomach suction, airway management, or heart monitoring, during ambulance ride."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +149,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",

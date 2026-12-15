@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Sentence defendants in criminal cases, on conviction by jury, according to applicable government statutes.",
+        "Monitor proceedings to ensure that all applicable rules and procedures are followed.",
+        "Instruct juries on applicable laws, direct juries to deduce the facts from the evidence presented, and hear their verdicts.",
+        "Write decisions on cases.",
+        "Read documents on pleadings and motions to ascertain facts and issues.",
+        "Rule on admissibility of evidence and methods of conducting testimony.",
+        "Preside over hearings and listen to allegations made by plaintiffs to determine whether the evidence supports the charges.",
+        "Award compensation for damages to litigants in civil cases in relation to findings by juries or by the court.",
+        "Advise attorneys, juries, litigants, and court personnel regarding conduct, issues, and proceedings.",
+        "Research legal issues and write opinions on the issues.",
+        "Interpret and enforce rules of procedure or establish new rules in situations where there are no procedures already established by law.",
+        "Issue arrest warrants.",
+        "Settle disputes between opposing attorneys.",
+        "Impose restrictions upon parties in civil cases until trials can be held.",
+        "Supervise other judges, court officers, and the court's administrative staff.",
+        "Rule on custody and access disputes, and enforce court orders regarding custody and support of children.",
+        "Conduct preliminary hearings to decide issues, such as whether there is reasonable and probable cause to hold defendants in felony cases.",
+        "Grant divorces and divide assets between spouses.",
+        "Participate in judicial tribunals to help resolve disputes.",
+        "Provide information regarding the judicial system or other legal issues through the media and public speeches.",
+        "Perform wedding ceremonies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 23-1023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 66.47% selected “Doctoral Degree” (n=24, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 23-1023.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "23-1023.00",
+        "locator": "evidence/onet-31.0/occupations/23-1023.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 23-1023.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

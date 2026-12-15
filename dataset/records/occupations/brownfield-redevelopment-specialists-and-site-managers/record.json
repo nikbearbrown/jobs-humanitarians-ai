@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Identify environmental contamination sources.",
+        "Coordinate on-site activities for environmental cleanup or remediation projects to ensure compliance with environmental laws, standards, regulations, or other requirements.",
+        "Identify and apply for project funding.",
+        "Plan or implement brownfield redevelopment projects to ensure safety, quality, and compliance with applicable standards or requirements.",
+        "Estimate costs for environmental cleanup and remediation of land redevelopment projects.",
+        "Conduct quantitative risk assessments for human health, environmental, or other risks.",
+        "Design or implement plans for surface or ground water remediation.",
+        "Design or implement measures to improve the water, air, and soil quality of military test sites, abandoned mine land, or other contaminated sites.",
+        "Review or evaluate environmental remediation project proposals.",
+        "Prepare reports or presentations to communicate brownfield redevelopment needs, status, or progress.",
+        "Inspect sites to assess environmental damage or monitor cleanup progress.",
+        "Maintain records of decisions, actions, and progress related to environmental redevelopment projects.",
+        "Coordinate the disposal of hazardous waste.",
+        "Develop or implement plans for the sustainable regeneration of brownfield sites to ensure regeneration of a wider area by providing environmental protection or economic and social benefits.",
+        "Conduct feasibility or cost-benefit studies for environmental remediation projects.",
+        "Prepare and submit permit applications for demolition, cleanup, remediation, or construction projects.",
+        "Negotiate contracts for services or materials needed for environmental remediation.",
+        "Design or implement plans for structural demolition and debris removal.",
+        "Design or conduct environmental restoration studies.",
+        "Review or evaluate designs for contaminant treatment or disposal facilities.",
+        "Provide training on hazardous material or waste cleanup procedures and technologies.",
+        "Develop or implement plans for revegetation of brownfield sites.",
+        "Provide expert witness testimony on issues such as soil, air, or water contamination and associated cleanup measures."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9199.11"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 77.27% selected “Bachelor's Degree” (n=22, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 11-9199.11; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9199.11",
+        "locator": "evidence/onet-31.0/occupations/11-9199.11.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9199.11"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

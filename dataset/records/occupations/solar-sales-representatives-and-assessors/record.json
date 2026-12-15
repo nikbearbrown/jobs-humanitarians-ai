@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare proposals, quotes, contracts, or presentations for potential solar customers.",
+        "Select solar energy products, systems, or services for customers based on electrical energy requirements, site conditions, price, or other factors.",
+        "Provide customers with information, such as quotes, orders, sales, shipping, warranties, credit, funding options, incentives, or tax rebates.",
+        "Gather information from prospective customers to identify their solar energy needs.",
+        "Calculate potential solar resources or solar array production for a particular site considering issues such as climate, shading, and roof orientation.",
+        "Generate solar energy customer leads to develop new accounts.",
+        "Provide technical information about solar power, solar systems, equipment, and services to potential customers or dealers.",
+        "Assess sites to determine suitability for solar equipment, using equipment such as tape measures, compasses, and computer software.",
+        "Take quote requests or orders from dealers or customers.",
+        "Prepare or review detailed design drawings, specifications, or lists related to solar installations.",
+        "Create customized energy management packages to satisfy customer needs.",
+        "Develop marketing or strategic plans for sales territories.",
+        "Demonstrate use of solar and related equipment to customers or dealers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-4011.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +127,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-4011.07",
+        "locator": "evidence/onet-31.0/occupations/41-4011.07.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-4011.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +155,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

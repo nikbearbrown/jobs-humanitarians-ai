@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Verify facts, dates, and statistics, using standard reference sources.",
+        "Write text, such as headlines, stories, articles, editorials, or newsletters.",
+        "Read copy or proof to detect and correct errors in spelling, punctuation, and syntax.",
+        "Prepare, rewrite and edit copy to improve readability, or supervise others who do this work.",
+        "Develop story or content ideas, considering reader or audience appeal.",
+        "Allocate print space for story text, photos, and illustrations according to space parameters and copy significance, using knowledge of layout principles.",
+        "Confer with management and editorial staff members regarding placement and emphasis of developing news stories.",
+        "Oversee publication production, including artwork, layout, computer typesetting, and printing, ensuring adherence to deadlines and budget requirements.",
+        "Supervise and coordinate work of reporters and other editors.",
+        "Assign topics, events and stories to individual writers or reporters for coverage.",
+        "Monitor news-gathering operations to ensure utilization of all news sources, such as press releases, telephone contacts, radio, television, wire services, and other reporters.",
+        "Review and approve proofs submitted by composing room prior to publication production.",
+        "Respond to questions from the public.",
+        "Plan the contents of publications according to the publication's style, editorial policy, and publishing requirements.",
+        "Read, evaluate and edit manuscripts or other materials submitted for publication, and confer with authors regarding changes in content, style or organization, or publication.",
+        "Select local, state, national, and international news items received from wire services, based on assessment of items' significance and interest value.",
+        "Direct the policies and departments of newspapers, magazines and other publishing establishments.",
+        "Meet frequently with artists, typesetters, layout personnel, marketing directors, and production managers to discuss projects and resolve problems.",
+        "Interview and hire writers and reporters or negotiate contracts, royalties, and payments for authors or freelancers.",
+        "Read material to determine index items and arrange them alphabetically or topically, indicating page or chapter location.",
+        "Make manuscript acceptance or revision recommendations to the publisher.",
+        "Arrange for copyright permissions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3041.00",
+        "locator": "evidence/onet-31.0/occupations/27-3041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

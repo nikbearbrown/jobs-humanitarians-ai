@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Test and analyze samples to determine their content and characteristics, using laboratory apparatus or testing equipment.",
+        "Collect or prepare solid or fluid samples for analysis.",
+        "Compile, log, or record testing or operational data for review and further analysis.",
+        "Prepare notes, sketches, geological maps, or cross-sections.",
+        "Participate in geological, geophysical, geochemical, hydrographic, or oceanographic surveys, prospecting field trips, exploratory drilling, well logging, or underground mine survey programs.",
+        "Prepare or review professional, technical, or other reports regarding sampling, testing, or recommendations of data analysis.",
+        "Adjust or repair testing, electrical, or mechanical equipment or devices.",
+        "Read and study reports in order to compile information and data for geological and geophysical prospecting.",
+        "Interview individuals, and research public databases in order to obtain information.",
+        "Plot information from aerial photographs, well logs, section descriptions, or other databases.",
+        "Assemble, maintain, or distribute information for library or record systems.",
+        "Operate or adjust equipment or apparatus used to obtain geological data.",
+        "Plan and direct activities of workers who operate equipment to collect data.",
+        "Set up or direct set-up of instruments used to collect geological data.",
+        "Record readings in order to compile data used in prospecting for oil or gas.",
+        "Create photographic recordings of information, using equipment.",
+        "Measure geological characteristics used in prospecting for oil or gas, using measuring instruments.",
+        "Participate in the evaluation of possible mining locations.",
+        "Assess the environmental impacts of development projects on subsurface materials.",
+        "Evaluate and interpret core samples and cuttings, and other geological data used in prospecting for oil or gas.",
+        "Supervise well exploration, drilling activities, or well completions.",
+        "Inspect engines for wear or defective parts, using equipment or measuring devices.",
+        "Collaborate with hydrogeologists to evaluate groundwater or well circulation.",
+        "Apply new technologies, such as improved seismic imaging techniques, to locate untapped oil or natural gas deposits.",
+        "Collect data on underground areas, such as reservoirs, that could be used in carbon sequestration operations.",
+        "Collect geological data from potential geothermal energy plant sites.",
+        "Compile data used to address environmental issues, such as the suitability of potential landfill sites.",
+        "Conduct geophysical surveys of potential sites for wind farms or solar installations to determine their suitability.",
+        "Evaluate and interpret seismic data with the aid of computers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4043.00",
+        "locator": "evidence/onet-31.0/occupations/19-4043.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +171,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
@@ -139,7 +179,7 @@
     "facts.typical_experience": "not_researched",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

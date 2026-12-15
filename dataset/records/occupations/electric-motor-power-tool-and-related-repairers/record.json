@@ -39,9 +39,46 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect and test equipment to locate damage or worn parts and diagnose malfunctions, or read work orders or schematic drawings to determine required repairs.",
+        "Reassemble repaired electric motors to specified requirements and ratings, using hand tools and electrical meters.",
+        "Measure velocity, horsepower, revolutions per minute (rpm), amperage, circuitry, and voltage of units or parts to diagnose problems, using ammeters, voltmeters, wattmeters, and other testing devices.",
+        "Repair and rebuild defective mechanical parts in electric motors, generators, and related equipment, using hand tools and power tools.",
+        "Lift units or parts such as motors or generators, using cranes or chain hoists, or signal crane operators to lift heavy parts or subassemblies.",
+        "Record repairs required, parts used, and labor time.",
+        "Disassemble defective equipment so that repairs can be made, using hand tools.",
+        "Adjust working parts, such as fan belts, contacts, and springs, using hand tools and gauges.",
+        "Lubricate moving parts.",
+        "Read service guides to find information needed to perform repairs.",
+        "Inspect electrical connections, wiring, relays, charging resistance boxes, and storage batteries, following wiring diagrams.",
+        "Scrape and clean units or parts, using cleaning solvents and equipment such as buffing wheels.",
+        "Weld, braze, or solder electrical connections.",
+        "Verify and adjust alignments and dimensions of parts, using gauges and tracing lathes.",
+        "Steam-clean polishing and buffing wheels to remove abrasives and bonding materials, and spray, brush, or recoat surfaces as necessary.",
+        "Set machinery for proper performance, using computers.",
+        "Test equipment for overheating, using speed gauges and thermometers.",
+        "Reface, ream, and polish commutators and machine parts to specified tolerances, using machine tools.",
+        "Maintain stocks of parts.",
+        "Cut and form insulation, and insert insulation into armature, rotor, or stator slots.",
+        "Assemble electrical parts such as alternators, generators, starting devices, and switches, following schematic drawings and using hand, machine, and power tools.",
+        "Solder, wrap, and coat wires to ensure proper insulation.",
+        "Rewire electrical systems, and repair or replace electrical accessories.",
+        "Clean cells, cell assemblies, glassware, leads, electrical connections, and battery poles, using scrapers, steam, water, emery cloths, power grinders, or acid.",
+        "Rewind coils on cores in slots, or make replacement coils, using coil-winding machines.",
+        "Remove and replace defective parts such as coil leads, carbon brushes, and wires, using soldering equipment.",
+        "Hammer out dents and twists in tools and equipment.",
+        "Seal joints with putty, mortar, and asbestos, using putty extruders and knives.",
+        "Repair and operate battery-charging equipment.",
+        "Sharpen tools such as saws, picks, shovels, screwdrivers, and scoops, either manually or by using bench grinders and emery wheels.",
+        "Test battery charges, and replace or recharge batteries as necessary."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-2092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-2092.00",
+        "locator": "evidence/onet-31.0/occupations/49-2092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-2092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

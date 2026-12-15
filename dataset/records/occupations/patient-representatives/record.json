@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Coordinate communication between patients, family members, medical staff, administrative staff, or regulatory agencies.",
+        "Interview patients or their representatives to identify problems relating to care.",
+        "Maintain knowledge of community services and resources available to patients.",
+        "Refer patients to appropriate health care services or resources.",
+        "Explain policies, procedures, or services to patients using medical or administrative knowledge.",
+        "Read current literature, talk with colleagues, continue education, or participate in professional organizations or conferences to keep abreast of developments in the field.",
+        "Collect and report data on topics, such as patient encounters or inter-institutional problems, making recommendations for change when appropriate.",
+        "Investigate and direct patient inquiries or complaints to appropriate medical staff members and follow up to ensure satisfactory resolution.",
+        "Analyze patients' abilities to pay to determine charges on a sliding scale.",
+        "Identify and share research, recommendations, or other information regarding legal liabilities, risk management, or quality of care.",
+        "Develop and distribute newsletters, brochures, or other printed materials to share information with patients or medical staff.",
+        "Provide consultation or training to volunteers or staff on topics, such as guest relations, patients' rights, or medical issues.",
+        "Teach patients to use home health care equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2099.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +127,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2099.08",
+        "locator": "evidence/onet-31.0/occupations/29-2099.08.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2099.08"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +155,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

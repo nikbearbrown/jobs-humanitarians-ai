@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design and create special programs for tasks such as statistical analysis and data entry and cleaning.",
+        "Provide assistance with the preparation of project-related reports, manuscripts, and presentations.",
+        "Prepare tables, graphs, fact sheets, and written reports summarizing research results.",
+        "Perform descriptive and multivariate statistical analyses of data, using computer software.",
+        "Verify the accuracy and validity of data entered in databases, correcting any errors.",
+        "Develop and implement research quality control procedures.",
+        "Prepare, manipulate, and manage extensive databases.",
+        "Perform data entry and other clerical work as required for project completion.",
+        "Conduct internet-based and library research.",
+        "Present research findings to groups of people.",
+        "Obtain informed consent of research subjects or their guardians.",
+        "Administer standardized tests to research subjects, or interview them to collect research data.",
+        "Recruit and schedule research participants.",
+        "Screen potential subjects to determine their suitability as study participants.",
+        "Track research participants, and perform any necessary follow-up tasks.",
+        "Edit and submit protocols and other required research documentation.",
+        "Code data in preparation for computer entry.",
+        "Track laboratory supplies and expenses such as participant reimbursement.",
+        "Provide assistance in the design of survey instruments such as questionnaires.",
+        "Supervise the work of survey interviewers.",
+        "Perform needs assessments or consult with clients to determine the types of research and information required.",
+        "Allocate and manage laboratory space and resources."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +111,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.73% selected “Bachelor's Degree” (n=23, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-4061.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +141,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4061.00",
+        "locator": "evidence/onet-31.0/occupations/19-4061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +169,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

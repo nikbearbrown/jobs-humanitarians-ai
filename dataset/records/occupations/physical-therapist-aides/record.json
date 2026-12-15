@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean and organize work area and disinfect equipment after treatment.",
+        "Secure patients into or onto therapy equipment.",
+        "Instruct, motivate, safeguard, or assist patients practicing exercises or functional activities, under direction of medical staff.",
+        "Confer with physical therapy staff or others to discuss and evaluate patient information for planning, modifying, or coordinating treatment.",
+        "Observe patients during treatment to compile and evaluate data on patients' responses and progress and report to physical therapist.",
+        "Change linens, such as bed sheets and pillow cases.",
+        "Administer active or passive manual therapeutic exercises, therapeutic massage, or heat, light, sound, water, or electrical modality treatments, such as ultrasound.",
+        "Transport patients to and from treatment areas, using wheelchairs or providing standing support.",
+        "Perform clerical duties, such as taking inventory, ordering supplies, answering telephone, taking messages, or filling out forms.",
+        "Schedule patient appointments with physical therapists and coordinate therapists' schedules.",
+        "Arrange treatment supplies to keep them in order.",
+        "Assist patients to dress, undress, or put on and remove supportive devices, such as braces, splints, or slings.",
+        "Maintain equipment or furniture to keep it in good working condition, including performing the assembly or disassembly of equipment or accessories.",
+        "Record treatment given and equipment used.",
+        "Measure patient's range-of-joint motion, body parts, or vital signs to determine effects of treatments or for patient evaluations.",
+        "Train patients to use orthopedic braces, prostheses, or supportive devices.",
+        "Administer traction to relieve neck or back pain, using intermittent or static traction equipment.",
+        "Fit patients for orthopedic braces, prostheses, or supportive devices, adjusting fit as needed.",
+        "Participate in patient care tasks, such as assisting with passing food trays, feeding residents, or bathing residents on bed rest."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-2022.00",
+        "locator": "evidence/onet-31.0/occupations/31-2022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-2022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Read production schedules and work orders to determine processing sequences, furnace temperatures, and heat cycle requirements for objects to be heat-treated.",
+        "Record times that parts are removed from furnaces to document that objects have attained specified temperatures for specified times.",
+        "Adjust controls to maintain temperatures and heating times, using thermal instruments and charts, dials and gauges of furnaces, and color of stock in furnaces to make setting determinations.",
+        "Start conveyors and open furnace doors to load stock, or signal crane operators to uncover soaking pits and lower ingots into them.",
+        "Set up and operate or tend machines, such as furnaces, baths, flame-hardening machines, and electronic induction machines, that harden, anneal, and heat-treat metal.",
+        "Remove parts from furnaces after specified times, and air dry or cool parts in water, oil brine, or other baths.",
+        "Move controls to light gas burners and to adjust gas and water flow and flame temperature.",
+        "Instruct new workers in machine operation.",
+        "Determine flame temperatures, current frequencies, heating cycles, and induction heating coils needed, based on degree of hardness required and properties of stock to be treated.",
+        "Determine types and temperatures of baths and quenching media needed to attain specified part hardness, toughness, and ductility, using heat-treating charts and knowledge of methods, equipment, and metals.",
+        "Examine parts to ensure metal shades and colors conform to specifications, using knowledge of metal heat-treating.",
+        "Set and adjust speeds of reels and conveyors for prescribed time cycles to pass parts through continuous furnaces.",
+        "Load parts into containers and place containers on conveyors to be inserted into furnaces, or insert parts into furnaces.",
+        "Test parts for hardness, using hardness testing equipment, or by examining and feeling samples.",
+        "Signal forklift operators to deposit or extract containers of parts into and from furnaces and quenching rinse tanks.",
+        "Mount workpieces in fixtures, on arbors, or between centers of machines.",
+        "Reduce heat when processing is complete to allow parts to cool in furnaces or machinery.",
+        "Mount fixtures and industrial coils on machines, using hand tools.",
+        "Heat billets, bars, plates, rods, and other stock to specified temperatures preparatory to forging, rolling, or processing, using oil, gas, or electrical furnaces.",
+        "Position stock in furnaces, using tongs, chain hoists, or pry bars.",
+        "Repair, replace, and maintain furnace equipment as needed, using hand tools.",
+        "Clean oxides and scales from parts or fittings, using steam sprays or chemical and water baths.",
+        "Stamp heat-treatment identification marks on parts, using hammers and punches."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-4191.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.85% selected “High School Diploma or the equivalent (such as a GED)” (n=19, 07/2016). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-4191.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-4191.00",
+        "locator": "evidence/onet-31.0/occupations/51-4191.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-4191.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

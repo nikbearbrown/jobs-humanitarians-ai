@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop strategies to encourage new or increased contributions.",
+        "Manage fundraising budgets.",
+        "Develop fundraising activity plans that maximize participation or contributions and minimize costs.",
+        "Plan and direct special events for fundraising, such as silent auctions, dances, golf events, or walks.",
+        "Establish goals for soliciting funds, develop policies for collection and safeguarding of contributions, and coordinate disbursement of funds.",
+        "Establish and maintain effective working relationships with clients, government officials, and media representatives and use these relationships to develop new fundraising opportunities.",
+        "Compile or develop materials to submit to granting or other funding organizations.",
+        "Contact corporate representatives, government officials, or community leaders to increase awareness of organizational causes, activities, or needs.",
+        "Conduct research to identify the goals, net worth, charitable donation history, or other data related to potential donors, potential investors, or general donor markets.",
+        "Write interesting and effective press releases, prepare information for media kits, and develop and maintain company internet or intranet Web pages.",
+        "Formulate policies and procedures related to fundraising programs.",
+        "Assign, supervise, and review the activities of fundraising staff.",
+        "Evaluate advertising and promotion programs for compatibility with fundraising efforts.",
+        "Design and edit promotional publications, such as brochures.",
+        "Direct activities of external agencies, establishments, or departments that develop and implement fundraising strategies and programs.",
+        "Produce films and other video products, regulate their distribution, and operate film library."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-2033.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-2033.00",
+        "locator": "evidence/onet-31.0/occupations/11-2033.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-2033.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Investigate known or suspected internal theft, external theft, or vendor fraud.",
+        "Implement or monitor processes to reduce property or financial losses.",
+        "Identify and report merchandise or stock shortages.",
+        "Maintain documentation or reports on security-related incidents or investigations.",
+        "Apprehend shoplifters in accordance with guidelines.",
+        "Verify proper functioning of physical security systems, such as closed-circuit televisions, alarms, sensor tag systems, or locks.",
+        "Identify and report safety concerns to maintain a safe shopping and working environment.",
+        "Conduct store audits to identify problem areas or procedural deficiencies.",
+        "Monitor compliance with standard operating procedures for loss prevention, physical security, or risk management.",
+        "Inspect buildings, equipment, or access points to determine security risks.",
+        "Perform covert surveillance of areas susceptible to loss, such loading docks, distribution centers, or warehouses.",
+        "Prepare written reports on investigations.",
+        "Collaborate with law enforcement agencies to report or investigate crimes.",
+        "Testify in civil or criminal court proceedings.",
+        "Recommend methods to reduce potential financial fraud losses.",
+        "Train establishment personnel in loss prevention activities.",
+        "Coordinate with risk management, human resources, or other departments to assist in company programs, investigations, or training.",
+        "Respond to critical incidents, such as catastrophic events, violent weather, or civil disorders.",
+        "Recommend new or improved processes or equipment to reduce risk exposure.",
+        "Direct work of contract security officers or other loss prevention agents.",
+        "Conduct employee background investigations and review reports with operational or human resources managers."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 33-9099.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 68.63% selected “High School Diploma or the equivalent (such as a GED)” (n=26, 07/2014). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 33-9099.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "33-9099.02",
+        "locator": "evidence/onet-31.0/occupations/33-9099.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 33-9099.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

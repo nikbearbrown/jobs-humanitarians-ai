@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Check and maintain diving equipment, such as helmets, masks, air tanks, harnesses, or gauges.",
+        "Take appropriate safety precautions, such as monitoring dive lengths and depths and registering with authorities before diving expeditions begin.",
+        "Communicate with workers on the surface while underwater, using signal lines or telephones.",
+        "Descend into water with the aid of diver helpers, using scuba gear or diving suits.",
+        "Inspect and test docks, ships, buoyage systems, plant intakes or outflows, or underwater pipelines, cables, or sewers, using closed circuit television, still photography, and testing equipment.",
+        "Obtain information about diving tasks and environmental conditions.",
+        "Inspect the condition of underwater steel or wood structures.",
+        "Operate underwater video, sonar, recording, or related equipment to investigate underwater structures or marine life.",
+        "Repair ships, bridge foundations, or other structures below the water line, using caulk, bolts, and hand tools.",
+        "Cut and weld steel, using underwater welding equipment, jigs, and supports.",
+        "Carry out non-destructive testing, such as tests for cracks on the legs of oil rigs at sea.",
+        "Take test samples or photographs to assess the condition of vessels or structures.",
+        "Supervise or train other divers, including hobby divers.",
+        "Perform activities related to underwater search and rescue, salvage, recovery, or cleanup operations.",
+        "Recover objects by placing rigging around sunken objects, hooking rigging to crane lines, and operating winches, derricks, or cranes to raise objects.",
+        "Install, inspect, clean, or repair piping or valves.",
+        "Set or guide placement of pilings or sandbags to provide support for structures, such as docks, bridges, cofferdams, or platforms.",
+        "Install pilings or footings for piers or bridges.",
+        "Salvage wrecked ships or their cargo, using pneumatic power velocity and hydraulic tools and explosive charges, when necessary.",
+        "Remove obstructions from strainers or marine railway or launching ways, using pneumatic or power hand tools.",
+        "Drill holes in rock and rig explosives for underwater demolitions.",
+        "Remove rubbish or pollution from the sea.",
+        "Perform offshore oil or gas exploration or extraction duties, such as conducting underwater surveys or repairing and maintaining drilling rigs or platforms.",
+        "Cultivate or harvest marine species or perform routine work on fish farms."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9092.00",
+        "locator": "evidence/onet-31.0/occupations/49-9092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

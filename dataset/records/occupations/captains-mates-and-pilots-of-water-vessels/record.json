@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Direct courses and speeds of ships, based on specialized knowledge of local winds, weather, water depths, tides, currents, and hazards.",
+        "Prevent ships under navigational control from engaging in unsafe operations.",
+        "Serve as a vessel's docking master upon arrival at a port or at a berth.",
+        "Consult maps, charts, weather reports, or navigation equipment to determine and direct ship movements.",
+        "Steer and operate vessels, using radios, depth finders, radars, lights, buoys, or lighthouses.",
+        "Operate ship-to-shore radios to exchange information needed for ship operations.",
+        "Dock or undock vessels, sometimes maneuvering through narrow spaces, such as locks.",
+        "Stand watches on vessels during specified periods while vessels are under way.",
+        "Inspect vessels to ensure efficient and safe operation of vessels and equipment and conformance to regulations.",
+        "Read gauges to verify sufficient levels of hydraulic fluid, air pressure, or oxygen.",
+        "Report to appropriate authorities any violations of federal or state pilotage laws.",
+        "Provide assistance in maritime rescue operations.",
+        "Signal passing vessels, using whistles, flashing lights, flags, or radios.",
+        "Measure depths of water, using depth-measuring equipment.",
+        "Signal crew members or deckhands to rig tow lines, open or close gates or ramps, or pull guard chains across entries.",
+        "Maintain boats or equipment on board, such as engines, winches, navigational systems, fire extinguishers, or life preservers.",
+        "Maintain records of daily activities, personnel reports, ship positions and movements, ports of call, weather and sea conditions, pollution control efforts, or cargo or passenger status.",
+        "Advise ships' masters on harbor rules and customs procedures.",
+        "Observe loading or unloading of cargo or equipment to ensure that handling and storage are performed according to specifications.",
+        "Calculate sightings of land, using electronic sounding devices and following contour lines on charts.",
+        "Learn to operate new technology systems and procedures through instruction, simulators, or models.",
+        "Direct or coordinate crew members or workers performing activities such as loading or unloading cargo, steering vessels, operating engines, or operating, maintaining, or repairing ship equipment.",
+        "Arrange for ships to be fueled, restocked with supplies, or repaired.",
+        "Supervise crews in cleaning or maintaining decks, superstructures, or bridges.",
+        "Purchase supplies or equipment.",
+        "Tow and maneuver barges or signal tugboats to tow barges to destinations.",
+        "Perform various marine duties, such as checking for oil spills or other pollutants around ports or harbors or patrolling beaches.",
+        "Assign watches or living quarters to crew members.",
+        "Interview and hire crew members.",
+        "Conduct safety drills such as man overboard or fire drills."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-5021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-5021.00",
+        "locator": "evidence/onet-31.0/occupations/53-5021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-5021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

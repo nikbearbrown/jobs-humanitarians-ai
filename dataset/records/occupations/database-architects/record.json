@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop and document database architectures.",
+        "Collaborate with system architects, software architects, design analysts, and others to understand business or industry requirements.",
+        "Develop database architectural strategies at the modeling, design and implementation stages to address business or industry requirements.",
+        "Design databases to support business applications, ensuring system scalability, security, performance, and reliability.",
+        "Develop data models for applications, metadata tables, views or related database structures.",
+        "Design database applications, such as interfaces, data transfer mechanisms, global temporary tables, data partitions, and function-based indexes to enable efficient access of the generic database structure.",
+        "Develop methods for integrating different products so they work properly together, such as customizing commercial databases to fit specific needs.",
+        "Create and enforce database development standards.",
+        "Document and communicate database schemas, using accepted notations.",
+        "Develop data model describing data elements and their use, following procedures and using pen, template or computer software.",
+        "Work as part of a project team to coordinate database development and determine project scope and limitations.",
+        "Identify and evaluate industry trends in database systems to serve as a source of information and advice for upper management.",
+        "Set up database clusters, backup, or recovery processes.",
+        "Demonstrate database technical functionality, such as performance, security and reliability.",
+        "Develop load-balancing processes to eliminate down time for backup processes.",
+        "Plan and install upgrades of database management system software to enhance database performance.",
+        "Identify, evaluate and recommend hardware or software technologies to achieve desired database performance.",
+        "Test programs or databases, correct errors, and make necessary modifications.",
+        "Identify and correct deviations from database development standards.",
+        "Review project requests describing database user needs to estimate time and cost required to accomplish project.",
+        "Write and code logical and physical database descriptions, and specify identifiers of database to management system or direct others in coding descriptions.",
+        "Develop or maintain archived procedures, procedural codes, or queries for applications.",
+        "Provide technical support to junior staff or clients.",
+        "Establish and calculate optimum values for database parameters, using manuals and calculators.",
+        "Train users and answer questions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1243.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +114,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 76.19% selected “Bachelor's Degree” (n=21, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-1243.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1243.00",
+        "locator": "evidence/onet-31.0/occupations/15-1243.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1243.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

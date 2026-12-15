@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Discuss and plan systems with solution architects, system engineers, or cybersecurity experts to meet customer requirements.",
+        "Implement catastrophic failure handlers to identify security breaches and prevent serious damage.",
+        "Test the security and performance of blockchain infrastructures.",
+        "Assess blockchain threats, such as untested code and unprotected keys.",
+        "Design and deploy blockchain design patterns to make transactions secure, transparent, and immutable.",
+        "Design and verify cryptographic protocols to protect private information.",
+        "Evaluate blockchain processes or risks based on security assessments or control matrix reviews.",
+        "Run infrastructure tests to examine the behavior of large peer-to-peer networks.",
+        "Discuss data needs with engineers, product managers, or data scientists to identify blockchain requirements.",
+        "Automate the deployment of software updates over geographically distributed network nodes.",
+        "Develop a maintainable code base using object-oriented design principles, practices, or patterns.",
+        "Update client and server applications responsible for integration and business logic.",
+        "Design and implement data repositories to integrate data.",
+        "Determine specifications for, or implement, logging.",
+        "Evaluate new blockchain technologies and vendor products.",
+        "Design and develop blockchain technologies for industries such as finance and music.",
+        "Design and implement dashboard and data visualizations to meet customer reporting needs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1299.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1299.07",
+        "locator": "evidence/onet-31.0/occupations/15-1299.07.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1299.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

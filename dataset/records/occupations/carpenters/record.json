@@ -39,9 +39,44 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Measure and mark cutting lines on materials, using a ruler, pencil, chalk, and marking gauge.",
+        "Follow established safety rules and regulations and maintain a safe and clean environment.",
+        "Shape or cut materials to specified measurements, using hand tools, machines, or power saws.",
+        "Select and order lumber or other required materials.",
+        "Install structures or fixtures, such as windows, frames, floorings, trim, or hardware, using carpenters' hand or power tools.",
+        "Verify trueness of structure, using plumb bob and level.",
+        "Arrange for subcontractors to deal with special areas, such as heating or electrical wiring work.",
+        "Build or repair cabinets, doors, frameworks, floors, or other wooden fixtures used in buildings, using woodworking machines, carpenter's hand tools, or power tools.",
+        "Remove damaged or defective parts or sections of structures and repair or replace, using hand tools.",
+        "Install rough door and window frames, subflooring, fixtures, or temporary supports in structures undergoing construction or repair.",
+        "Erect scaffolding or ladders for assembling structures above ground level.",
+        "Maintain job records and schedule work crew.",
+        "Examine structural timbers and supports to detect decay, and replace timbers as required, using hand tools, nuts, and bolts.",
+        "Fill cracks or other defects in plaster or plasterboard and sand patch, using patching plaster, trowel, and sanding tool.",
+        "Dig or direct digging of post holes and set poles to support structures.",
+        "Finish surfaces of woodwork or wallboard in houses or buildings, using paint, hand tools, or paneling.",
+        "Cover subfloors with building paper to keep out moisture and lay hardwood, parquet, or wood-strip-block floors by nailing floors to subfloor or cementing them to mastic or asphalt base.",
+        "Inspect ceiling or floor tile, wall coverings, siding, glass, or woodwork to detect broken or damaged structures.",
+        "Prepare cost estimates for clients or employers.",
+        "Maintain records, document actions, and present written progress reports.",
+        "Bore boltholes in timber, masonry or concrete walls, using power drill.",
+        "Study specifications in blueprints, sketches, or building plans to prepare project layout and determine dimensions and materials required.",
+        "Assemble and fasten materials to make frameworks or props, using hand tools and wood screws, nails, dowel pins, or glue.",
+        "Perform minor plumbing, welding, or concrete mixing work.",
+        "Anchor and brace forms and other structures in place, using nails, bolts, anchor rods, steel cables, planks, wedges, and timbers.",
+        "Work with or remove hazardous material.",
+        "Build sleds from logs and timbers for use in hauling camp buildings and machinery through wooded areas.",
+        "Construct forms or chutes for pouring concrete.",
+        "Apply shock-absorbing, sound-deadening, or decorative paneling to ceilings or walls."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +118,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 52.4% selected “High School Diploma or the equivalent (such as a GED)” (n=40, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 47-2031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +148,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2031.00",
+        "locator": "evidence/onet-31.0/occupations/47-2031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +176,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

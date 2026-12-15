@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Repair or maintain the operating condition of industrial production or processing machinery or equipment.",
+        "Repair or replace broken or malfunctioning components of machinery or equipment.",
+        "Clean, lubricate, or adjust parts, equipment, or machinery.",
+        "Disassemble machinery or equipment to remove parts and make repairs.",
+        "Reassemble equipment after completion of inspections, testing, or repairs.",
+        "Examine parts for defects, such as breakage or excessive wear.",
+        "Record repairs and maintenance performed.",
+        "Operate newly repaired machinery or equipment to verify the adequacy of repairs.",
+        "Record parts or materials used and order or requisition new parts or materials, as necessary.",
+        "Observe and test the operation of machinery or equipment to diagnose malfunctions, using voltmeters or other testing devices.",
+        "Analyze test results, machine error messages, or information obtained from operators to diagnose equipment problems.",
+        "Study blueprints or manufacturers' manuals to determine correct installation or operation of machinery.",
+        "Cut and weld metal to repair broken metal parts, fabricate new parts, or assemble new equipment.",
+        "Enter codes and instructions to program computer-controlled machinery.",
+        "Demonstrate equipment functions and features to machine operators.",
+        "Assign schedules to work crews."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9041.00",
+        "locator": "evidence/onet-31.0/occupations/49-9041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

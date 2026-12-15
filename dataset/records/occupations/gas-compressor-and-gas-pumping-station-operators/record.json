@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor meters and pressure gauges to determine consumption rate variations, temperatures, and pressures.",
+        "Respond to problems by adjusting control room equipment or instructing other personnel to adjust equipment at problem locations or in other control areas.",
+        "Record instrument readings and operational changes in operating logs.",
+        "Adjust valves and equipment to obtain specified performance.",
+        "Move controls and turn valves to start compressor engines, pumps, and auxiliary equipment.",
+        "Operate power-driven pumps that transfer liquids, semi-liquids, gases, or powdered materials.",
+        "Submit daily reports on facility operations.",
+        "Take samples of gases and conduct chemical tests to determine gas quality and sulfur or moisture content, or send samples to laboratories for analysis.",
+        "Read gas meters, and maintain records of the amounts of gas received and dispensed from holders.",
+        "Turn knobs or switches to regulate pressures.",
+        "Clean, lubricate, and adjust equipment, and replace filters and gaskets, using hand tools.",
+        "Maintain each station by performing general housekeeping duties such as painting, washing, and cleaning.",
+        "Connect pipelines between pumps and containers that are being filled or emptied."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-7071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +127,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-7071.00",
+        "locator": "evidence/onet-31.0/occupations/53-7071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-7071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +155,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

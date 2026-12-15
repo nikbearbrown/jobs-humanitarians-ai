@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Train crews, and introduce procedures to make drill work more safe and effective.",
+        "Observe pressure gauge and move throttles and levers to control the speed of rotary tables, and to regulate pressure of tools at bottoms of boreholes.",
+        "Maintain records of footage drilled, location and nature of strata penetrated, materials and tools used, services rendered, and time required.",
+        "Push levers and brake pedals to control gasoline, diesel, electric, or steam draw works that lower and raise drill pipes and casings in and out of wells.",
+        "Connect sections of drill pipe, using hand tools and powered wrenches and tongs.",
+        "Count sections of drill rod to determine depths of boreholes.",
+        "Maintain and adjust machinery to ensure proper performance.",
+        "Direct rig crews in drilling and other activities, such as setting up rigs and completing or servicing wells.",
+        "Weigh clay, and mix with water and chemicals to make drilling mud.",
+        "Start and examine operation of slush pumps to ensure circulation and consistency of drilling fluid or mud in well.",
+        "Clean and oil pulleys, blocks, and cables.",
+        "Monitor progress of drilling operations, and select and change drill bits according to the nature of strata, using hand tools.",
+        "Repair or replace defective parts of machinery, such as rotary drill rigs, water trucks, air compressors, and pumps, using hand tools.",
+        "Locate and recover lost or broken bits, casings, and drill pipes from wells, using special tools.",
+        "Line drilled holes with pipes, and install all necessary hardware, to prepare new wells.",
+        "Cap wells with packers, or turn valves, to regulate outflow of oil from wells.",
+        "Remove core samples during drilling to determine the nature of the strata being drilled.",
+        "Bolt together pump and engine parts, and connect tanks and flow lines.",
+        "Plug observation wells, and restore sites.",
+        "Position and prepare truck-mounted derricks at drilling areas specified on field maps.",
+        "Lower and explode charges in boreholes to start flow of oil from wells."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-5012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-5012.00",
+        "locator": "evidence/onet-31.0/occupations/47-5012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-5012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

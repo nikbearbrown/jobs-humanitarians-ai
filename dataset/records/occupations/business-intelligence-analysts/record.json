@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Generate standard or custom reports summarizing business, financial, or economic data for review by executives, managers, clients, and other stakeholders.",
+        "Maintain or update business intelligence tools, databases, dashboards, systems, or methods.",
+        "Manage timely flow of business intelligence information to users.",
+        "Provide technical support for existing reports, dashboards, or other tools.",
+        "Identify and analyze industry or geographic trends with business strategy implications.",
+        "Document specifications for business intelligence or information technology reports, dashboards, or other outputs.",
+        "Create business intelligence tools or systems, including design of related databases, spreadsheets, or outputs.",
+        "Collect business intelligence data from available industry reports, public information, field reports, or purchased sources.",
+        "Disseminate information regarding tools, reports, or metadata enhancements.",
+        "Conduct or coordinate tests to ensure that intelligence is consistent with defined needs.",
+        "Synthesize current business intelligence or trend data to support recommendations for action.",
+        "Analyze competitive market strategies through analysis of related product, market, or share trends.",
+        "Identify or monitor current and potential customers, using business intelligence tools.",
+        "Communicate with customers, competitors, suppliers, professional organizations, or others to stay abreast of industry or business trends.",
+        "Maintain library of model documents, templates, or other reusable knowledge assets.",
+        "Create or review technical design documentation to ensure the accurate development of reporting solutions.",
+        "Analyze technology trends to identify markets for future product development or to improve sales of existing products."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-2051.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 68.18% selected “Bachelor's Degree” (n=22, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 15-2051.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-2051.01",
+        "locator": "evidence/onet-31.0/occupations/15-2051.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-2051.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

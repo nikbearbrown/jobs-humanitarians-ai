@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor and adjust operations of geothermal power plant equipment or systems.",
+        "Prepare and maintain logs, reports, or other documentation of work performed.",
+        "Identify and correct malfunctions of geothermal plant equipment, electrical systems, instrumentation, or controls.",
+        "Collect and record data associated with operating geothermal power plants or well fields.",
+        "Determine whether emergency or auxiliary systems will be needed to keep properties heated or cooled in extreme weather conditions.",
+        "Perform pre- and post-installation pressure, flow, and related tests of vertical and horizontal geothermal loop piping.",
+        "Identify equipment options, such as compressors, and make appropriate selections.",
+        "Adjust power production systems to meet load and distribution demands.",
+        "Maintain electrical switchgear, process controls, transmitters, gauges, and control equipment in accordance with geothermal plant procedures.",
+        "Calculate heat loss and heat gain factors for residential properties to determine heating and cooling required by installed geothermal systems.",
+        "Maintain, calibrate, or repair plant instrumentation, control, and electronic devices in geothermal plants.",
+        "Install and maintain geothermal plant electrical protection equipment.",
+        "Design and lay out geothermal heat systems according to property characteristics, heating and cooling requirements, piping and equipment requirements, applicable regulations, or other factors.",
+        "Install and maintain geothermal system instrumentation or controls.",
+        "Prepare newly installed geothermal heat systems for operation by flushing, purging, or other actions.",
+        "Weld piping, such as high density polyethylene (HDPE) piping, using techniques such as butt, socket, side-wall, and electro-fusion welding.",
+        "Test water sources for factors, such as flow volume and contaminant presence.",
+        "Install, maintain, or repair ground or water source-coupled heat pumps to heat and cool residential or commercial building air or water.",
+        "Integrate hot water heater systems with geothermal heat exchange systems.",
+        "Determine the type of geothermal loop system most suitable to a specific property and its heating and cooling needs.",
+        "Dig trenches for system piping to appropriate depths and lay piping in trenches.",
+        "Apply coatings or operate systems to mitigate corrosion of geothermal plant equipment or structures.",
+        "Backfill piping trenches to protect pipes from damage.",
+        "Operate equipment, such as excavators, backhoes, rock hammers, trench compactors, pavement saws, grout mixers or pumps, geothermal loop reels, and coil tubing units (CTU)."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9099.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +113,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65.75% selected “High School Diploma or the equivalent (such as a GED)” (n=20, 08/2020). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-9099.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9099.01",
+        "locator": "evidence/onet-31.0/occupations/49-9099.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9099.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

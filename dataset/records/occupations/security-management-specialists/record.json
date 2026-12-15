@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Assess the nature and level of physical security threats so that the scope of the problem can be determined.",
+        "Respond to emergency situations on an on-call basis.",
+        "Recommend improvements in security systems or procedures.",
+        "Perform risk analyses so that appropriate countermeasures can be developed.",
+        "Inspect physical security design features, installations, or programs to ensure compliance with applicable standards or regulations.",
+        "Conduct security audits to identify potential vulnerabilities related to physical security or staff safety.",
+        "Design security policies, programs, or practices to ensure adequate security relating to alarm response, access card use, and other security needs.",
+        "Test security measures for final acceptance and implement or provide procedures for ongoing monitoring and evaluation of the measures.",
+        "Design, implement, or establish requirements for security systems, video surveillance, motion detection, or closed-circuit television systems to ensure proper installation and operation.",
+        "Prepare, maintain, or update security procedures, security system drawings, or related documentation.",
+        "Prepare documentation for case reports or court proceedings.",
+        "Develop conceptual designs of security systems.",
+        "Train personnel in security procedures or use of security equipment.",
+        "Review design drawings or technical documents for completeness, correctness, or appropriateness.",
+        "Provide system design and integration recommendations.",
+        "Monitor the work of contractors in the design, construction, and startup phases of security systems.",
+        "Budget and schedule security design work.",
+        "Inspect fire, intruder detection, or other security systems.",
+        "Develop or review specifications for design or construction of security systems.",
+        "Interview witnesses or suspects to identify persons responsible for security breaches or to establish losses, pursue prosecutions, or obtain restitution.",
+        "Outline system security criteria for pre-bid meetings with clients and companies to ensure comprehensiveness and appropriateness for implementation.",
+        "Monitor tapes or digital recordings to identify the source of losses.",
+        "Engineer, install, maintain, or repair security systems, programmable logic controls, or other security-related electronic systems."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1199.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 65% selected “Bachelor's Degree” (n=20, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-1199.07; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1199.07",
+        "locator": "evidence/onet-31.0/occupations/13-1199.07.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1199.07"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

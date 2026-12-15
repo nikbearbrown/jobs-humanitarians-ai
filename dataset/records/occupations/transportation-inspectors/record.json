@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and submit reports after completion of freight shipments.",
+        "Inspect shipments to ensure that freight is securely braced and blocked.",
+        "Record details about freight conditions, handling of freight, and any problems encountered.",
+        "Advise crews in techniques of stowing dangerous and heavy cargo.",
+        "Observe loading of freight to ensure that crews comply with procedures.",
+        "Recommend remedial procedures to correct any violations found during inspections.",
+        "Inspect loaded cargo, cargo lashed to decks or in storage facilities, and cargo handling devices to determine compliance with health and safety regulations and need for maintenance.",
+        "Notify workers of any special treatment required for shipments.",
+        "Direct crews to reload freight or to insert additional bracing or packing as necessary.",
+        "Check temperatures and humidities of shipping and storage areas to ensure that they are at appropriate levels to protect cargo.",
+        "Determine cargo transportation capabilities by reading documents that set forth cargo loading and securing procedures, capacities, and stability factors.",
+        "Read draft markings to determine depths of vessels in water.",
+        "Post warning signs on vehicles containing explosives or flammable or radioactive materials.",
+        "Measure heights and widths of loads to ensure they will pass over bridges or through tunnels on scheduled routes.",
+        "Calculate gross and net tonnage, hold capacities, volumes of stored fuel and water, cargo weights, and vessel stability factors, using mathematical formulas.",
+        "Measure vessels' holds and depths of fuel and water in tanks, using sounding lines and tape measures.",
+        "Visually inspect cargo for damage upon arrival or discharge."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-6051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-6051.00",
+        "locator": "evidence/onet-31.0/occupations/53-6051.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-6051.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +159,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
@@ -139,7 +167,7 @@
     "facts.typical_experience": "not_researched",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

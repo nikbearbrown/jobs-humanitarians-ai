@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Process medical insurance claims, posting bill amounts and calculating copayments.",
+        "Answer telephone inquiries, referring callers to pharmacist when necessary.",
+        "Prepare prescription labels by typing or operating a computer and printer.",
+        "Operate cash register to process cash or credit sales.",
+        "Prepare, maintain, and record records of inventories, receipts, purchases, or deliveries, using a variety of computer screen formats.",
+        "Receive, store, and inventory pharmaceutical supplies or medications, check for out-of-date medications, and notify pharmacist when inventory levels are low.",
+        "Accept prescriptions for filling, gathering and processing necessary information.",
+        "Maintain and clean equipment, work areas, or shelves.",
+        "Calculate anticipated drug usage for a prescribed period.",
+        "Perform clerical tasks, such as filing, compiling and maintaining prescription records, or composing letters.",
+        "Restock storage areas, replenishing items on shelves.",
+        "Greet customers and help them locate merchandise.",
+        "Unpack, sort, count, and label incoming merchandise, including items requiring special handling or refrigeration.",
+        "Compound, package, and label pharmaceutical products, under direction of pharmacist.",
+        "Provide customers with information about the uses, effects, or interactions of drugs.",
+        "Operate capsule or tablet counting machine that automatically distributes a certain number of capsules or tablets into smaller containers.",
+        "Deliver medication to treatment areas, living units, residences, or clinics, using various means of transportation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-9095.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-9095.00",
+        "locator": "evidence/onet-31.0/occupations/31-9095.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-9095.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

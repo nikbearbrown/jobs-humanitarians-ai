@@ -39,9 +39,52 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Establish and enforce rules for behavior and policies and procedures to maintain order among students.",
+        "Prepare children for later grades by encouraging them to explore learning opportunities and to persevere with challenging tasks.",
+        "Instruct students individually and in groups, adapting teaching methods to meet students' varying needs and interests.",
+        "Teach basic skills, such as color, shape, number and letter recognition, personal hygiene, and social skills.",
+        "Demonstrate activities to children.",
+        "Read books to entire classes or to small groups.",
+        "Guide and counsel students with adjustment or academic problems or special academic interests.",
+        "Observe and evaluate children's performance, behavior, social development, and physical health.",
+        "Provide a variety of materials and resources for children to explore, manipulate, and use, both in learning activities and in imaginative play.",
+        "Prepare and implement remedial programs for students requiring extra help.",
+        "Identify children showing signs of emotional, developmental, or health-related problems and discuss them with supervisors, parents or guardians, and child development specialists.",
+        "Maintain accurate and complete student records and prepare reports on children and activities as required by laws, district policies, and administrative regulations.",
+        "Establish clear objectives for all lessons, units, and projects and communicate those objectives to children.",
+        "Plan and conduct activities for a balanced program of instruction, demonstration, and work time that provides students with opportunities to observe, question, and investigate.",
+        "Confer with parents or guardians, other teachers, counselors, and administrators to resolve students' behavioral and academic problems.",
+        "Organize and lead activities designed to promote physical, mental, and social development, such as games, arts and crafts, music, and storytelling.",
+        "Meet with parents and guardians to discuss their children's progress and to determine their priorities for their children and their resource needs.",
+        "Use computers, audio-visual aids, and other equipment and materials to supplement presentations.",
+        "Meet with other professionals to discuss individual students' needs and progress.",
+        "Instruct and monitor students in the use and care of equipment and materials to prevent injuries and damage.",
+        "Prepare objectives and outlines for courses of study, following curriculum guidelines or requirements of states and schools.",
+        "Assimilate arriving children to the school environment by greeting them, helping them remove outerwear, and selecting activities of interest to them.",
+        "Collaborate with other teachers and administrators in the development, evaluation, and revision of kindergarten programs.",
+        "Prepare materials, classrooms, and other indoor and outdoor spaces to facilitate creative play, learning and motor-skill activities, and safety.",
+        "Prepare, administer, and grade tests and assignments to evaluate children's progress.",
+        "Confer with other staff members to plan and schedule lessons promoting learning, following approved curricula.",
+        "Organize and label materials and display children's work in a manner appropriate for their sizes and perceptual skills.",
+        "Prepare for assigned classes and show written evidence of preparation upon request of immediate supervisors.",
+        "Plan and supervise class projects, field trips, visits by guests, or other experiential activities and guide students in learning from those activities.",
+        "Supervise, evaluate, and plan assignments for teacher assistants and volunteers.",
+        "Involve parent volunteers and older students in children's activities to facilitate involvement in focused, complex play.",
+        "Administer standardized ability and achievement tests and interpret results to determine children's developmental levels and needs.",
+        "Attend professional meetings, educational conferences, and teacher training workshops to maintain and improve professional competence.",
+        "Attend staff meetings and serve on committees as required.",
+        "Select, store, order, issue, and inventory classroom equipment, materials, and supplies.",
+        "Perform administrative duties, such as assisting in school libraries, hall and cafeteria monitoring, and bus loading and unloading.",
+        "Provide students with disabilities with assistive devices, supportive technology, and assistance accessing facilities, such as restrooms."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +126,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75.66% selected “Bachelor's Degree” (n=32, 08/2018). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 25-2012.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +156,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-2012.00",
+        "locator": "evidence/onet-31.0/occupations/25-2012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +184,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare reports, sketches, working drawings, specifications, proposals, and budgets for proposed sites or systems.",
+        "Visit sites to observe environmental problems, to consult with contractors, or to monitor construction activities.",
+        "Meet with clients, such as district or regional councils, farmers, and developers, to discuss their needs.",
+        "Discuss plans with clients, contractors, consultants, and other engineers so that they can be evaluated and necessary changes made.",
+        "Test agricultural machinery and equipment to ensure adequate performance.",
+        "Plan and direct construction of rural electric-power distribution systems, and irrigation, drainage, and flood control systems for soil and water conservation.",
+        "Provide advice on water quality and issues related to pollution management, river control, and ground and surface water resources.",
+        "Design structures for crop storage, animal shelter and loading, and animal and crop processing, and supervise their construction.",
+        "Conduct educational programs that provide farmers or farm cooperative members with information that can help them improve agricultural productivity.",
+        "Design sensing, measuring, and recording devices, and other instrumentation used to study plant or animal life.",
+        "Design agricultural machinery components and equipment, using computer-aided design (CAD) technology.",
+        "Design and supervise environmental and land reclamation projects in agriculture and related industries.",
+        "Design food processing plants and related mechanical systems.",
+        "Supervise food processing or manufacturing plant operations."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +103,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75% selected “Bachelor's Degree” (n=20, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2021.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2021.00",
+        "locator": "evidence/onet-31.0/occupations/17-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

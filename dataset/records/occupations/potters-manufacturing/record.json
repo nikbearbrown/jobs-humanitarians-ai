@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Operate gas or electric kilns to fire pottery pieces.",
+        "Mix and apply glazes to pottery pieces, using tools, such as spray guns.",
+        "Raise and shape clay into wares, such as vases and pitchers, on revolving wheels, using hands, fingers, and thumbs.",
+        "Adjust wheel speeds according to the feel of the clay as pieces enlarge and walls become thinner.",
+        "Position balls of clay in centers of potters' wheels, and start motors or pump treadles with feet to revolve wheels.",
+        "Move pieces from wheels so that they can dry.",
+        "Prepare work for sale or exhibition, and maintain relationships with retail, pottery, art, and resource networks that can facilitate sale or exhibition of work.",
+        "Attach handles to pottery pieces.",
+        "Press thumbs into centers of revolving clay to form hollows, and press on the inside and outside of emerging clay cylinders with hands and fingers, gradually raising and shaping clay to desired forms and sizes.",
+        "Pack and ship pottery to stores or galleries for retail sale.",
+        "Smooth surfaces of finished pieces, using rubber scrapers and wet sponges.",
+        "Pull wires through bases of articles and wheels to separate finished pieces.",
+        "Design spaces to display pottery for sale.",
+        "Verify accuracy of shapes and sizes of objects, using calipers and templates.",
+        "Examine finished ware for defects and measure dimensions, using rule and thickness gauge.",
+        "Maintain supplies of tools, equipment, and materials, and order additional supplies as needed.",
+        "Operate pug mills to blend and extrude clay.",
+        "Perform test-fires of pottery to determine how to achieve specific colors and textures.",
+        "Start machine units and conveyors and observe lights and gauges on panel board to verify operational efficiency.",
+        "Operate drying chambers to dry or finish molded ceramic ware.",
+        "Adjust pressures, temperatures, and trimming tool settings as required.",
+        "Design clay forms and molds, and decorations for forms.",
+        "Teach pottery classes."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9195.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9195.05",
+        "locator": "evidence/onet-31.0/occupations/51-9195.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9195.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

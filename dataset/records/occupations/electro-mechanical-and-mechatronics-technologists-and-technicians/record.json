@@ -39,9 +39,43 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Test performance of electromechanical assemblies, using test instruments such as oscilloscopes, electronic voltmeters, or bridges.",
+        "Install or program computer hardware or machine or instrumentation software in microprocessor-based systems.",
+        "Read blueprints, schematics, diagrams, or technical orders to determine methods and sequences of assembly.",
+        "Modify, maintain, or repair electrical, electronic, or mechanical components, equipment, or systems to ensure proper functioning.",
+        "Inspect parts for surface defects.",
+        "Install electrical or electronic parts and hardware in housings or assemblies, using soldering equipment and hand tools.",
+        "Verify part dimensions or clearances to ensure conformance to specifications, using precision measuring instruments.",
+        "Fabricate or assemble mechanical, electrical, or electronic components or assemblies.",
+        "Align, fit, or assemble component parts, using hand or power tools, fixtures, templates, or microscopes.",
+        "Produce electrical, electronic, or mechanical drawings or other related documents or graphics necessary for electromechanical design, using computer-aided design (CAD) software.",
+        "Select electromechanical equipment, materials, components, or systems to meet functional specifications.",
+        "Establish and maintain inventory, records, or documentation systems.",
+        "Develop, test, or program new robots.",
+        "Prepare written documentation of electromechanical test results.",
+        "Repair, rework, or calibrate hydraulic or pneumatic assemblies or systems to meet operational specifications or tolerances.",
+        "Select and use laboratory, operational, or diagnostic techniques or test equipment to assess electromechanical circuits, equipment, processes, systems, or subsystems.",
+        "Operate, test, or maintain robotic equipment used for green production applications, such as waste-to-energy conversion systems, minimization of material waste, or replacement of human operators in dangerous work environments.",
+        "Determine whether selected electromechanical components comply with environmental standards and regulations.",
+        "Develop or implement programs related to the environmental impact of engineering activities.",
+        "Train others to install, use, or maintain robots.",
+        "Analyze engineering designs of logic or digital circuitry, motor controls, instrumentation, or data acquisition for implementation into new or existing automated, servomechanical, or other electromechanical systems.",
+        "Conduct statistical studies to analyze or compare production costs for sustainable and nonsustainable designs.",
+        "Specify, coordinate, or conduct quality-control or quality-assurance programs and procedures.",
+        "Operate metalworking machines to fabricate housings, jigs, fittings, or fixtures.",
+        "Translate electromechanical drawings into design specifications, applying principles of engineering, thermal or fluid sciences, mathematics, or statistics.",
+        "Identify energy-conserving production or fabrication methods, such as by bending metal rather than cutting and welding or casting metal.",
+        "Assist engineers to implement electromechanical designs in industrial or other settings.",
+        "Consult with machinists to ensure that electromechanical equipment or systems meet design specifications."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3024.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-3024.00",
+        "locator": "evidence/onet-31.0/occupations/17-3024.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-3024.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

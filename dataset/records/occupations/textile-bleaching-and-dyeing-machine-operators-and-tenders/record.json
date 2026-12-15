@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Weigh ingredients, such as dye, to be mixed together for use in textile processing.",
+        "Start and control machines and equipment to wash, bleach, dye, or otherwise process and finish fabric, yarn, thread, or other textile goods.",
+        "Observe display screens, control panels, equipment, and cloth entering or exiting processes to determine if equipment is operating correctly.",
+        "Notify supervisors or mechanics of equipment malfunctions.",
+        "Monitor factors such as temperatures and dye flow rates to ensure that they are within specified ranges.",
+        "Add dyes, water, detergents, or chemicals to tanks to dilute or strengthen solutions, according to established formulas and solution test results.",
+        "Examine and feel products to identify defects and variations from coloring and other processing standards.",
+        "Adjust equipment controls to maintain specified heat, tension, and speed.",
+        "Soak specified textile products for designated times.",
+        "Inspect machinery to determine necessary adjustments and repairs.",
+        "Confer with coworkers to get information about order details, processing plans, or problems that occur.",
+        "Sew ends of cloth together, by hand or using machines, to form endless lengths of cloth to facilitate processing.",
+        "Ravel seams that connect cloth ends when processing is completed.",
+        "Remove dyed articles from tanks and machines for drying and further processing.",
+        "Study guides, charts, and specification sheets, and confer with supervisors to determine machine setup requirements.",
+        "Prepare dyeing machines for production runs, and conduct test runs of machines to ensure their proper operation.",
+        "Key in processing instructions to program electronic equipment.",
+        "Test solutions used to process textile goods to detect variations from standards.",
+        "Record production information such as fabric yardage processed, temperature readings, fabric tensions, and machine speeds.",
+        "Thread ends of cloth or twine through specified sections of equipment prior to processing.",
+        "Mount rolls of cloth on machines, using hoists, or place textile goods in machines or pieces of equipment.",
+        "Install, level, and align components such as gears, chains, dies, cutters, and needles.",
+        "Perform machine maintenance, such as cleaning and oiling equipment, and repair or replace worn or defective parts."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-6061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +112,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 55.98% selected “High School Diploma or the equivalent (such as a GED)” (n=16, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 51-6061.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +142,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-6061.00",
+        "locator": "evidence/onet-31.0/occupations/51-6061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-6061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +170,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

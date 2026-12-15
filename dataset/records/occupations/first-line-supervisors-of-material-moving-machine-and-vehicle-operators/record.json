@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Enforce safety rules and regulations.",
+        "Interpret transportation or tariff regulations, shipping orders, safety regulations, or company policies and procedures for workers.",
+        "Resolve worker problems or collaborate with employees to assist in problem resolution.",
+        "Confer with customers, supervisors, contractors, or other personnel to exchange information or to resolve problems.",
+        "Plan work assignments and equipment allocations to meet transportation, operations or production goals.",
+        "Examine, measure, or weigh cargo or materials to determine specific handling requirements.",
+        "Explain and demonstrate work tasks to new workers or assign training tasks to experienced workers.",
+        "Review orders, production schedules, blueprints, or shipping or receiving notices to determine work sequences and material shipping dates, types, volumes, or destinations.",
+        "Drive vehicles or operate machines or equipment to complete work assignments or to assist workers.",
+        "Inspect or test materials, stock, vehicles, equipment, or facilities to ensure that they are safe, free of defects, and consistent with specifications.",
+        "Maintain or verify records of time, materials, expenditures, or crew activities.",
+        "Requisition needed personnel, supplies, equipment, parts, or repair services.",
+        "Recommend and implement measures to improve worker motivation, equipment performance, work methods, or customer services.",
+        "Prepare, compile, and submit reports on work activities, operations, production, or work-related accidents.",
+        "Dispatch personnel and vehicles in response to telephone or radio reports of emergencies.",
+        "Monitor field work to ensure proper performance and use of materials.",
+        "Recommend or implement personnel actions, such as employee selection, evaluation, rewards, or disciplinary actions.",
+        "Perform or schedule repairs or preventive maintenance of vehicles or other equipment.",
+        "Compute or estimate cash, payroll, transportation, personnel, or storage requirements.",
+        "Assist workers in tasks, such as loading vehicles.",
+        "Direct workers in transportation or related services, such as pumping, moving, storing, or loading or unloading of materials.",
+        "Plan and establish schedules."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-1043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-1043.00",
+        "locator": "evidence/onet-31.0/occupations/53-1043.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-1043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

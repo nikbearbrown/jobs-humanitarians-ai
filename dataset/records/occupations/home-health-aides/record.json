@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan, purchase, prepare, or serve meals to patients or other family members, according to prescribed diets.",
+        "Care for patients by changing bed linens, washing and ironing laundry, cleaning, or assisting with their personal care.",
+        "Bathe patients.",
+        "Maintain records of patient care, condition, progress, or problems to report and discuss observations with supervisor or case manager.",
+        "Provide patients with help moving in and out of beds, baths, wheelchairs, or automobiles and with dressing and grooming.",
+        "Check patients' pulse, temperature, and respiration.",
+        "Entertain, converse with, or read aloud to patients to keep them mentally healthy and alert.",
+        "Provide patients and families with emotional support and instruction in areas such as caring for infants, preparing healthy meals, living independently, or adapting to disability or illness.",
+        "Direct patients in simple prescribed exercises or in the use of braces or artificial limbs.",
+        "Accompany clients to doctors' offices or on other trips outside the home, providing transportation, assistance, and companionship.",
+        "Administer prescribed oral medications, under the written direction of physician or as directed by home care nurse or aide, and ensure patients take their medicine.",
+        "Perform a variety of duties as requested by client, such as obtaining household supplies or running errands.",
+        "Change dressings.",
+        "Care for children with disabilities or who have sick parents or parents with disabilities.",
+        "Massage patients or apply preparations or treatments, such as liniment, alcohol rubs, or heat-lamp stimulation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 31-1121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +129,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "31-1121.00",
+        "locator": "evidence/onet-31.0/occupations/31-1121.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 31-1121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +157,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

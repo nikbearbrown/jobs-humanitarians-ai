@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare scale drawings or architectural designs, using computer-aided design or other tools.",
+        "Plan or design structures such as residences, office buildings, theatres, factories, or other structural properties in accordance with environmental, safety, or other regulations.",
+        "Meet with clients to review or discuss architectural drawings.",
+        "Prepare contract documents for building contractors.",
+        "Develop final construction plans that include aesthetic representations of the structure or details for its construction.",
+        "Conduct periodic on-site observations of construction work to monitor compliance with plans.",
+        "Consult with clients to determine functional or spatial requirements of structures.",
+        "Integrate engineering elements into unified architectural designs.",
+        "Plan layouts of structural architectural projects.",
+        "Direct activities of technicians engaged in preparing drawings or specification documents.",
+        "Prepare information regarding design, structure specifications, materials, color, equipment, estimated costs, or construction time.",
+        "Administer construction contracts.",
+        "Monitor the work of specialists, such as electrical engineers, mechanical engineers, interior designers, or sound specialists to ensure optimal form or function of designs or final structures.",
+        "Create three-dimensional or interactive representations of designs, using computer-assisted design software.",
+        "Design or plan construction of green building projects to minimize adverse environmental impact or conserve energy.",
+        "Inspect the condition of structures.",
+        "Design environmentally sound structural upgrades to existing buildings, such as natural lighting systems, green roofs, or rainwater collection systems.",
+        "Inspect proposed building sites to determine suitability for construction.",
+        "Design structures that incorporate environmentally friendly building practices or concepts, such as Leadership in Energy and Environmental Design (LEED) standards.",
+        "Perform predesign services, such as feasibility or environmental impact studies.",
+        "Develop marketing materials, proposals, or presentations to generate new work opportunities.",
+        "Gather information related to projects' environmental sustainability or operational efficiency.",
+        "Represent clients in obtaining bids or awarding construction contracts.",
+        "Prepare operating and maintenance manuals, studies, or reports.",
+        "Calculate potential energy savings by comparing estimated energy consumption of proposed design to baseline standards."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-1011.00",
+        "locator": "evidence/onet-31.0/occupations/17-1011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-1011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

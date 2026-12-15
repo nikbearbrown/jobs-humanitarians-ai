@@ -39,9 +39,47 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Locate and review research articles or environmental, historical, or technical reports.",
+        "Communicate geological findings by writing research papers, participating in conferences, or teaching geological science at universities.",
+        "Plan or conduct geological, geochemical, or geophysical field studies or surveys, sample collection, or drilling and testing programs used to collect data for research or application.",
+        "Prepare geological maps, cross-sectional diagrams, charts, or reports concerning mineral extraction, land use, or resource management, using results of fieldwork or laboratory research.",
+        "Analyze and interpret geological data, using computer software.",
+        "Investigate the composition, structure, or history of the Earth's crust through the collection, examination, measurement, or classification of soils, minerals, rocks, or fossil remains.",
+        "Analyze and interpret geological, geochemical, or geophysical information from sources, such as survey data, well logs, bore holes, or aerial photos.",
+        "Locate and estimate probable natural gas, oil, or mineral ore deposits or underground water resources, using aerial photographs, charts, or research or survey results.",
+        "Study historical climate change indicators found in locations, such as ice sheets or rock formations to develop climate change models.",
+        "Review work plans to determine the effectiveness of activities for mitigating soil or groundwater contamination.",
+        "Assess ground or surface water movement to provide advice on issues, such as waste management, route and site selection, or the restoration of contaminated sites.",
+        "Identify risks for natural disasters, such as mudslides, earthquakes, or volcanic eruptions.",
+        "Advise construction firms or government agencies on dam or road construction, foundation design, land use, or resource management.",
+        "Conduct geological or geophysical studies to provide information for use in regional development, site selection, or development of public works projects.",
+        "Develop strategies for more environmentally friendly resource extraction and reclamation.",
+        "Measure characteristics of the Earth, such as gravity or magnetic fields, using equipment such as seismographs, gravimeters, torsion balances, or magnetometers.",
+        "Review environmental, historical, or technical reports and publications for accuracy.",
+        "Identify deposits of construction materials suitable for use as concrete aggregates, road fill, or other applications.",
+        "Design geological mine maps, monitor mine structural integrity, or advise and monitor mining crews.",
+        "Identify new sources of platinum group elements for industrial applications, such as automotive fuel cells or pollution abatement systems.",
+        "Develop applied software for the analysis and interpretation of geological data.",
+        "Locate potential sources of geothermal energy.",
+        "Identify possible sites for carbon sequestration projects.",
+        "Provide advice on the safe siting of new nuclear reactor projects or methods of nuclear waste management.",
+        "Inspect construction projects to analyze engineering problems, using test equipment or drilling machinery.",
+        "Determine methods to incorporate geomethane or methane hydrates into global energy production or evaluate the potential environmental impacts of such incorporation.",
+        "Develop ways to capture or use gases burned off as waste during oil production processes.",
+        "Collaborate with medical or health researchers to address health problems related to geological materials or processes.",
+        "Test industrial diamonds or abrasives, soil, or rocks to determine their geological characteristics, using optical, x-ray, heat, acid, or precision instruments.",
+        "Determine ways to mitigate the negative consequences of mineral dust dispersion.",
+        "Research geomechanical or geochemical processes to be used in carbon sequestration projects.",
+        "Research ways to reduce the ecological footprint of increasingly prevalent megacities."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2042.00",
+        "locator": "evidence/onet-31.0/occupations/19-2042.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2042.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

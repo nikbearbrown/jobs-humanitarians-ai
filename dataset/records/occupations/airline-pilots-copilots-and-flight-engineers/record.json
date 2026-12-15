@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Use instrumentation to guide flights when visibility is poor.",
+        "Start engines, operate controls, and pilot airplanes to transport passengers, mail, or freight, adhering to flight plans, regulations, and procedures.",
+        "Work as part of a flight team with other crew members, especially during takeoffs and landings.",
+        "Respond to and report in-flight emergencies and malfunctions.",
+        "Inspect aircraft for defects and malfunctions, according to pre-flight checklists.",
+        "Contact control towers for takeoff clearances, arrival instructions, and other information, using radio equipment.",
+        "Monitor engine operation, fuel consumption, and functioning of aircraft systems during flights.",
+        "Monitor gauges, warning devices, and control panels to verify aircraft performance and to regulate engine speed.",
+        "Steer aircraft along planned routes, using autopilot and flight management computers.",
+        "Check passenger and cargo distributions and fuel amounts to ensure that weight and balance specifications are met.",
+        "Confer with flight dispatchers and weather forecasters to keep abreast of flight conditions.",
+        "Order changes in fuel supplies, loads, routes, or schedules to ensure safety of flights.",
+        "Brief crews about flight details, such as destinations, duties, and responsibilities.",
+        "Choose routes, altitudes, and speeds that will provide the fastest, safest, and smoothest flights.",
+        "Direct activities of aircraft crews during flights.",
+        "Record in log books information, such as flight times, distances flown, and fuel consumption.",
+        "Instruct other pilots and student pilots in aircraft operations and the principles of flight.",
+        "Make announcements regarding flights, using public address systems.",
+        "Coordinate flight activities with ground crews and air traffic control and inform crew members of flight and test procedures.",
+        "Conduct in-flight tests and evaluations at specified altitudes and in all types of weather to determine the receptivity and other characteristics of equipment and systems.",
+        "File instrument flight plans with air traffic control to ensure that flights are coordinated with other air traffic.",
+        "Perform minor maintenance work, or arrange for major maintenance.",
+        "Evaluate other pilots or pilot-license applicants for proficiency.",
+        "Plan and formulate flight activities and test schedules and prepare flight evaluation reports."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +113,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 61.02% selected “Bachelor's Degree” (n=24, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-2011.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +143,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-2011.00",
+        "locator": "evidence/onet-31.0/occupations/53-2011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-2011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +171,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

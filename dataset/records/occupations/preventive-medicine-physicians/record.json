@@ -39,9 +39,30 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Direct or manage prevention programs in specialty areas such as aerospace, occupational, infectious disease, and environmental medicine.",
+        "Document or review comprehensive patients' histories with an emphasis on occupation or environmental risks.",
+        "Identify groups at risk for specific preventable diseases or injuries.",
+        "Perform epidemiological investigations of acute and chronic diseases.",
+        "Supervise or coordinate the work of physicians, nurses, statisticians, or other professional staff members.",
+        "Design or use surveillance tools, such as screening, lab reports, and vital records, to identify health risks.",
+        "Direct public health education programs dealing with topics such as preventable diseases, injuries, nutrition, food service sanitation, water supply safety, sewage and waste disposal, insect control, and immunizations.",
+        "Evaluate the effectiveness of prescribed risk reduction measures or other interventions.",
+        "Provide information about potential health hazards and possible interventions to the media, the public, other health care professionals, or local, state, and federal health authorities.",
+        "Teach or train medical staff regarding preventive medicine issues.",
+        "Coordinate or integrate the resources of health care institutions, social service agencies, public safety workers, or other organizations to improve community health.",
+        "Prepare preventive health reports, including problem descriptions, analyses, alternative solutions, and recommendations.",
+        "Design, implement, or evaluate health service delivery systems to improve the health of targeted populations.",
+        "Develop or implement interventions to address behavioral causes of diseases.",
+        "Deliver presentations to lay or professional audiences."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1229.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +104,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 73.68% selected “Post-Doctoral Training” (n=19, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1229.05; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1229.05",
+        "locator": "evidence/onet-31.0/occupations/29-1229.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1229.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

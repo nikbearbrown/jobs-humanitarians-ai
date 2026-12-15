@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Saw back-cuts, leaving sufficient sound wood to control direction of fall.",
+        "Control the direction of a tree's fall by scoring cutting lines with axes, sawing undercuts along scored lines with chainsaws, knocking slabs from cuts with single-bit axes, and driving wedges.",
+        "Stop saw engines, pull cutting bars from cuts, and run to safety as tree falls.",
+        "Select trees to be cut down, assessing factors such as site, terrain, and weather conditions before beginning work.",
+        "Measure felled trees and cut them into specified log lengths, using chain saws and axes.",
+        "Insert jacks or drive wedges behind saws to prevent binding of saws and to start trees falling.",
+        "Assess logs after cutting to ensure that the quality and length are correct.",
+        "Appraise trees for certain characteristics, such as twist, rot, and heavy limb growth, and gauge amount and direction of lean, to determine how to control the direction of a tree's fall with the least damage.",
+        "Clear brush from work areas and escape routes, and cut saplings and other trees from direction of falls, using axes, chainsaws, or bulldozers.",
+        "Tag unsafe trees with high-visibility ribbons.",
+        "Determine position, direction, and depth of cuts to be made, and placement of wedges or jacks.",
+        "Maintain and repair chainsaws and other equipment, cleaning, oiling, and greasing equipment, and sharpening equipment properly.",
+        "Trim off the tops and limbs of trees, using chainsaws, delimbers, or axes.",
+        "Mark logs for identification.",
+        "Place supporting limbs or poles under felled trees to avoid splitting undersides, and to prevent logs from rolling.",
+        "Secure steel cables or chains to logs for dragging by tractors or for pulling by cable yarding systems.",
+        "Work as a member of a team, rotating between chain saw operation and skidder operation."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 45-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "45-4021.00",
+        "locator": "evidence/onet-31.0/occupations/45-4021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 45-4021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

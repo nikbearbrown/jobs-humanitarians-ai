@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Use gestures to shape the music being played, communicating desired tempo, phrasing, tone, color, pitch, volume, and other performance aspects.",
+        "Direct groups at rehearsals and live or recorded performances to achieve desired effects such as tonal and harmonic balance dynamics, rhythm, and tempo.",
+        "Study scores to learn the music in detail, and to develop interpretations.",
+        "Apply elements of music theory to create musical and tonal structures, including harmonies and melodies.",
+        "Consider such factors as ensemble size and abilities, availability of scores, and the need for musical variety, to select music to be performed.",
+        "Determine voices, instruments, harmonic structures, rhythms, tempos, and tone balances required to achieve the effects desired in a musical composition.",
+        "Experiment with different sounds, and types and pieces of music, using synthesizers and computers as necessary to test and evaluate ideas.",
+        "Transcribe ideas for musical compositions into musical notation, using instruments, pen and paper, or computers.",
+        "Audition and select performers for musical presentations.",
+        "Plan and schedule rehearsals and performances, and arrange details such as locations, accompanists, and instrumentalists.",
+        "Write musical scores for orchestras, bands, choral groups, or individual instrumentalists or vocalists, using knowledge of music theory and of instrumental and vocal capabilities.",
+        "Position members within groups to obtain balance among instrumental or vocal sections.",
+        "Perform administrative tasks such as applying for grants, developing budgets, negotiating contracts, and designing and printing programs and other promotional materials.",
+        "Confer with producers and directors to define the nature and placement of film or television music.",
+        "Meet with soloists and concertmasters to discuss and prepare for performances.",
+        "Fill in details of orchestral sketches, such as adding vocal parts to scores.",
+        "Explore and develop musical ideas based on sources such as imagination or sounds in the environment.",
+        "Write music for commercial mediums, including advertising jingles or film soundtracks.",
+        "Transpose music from one voice or instrument to another to accommodate particular musicians.",
+        "Rewrite original musical scores in different musical styles by changing rhythms, harmonies, or tempos.",
+        "Arrange music composed by others, changing the music to achieve desired effects.",
+        "Assign and review staff work in such areas as scoring, arranging, and copying music, and vocal coaching.",
+        "Study films or scripts to determine how musical scores can be used to create desired effects or moods.",
+        "Transcribe musical compositions and melodic lines to adapt them to a particular group, or to create a particular musical style.",
+        "Create original musical forms, or write within circumscribed musical forms such as sonatas, symphonies, or operas.",
+        "Collaborate with other colleagues, such as copyists, to complete final scores.",
+        "Copy parts from scores for individual performers.",
+        "Coordinate and organize tours, or hire touring companies to arrange concert dates, venues, accommodations, and transportation for longer tours.",
+        "Produce recordings of music.",
+        "Stay abreast of the latest trends in music and music technology."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-2041.00",
+        "locator": "evidence/onet-31.0/occupations/27-2041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-2041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

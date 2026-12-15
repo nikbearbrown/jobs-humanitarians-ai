@@ -39,9 +39,28 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare correspondence, reports of inspections or investigations, or recommendations for action.",
+        "Examine records, reports, or other documents to establish facts or detect discrepancies.",
+        "Inspect government property, such as construction sites or public housing, to ensure compliance with contract specifications or legal requirements.",
+        "Investigate alleged license or permit violations.",
+        "Inspect manufactured or processed products to ensure compliance with contract specifications or legal requirements.",
+        "Collect, identify, evaluate, or preserve case evidence.",
+        "Submit samples of products to government laboratories for testing, as required.",
+        "Inspect government-owned equipment or materials in the possession of private contractors to ensure compliance with contracts or regulations or to prevent misuse.",
+        "Investigate applications for special licenses or permits.",
+        "Recommend legal or administrative action to protect government property.",
+        "Testify in court or at administrative proceedings concerning investigation findings.",
+        "Coordinate with or assist law enforcement agencies in matters of mutual concern.",
+        "Monitor investigations of suspected offenders to ensure that they are conducted in accordance with constitutional requirements."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-1041.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +127,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-1041.04",
+        "locator": "evidence/onet-31.0/occupations/13-1041.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-1041.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +155,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

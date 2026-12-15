@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Install photovoltaic (PV) systems in accordance with codes and standards, using drawings, schematics, and instructions.",
+        "Check electrical installation for proper wiring, polarity, grounding, or integrity of terminations.",
+        "Identify electrical, environmental, and safety hazards associated with photovoltaic (PV) installations.",
+        "Identify installation locations with proper orientation, area, solar access, or structural integrity for photovoltaic (PV) arrays.",
+        "Assemble solar modules, panels, or support structures, as specified.",
+        "Apply weather sealing to array, building, or support mechanisms.",
+        "Install module array interconnect wiring, implementing measures to disable arrays during installation.",
+        "Install required labels on solar system components and hardware.",
+        "Diagram layouts and locations for photovoltaic (PV) arrays and equipment, including existing building or site features.",
+        "Determine materials, equipment, and installation sequences necessary to maximize installation efficiency.",
+        "Test operating voltages to ensure operation within acceptable limits for power conditioning equipment, such as inverters and controllers.",
+        "Determine appropriate sizes, ratings, and locations for all system overcurrent devices, disconnect devices, grounding equipment, and surge suppression equipment.",
+        "Activate photovoltaic (PV) systems to verify system functionality and conformity to performance expectations.",
+        "Identify and resolve any deficiencies in photovoltaic (PV) system installation or materials.",
+        "Visually inspect and test photovoltaic (PV) modules or systems.",
+        "Examine designs to determine current requirements for all parts of the photovoltaic (PV) system electrical circuit.",
+        "Demonstrate system functionality and performance, including start-up, shut-down, normal operation, and emergency or bypass operations.",
+        "Identify methods for laying out, orienting, and mounting modules or arrays to ensure efficient installation, electrical configuration, or system maintenance.",
+        "Measure and analyze system performance and operating parameters to assess operating condition of systems or equipment.",
+        "Program, adjust, or configure inverters and controls for desired set points and operating modes.",
+        "Determine connection interfaces for additional subpanels or for connecting photovoltaic (PV) systems with utility services or other power generation sources.",
+        "Determine photovoltaic (PV) system designs or configurations based on factors such as customer needs, expectations, and site conditions.",
+        "Select mechanical designs, installation equipment, or installation plans that conform to environmental, architectural, structural, site, and code requirements.",
+        "Perform routine photovoltaic (PV) system maintenance on modules, arrays, batteries, power conditioning equipment, safety systems, structural systems, weather sealing, or balance of systems equipment.",
+        "Compile or maintain records of system operation, performance, and maintenance.",
+        "Install active solar systems, including solar collectors, concentrators, pumps, or fans."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2231.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2231.00",
+        "locator": "evidence/onet-31.0/occupations/47-2231.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2231.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Set up and operate devices, such as mechanical ventilators, therapeutic gas administration apparatus, environmental control systems, or aerosol generators, following specified parameters of treatment.",
+        "Monitor patient's physiological responses to therapy, such as vital signs, arterial blood gases, or blood chemistry changes, and consult with physician if adverse reactions occur.",
+        "Read prescription, measure arterial blood gases, and review patient information to assess patient condition.",
+        "Relay blood analysis results to a physician.",
+        "Provide emergency care, such as artificial respiration, external cardiac massage, or assistance with cardiopulmonary resuscitation.",
+        "Enforce safety rules and ensure careful adherence to physicians' orders.",
+        "Work as part of a team of physicians, nurses, or other healthcare professionals to manage patient care by assisting with medical procedures or related duties.",
+        "Maintain charts that contain patients' pertinent identification and therapy information.",
+        "Make emergency visits to resolve equipment problems.",
+        "Determine requirements for treatment, such as type, method and duration of therapy, precautions to be taken, or medication and dosages, compatible with physicians' orders.",
+        "Inspect, clean, test, and maintain respiratory therapy equipment to ensure equipment is functioning safely and efficiently, ordering repairs when necessary.",
+        "Explain treatment procedures to patients to gain cooperation and allay fears.",
+        "Perform bronchopulmonary drainage and assist or instruct patients in performance of breathing exercises.",
+        "Demonstrate respiratory care procedures to trainees or other healthcare personnel.",
+        "Perform pulmonary function and adjust equipment to obtain optimum results in therapy.",
+        "Educate patients and their families about their conditions and teach appropriate disease management techniques, such as breathing exercises or the use of medications or respiratory equipment.",
+        "Conduct tests, such as electrocardiograms (EKGs), stress testing, or lung capacity tests, to evaluate patients' cardiopulmonary functions.",
+        "Perform endotracheal intubation to maintain open airways for patients who are unable to breathe on their own.",
+        "Teach, train, supervise, or use the assistance of students, respiratory therapy technicians, or assistants.",
+        "Use a variety of testing techniques to assist doctors in cardiac or pulmonary research or to diagnose disorders.",
+        "Monitor cardiac patients, using electrocardiography devices, such as a holter monitor.",
+        "Transport patients to the hospital or within the hospital.",
+        "Attend high-risk and caesarian section infant deliveries to provide neonatal respiratory care as needed."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1126.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1126.00",
+        "locator": "evidence/onet-31.0/occupations/29-1126.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1126.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

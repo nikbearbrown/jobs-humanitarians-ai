@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop or direct study courses or religious education programs within congregations.",
+        "Identify and recruit potential volunteer workers.",
+        "Select appropriate curricula or class structures for educational programs.",
+        "Schedule special events, such as camps, conferences, meetings, seminars, or retreats.",
+        "Counsel individuals regarding interpersonal, health, financial, or religious problems.",
+        "Collaborate with other ministry members to establish goals and objectives for religious education programs or to develop ways to encourage program participation.",
+        "Train and supervise religious education instructional staff.",
+        "Implement program plans by ordering needed materials, scheduling speakers, reserving space, or handling other administrative details.",
+        "Analyze member participation or changes in congregational emphasis to determine needs for religious education.",
+        "Analyze revenue and program cost data to determine budget priorities.",
+        "Attend workshops, seminars, or conferences to obtain program ideas, information, or resources.",
+        "Visit congregational members' homes or arrange for pastoral visits to provide information or resources regarding religious education programs.",
+        "Publicize programs through sources, such as newsletters, bulletins, or mailings.",
+        "Confer with clergy members, congregational officials, or congregational organizations to encourage support of or participation in religious education activities.",
+        "Plan fundraising activities for the church.",
+        "Locate and distribute resources, such as periodicals or curricula, to enhance the effectiveness of educational programs.",
+        "Participate in denominational activities aimed at goals, such as promoting interfaith understanding or providing aid to new or small congregations.",
+        "Interpret religious education activities to the public through speaking, leading discussions, or writing articles for local or national publications.",
+        "Plan or conduct conferences dealing with the interpretation of religious ideas or convictions."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 53.58% selected “Bachelor's Degree” (n=19, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 21-2021.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-2021.00",
+        "locator": "evidence/onet-31.0/occupations/21-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

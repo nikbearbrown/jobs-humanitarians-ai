@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform quality control analyses to ensure accuracy of test results.",
+        "Conduct blood tests for transfusion purposes and perform blood counts.",
+        "Conduct chemical analyses of body fluids, such as blood or urine, using microscope or automatic analyzer to detect abnormalities or diseases and enter findings into computer.",
+        "Analyze the results of tests or experiments to ensure conformity to specifications, using special mechanical or electrical devices.",
+        "Set up, maintain, calibrate, clean, and test sterility of medical laboratory equipment.",
+        "Examine cells stained with dye to locate abnormalities.",
+        "Prepare standard volumetric solutions or reagents to be combined with samples, following standardized formulas or experimental procedures.",
+        "Supervise or instruct other technicians or laboratory assistants.",
+        "Consult with a pathologist to determine a final diagnosis when abnormal cells are found.",
+        "Obtain specimens, cultivating, isolating, and identifying microorganisms for analysis.",
+        "Collect blood or tissue samples from patients, observing principles of asepsis to obtain blood sample.",
+        "Test raw materials, processes, or finished products to determine quality or quantity of materials or characteristics of a substance.",
+        "Analyze and record test data to issue reports that use charts, graphs, or narratives.",
+        "Inoculate fertilized eggs, broths, or other bacteriological media with organisms."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2012.00",
+        "locator": "evidence/onet-31.0/occupations/29-2012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

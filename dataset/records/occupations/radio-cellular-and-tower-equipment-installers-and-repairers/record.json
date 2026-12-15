@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Inspect completed work to ensure all hardware is tight, antennas are level, hangers are properly fastened, proper support is in place, or adequate weather proofing has been installed.",
+        "Run appropriate power, ground, or coaxial cables.",
+        "Test operation of tower transmission components, using sweep testing tools or software.",
+        "Install all necessary transmission equipment components, including antennas or antenna mounts, surge arrestors, transmission lines, connectors, or tower-mounted amplifiers (TMAs).",
+        "Read work orders, blueprints, plans, datasheets or site drawings to determine work to be done.",
+        "Replace existing antennas with new antennas as directed.",
+        "Bolt equipment into place, using hand or power tools.",
+        "Install, connect, or test underground or aboveground grounding systems.",
+        "Complete reports related to project status, progress, or other work details, using computer software.",
+        "Check antenna positioning to ensure specified azimuths or mechanical tilts and adjust as necessary.",
+        "Transport equipment to work sites, using utility trucks and equipment trailers.",
+        "Take site survey photos or photos of work performed, using digital cameras.",
+        "Climb towers to access components, using safety equipment, such as full-body harnesses.",
+        "Climb communication towers to install, replace, or repair antennas or auxiliary equipment used to transmit and receive radio waves.",
+        "Lift equipment into position, using cranes and rigging tools or equipment, such as gin poles.",
+        "Perform maintenance or repair work on existing tower equipment, using hand or power tools.",
+        "Locate tower sites where work is to be performed, using mapping software.",
+        "Install or repair tower lighting components, including strobes, beacons, or lighting controllers.",
+        "Calibrate and align components, using scales, gauges, and other measuring instruments.",
+        "Examine malfunctioning radio equipment to locate defects such as loose connections, broken wires, or burned-out components, using schematic diagrams and test equipment.",
+        "Insert plugs into receptacles and bolt or screw leads to terminals to connect equipment to power sources, using hand tools.",
+        "Install, adjust, and repair stationary and mobile radio transmitting and receiving equipment and two-way radio communication systems.",
+        "Monitor radio range stations to detect transmission flaws and adjust controls to eliminate flaws.",
+        "Mount equipment on transmission towers and in vehicles such as ships or ambulances.",
+        "Remove and replace defective components and parts such as conductors, resistors, semiconductors, and integrated circuits, using soldering irons, wire cutters, and hand tools.",
+        "Repair circuits, wiring, and soldering, using soldering irons and hand tools to install parts and adjust connections.",
+        "Test batteries, using hydrometers and ammeters, and charge batteries as necessary.",
+        "Test emergency transmitters to ensure their readiness for immediate use.",
+        "Test equipment functions such as signal strength and quality, transmission capacity, interference, and signal delay, using equipment such as oscilloscopes, circuit analyzers, frequency meters, and wattmeters.",
+        "Turn setscrews to adjust receivers for maximum sensitivity and transmitters for maximum output."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-2021.00",
+        "locator": "evidence/onet-31.0/occupations/49-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

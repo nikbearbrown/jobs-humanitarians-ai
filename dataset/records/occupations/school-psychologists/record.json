@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Report any pertinent information to the proper authorities in cases of child endangerment, neglect, or abuse.",
+        "Interpret test results and prepare psychological reports for teachers, administrators, and parents.",
+        "Maintain student records, including special education reports, confidential records, records of services provided, and behavioral data.",
+        "Compile and interpret students' test results, along with information from teachers and parents, to diagnose conditions and to help assess eligibility for special services.",
+        "Collaborate with other educational professionals to develop teaching strategies and school programs.",
+        "Select, administer, and score psychological tests.",
+        "Assess an individual child's needs, limitations, and potential, using observation, review of school records, and consultation with parents and school personnel.",
+        "Collect and analyze data to evaluate the effectiveness of academic programs and other services, such as behavioral management systems.",
+        "Initiate and direct efforts to foster tolerance, understanding, and appreciation of diversity in school communities.",
+        "Promote an understanding of child development and its relationship to learning and behavior.",
+        "Develop individualized educational plans in collaboration with teachers and other staff members.",
+        "Provide consultation to parents, teachers, administrators, and others on topics such as learning styles and behavior modification techniques.",
+        "Attend workshops, seminars, or professional meetings to remain informed of new developments in school psychology.",
+        "Counsel children and families to help solve conflicts and problems in learning and adjustment.",
+        "Serve as a resource to help families and schools deal with crises, such as separation and loss.",
+        "Refer students and their families to appropriate community agencies for medical, vocational, or social services.",
+        "Provide educational programs on topics such as classroom management, teaching strategies, or parenting skills.",
+        "Design classes and programs to meet the needs of special students.",
+        "Conduct research to generate new knowledge that can be used to address learning and behavior issues."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-3034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.69% selected “Post-Master's Certificate” (n=26, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-3034.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-3034.00",
+        "locator": "evidence/onet-31.0/occupations/19-3034.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-3034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

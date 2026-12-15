@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Test faulty equipment to diagnose malfunctions, using test equipment or software, and applying knowledge of the functional operation of electronic units and systems.",
+        "Maintain equipment logs that record performance problems, repairs, calibrations, or tests.",
+        "Set up and test industrial equipment to ensure that it functions properly.",
+        "Inspect components of industrial equipment for accurate assembly and installation or for defects, such as loose connections or frayed wires.",
+        "Install repaired equipment in various settings, such as industrial or military establishments.",
+        "Operate equipment to demonstrate proper use or to analyze malfunctions.",
+        "Enter information into computer to copy program or to draw, modify, or store schematics, applying knowledge of software package used.",
+        "Perform scheduled preventive maintenance tasks, such as checking, cleaning, or repairing equipment, to detect and prevent problems.",
+        "Calibrate testing instruments and installed or repaired equipment to prescribed specifications.",
+        "Repair or adjust equipment, machines, or defective components, replacing worn parts, such as gaskets or seals in watertight electrical equipment.",
+        "Consult with customers, supervisors, or engineers to plan layout of equipment or to resolve problems in system operation or maintenance.",
+        "Maintain inventory of spare parts.",
+        "Study blueprints, schematics, manuals, or other specifications to determine installation procedures.",
+        "Examine work orders and converse with equipment operators to detect equipment problems and to ascertain whether mechanical or human errors contributed to the problems.",
+        "Coordinate efforts with other workers involved in installing or maintaining equipment or components.",
+        "Develop or modify industrial electronic devices, circuits, or equipment, according to available specifications.",
+        "Determine feasibility of using standardized equipment or develop specifications for equipment required to perform additional functions.",
+        "Advise management regarding customer satisfaction, product performance, or suggestions for product improvements.",
+        "Send defective units to the manufacturer or to a specialized repair shop for repair.",
+        "Sign overhaul documents for equipment replaced or repaired."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-2094.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-2094.00",
+        "locator": "evidence/onet-31.0/occupations/49-2094.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-2094.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

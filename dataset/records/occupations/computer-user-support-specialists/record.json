@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Oversee the daily performance of computer systems.",
+        "Set up equipment for employee use, performing or ensuring proper installation of cables, operating systems, or appropriate software.",
+        "Read technical manuals, confer with users, or conduct computer diagnostics to investigate and resolve problems or to provide technical assistance and support.",
+        "Answer user inquiries regarding computer software or hardware operation to resolve problems.",
+        "Install and perform minor repairs to hardware, software, or peripheral equipment, following design or installation specifications.",
+        "Confer with staff, users, and management to establish requirements for new systems or modifications.",
+        "Enter commands and observe system functioning to verify correct operations and detect errors.",
+        "Maintain records of daily data communication transactions, problems and remedial actions taken, or installation activities.",
+        "Refer major hardware or software problems or defective products to vendors or technicians for service.",
+        "Prepare evaluations of software or hardware, and recommend improvements or upgrades.",
+        "Develop training materials and procedures, or train users in the proper use of hardware or software.",
+        "Inspect equipment and read order sheets to prepare for delivery to users.",
+        "Read trade magazines and technical manuals, or attend conferences and seminars to maintain knowledge of hardware and software.",
+        "Conduct office automation feasibility studies, including workflow analysis, space design, or cost comparison analysis.",
+        "Hire, supervise, and direct workers engaged in special project work, problem-solving, monitoring, and installation of data communication equipment and software.",
+        "Modify and customize commercial programs for internal needs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 15-1232.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "15-1232.00",
+        "locator": "evidence/onet-31.0/occupations/15-1232.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 15-1232.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

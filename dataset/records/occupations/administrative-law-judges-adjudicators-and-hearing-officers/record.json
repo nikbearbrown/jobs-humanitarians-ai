@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor and direct the activities of trials and hearings to ensure that they are conducted fairly and that courts administer justice while safeguarding the legal rights of all involved parties.",
+        "Prepare written opinions and decisions.",
+        "Conduct hearings to review and decide claims regarding issues, such as social program eligibility, environmental protection, or enforcement of health and safety regulations.",
+        "Rule on exceptions, motions, and admissibility of evidence.",
+        "Research and analyze laws, regulations, policies, and precedent decisions to prepare for hearings and to determine conclusions.",
+        "Determine existence and amount of liability according to current laws, administrative and judicial precedents, and available evidence.",
+        "Issue subpoenas and administer oaths in preparation for formal hearings.",
+        "Explain to claimants how they can appeal rulings that go against them.",
+        "Schedule hearings.",
+        "Review and evaluate data on documents, such as claim applications, birth or death certificates, or physician or employer records.",
+        "Authorize payment of valid claims and determine method of payment.",
+        "Confer with individuals or organizations involved in cases to obtain relevant information.",
+        "Recommend the acceptance or rejection of claims or compromise settlements according to laws, regulations, policies, and precedent decisions.",
+        "Conduct studies of appeals procedures in field agencies to ensure adherence to legal requirements and to facilitate determination of cases."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 23-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +128,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "23-1021.00",
+        "locator": "evidence/onet-31.0/occupations/23-1021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 23-1021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +156,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

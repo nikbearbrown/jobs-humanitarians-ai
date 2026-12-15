@@ -39,9 +39,38 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop environmental restoration project schedules and budgets.",
+        "Provide technical direction on environmental planning to energy engineers, biologists, geologists, or other professionals working to develop restoration plans or strategies.",
+        "Create habitat management or restoration plans, such as native tree restoration and weed control.",
+        "Conduct site assessments to certify a habitat or to ascertain environmental damage or restoration needs.",
+        "Collect and analyze data to determine environmental conditions and restoration needs.",
+        "Supervise and provide technical guidance, training, or assistance to employees working in the field to restore habitats.",
+        "Plan environmental restoration projects, using biological databases, environmental strategies, and planning software.",
+        "Communicate findings of environmental studies or proposals for environmental remediation to other restoration professionals.",
+        "Apply for permits required for the implementation of environmental remediation projects.",
+        "Inspect active remediation sites to ensure compliance with environmental or safety policies, standards, or regulations.",
+        "Develop natural resource management plans, using knowledge of environmental planning or state and federal environmental regulatory requirements.",
+        "Identify environmental mitigation alternatives, ensuring compliance with applicable standards, laws, or regulations.",
+        "Identify short- and long-term impacts of environmental remediation activities.",
+        "Notify regulatory or permitting agencies of deviations from implemented remediation plans.",
+        "Write grants to obtain funding for restoration projects.",
+        "Plan or supervise environmental studies to achieve compliance with environmental regulations in construction, modification, operation, acquisition, or divestiture of facilities such as power plants.",
+        "Review existing environmental remediation designs.",
+        "Develop and communicate recommendations for landowners to maintain or restore environmental conditions.",
+        "Conduct feasibility and cost-benefit studies for environmental remediation projects.",
+        "Conduct environmental impact studies to examine the ecological effects of pollutants, disease, human activities, nature, and climate change.",
+        "Create environmental models or simulations, using geographic information system (GIS) data and knowledge of particular ecosystems or ecological regions.",
+        "Create diagrams to communicate environmental remediation planning, using geographic information systems (GIS), computer-aided design (CAD), or other mapping or diagramming software.",
+        "Develop environmental management or restoration plans for sites with power transmission lines, natural gas pipelines, fuel refineries, geothermal plants, wind farms, or solar farms."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2041.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2041.02",
+        "locator": "evidence/onet-31.0/occupations/19-2041.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2041.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

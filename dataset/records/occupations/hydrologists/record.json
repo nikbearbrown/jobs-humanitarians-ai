@@ -39,9 +39,40 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Design and conduct scientific hydrogeological investigations to ensure that accurate and appropriate information is available for use in water resource management decisions.",
+        "Study and document quantities, distribution, disposition, and development of underground and surface waters.",
+        "Prepare reports or presentations describing research results, using illustrations, maps, appendices, and other information.",
+        "Apply research findings to help minimize the environmental impacts of pollution, waterborne diseases, erosion, and sedimentation.",
+        "Measure and graph phenomena such as lake levels, stream flows, and changes in water volumes.",
+        "Conduct research and communicate information to promote the conservation and preservation of water resources.",
+        "Develop computer models for hydrologic predictions.",
+        "Coordinate and supervise the work of professional and technical staff, including research assistants, technologists, and technicians.",
+        "Collect and analyze water samples as part of field investigations or to validate data from automatic monitors.",
+        "Study public water supply issues, including flood and drought risks, water quality, wastewater, and impacts on wetland habitats.",
+        "Install, maintain, and calibrate instruments such as those that monitor water levels, rainfall, and sediments.",
+        "Evaluate research data in terms of its impact on issues such as soil and water conservation, flood control planning, and water supply forecasting.",
+        "Conduct short- and long-term climate assessments and study storm occurrences.",
+        "Study and analyze the physical aspects of the earth in terms of hydrological components, including atmosphere, hydrosphere, and interior structure.",
+        "Develop or modify methods for conducting hydrologic studies.",
+        "Investigate complaints or conflicts related to the alteration of public waters, gathering information, recommending alternatives, informing participants of progress, and preparing draft orders.",
+        "Prepare hydrogeologic evaluations of known or suspected hazardous waste sites and land treatment and feedlot facilities.",
+        "Evaluate data and provide recommendations regarding the feasibility of municipal projects, such as hydroelectric power plants, irrigation systems, flood warning systems, and waste treatment facilities.",
+        "Answer questions and provide technical assistance and information to contractors or the public regarding issues such as well drilling, code requirements, hydrology, and geology.",
+        "Review applications for site plans and permits and recommend approval, denial, modification, or further investigative action.",
+        "Investigate properties, origins, and activities of glaciers, ice, snow, and permafrost.",
+        "Compile and evaluate hydrologic information to prepare navigational charts and maps and to predict atmospheric conditions.",
+        "Design civil works associated with hydrographic activities and supervise their construction, installation, and maintenance.",
+        "Monitor the work of well contractors, exploratory borers, and engineers and enforce rules regarding their activities.",
+        "Administer programs designed to ensure the proper sealing of abandoned wells."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2043.00",
+        "locator": "evidence/onet-31.0/occupations/19-2043.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2043.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

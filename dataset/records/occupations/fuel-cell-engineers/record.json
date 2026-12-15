@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Plan or conduct experiments to validate new materials, optimize startup protocols, reduce conditioning time, or examine contaminant tolerance.",
+        "Provide technical consultation or direction related to the development or production of fuel cell systems.",
+        "Characterize component or fuel cell performances by generating operating maps, defining operating conditions, identifying design refinements, or executing durability assessments.",
+        "Plan or implement fuel cell cost reduction or product improvement projects in collaboration with other engineers, suppliers, support personnel, or customers.",
+        "Conduct fuel cell testing projects, using fuel cell test stations, analytical instruments, or electrochemical diagnostics, such as cyclic voltammetry or impedance spectroscopy.",
+        "Analyze fuel cell or related test data, using statistical software.",
+        "Conduct post-service or failure analyses, using electromechanical diagnostic principles or procedures.",
+        "Define specifications for fuel cell materials.",
+        "Recommend or implement changes to fuel cell system designs.",
+        "Validate design of fuel cells, fuel cell components, or fuel cell systems.",
+        "Read current literature, attend meetings or conferences, or talk with colleagues to stay abreast of new technology or competitive products.",
+        "Prepare test stations, instrumentation, or data acquisition systems for use in specific tests of fuel cell components or systems.",
+        "Develop fuel cell materials or fuel cell test equipment.",
+        "Fabricate prototypes of fuel cell components, assemblies, stacks, or systems.",
+        "Manage fuel cell battery hybrid system architecture, including sizing of components, such as fuel cells, energy storage units, or electric drives.",
+        "Design or implement fuel cell testing or development programs.",
+        "Write technical reports or proposals related to engineering projects.",
+        "Simulate or model fuel cell, motor, or other system information, using simulation software programs.",
+        "Design fuel cell systems, subsystems, stacks, assemblies, or components, such as electric traction motors or power electronics.",
+        "Identify or define vehicle and system integration challenges for fuel cell vehicles.",
+        "Calculate the efficiency or power output of a fuel cell system or process.",
+        "Coordinate fuel cell engineering or test schedules with departments outside engineering, such as manufacturing.",
+        "Authorize release of fuel cell parts, components, or subsystems for production.",
+        "Evaluate the power output, system cost, or environmental impact of new hydrogen or non-hydrogen fuel cell system designs.",
+        "Integrate electric drive subsystems with other vehicle systems to optimize performance or mitigate faults.",
+        "Develop or evaluate systems or methods of hydrogen storage for fuel cell applications."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-2141.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +115,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 57.14% selected “Bachelor's Degree” (n=21, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 17-2141.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +145,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "17-2141.01",
+        "locator": "evidence/onet-31.0/occupations/17-2141.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 17-2141.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +173,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

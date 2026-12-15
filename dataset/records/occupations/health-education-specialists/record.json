@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Prepare and distribute health education materials, such as reports, bulletins, and visual aids, to address smoking, vaccines, and other public health concerns.",
+        "Develop and maintain cooperative working relationships with agencies and organizations interested in public health care.",
+        "Maintain databases, mailing lists, telephone networks, and other information to facilitate the functioning of health education programs.",
+        "Document activities and record information, such as the numbers of applications completed, presentations conducted, and persons assisted.",
+        "Develop and present health education and promotion programs, such as training workshops, conferences, and school or community presentations.",
+        "Collaborate with health specialists and civic groups to determine community health needs and the availability of services and to develop goals for meeting needs.",
+        "Develop, conduct, or coordinate health needs assessments and other public health surveys.",
+        "Supervise professional and technical staff in implementing health programs, objectives, and goals.",
+        "Develop operational plans and policies necessary to achieve health education objectives and services.",
+        "Provide program information to the public by preparing and presenting press releases, conducting media campaigns, or maintaining program-related Web sites.",
+        "Develop and maintain health education libraries to provide resources for staff and community agencies.",
+        "Design and conduct evaluations and diagnostic studies to assess the quality and performance of health education programs.",
+        "Develop, prepare, and coordinate grant applications and grant-related activities to obtain funding for health education programs and related work.",
+        "Provide guidance to agencies and organizations on assessment of health education needs and on development and delivery of health education programs.",
+        "Design and administer training programs for new employees and continuing education for existing employees.",
+        "Develop educational materials and programs for community agencies, local government, and state government."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 21-1091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +105,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 62.17% selected “Associate's Degree or other 2-year degree” (n=18, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 21-1091.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "21-1091.00",
+        "locator": "evidence/onet-31.0/occupations/21-1091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 21-1091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

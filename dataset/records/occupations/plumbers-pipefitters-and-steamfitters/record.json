@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Shut off steam, water, or other gases or liquids from pipe sections, using valve keys or wrenches.",
+        "Install underground storm, sanitary, or water piping systems, extending piping as needed to connect fixtures and plumbing.",
+        "Assemble pipe sections, tubing, or fittings, using couplings, clamps, screws, bolts, cement, plastic solvent, caulking, or soldering, brazing, or welding equipment.",
+        "Locate and mark the position of pipe installations, connections, passage holes, or fixtures in structures, using measuring instruments such as rulers or levels.",
+        "Cut, thread, or hammer pipes to specifications, using tools such as saws, cutting torches, pipe threaders, or pipe benders.",
+        "Lay out full scale drawings of pipe systems, supports, or related equipment, according to blueprints.",
+        "Plan pipe system layout, installation, or repair, according to specifications.",
+        "Review blueprints, building codes, or specifications to determine work details or procedures.",
+        "Select pipe sizes, types, or related materials, such as supports, hangers, or hydraulic cylinders, according to specifications.",
+        "Fill pipes or plumbing fixtures with water or air and observe pressure gauges to detect and locate leaks.",
+        "Direct helpers engaged in pipe cutting, preassembly, or installation of plumbing systems or components.",
+        "Inspect, examine, or test installed systems or pipe lines, using pressure gauge, hydrostatic testing, observation, or other methods.",
+        "Install pipe assemblies, fittings, valves, appliances such as dishwashers or water heaters, or fixtures such as sinks or toilets, using hand or power tools.",
+        "Anchor steel supports from ceiling joists to hold pipes in place.",
+        "Attach pipes to walls, structures, or fixtures, such as radiators or tanks, using brackets, clamps, tools, or welding equipment.",
+        "Modify, clean, or maintain pipe systems, units, fittings, or related machines or equipment, using hand or power tools.",
+        "Install automatic controls to regulate pipe systems.",
+        "Estimate time, material, or labor costs for use in project plans.",
+        "Keep records of work assignments.",
+        "Inspect structures to assess material or equipment needs, to establish the sequence of pipe installations, or to plan installation around obstructions, such as electrical wiring.",
+        "Maintain or repair plumbing by replacing defective washers, replacing or mending broken pipes, or opening clogged drains.",
+        "Repair or remove and replace system components.",
+        "Cut openings in structures to accommodate pipes or pipe fittings, using hand or power tools.",
+        "Install green plumbing equipment, such as faucet flow restrictors, dual-flush or pressure-assisted flush toilets, or tankless hot water heaters.",
+        "Inspect work sites for obstructions or holes that could cause structural weakness.",
+        "Install pipe systems to support alternative energy-fueled systems, such as geothermal heating or cooling systems.",
+        "Install fixtures, appliances, or equipment designed to reduce water or energy consumption.",
+        "Repair hydraulic or air pumps.",
+        "Weld small pipes or special piping, using specialized techniques, equipment, or materials, such as computer-assisted welding or microchip fabrication.",
+        "Operate motorized pumps to remove water from flooded manholes, basements, or facility floors."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-2152.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -94,9 +130,14 @@
       }
     },
     "typical_experience": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 56.87% selected “Over 4 years, up to and including 6 years” (n=38, 08/2022). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Training and Experience.txt: 47-2152.00; RW distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +149,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-2152.00",
+        "locator": "evidence/onet-31.0/occupations/47-2152.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-2152.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +177,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "populated",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

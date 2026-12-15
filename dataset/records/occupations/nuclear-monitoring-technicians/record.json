@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Brief workers on radiation levels in work areas.",
+        "Calculate safe radiation exposure times for personnel using plant contamination readings and prescribed safe levels of radiation.",
+        "Monitor personnel to determine the amounts and intensities of radiation exposure.",
+        "Inform supervisors when individual exposures or area radiation levels approach maximum permissible limits.",
+        "Provide initial response to abnormal events or to alarms from radiation monitoring equipment.",
+        "Determine intensities and types of radiation in work areas, equipment, or materials, using radiation detectors or other instruments.",
+        "Instruct personnel in radiation safety procedures and demonstrate use of protective clothing and equipment.",
+        "Collect samples of air, water, gases, or solids to determine radioactivity levels of contamination.",
+        "Analyze samples, such as air or water samples, for contaminants or other elements.",
+        "Determine or recommend radioactive decontamination procedures, according to the size and nature of equipment and the degree of contamination.",
+        "Set up equipment that automatically detects area radiation deviations and test detection equipment to ensure its accuracy.",
+        "Prepare reports describing contamination tests, material or equipment decontaminated, or methods used in decontamination processes.",
+        "Place radioactive waste, such as sweepings or broken sample bottles, into containers for shipping or disposal.",
+        "Decontaminate objects by cleaning with soap or solvents or by abrading with wire brushes, buffing wheels, or sandblasting machines.",
+        "Enter data into computers to record characteristics of nuclear events or to locate coordinates of particles.",
+        "Calibrate and maintain chemical instrumentation sensing elements and sampling system equipment, using calibration instruments and hand tools."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-4051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-4051.02",
+        "locator": "evidence/onet-31.0/occupations/19-4051.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-4051.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

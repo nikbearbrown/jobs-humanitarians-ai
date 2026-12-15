@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Perform routine maintenance, such as inspecting drives, motors, or belts, checking fluid levels, replacing filters, or doing other preventive maintenance actions.",
+        "Inspect, operate, or test machinery or equipment to diagnose machine malfunctions.",
+        "Adjust functional parts of devices or control instruments, using hand tools, levels, plumb bobs, or straightedges.",
+        "Repair machines, equipment, or structures, using tools such as hammers, hoists, saws, drills, wrenches, or equipment such as precision measuring instruments or electrical or electronic testing devices.",
+        "Order parts, supplies, or equipment from catalogs or suppliers.",
+        "Diagnose mechanical problems and determine how to correct them, checking blueprints, repair manuals, or parts catalogs, as necessary.",
+        "Design new equipment to aid in the repair or maintenance of machines, mechanical equipment, or building structures.",
+        "Assemble, install, or repair wiring, electrical or electronic components, pipe systems, plumbing, machinery, or equipment.",
+        "Clean or lubricate shafts, bearings, gears, or other parts of machinery.",
+        "Estimate costs to repair machinery, equipment, or building structures.",
+        "Align and balance new equipment after installation.",
+        "Record type and cost of maintenance or repair work.",
+        "Maintain or repair specialized equipment or machinery located in cafeterias, laundries, hospitals, stores, offices, or factories.",
+        "Dismantle machines, equipment, or devices to access and remove defective parts, using hoists, cranes, hand tools, or power tools.",
+        "Plan and lay out repair work, using diagrams, drawings, blueprints, maintenance manuals, or schematic diagrams.",
+        "Install equipment to improve the energy or operational efficiency of residential or commercial buildings.",
+        "Set up and operate machine tools to repair or fabricate machine parts, jigs, fixtures, or tools.",
+        "Perform general cleaning of buildings or properties.",
+        "Train or manage maintenance personnel or subcontractors.",
+        "Fabricate or repair counters, benches, partitions, or other wooden structures, such as sheds or outbuildings.",
+        "Paint or repair roofs, windows, doors, floors, woodwork, plaster, drywall, or other parts of building structures.",
+        "Perform routine maintenance on boilers, such as replacing burners or hoses, installing replacement parts, or reinforcing structural weaknesses to ensure optimal boiler efficiency.",
+        "Provide groundskeeping services, such as landscaping or snow removal.",
+        "Operate cutting torches or welding equipment to cut or join metal parts.",
+        "Inspect used parts to determine changes in dimensional requirements, using rules, calipers, micrometers, or other measuring instruments.",
+        "Assemble boilers at installation sites, using tools such as levels, plumb bobs, hammers, torches, or other hand tools.",
+        "Position, attach, or blow insulating materials to prevent energy losses from buildings, pipes, or other structures or objects."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 49-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 62.97% selected “Post-Secondary Certificate” (n=58, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 49-9071.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "49-9071.00",
+        "locator": "evidence/onet-31.0/occupations/49-9071.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 49-9071.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

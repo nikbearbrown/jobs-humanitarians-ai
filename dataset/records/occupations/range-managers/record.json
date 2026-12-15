@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Tailor conservation plans to landowners' goals, such as livestock support, wildlife, or recreation.",
+        "Study grazing patterns to determine number and kind of livestock that can be most profitably grazed and to determine the best grazing seasons.",
+        "Maintain soil stability and vegetation for non-grazing uses, such as wildlife habitats and outdoor recreation.",
+        "Manage forage resources through fire, herbicide use, or revegetation to maintain a sustainable yield from the land.",
+        "Mediate agreements among rangeland users and preservationists as to appropriate land use and management.",
+        "Study rangeland management practices and research range problems to provide sustained production of forage, livestock, and wildlife.",
+        "Offer advice to rangeland users on water management, forage production methods, and control of brush.",
+        "Coordinate with federal land managers and other agencies and organizations to manage and protect rangelands.",
+        "Measure and assess vegetation resources for biological assessment companies, environmental impact statements, and rangeland monitoring programs.",
+        "Plan and implement revegetation of disturbed sites.",
+        "Manage private livestock operations.",
+        "Plan and direct construction and maintenance of range improvements, such as fencing, corrals, stock-watering reservoirs, and soil-erosion control structures.",
+        "Regulate grazing, such as by issuing permits and checking for compliance with standards, and help ranchers plan and organize grazing systems to manage, improve, protect, and maximize the use of rangelands.",
+        "Develop technical standards and specifications used to manage, protect, and improve the natural resources of range lands and related grazing lands.",
+        "Study forage plants and their growth requirements to determine varieties best suited to particular range.",
+        "Develop new and improved instruments and techniques for activities, such as range reseeding.",
+        "Develop methods for protecting range from fire and rodent damage and for controlling poisonous plants.",
+        "Apply herbicide to eliminate harmful plants."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-1031.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +107,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 75% selected “Bachelor's Degree” (n=24, 08/2026). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-1031.02; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +137,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-1031.02",
+        "locator": "evidence/onet-31.0/occupations/19-1031.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-1031.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +165,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

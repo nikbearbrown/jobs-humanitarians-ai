@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Examine patient, obtain medical history, and use diagnostic tests to determine risk during surgical, obstetrical, and other medical procedures.",
+        "Administer anesthetic or sedation during medical procedures, using local, intravenous, spinal, or caudal methods.",
+        "Record type and amount of anesthesia and patient condition throughout procedure.",
+        "Monitor patient before, during, and after anesthesia and counteract adverse reactions or complications.",
+        "Decide when patients have recovered or stabilized enough to be sent to another room or ward or to be sent home following outpatient surgery.",
+        "Coordinate administration of anesthetics with surgeons during operation.",
+        "Position patient on operating table to maximize patient comfort and surgical accessibility.",
+        "Coordinate and direct work of nurses, medical technicians, and other health care providers.",
+        "Provide and maintain life support and airway management and help prepare patients for emergency surgery.",
+        "Confer with other medical professionals to determine type and method of anesthetic or sedation to render patient insensible to pain.",
+        "Manage anesthesiological services, coordinating them with other medical activities and formulating plans and procedures.",
+        "Place invasive intravascular monitors into patients.",
+        "Order laboratory tests, x-rays, and other diagnostic procedures.",
+        "Inform students and staff of types and methods of anesthesia administration, signs of complications, and emergency methods to counteract reactions.",
+        "Diagnose illnesses, using examinations, tests, and reports.",
+        "Teach anesthesiology principles to residents.",
+        "Provide medical care and consultation in many settings, prescribing medication and treatment and referring patients for surgery.",
+        "Instruct individuals and groups on ways to preserve health and prevent disease.",
+        "Conduct medical research to aid in controlling and curing disease, to investigate new medications, and to develop and test new medical techniques.",
+        "Schedule and maintain use of surgical suite, including operating, wash-up, waiting rooms, or anesthetic and sterilizing equipment."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-1211.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +109,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 69.18% selected “Post-Doctoral Training” (n=35, 07/2012). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 29-1211.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +139,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-1211.00",
+        "locator": "evidence/onet-31.0/occupations/29-1211.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-1211.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +167,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

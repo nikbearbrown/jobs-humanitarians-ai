@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Manage and oversee operations, maintenance, administration, and improvement of commercial, industrial, or residential properties.",
+        "Direct collection of monthly assessments, rental fees, and deposits and payment of insurance premiums, mortgage, taxes, and incurred operating expenses.",
+        "Plan, schedule, and coordinate general maintenance, major repairs, and remodeling or construction projects for commercial or residential properties.",
+        "Prepare detailed budgets and financial reports for properties.",
+        "Act as liaisons between on-site managers or tenants and owners.",
+        "Solicit and analyze bids from contractors for repairs, renovations, and maintenance.",
+        "Meet with clients to negotiate management and service contracts, determine priorities, and discuss the financial and operational status of properties.",
+        "Clean common areas, change light bulbs, and make minor property repairs.",
+        "Inspect grounds, facilities, and equipment routinely to determine necessity of repairs or maintenance.",
+        "Direct and coordinate the activities of staff and contract personnel and evaluate their performance.",
+        "Meet with boards of directors and committees to discuss and resolve legal and environmental issues or disputes between neighbors.",
+        "Investigate complaints, disturbances, and violations and resolve problems, following management rules and regulations.",
+        "Prepare and administer contracts for provision of property services, such as cleaning, maintenance, and security services.",
+        "Meet with prospective tenants to show properties, explain terms of occupancy, and provide information about local areas.",
+        "Market vacant space to prospective tenants through leasing agents, advertising, or other methods.",
+        "Review rents to ensure that they are in line with rental markets.",
+        "Maintain contact with insurance carriers, fire and police departments, and other agencies to ensure protection and compliance with codes and regulations.",
+        "Confer regularly with community association members to ensure their needs are being met.",
+        "Purchase building and maintenance supplies, equipment, or furniture.",
+        "Maintain records of sales, rental or usage activity, special permits issued, maintenance and operating costs, or property availability.",
+        "Confer with legal authorities to ensure that renting and advertising practices are not discriminatory and that properties comply with state and federal regulations.",
+        "Negotiate the sale, lease, or development of property and complete or review appropriate documents and forms.",
+        "Contract with architectural firms to draw up detailed plans for new structures.",
+        "Determine and certify the eligibility of prospective tenants, following government regulations.",
+        "Negotiate with government leaders, businesses, special interest representatives, and utility companies to gain support for new projects and to eliminate potential obstacles.",
+        "Analyze information on property values, taxes, zoning, population growth, and traffic volume and patterns to determine if properties should be acquired."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9141.00",
+        "locator": "evidence/onet-31.0/occupations/11-9141.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9141.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

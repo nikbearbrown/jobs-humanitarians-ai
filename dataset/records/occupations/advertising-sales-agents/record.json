@@ -39,9 +39,35 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Explain to customers how specific types of advertising will help promote their products or services in the most effective way possible.",
+        "Prepare and deliver sales presentations to new and existing customers to sell new advertising programs and to protect and increase existing advertising.",
+        "Obtain and study information about clients' products, needs, problems, advertising history, and business practices to offer effective sales presentations and appropriate product assistance.",
+        "Provide clients with estimates of the costs of advertising products or services.",
+        "Maintain assigned account bases while developing new accounts.",
+        "Recommend appropriate sizes and formats for advertising, depending on medium used.",
+        "Locate and contact potential clients to offer advertising services.",
+        "Draw up contracts for advertising work, and collect payments due.",
+        "Deliver advertising or illustration proofs to customers for approval.",
+        "Process all correspondence and paperwork related to accounts.",
+        "Consult with company officials, sales departments, and advertising agencies to develop promotional plans.",
+        "Determine advertising medium to be used, and prepare sample advertisements within the selected medium for presentation to customers.",
+        "Prepare promotional plans, sales literature, media kits, and sales contracts, using computer.",
+        "Arrange for commercial taping sessions, and accompany clients to sessions.",
+        "Inform customers of available options for advertisement artwork, and provide samples.",
+        "Gather all relevant material for bid processes, and coordinate bidding and contract approval.",
+        "Identify new advertising markets, and propose products to serve them.",
+        "Write copy as part of layout.",
+        "Attend sales meetings, industry trade shows, and training seminars to gather information, promote products, expand network of contacts, and increase knowledge.",
+        "Write sales outlines for use by staff."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 41-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +134,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "41-3011.00",
+        "locator": "evidence/onet-31.0/occupations/41-3011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 41-3011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +162,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

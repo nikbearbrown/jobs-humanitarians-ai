@@ -39,9 +39,37 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Study factors affecting traffic conditions, such as lighting or sign and marking visibility, to assess their effectiveness.",
+        "Interact with the public to answer traffic-related questions, respond to complaints or requests, or discuss traffic control ordinances, plans, policies, or procedures.",
+        "Prepare work orders for repair, maintenance, or changes in traffic systems.",
+        "Plan, design, and improve components of traffic control systems to accommodate current or projected traffic and to increase usability and efficiency.",
+        "Analyze data related to traffic flow, accident rates, or proposed development to determine the most efficient methods to expedite traffic flow.",
+        "Visit development or work sites to determine projects' effect on traffic and the adequacy of traffic control and safety plans or to suggest traffic control measures.",
+        "Operate counters and record data to assess the volume, type, and movement of vehicular or pedestrian traffic at specified times.",
+        "Measure and record the speed of vehicular traffic, using electrical timing devices or radar equipment.",
+        "Gather and compile data from hand count sheets, machine count tapes, or radar speed checks and code data for computer input.",
+        "Study traffic delays by noting times of delays, the numbers of vehicles affected, and vehicle speed through the delay area.",
+        "Prepare graphs, charts, diagrams, or other aids to illustrate observations or conclusions.",
+        "Prepare drawings of proposed signal installations or other control devices, using drafting instruments or computer-automated drafting equipment.",
+        "Lay out pavement markings for striping crews.",
+        "Provide traffic information, such as road conditions, to the public.",
+        "Maintain or make minor adjustments or field repairs to equipment used in surveys, including the replacement of parts on traffic data gathering devices.",
+        "Place and secure automatic counters, using power tools, and retrieve counters after counting periods end.",
+        "Review traffic control or barricade plans to issue permits for parades or other special events or for construction work that affects rights of way, providing assistance with plan preparation or revision, as necessary.",
+        "Establish procedures for street closures or for repair or construction projects.",
+        "Compute time settings for traffic signals or speed restrictions, using standard formulas.",
+        "Provide technical supervision regarding traffic control devices to other traffic technicians or laborers.",
+        "Monitor street or utility projects for compliance to traffic control permit conditions.",
+        "Time stoplights or other delays, using stopwatches."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-6041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-6041.00",
+        "locator": "evidence/onet-31.0/occupations/53-6041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-6041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

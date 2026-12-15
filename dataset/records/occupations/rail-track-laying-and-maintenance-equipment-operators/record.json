@@ -39,9 +39,41 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Repair or adjust track switches, using wrenches and replacement parts.",
+        "Patrol assigned track sections so that damaged or broken track can be located and reported.",
+        "Engage mechanisms that lay tracks or rails to specified gauges.",
+        "Cut rails to specified lengths, using rail saws.",
+        "Operate single- or multiple-head spike driving machines to drive spikes into ties and secure rails.",
+        "Operate track wrenches to tighten or loosen bolts at joints that hold ends of rails together.",
+        "Raise rails, using hydraulic jacks, to allow for tie removal and replacement.",
+        "Lubricate machines, change oil, or fill hydraulic reservoirs to specified levels.",
+        "Drill holes through rails, tie plates, or fishplates for insertion of bolts or spikes, using power drills.",
+        "Drive vehicles that automatically move and lay tracks or rails over sections of track to be constructed, repaired, or maintained.",
+        "Clean tracks or clear ice or snow from tracks or switch boxes.",
+        "Dress and reshape worn or damaged railroad switch points or frogs, using portable power grinders.",
+        "Clean or make minor repairs to machines or equipment.",
+        "Observe leveling indicator arms to verify levelness and alignment of tracks.",
+        "Operate single- or multiple-head spike pullers to pull old spikes from ties.",
+        "Grind ends of new or worn rails to attain smooth joints, using portable grinders.",
+        "Clean, grade, or level ballast on railroad tracks.",
+        "Weld sections of track together, such as switch points and frogs.",
+        "Spray ties, fishplates, or joints with oil to protect them from weathering.",
+        "String and attach wire-guidelines machine to rails so that tracks or rails can be aligned or leveled.",
+        "Push controls to close grasping devices on track or rail sections so that they can be raised or moved.",
+        "Adjust controls of machines that spread, shape, raise, level, or align track, according to specifications.",
+        "Paint railroad signs, such as speed limits or gate-crossing warnings.",
+        "Drive graders, tamping machines, brooms, or ballast spreading machines to redistribute gravel or ballast between rails.",
+        "Turn wheels of machines, using lever controls, to adjust guidelines for track alignments or grades, following specifications.",
+        "Operate tie-adzing machines to cut ties and permit insertion of fishplates that hold rails."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4061.00",
+        "locator": "evidence/onet-31.0/occupations/47-4061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

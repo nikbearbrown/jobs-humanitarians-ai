@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Follow ethical codes that protect the confidentiality of information.",
+        "Translate messages simultaneously or consecutively into specified languages, orally or by using hand signs, maintaining message content, context, and style as much as possible.",
+        "Listen to speakers' statements to determine meanings and to prepare translations, using electronic listening systems as necessary.",
+        "Compile terminology and information to be used in translations, including technical terms such as those for legal or medical material.",
+        "Refer to reference materials, such as dictionaries, lexicons, encyclopedias, and computerized terminology banks, as needed to ensure translation accuracy.",
+        "Check translations of technical terms and terminology to ensure that they are accurate and remain consistent throughout translation revisions.",
+        "Identify and resolve conflicts related to the meanings of words, concepts, practices, or behaviors.",
+        "Compile information on content and context of information to be translated and on intended audience.",
+        "Adapt translations to students' cognitive and grade levels, collaborating with educational team members as necessary.",
+        "Check original texts or confer with authors to ensure that translations retain the content, meaning, and feeling of the original material.",
+        "Adapt software and accompanying technical documents to another language and culture.",
+        "Educate students, parents, staff, and teachers about the roles and functions of educational interpreters.",
+        "Proofread, edit, and revise translated materials.",
+        "Train and supervise other translators or interpreters.",
+        "Read written materials, such as legal documents, scientific works, or news reports, and rewrite material into specified languages.",
+        "Travel with or guide tourists who speak another language.",
+        "Discuss translation requirements with clients and determine any fees to be charged for services provided."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +106,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 54.72% selected “Bachelor's Degree” (n=22, 08/2021). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-3091.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +136,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3091.00",
+        "locator": "evidence/onet-31.0/occupations/27-3091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +164,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

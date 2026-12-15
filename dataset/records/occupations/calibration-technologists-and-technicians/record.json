@@ -39,9 +39,29 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Maintain or repair measurement devices or equipment used for calibration testing.",
+        "Verify part dimensions or clearances using precision measuring instruments to ensure conformance to specifications.",
+        "Conduct calibration tests to determine performance or reliability of mechanical, structural, or electromechanical equipment.",
+        "Read blueprints, schematics, diagrams, or technical orders.",
+        "Visually inspect equipment to detect surface defects.",
+        "Calibrate devices by comparing measurements of pressure, temperature, humidity, or other environmental conditions to known standards.",
+        "Write and submit reports about the results of calibration tests.",
+        "Disassemble and reassemble equipment for inspection.",
+        "Analyze test data to identify defects or determine calibration requirements.",
+        "Plan sequences of calibration tests according to equipment specifications and scientific principles.",
+        "Order replacement parts for malfunctioning equipment.",
+        "Develop new calibration methods or techniques based on measurement science, analyses, or calibration requirements.",
+        "Attend conferences, workshops, or other training sessions to learn about new tools or methods.",
+        "Draw plans for developing jigs, fixtures, instruments, or other devices."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 17-3028.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,7 +151,7 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",

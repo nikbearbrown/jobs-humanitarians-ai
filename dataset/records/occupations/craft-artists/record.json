@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Select materials for use based on strength, color, texture, balance, weight, size, malleability and other characteristics.",
+        "Create functional or decorative objects by hand, using a variety of methods and materials.",
+        "Develop concepts or creative ideas for craft objects.",
+        "Apply finishes to objects being crafted.",
+        "Cut, shape, fit, join, mold, or otherwise process materials, using hand tools, power tools, or machinery.",
+        "Set specifications for materials, dimensions, and finishes.",
+        "Advertise products and work, using media such as internet advertising and brochures.",
+        "Sketch or draw objects to be crafted.",
+        "Pack products for shipping.",
+        "Fabricate patterns or templates to guide craft production.",
+        "Create prototypes or models of objects to be crafted.",
+        "Develop product packaging, display, and pricing strategies.",
+        "Confer with customers to assess customer needs or obtain feedback.",
+        "Plan and attend craft shows to market products.",
+        "Develop designs using specialized computer software.",
+        "Research craft trends, venues, and customer buying patterns to inspire designs and marketing strategies."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-1012.00",
+        "locator": "evidence/onet-31.0/occupations/27-1012.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-1012.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

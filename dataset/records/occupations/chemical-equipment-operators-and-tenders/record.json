@@ -39,9 +39,39 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Observe safety precautions to prevent fires or explosions.",
+        "Patrol work areas to detect leaks or equipment malfunctions or to monitor operating conditions.",
+        "Monitor gauges, recording instruments, flowmeters, or products to ensure that specified conditions are maintained.",
+        "Inspect equipment or units to detect leaks or malfunctions, shutting equipment down, if necessary.",
+        "Record operational data, such as temperatures, pressures, ingredients used, processing times, or test results.",
+        "Draw samples of products at specified stages so that analyses can be performed.",
+        "Measure, weigh, and mix chemical ingredients, according to specifications.",
+        "Open valves or start pumps, agitators, reactors, blowers, or automatic feed of materials.",
+        "Test product samples for specific gravity, chemical characteristics, pH levels, concentrations, or viscosities, or send them to laboratories for testing.",
+        "Adjust controls to regulate temperature, pressure, feed, or flow of liquids or gases and times of prescribed reactions, according to knowledge of equipment and processes.",
+        "Control or operate equipment in which chemical changes or reactions take place during the processing of industrial or consumer products.",
+        "Load products into tanks for shipment.",
+        "Estimate materials required for production and manufacturing of products.",
+        "Dump or scoop prescribed solid, granular, or powdered materials into equipment.",
+        "Read plant specifications to determine products, ingredients, or prescribed modifications of plant procedures.",
+        "Notify maintenance engineers of equipment malfunctions.",
+        "Drain equipment, and pump water or other solutions through to flush and clean tanks or equipment.",
+        "Observe and compare colors and consistencies of products to instrument readings and to laboratory and standard test results.",
+        "Add treating or neutralizing agents to products, and pump products through filters or centrifuges to remove impurities or to precipitate products.",
+        "Implement appropriate industrial emergency response procedures.",
+        "Make minor repairs, lubricate, and maintain equipment, using hand tools.",
+        "Flush or clean equipment, using steam hoses or mechanical reamers.",
+        "Direct activities of workers assisting in control or verification of processes or in unloading of materials.",
+        "Inventory supplies received and consumed."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9011.00",
+        "locator": "evidence/onet-31.0/occupations/51-9011.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9011.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

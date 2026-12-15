@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Apply mathematical or statistical techniques to address practical issues in finance, such as derivative valuation, securities trading, risk management, or financial market regulation.",
+        "Research or develop analytical tools to address issues such as portfolio construction or optimization, performance measurement, attribution, profit and loss measurement, or pricing models.",
+        "Interpret results of financial analysis procedures.",
+        "Develop core analytical capabilities or model libraries, using advanced statistical, quantitative, or econometric techniques.",
+        "Define or recommend model specifications or data collection methods.",
+        "Produce written summary reports of financial research results.",
+        "Maintain or modify all financial analytic models in use.",
+        "Provide application or analytical support to researchers or traders on issues such as valuations or data.",
+        "Devise or apply independent models or tools to help verify results of analytical systems.",
+        "Collaborate in the development or testing of new analytical software to ensure compliance with user requirements, specifications, or scope.",
+        "Confer with other financial engineers or analysts on trading strategies, market dynamics, or trading system performance to inform development of quantitative techniques.",
+        "Consult traders or other financial industry personnel to determine the need for new or improved analytical applications.",
+        "Research new financial products or analytics to determine their usefulness.",
+        "Identify, track, or maintain metrics for trading system operations.",
+        "Develop methods of assessing or measuring corporate performance in terms of environmental, social, and governance (ESG) issues.",
+        "Collaborate with product development teams to research, model, validate, or implement quantitative structured solutions for new or expanded markets.",
+        "Prepare requirements documentation for use by software developers.",
+        "Develop solutions to help clients hedge carbon exposure or risk.",
+        "Develop tools to assess green technologies or green financial products, such as green hedge funds or social responsibility investment funds.",
+        "Assess the potential impact of climate change on business financial issues, such as damage repairs, insurance costs, or potential disruptions of daily activities.",
+        "Analyze pricing or risks of carbon trading products."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 13-2099.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60% selected “Master's Degree” (n=20, 08/2023). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 13-2099.01; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "13-2099.01",
+        "locator": "evidence/onet-31.0/occupations/13-2099.01.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 13-2099.01"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

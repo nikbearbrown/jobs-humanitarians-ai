@@ -39,9 +39,33 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Clean and sanitize tools and work environment.",
+        "Apply undercoat and clear or colored polish onto nails with brush.",
+        "Maintain supply inventories and records of client services.",
+        "Shape and smooth ends of nails, using scissors, files, or emery boards.",
+        "Prepare nail cuticles with water and oil, using cuticle knives to push back cuticles and scissors or nippers to trim cuticles.",
+        "Prepare customers' nails in soapy water, using swabs, files, and orange sticks.",
+        "Remove previously applied nail polish, using liquid remover and swabs.",
+        "Use rotary abrasive wheels to shape and smooth nails or artificial extensions.",
+        "Schedule client appointments and accept payments.",
+        "Assess the condition of clients' hands, remove dead skin, and massage hands.",
+        "Roughen surfaces of fingernails, using abrasive wheel.",
+        "Advise clients on nail care and use of products and colors.",
+        "Treat nails to repair or improve strength and resilience by wrapping.",
+        "Extend nails using powder, solvent, and paper forms attached to tips of customers' fingers to support and shape artificial nails.",
+        "Polish nails, using powdered polish and buffer.",
+        "Whiten underside of nails with white paste or pencils.",
+        "Promote and sell nail care products.",
+        "Decorate clients' nails by piercing or attaching ornaments or designs."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 39-5092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +132,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "39-5092.00",
+        "locator": "evidence/onet-31.0/occupations/39-5092.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 39-5092.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +160,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

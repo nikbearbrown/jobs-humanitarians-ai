@@ -39,9 +39,31 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Write fiction or nonfiction prose, such as short stories, novels, biographies, articles, descriptive or critical analyses, and essays.",
+        "Develop factors such as themes, plots, characterizations, psychological analyses, historical environments, action, and dialogue to create material.",
+        "Revise written material to meet personal standards and to satisfy needs of clients, publishers, directors, or producers.",
+        "Choose subject matter and suitable form to express personal feelings and experiences or ideas, or to narrate stories or events.",
+        "Prepare works in appropriate format for publication, and send them to publishers or producers.",
+        "Conduct research to obtain factual information and authentic detail, using sources such as newspaper accounts, diaries, and interviews.",
+        "Confer with clients, editors, publishers, or producers to discuss changes or revisions to written material.",
+        "Plan project arrangements or outlines, and organize material accordingly.",
+        "Follow appropriate procedures to get copyrights for completed work.",
+        "Attend book launches and publicity events, or conduct public readings.",
+        "Write narrative, dramatic, lyric, or other types of poetry for publication.",
+        "Write words to fit musical compositions, including lyrics for operas, musical plays, and choral works.",
+        "Adapt text to accommodate musical requirements of composers and singers.",
+        "Write humorous material for publication, or for performances such as comedy routines, gags, and comedy shows.",
+        "Teach writing classes.",
+        "Collaborate with other writers on specific projects."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-3043.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +130,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-3043.05",
+        "locator": "evidence/onet-31.0/occupations/27-3043.05.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-3043.05"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +158,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

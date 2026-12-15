@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Advise students on academic and vocational curricula, career issues, and laboratory and field research.",
+        "Initiate, facilitate, and moderate classroom discussions.",
+        "Prepare and deliver lectures to undergraduate or graduate students on topics such as research methods, urban anthropology, and language and culture.",
+        "Keep abreast of developments in the field by reading current literature, talking with colleagues, and participating in professional conferences.",
+        "Evaluate and grade students' class work, assignments, and papers.",
+        "Prepare course materials, such as syllabi, homework assignments, and handouts.",
+        "Conduct research in a particular field of knowledge and present findings in professional journals, books, electronic media, or at professional conferences.",
+        "Supervise students' laboratory or field work.",
+        "Conduct ethnographic field research.",
+        "Supervise undergraduate or graduate teaching, internship, and research work.",
+        "Maintain regularly scheduled office hours to advise and assist students.",
+        "Plan, evaluate, and revise curricula, course content, and course materials and methods of instruction.",
+        "Maintain student attendance records, grades, and other required records.",
+        "Write grant proposals to procure external research funding and review others' grant proposals.",
+        "Compile, administer, and grade examinations, or assign this work to others.",
+        "Hire new faculty.",
+        "Select and obtain materials and supplies, such as textbooks and laboratory equipment.",
+        "Collaborate with colleagues to address teaching and research issues.",
+        "Participate in student recruitment, registration, and placement activities.",
+        "Write letters of recommendation for students.",
+        "Review manuscripts for publication in books and professional journals.",
+        "Participate in campus and community events.",
+        "Serve on academic or administrative committees that deal with institutional policies, departmental matters, and academic issues.",
+        "Perform administrative duties, such as serving as department head.",
+        "Act as advisers to student organizations.",
+        "Compile bibliographies of specialized materials for outside reading assignments.",
+        "Provide professional consulting services to government or industry."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 25-1061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 68.18% selected “Doctoral Degree” (n=22, 08/2025). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 25-1061.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "25-1061.00",
+        "locator": "evidence/onet-31.0/occupations/25-1061.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 25-1061.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

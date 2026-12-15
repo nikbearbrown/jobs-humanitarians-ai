@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Remove asbestos or lead from surfaces, using hand or power tools such as scrapers, vacuums, or high-pressure sprayers.",
+        "Build containment areas prior to beginning abatement or decontamination work.",
+        "Prepare hazardous material for removal or storage.",
+        "Comply with prescribed safety procedures or federal laws regulating waste disposal methods.",
+        "Record numbers of containers stored at disposal sites, specifying amounts or types of equipment or waste disposed.",
+        "Clean contaminated equipment or areas for reuse, using detergents or solvents, sandblasters, filter pumps, or steam cleaners.",
+        "Clean mold-contaminated sites by removing damaged porous materials or thoroughly cleaning all contaminated nonporous materials.",
+        "Operate machines or equipment to remove, package, store, or transport loads of waste materials.",
+        "Load or unload materials into containers or onto trucks, using hoists or forklifts.",
+        "Sort specialized hazardous waste at landfills or disposal centers, following proper disposal procedures.",
+        "Identify asbestos, lead, or other hazardous materials to be removed, using monitoring devices.",
+        "Remove or limit contamination following emergencies involving hazardous substances.",
+        "Organize or track the locations of hazardous items in landfills.",
+        "Drive trucks or other heavy equipment to convey contaminated waste to designated sea or ground locations.",
+        "Identify or separate waste products or materials for recycling or reuse.",
+        "Process e-waste, such as computer components containing lead or mercury.",
+        "Operate cranes to move or load baskets, casks, or canisters.",
+        "Apply bioremediation techniques to hazardous wastes to allow naturally occurring bacteria to break down toxic substances.",
+        "Mix or pour concrete into forms to encase waste material for disposal."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 47-4041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "47-4041.00",
+        "locator": "evidence/onet-31.0/occupations/47-4041.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 47-4041.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Monitor recording instruments, flowmeters, panel lights, or other indicators and listen for warning signals to verify conformity of process conditions.",
+        "Move control settings to make necessary adjustments on equipment units affecting speeds of chemical reactions, quality, or yields.",
+        "Draw samples of products and conduct quality control tests to monitor processing and to ensure that standards are met.",
+        "Record operating data, such as process conditions, test results, or instrument readings.",
+        "Control or operate chemical processes or systems of machines, using panelboards, control boards, or semi-automatic equipment.",
+        "Patrol work areas to ensure that solutions in tanks or troughs are not in danger of overflowing.",
+        "Regulate or shut down equipment during emergency situations, as directed by supervisory personnel.",
+        "Start pumps to wash and rinse reactor vessels, to exhaust gases or vapors, to regulate the flow of oil, steam, air, or perfume to towers, or to add products to converter or blending vessels.",
+        "Confer with technical and supervisory personnel to report or resolve conditions affecting safety, efficiency, or product quality.",
+        "Turn valves to regulate flow of products or byproducts through agitator tanks, storage drums, or neutralizer tanks.",
+        "Notify maintenance, stationary engineering, or other auxiliary personnel to correct equipment malfunctions or to adjust power, steam, water, or air supplies.",
+        "Inspect operating units, such as towers, soap-spray storage tanks, scrubbers, collectors, or driers to ensure that all are functioning and to maintain maximum efficiency.",
+        "Interpret chemical reactions visible through sight glasses or on television monitors and review laboratory test reports for process adjustments.",
+        "Calculate material requirements or yields according to formulas.",
+        "Direct workers engaged in operating machinery that regulates the flow of materials and products.",
+        "Gauge tank levels, using calibrated rods.",
+        "Repair or replace damaged equipment.",
+        "Supervise the cleaning of towers, strainers, or spray tips.",
+        "Defrost frozen valves, using steam hoses."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-8091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-8091.00",
+        "locator": "evidence/onet-31.0/occupations/51-8091.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-8091.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

@@ -39,9 +39,42 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Develop or use mathematical or computer models for weather forecasting.",
+        "Interpret data, reports, maps, photographs, or charts to predict long- or short-range weather conditions, using computer models and knowledge of climate theory, physics, and mathematics.",
+        "Conduct meteorological research into the processes or determinants of atmospheric phenomena, weather, or climate.",
+        "Formulate predictions by interpreting environmental data, such as meteorological, atmospheric, oceanic, paleoclimate, climate, or related information.",
+        "Broadcast weather conditions, forecasts, or severe weather warnings to the public via television, radio, or the Internet or provide this information to the news media.",
+        "Prepare forecasts or briefings to meet the needs of industry, business, government, or other groups.",
+        "Gather data from sources such as surface or upper air stations, satellites, weather bureaus, or radar for use in meteorological reports or forecasts.",
+        "Develop computer programs to collect meteorological data or to present meteorological information.",
+        "Prepare weather reports or maps for analysis, distribution, or use in weather broadcasts, using computer graphics.",
+        "Develop and deliver training on weather topics.",
+        "Prepare scientific atmospheric or climate reports, articles, or texts.",
+        "Analyze climate data sets, using techniques such as geophysical fluid dynamics, data assimilation, or numerical modeling.",
+        "Analyze historical climate information, such as precipitation or temperature records, to help predict future weather or climate trends.",
+        "Consult with other offices, agencies, professionals, or researchers regarding the use and interpretation of climatological information for weather predictions and warnings.",
+        "Speak to the public to discuss weather topics or answer questions.",
+        "Apply meteorological knowledge to issues such as global warming, pollution control, or ozone depletion.",
+        "Perform managerial duties, such as creating work schedules, creating or implementing staff training, matching staff expertise to situations, or analyzing performance of offices.",
+        "Measure wind, temperature, and humidity in the upper atmosphere, using weather balloons.",
+        "Direct forecasting services at weather stations or at radio or television broadcasting facilities.",
+        "Collect air samples from planes or ships over land or sea to study atmospheric composition.",
+        "Teach college-level courses on topics such as atmospheric and space science, meteorology, or global climate change.",
+        "Design or develop new equipment or methods for meteorological data collection, remote sensing, or related applications.",
+        "Research the impact of industrial projects or pollution on climate, air quality, or weather phenomena.",
+        "Conduct wind assessment, integration, or validation studies.",
+        "Conduct numerical simulations of climate conditions to understand and predict global or regional weather patterns.",
+        "Estimate or predict the effects of global warming over time for specific geographic regions.",
+        "Create visualizations to illustrate historical or future changes in the Earth's climate, using paleoclimate or climate geographic information systems (GIS) databases."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 19-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +116,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60% selected “Bachelor's Degree” (n=20, 08/2024). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 19-2021.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +146,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "19-2021.00",
+        "locator": "evidence/onet-31.0/occupations/19-2021.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 19-2021.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +174,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

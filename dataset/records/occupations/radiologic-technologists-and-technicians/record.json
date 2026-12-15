@@ -39,9 +39,45 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Explain procedures and observe patients to ensure safety and comfort during scan.",
+        "Process exposed radiographs using film processors or computer generated methods.",
+        "Perform procedures, such as linear tomography, mammography, sonograms, joint and cyst aspirations, routine contrast studies, routine fluoroscopy, or examinations of the head, trunk, or extremities under supervision of physician.",
+        "Record, process, and maintain patient data or treatment records and prepare reports.",
+        "Prepare contrast material, radiopharmaceuticals, or anesthetic or antispasmodic drugs under the direction of a radiologist.",
+        "Complete quality control activities, monitor equipment operation, and report malfunctioning equipment to supervisor.",
+        "Position patient on examining table and set up and adjust equipment to obtain optimum view of specific body area as requested by physician.",
+        "Review and evaluate developed x-rays, video tape, or computer-generated information to determine if images are satisfactory for diagnostic purposes.",
+        "Determine patients' x-ray needs by reading requests or instructions from physicians.",
+        "Use radiation safety measures and protection devices to comply with government regulations and to ensure safety of patients and staff.",
+        "Position imaging equipment and adjust controls to set exposure time and distance, according to specification of examination.",
+        "Operate digital picture archiving communications systems.",
+        "Operate or oversee operation of radiologic or magnetic imaging equipment to produce images of the body for diagnostic purposes.",
+        "Operate fluoroscope to aid physician to view and guide wire or catheter through blood vessels to area of interest.",
+        "Take thorough and accurate patient medical histories.",
+        "Make exposures necessary for the requested procedures, rejecting and repeating work that does not meet established standards.",
+        "Set up examination rooms, ensuring that all necessary equipment is ready.",
+        "Monitor patients' conditions and reactions, reporting abnormal signs to physician.",
+        "Provide assistance to physicians or other technologists in the performance of more complex procedures.",
+        "Key commands and data into computer to document and specify scan sequences, adjust transmitters and receivers, or photograph certain images.",
+        "Coordinate work with clerical personnel or other technologists and technicians.",
+        "Assign duties to radiologic staff to maintain patient flows and achieve production goals.",
+        "Provide students or other technicians and technologists with suggestions of additional views, alternate positioning, or improved techniques to ensure the images produced are of the highest quality.",
+        "Assist with on-the-job training of new employees or students or provide input to supervisors regarding training performance.",
+        "Transport patients to or from exam rooms.",
+        "Maintain a current file of examination protocols.",
+        "Provide assistance in dressing or changing seriously ill or injured patients or patients with disabilities.",
+        "Perform general administrative tasks, such as answering phones, scheduling patient appointments, or pulling and filing films.",
+        "Operate mobile x-ray equipment in operating room, emergency room, or at patient's bedside.",
+        "Perform supervisory duties, such as developing departmental operating budget, coordinating purchases of supplies or equipment, or preparing work schedules."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 29-2034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +144,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "29-2034.00",
+        "locator": "evidence/onet-31.0/occupations/29-2034.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 29-2034.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +172,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

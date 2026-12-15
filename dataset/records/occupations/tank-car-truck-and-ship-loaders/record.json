@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Seal outlet valves on tank cars, barges, and trucks.",
+        "Verify tank car, barge, or truck load numbers to ensure car placement accuracy based on written or verbal instructions.",
+        "Start pumps and adjust valves or cables to regulate the flow of products to vessels, using knowledge of loading procedures.",
+        "Check conditions and weights of vessels to ensure cleanliness and compliance with loading procedures.",
+        "Observe positions of cars passing loading spouts, and swing spouts into the correct positions at the appropriate times.",
+        "Monitor product movement to and from storage tanks, coordinating activities with other workers to ensure constant product flow.",
+        "Operate ship loading and unloading equipment, conveyors, hoists, and other specialized material handling equipment such as railroad tank car unloading equipment.",
+        "Record operating data such as products and quantities pumped, gauge readings, and operating times, manually or using computers.",
+        "Operate industrial trucks, tractors, loaders, and other equipment to transport materials to and from transportation vehicles and loading docks, and to store and retrieve materials in warehouses.",
+        "Connect ground cables to carry off static electricity when unloading tanker cars.",
+        "Copy and attach load specifications to loaded tanks.",
+        "Remove and replace tank car dome caps, or direct other workers in their removal and replacement.",
+        "Test samples for specific gravity, using hydrometers, or send samples to laboratories for testing.",
+        "Test vessels for leaks, damage, and defects, and repair or replace defective parts as necessary.",
+        "Unload cars containing liquids by connecting hoses to outlet plugs and pumping compressed air into cars to force liquids into storage tanks.",
+        "Clean interiors of tank cars or tank trucks, using mechanical spray nozzles.",
+        "Lower gauge rods into tanks or read meters to verify contents, temperatures, and volumes of liquid loads.",
+        "Operate conveyors and equipment to transfer grain or other materials from transportation vehicles.",
+        "Perform general warehouse activities, such as opening containers and crates, filling warehouse orders, assisting in taking inventory, and weighing and checking materials."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-7121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +108,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 81.42% selected “High School Diploma or the equivalent (such as a GED)” (n=27, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 53-7121.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +138,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-7121.00",
+        "locator": "evidence/onet-31.0/occupations/53-7121.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-7121.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +166,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

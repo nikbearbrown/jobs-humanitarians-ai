@@ -39,9 +39,32 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Verify quality of finished workpieces by inspecting them, comparing them to templates, measuring their dimensions, or testing them in working machinery.",
+        "Grind, sand, clean, or polish objects or parts to correct defects or to prepare surfaces for further finishing, using hand tools and power tools.",
+        "Measure and mark equipment, objects, or parts to ensure grinding and polishing standards are met.",
+        "Trim, scrape, or deburr objects or parts, using chisels, scrapers, and other hand tools and equipment.",
+        "Mark defects, such as knotholes, cracks, and splits, for repair.",
+        "Study blueprints or layouts to determine how to lay out workpieces or saw out templates.",
+        "Move controls to adjust, start, or stop equipment during grinding and polishing processes.",
+        "Load and adjust workpieces onto equipment or work tables, using hand tools.",
+        "Repair and maintain equipment, objects, or parts, using hand tools.",
+        "Select files or other abrasives, according to materials, sizes and shapes of workpieces, amount of stock to be removed, finishes specified, and steps in finishing processes.",
+        "File grooved, contoured, and irregular surfaces of metal objects, such as metalworking dies and machine parts, to conform to templates, other parts, layouts, or blueprint specifications.",
+        "Sharpen abrasive grinding tools, using machines and hand tools.",
+        "Transfer equipment, objects, or parts to specified work areas, using moving devices.",
+        "Remove completed workpieces from equipment or work tables, using hand tools, and place workpieces in containers.",
+        "Record product and processing data on specified forms.",
+        "Apply solutions and chemicals to equipment, objects, or parts, using hand tools.",
+        "Clean brass particles from files by drawing file cards through file grooves."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +131,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9022.00",
+        "locator": "evidence/onet-31.0/occupations/51-9022.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9022.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +159,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "unknown",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

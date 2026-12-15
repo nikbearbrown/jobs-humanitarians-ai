@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Respond to customer inquiries or complaints.",
+        "Perform accounting duties, such as recording daily cash flow, preparing bank deposits, or generating financial statements.",
+        "Coordinate facility schedules to maximize usage and efficiency.",
+        "Assess employee performance and suggest ways to improve work.",
+        "Monitor operations to ensure compliance with applicable health, safety, or hygiene standards.",
+        "Verify staff credentials, such as educational and certification requirements.",
+        "Check spa equipment to ensure proper functioning.",
+        "Establish spa budgets and financial goals.",
+        "Recruit, interview, or hire employees.",
+        "Develop staff service or retail goals and guide staff in goal achievement.",
+        "Maintain client databases.",
+        "Schedule staff or supervise scheduling.",
+        "Inventory products and order new supplies.",
+        "Inform staff of job responsibilities, performance expectations, client service standards, or corporate policies and guidelines.",
+        "Train staff in the use or sale of products, programs, or activities.",
+        "Schedule guest appointments.",
+        "Sell products, services, or memberships.",
+        "Develop or implement marketing strategies.",
+        "Plan or direct spa services and programs.",
+        "Direct facility maintenance or repair.",
+        "Participate in continuing education classes to maintain current knowledge of industry."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 11-9179.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +135,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "11-9179.02",
+        "locator": "evidence/onet-31.0/occupations/11-9179.02.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 11-9179.02"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +163,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

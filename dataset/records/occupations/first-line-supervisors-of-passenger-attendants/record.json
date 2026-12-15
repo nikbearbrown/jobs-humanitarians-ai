@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Enforce safety rules and regulations.",
+        "Resolve customer complaints regarding worker performance or services rendered.",
+        "Inspect materials, stock, vehicles, equipment, or facilities to ensure that they are safe, free of defects, and consistent with specifications.",
+        "Train workers in proper operational procedures and functions and explain company policies.",
+        "Compute or estimate cash, payroll, transportation, or personnel requirements.",
+        "Inspect work areas or operating equipment to ensure conformance to established standards in areas such as cleanliness or maintenance.",
+        "Recommend and implement measures to improve worker motivation, work methods, or customer services.",
+        "Meet with managers or other supervisors to stay informed of changes affecting operations.",
+        "Inform workers about interests or special needs of specific groups.",
+        "Observe and evaluate workers' appearance and performance to ensure quality service and compliance with specifications.",
+        "Explain and demonstrate work tasks to new workers or assign training tasks to experienced workers.",
+        "Take disciplinary action to address performance problems.",
+        "Analyze and record personnel or operational data and write related activity reports.",
+        "Confer with customers, supervisors, contractors, or other personnel to exchange information or to resolve problems.",
+        "Apply customer feedback to service improvement efforts.",
+        "Participate in continuing education to stay abreast of industry trends and developments.",
+        "Requisition necessary supplies, equipment, or services.",
+        "Direct or coordinate the activities of workers, such as flight or car attendants.",
+        "Recruit and hire staff members."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 53-1044.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "53-1044.00",
+        "locator": "evidence/onet-31.0/occupations/53-1044.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 53-1044.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

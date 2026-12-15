@@ -39,9 +39,34 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Heat glass to pliable stage, using gas flames or ovens and rotating glass to heat it uniformly.",
+        "Shape, bend, or join sections of glass, using paddles, pressing and flattening hand tools, or cork.",
+        "Blow tubing into specified shapes to prevent glass from collapsing, using compressed air or own breath, or blow and rotate gathers in molds or on boards to obtain final shapes.",
+        "Cut lengths of tubing to specified sizes, using files or cutting wheels.",
+        "Inspect, weigh, and measure products to verify conformance to specifications, using instruments such as micrometers, calipers, magnifiers, or rulers.",
+        "Develop sketches of glass products into blueprint specifications, applying knowledge of glass technology and glass blowing.",
+        "Record manufacturing information, such as quantities, sizes, or types of goods produced.",
+        "Determine types and quantities of glass required to fabricate products.",
+        "Design and create glass objects, using blowpipes and artisans' hand tools and equipment.",
+        "Operate and maintain finishing machines to grind, drill, sand, bevel, decorate, wash, or polish glass or glass products.",
+        "Operate electric kilns that heat and mold glass sheets to the shape and curve of metal jigs.",
+        "Place electrodes in tube ends and heat them with glass burners to fuse them into place.",
+        "Strike necks of finished articles to separate articles from blowpipes.",
+        "Place rubber hoses on ends of tubing and charge tubing with gas.",
+        "Place glass into dies or molds of presses and control presses to form products, such as glassware components or optical blanks.",
+        "Repair broken scrolls by replacing them with new sections of tubing.",
+        "Spray or swab molds with oil solutions to prevent adhesion of glass.",
+        "Superimpose bent tubing on asbestos patterns to ensure accuracy.",
+        "Set up and adjust machine press stroke lengths and pressures and regulate oven temperatures, according to glass types to be processed."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 51-9195.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +133,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "51-9195.04",
+        "locator": "evidence/onet-31.0/occupations/51-9195.04.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 51-9195.04"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +161,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
     "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"

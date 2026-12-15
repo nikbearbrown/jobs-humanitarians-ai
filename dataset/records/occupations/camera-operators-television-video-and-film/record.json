@@ -39,9 +39,36 @@
       "review_status": "source_checked"
     },
     "tasks": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Compose and frame each shot, applying the technical aspects of light, lenses, film, filters, and camera settings to achieve the effects sought by directors.",
+        "Operate television or motion picture cameras to record scenes for television broadcasts, advertising, or motion pictures.",
+        "Adjust positions and controls of cameras, printers, and related equipment to change focus, exposure, and lighting.",
+        "Confer with directors, sound and lighting technicians, electricians, and other crew members to discuss assignments and determine filming sequences, desired effects, camera movements, and lighting requirements.",
+        "Operate zoom lenses, changing images according to specifications and rehearsal instructions.",
+        "Observe sets or locations for potential problems and to determine filming and lighting requirements.",
+        "Set up and perform live shots for broadcast.",
+        "Use cameras in any of several different camera mounts, such as stationary, track-mounted, or crane-mounted.",
+        "Test, clean, maintain, and repair broadcast equipment, including testing microphones, to ensure proper working condition.",
+        "Edit video for broadcast productions, including non-linear editing.",
+        "Instruct camera operators regarding camera setups, angles, distances, movement, and variables and cues for starting and stopping filming.",
+        "Assemble studio sets and select and arrange cameras, film stock, audio, or lighting equipment to be used during filming.",
+        "Read and analyze work orders and specifications to determine locations of subject material, work procedures, sequences of operations, and machine setups.",
+        "View films to resolve problems of exposure control, subject and camera movement, changes in subject distance, and related variables.",
+        "Direct studio productions.",
+        "Set up cameras, optical printers, and related equipment to produce photographs and special effects.",
+        "Read charts and compute ratios to determine variables such as lighting, shutter angles, filter factors, and camera distances.",
+        "Set up and operate electric news gathering (ENG) microwave vehicles to gather and edit raw footage on location to send to television affiliates for broadcast.",
+        "Write new scripts for broadcasts.",
+        "Design graphics for studio productions.",
+        "Stay current with new technologies in the field by reading trade magazines."
+      ],
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Task Statements.txt: O*NET-SOC 27-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -83,9 +110,14 @@
       }
     },
     "typical_entry_education": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "O*NET survey: 60.7% selected “Associate's Degree or other 2-year degree” (n=20, 08/2019). This is a survey response, not a universal requirement.",
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Education.txt: 27-4031.00; RL distribution (strict majority)"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -108,14 +140,19 @@
     "qualification_requirements": [],
     "ratings_ref": {
       "value": {
-        "source_id": null,
-        "taxonomy": null,
-        "release": null,
-        "occupation_code": null,
-        "locator": null
+        "source_id": "onet-31",
+        "taxonomy": "O*NET-SOC",
+        "release": "31.0",
+        "occupation_code": "27-4031.00",
+        "locator": "evidence/onet-31.0/occupations/27-4031.00.json"
       },
-      "evidence": [],
-      "review_status": null,
+      "evidence": [
+        {
+          "source_id": "onet-31",
+          "locator": "Essential Skills, Transferable Skills, Knowledge and Abilities: 27-4031.00"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -131,15 +168,15 @@
     "display_name": "populated",
     "description": "populated",
     "facts.classification": "populated",
-    "facts.tasks": "not_researched",
+    "facts.tasks": "populated",
     "facts.deliverables": "not_researched",
     "facts.work_settings": "not_researched",
     "facts.tools": "not_researched",
-    "facts.typical_entry_education": "not_researched",
-    "facts.typical_experience": "not_researched",
+    "facts.typical_entry_education": "populated",
+    "facts.typical_experience": "unknown",
     "facts.capability_requirements": "not_researched",
     "facts.qualification_requirements": "not_researched",
-    "facts.ratings_ref": "unknown",
+    "facts.ratings_ref": "populated",
     "relations": "unknown",
     "aliases": "not_researched",
     "external_ids": "not_researched"
