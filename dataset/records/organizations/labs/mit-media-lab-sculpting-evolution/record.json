@@ -1,0 +1,211 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "mit-media-lab-sculpting-evolution",
+  "organization_type": "lab",
+  "visibility": "public",
+  "display_name": {
+    "value": "Media Lab: Sculpting Evolution",
+    "evidence": [
+      {
+        "source_id": "research-jobs-targets",
+        "locator": "targets.csv row mit-media-lab-sculpting-evolution: name, category and start_url"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "website_url": {
+    "value": "https://www.media.mit.edu/groups/sculpting-evolution/overview/",
+    "evidence": [
+      {
+        "source_id": "research-jobs-targets",
+        "locator": "targets.csv row mit-media-lab-sculpting-evolution: name, category and start_url"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": null,
+      "region": null,
+      "country_code": null
+    },
+    "evidence": [],
+    "review_status": null
+  },
+  "office_areas": [],
+  "focus_areas": {
+    "value": [],
+    "evidence": [],
+    "review_status": null
+  },
+  "recruiting_routes": [],
+  "legal_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "host_organization_id": {
+      "value": "mit",
+      "evidence": [
+        {
+          "source_id": "research-jobs-targets",
+          "locator": "targets.csv row mit-media-lab-sculpting-evolution: name, category and start_url"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "research_areas": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "not_researched",
+    "office_areas": "not_researched",
+    "focus_areas": "not_researched",
+    "recruiting_routes": "not_researched",
+    "legal_name": "not_researched",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.host_organization_id": "populated",
+    "subtype_details.research_areas": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

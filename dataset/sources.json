@@ -48,6 +48,20 @@
     "checked_on": "2026-12-15",
     "reuse": "Paraphrased factual summary and link."
   },
+  "csail-official-jobs": {
+    "title": "MIT CSAIL: Jobs at CSAIL",
+    "url": "https://www.csail.mit.edu/about/jobs-csail",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Paraphrased factual summary and link."
+  },
+  "draper-official-about": {
+    "title": "Draper: About Us",
+    "url": "https://www.draper.com/about",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Paraphrased factual organization information only."
+  },
   "ma-pe-board": {
     "title": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
     "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
@@ -181,11 +195,158 @@
     "checked_on": "2026-12-12",
     "reuse": "Paraphrased O*NET content with attribution to U.S. DOL/ETA; see the O*NET Database license and its exceptions."
   },
+  "org-home-beth-israel-deaconess-medical-center": {
+    "title": "Beth Israel Deaconess Medical Center: official homepage",
+    "url": "https://www.bidmc.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-childrens-hospital": {
+    "title": "Boston Children’s Hospital: official homepage",
+    "url": "https://www.childrenshospital.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-college": {
+    "title": "Boston College: official homepage",
+    "url": "https://www.bc.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-boston-university": {
+    "title": "Boston University: official homepage",
+    "url": "https://www.bu.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-brandeis-university": {
+    "title": "Brandeis University: official homepage",
+    "url": "https://www.brandeis.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-brigham-and-womens-hospital": {
+    "title": "Brigham and Women’s Hospital: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/brigham-and-womens-hospital",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-broad": {
+    "title": "Broad Institute of MIT and Harvard: official homepage",
+    "url": "https://www.broadinstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-dana-farber-cancer-institute": {
+    "title": "Dana-Farber Cancer Institute: official homepage",
+    "url": "https://www.dana-farber.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-forsyth": {
+    "title": "ADA Forsyth Institute: official homepage",
+    "url": "https://forsyth.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-harvard-university": {
+    "title": "Harvard University: official homepage",
+    "url": "https://www.harvard.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-hebrew-seniorlife": {
+    "title": "Hebrew SeniorLife: official homepage",
+    "url": "https://www.hebrewseniorlife.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-joslin-diabetes-center": {
+    "title": "Joslin Diabetes Center: official homepage",
+    "url": "https://www.joslin.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-mass-eye-and-ear": {
+    "title": "Mass Eye and Ear: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/mass-eye-and-ear",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-mass-general-brigham": {
+    "title": "Mass General Brigham: official homepage",
+    "url": "https://www.massgeneralbrigham.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-massachusetts-general-hospital": {
+    "title": "Massachusetts General Hospital: official homepage",
+    "url": "https://www.massgeneralbrigham.org/en/about/massachusetts-general-hospital",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-ragon": {
+    "title": "Ragon Institute of Mass General Brigham, MIT and Harvard: official homepage",
+    "url": "https://ragoninstitute.org/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-tufts-university": {
+    "title": "Tufts University: official homepage",
+    "url": "https://www.tufts.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-umass-boston": {
+    "title": "UMass Boston: official homepage",
+    "url": "https://www.umb.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
+  "org-home-whitehead": {
+    "title": "Whitehead Institute for Biomedical Research: official homepage",
+    "url": "https://wi.mit.edu/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Name, organization type and link only."
+  },
   "python-faq": {
     "title": "Python General FAQ",
     "url": "https://docs.python.org/3/faq/general.html",
     "source_type": "primary_source",
     "checked_on": "2026-12-12",
     "reuse": "Paraphrased factual summary only; no original page text or media."
+  },
+  "research-jobs-labs": {
+    "title": "Research Jobs: consolidated research-group directory",
+    "url": "https://github.com/nikbearbrown/research-jobs/blob/858f252a7d7d34b2d424a781d81a124617bf26cf/data/labs.json",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Only named organizational identities and group URLs. This public dataset does not reproduce individual contacts or profile fields."
+  },
+  "research-jobs-targets": {
+    "title": "Research Jobs: reviewed organization discovery targets",
+    "url": "https://github.com/nikbearbrown/research-jobs/blob/858f252a7d7d34b2d424a781d81a124617bf26cf/data/targets.csv",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Organization names, URLs and structural classifications only. No staff profiles or source descriptions copied."
   }
 }

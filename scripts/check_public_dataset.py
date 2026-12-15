@@ -51,6 +51,7 @@ ids = [r.get("entity_id", r.get("organization_id")) for r in records
        if r["record_type"] != "nonprofit_extension"]
 assert len(ids) == len(set(ids))
 ids = set(ids)
+organization_ids = {r["organization_id"] for r in records if r["record_type"] == "organization"}
 coverage = defaultdict(Counter)
 for r in records:
     validator.validate(r)
@@ -60,6 +61,9 @@ for r in records:
         assert r["organization_id"] in ids
     else:
         assert r["display_name"]["value"] and r["display_name"]["evidence"]
+    host = r.get("subtype_details", {}).get("host_organization_id", {}).get("value")
+    if host:
+        assert host in organization_ids and host != r["organization_id"]
     for rel in r.get("relations", []):
         assert rel["target_id"] in ids
     for field, status in r["value_status"].items():

@@ -1,0 +1,2436 @@
+{
+  "source_commit": "858f252a7d7d34b2d424a781d81a124617bf26cf",
+  "target_rows": 665,
+  "directory_rows": 7003,
+  "targets": {
+    "added": 405,
+    "existing-identity": 6,
+    "hospital-discovery-page-not-an-entity": 6,
+    "program-facility-or-directory-needs-review": 38,
+    "type-unresolved": 35,
+    "unchecked-or-partial": 175
+  },
+  "directory": {
+    "added": 453,
+    "duplicate_rows": 0,
+    "no_distinct_team_evidence": 1131,
+    "no_group_name": 5107,
+    "not_clear_named_lab": 218,
+    "same_name_multiple_sites": 6,
+    "shared_site_needs_review": 7,
+    "site_already_represented": 17,
+    "source_non_lab": 64
+  },
+  "additional": {
+    "homepage_added": 19,
+    "target_routes_added": 98
+  },
+  "target_review": {
+    "a-better-city": {
+      "decision": "type-unresolved"
+    },
+    "bc-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-biology/record.json"
+    },
+    "bc-boisi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-boisi/record.json"
+    },
+    "bc-carroll": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-carroll/record.json"
+    },
+    "bc-carroll-bls": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-carroll-bls/record.json"
+    },
+    "bc-carroll-mo": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-carroll-mo/record.json"
+    },
+    "bc-center-on-aging-work": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-center-on-aging-work/record.json"
+    },
+    "bc-center-retirement-research": {
+      "decision": "unchecked-or-partial"
+    },
+    "bc-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-chemistry/record.json"
+    },
+    "bc-chrij": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-chrij/record.json"
+    },
+    "bc-clough": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-clough/record.json"
+    },
+    "bc-computer-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-computer-science/record.json"
+    },
+    "bc-corcoran": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-corcoran/record.json"
+    },
+    "bc-early-childhood-policy": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-early-childhood-policy/record.json"
+    },
+    "bc-economics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-economics/record.json"
+    },
+    "bc-eesc": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-eesc/record.json"
+    },
+    "bc-engineering": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-engineering/record.json"
+    },
+    "bc-isr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-isr/record.json"
+    },
+    "bc-math": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-math/record.json"
+    },
+    "bc-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-physics/record.json"
+    },
+    "bc-political-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-political-science/record.json"
+    },
+    "bc-psychology-neuroscience": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-psychology-neuroscience/record.json"
+    },
+    "bc-rappaport": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-rappaport/record.json"
+    },
+    "bc-schiller": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-schiller/record.json"
+    },
+    "bc-sociology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bc-sociology/record.json"
+    },
+    "bc-timss-pirls": {
+      "decision": "unchecked-or-partial"
+    },
+    "bc-wealth-philanthropy": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-wealth-philanthropy/record.json"
+    },
+    "bc-weston-observatory": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bc-weston-observatory/record.json"
+    },
+    "bch-research": {
+      "decision": "unchecked-or-partial"
+    },
+    "bch-research-units": {
+      "decision": "unchecked-or-partial"
+    },
+    "beacon-hill-institute": {
+      "decision": "unchecked-or-partial"
+    },
+    "bidmc-research": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "boston-fed-neppc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/boston-fed-neppc/record.json"
+    },
+    "boston-fed-research": {
+      "decision": "unchecked-or-partial"
+    },
+    "boston-global-forum": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/boston-global-forum/record.json"
+    },
+    "boston-indicators": {
+      "decision": "type-unresolved"
+    },
+    "boston-municipal-research-bureau": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/boston-municipal-research-bureau/record.json"
+    },
+    "brandeis-biochemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-biochemistry/record.json"
+    },
+    "brandeis-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-biology/record.json"
+    },
+    "brandeis-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-chemistry/record.json"
+    },
+    "brandeis-computer-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-computer-science/record.json"
+    },
+    "brandeis-crown": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-crown/record.json"
+    },
+    "brandeis-gordon-center": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-gordon-center/record.json"
+    },
+    "brandeis-heller-cyc": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-gds": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-icyfp": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-iere": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-lurie": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-sihp": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-heller-sillerman": {
+      "decision": "unchecked-or-partial"
+    },
+    "brandeis-mathematics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-mathematics/record.json"
+    },
+    "brandeis-mrsec": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-mrsec/record.json"
+    },
+    "brandeis-neuroscience": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "brandeis-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-physics/record.json"
+    },
+    "brandeis-psychology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/brandeis-psychology/record.json"
+    },
+    "brandeis-rosenstiel": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-rosenstiel/record.json"
+    },
+    "brandeis-swartz": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-swartz/record.json"
+    },
+    "brandeis-volen": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/brandeis-volen/record.json"
+    },
+    "broad": {
+      "decision": "existing-identity",
+      "record_path": "organizations/research-institutes/broad/record.json"
+    },
+    "bu-adrc": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-anatneuro": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-anatneuro/record.json"
+    },
+    "bu-anthropology": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-astronomy": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-astronomy/record.json"
+    },
+    "bu-bdc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-bdc/record.json"
+    },
+    "bu-biochemcellbio": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-biochemcellbio/record.json"
+    },
+    "bu-bioinformatics": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-biology": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-bmb": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-bme": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-bme/record.json"
+    },
+    "bu-camed": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-camed/record.json"
+    },
+    "bu-cancer-center": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-cas": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-cas/record.json"
+    },
+    "bu-cbr": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-cds": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-cds/record.json"
+    },
+    "bu-ceid": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-ceid/record.json"
+    },
+    "bu-cellmet": {
+      "decision": "type-unresolved"
+    },
+    "bu-cfd": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-cfd/record.json"
+    },
+    "bu-chemistry": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-cise": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-cise/record.json"
+    },
+    "bu-cnc": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-crem": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-crem/record.json"
+    },
+    "bu-cs": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-csn": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-cte": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-ctsi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-ctsi/record.json"
+    },
+    "bu-dental": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-dental/record.json"
+    },
+    "bu-earth": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-ece": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-ece/record.json"
+    },
+    "bu-econ": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-eng": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-eng/record.json"
+    },
+    "bu-evans-ibr": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-gdp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-gdp/record.json"
+    },
+    "bu-gms": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-gms/record.json"
+    },
+    "bu-gsi": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-hariri": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-hariri-air": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-hrc": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-igs": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-igs/record.json"
+    },
+    "bu-ioc": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-math": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-me": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-me/record.json"
+    },
+    "bu-mechanobiology": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-mechanobiology/record.json"
+    },
+    "bu-medicine": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-mse": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-mse/record.json"
+    },
+    "bu-nano": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-neidl": {
+      "decision": "added",
+      "record_path": "organizations/labs/bu-neidl/record.json"
+    },
+    "bu-neurophotonics": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-neurophotonics/record.json"
+    },
+    "bu-neuroscience": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "bu-pardee": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-pardee/record.json"
+    },
+    "bu-pardee-center": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-pathology": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-photonics": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/bu-photonics/record.json"
+    },
+    "bu-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-physics/record.json"
+    },
+    "bu-polisci": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-ppb": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-ppb/record.json"
+    },
+    "bu-psych": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-pulmonary": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-questrom": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom/record.json"
+    },
+    "bu-questrom-is": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom-is/record.json"
+    },
+    "bu-questrom-mo": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom-mo/record.json"
+    },
+    "bu-questrom-mppl": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom-mppl/record.json"
+    },
+    "bu-questrom-otm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom-otm/record.json"
+    },
+    "bu-questrom-si": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-questrom-si/record.json"
+    },
+    "bu-sargent": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sargent/record.json"
+    },
+    "bu-se": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-se/record.json"
+    },
+    "bu-slone": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-sociology": {
+      "decision": "unchecked-or-partial"
+    },
+    "bu-sph": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph/record.json"
+    },
+    "bu-sph-biostatistics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-biostatistics/record.json"
+    },
+    "bu-sph-chs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-chs/record.json"
+    },
+    "bu-sph-envhealth": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-envhealth/record.json"
+    },
+    "bu-sph-epi": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-epi/record.json"
+    },
+    "bu-sph-globalhealth": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-globalhealth/record.json"
+    },
+    "bu-sph-hlpm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-sph-hlpm/record.json"
+    },
+    "bu-ssw": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-ssw/record.json"
+    },
+    "bu-vim": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-vim/record.json"
+    },
+    "bu-wheelock": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/bu-wheelock/record.json"
+    },
+    "bu-whitaker": {
+      "decision": "unchecked-or-partial"
+    },
+    "burning-glass-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/burning-glass-institute/record.json"
+    },
+    "bwh-research": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "conservation-law-foundation": {
+      "decision": "type-unresolved"
+    },
+    "dana-farber": {
+      "decision": "existing-identity",
+      "record_path": "organizations/healthcare-organizations/dana-farber-cancer-institute/record.json"
+    },
+    "dana-farber-cancer-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/dana-farber-cancer-biology/record.json"
+    },
+    "dana-farber-cancer-immunology-virology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/dana-farber-cancer-immunology-virology/record.json"
+    },
+    "dana-farber-data-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/dana-farber-data-science/record.json"
+    },
+    "dana-farber-labs": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "dana-farber-medical-oncology": {
+      "decision": "unchecked-or-partial"
+    },
+    "dana-farber-pediatric-oncology": {
+      "decision": "unchecked-or-partial"
+    },
+    "draper": {
+      "decision": "added",
+      "record_path": "organizations/nonprofits/draper/record.json"
+    },
+    "forsyth": {
+      "decision": "existing-identity",
+      "record_path": "organizations/research-institutes/forsyth/record.json"
+    },
+    "harvard-aaas": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-anthropology": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-arboretum": {
+      "decision": "type-unresolved"
+    },
+    "harvard-astronomy": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-berkman-klein": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-biophysics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-cbs": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-chemistry": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-ciqm": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-cmsa": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-cmsa/record.json"
+    },
+    "harvard-cns": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-economics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-eps": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-eps/record.json"
+    },
+    "harvard-ethics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-fas": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-forest": {
+      "decision": "type-unresolved"
+    },
+    "harvard-government": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-government/record.json"
+    },
+    "harvard-gsd": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-gsd/record.json"
+    },
+    "harvard-gsd-cgbc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-gsd-cgbc/record.json"
+    },
+    "harvard-gsd-grg": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-grg/record.json"
+    },
+    "harvard-gsd-healthy-places": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-healthy-places/record.json"
+    },
+    "harvard-gsd-just-city": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-just-city/record.json"
+    },
+    "harvard-gsd-ldt": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gsd-maps": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-maps/record.json"
+    },
+    "harvard-gsd-real": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-real/record.json"
+    },
+    "harvard-gsd-urbanization": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gsd-vibe": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gsd-vibe/record.json"
+    },
+    "harvard-gse": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-gse/record.json"
+    },
+    "harvard-gse-bridges": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-cares": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-ccdlab": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-cepr": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-coache": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-creative-computing": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-gse-creative-computing/record.json"
+    },
+    "harvard-gse-developing-child": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-gse-developing-child/record.json"
+    },
+    "harvard-gse-digital-thriving": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-gse-digital-thriving/record.json"
+    },
+    "harvard-gse-easel": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-ella": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-learn-labs": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-mcc": {
+      "decision": "type-unresolved"
+    },
+    "harvard-gse-project-zero": {
+      "decision": "type-unresolved"
+    },
+    "harvard-gse-reach-every-reader": {
+      "decision": "type-unresolved"
+    },
+    "harvard-gse-seed": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-xmedia": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-gse-zaentz": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hbs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs/record.json"
+    },
+    "harvard-hbs-ai-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hbs-ai-institute/record.json"
+    },
+    "harvard-hbs-am": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-am/record.json"
+    },
+    "harvard-hbs-behavioral-finance": {
+      "decision": "type-unresolved"
+    },
+    "harvard-hbs-bgie": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-bgie/record.json"
+    },
+    "harvard-hbs-bigs": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hbs-bigs/record.json"
+    },
+    "harvard-hbs-em": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-em/record.json"
+    },
+    "harvard-hbs-finance": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-finance/record.json"
+    },
+    "harvard-hbs-future-of-work": {
+      "decision": "type-unresolved"
+    },
+    "harvard-hbs-gm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-gm/record.json"
+    },
+    "harvard-hbs-lish": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-hbs-lish/record.json"
+    },
+    "harvard-hbs-marketing": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-marketing/record.json"
+    },
+    "harvard-hbs-nom": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-nom/record.json"
+    },
+    "harvard-hbs-ob": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-ob/record.json"
+    },
+    "harvard-hbs-strategy": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-strategy/record.json"
+    },
+    "harvard-hbs-tom": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hbs-tom/record.json"
+    },
+    "harvard-hds": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-cswr": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-pes": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-pluralism": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-rpl": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-shiism": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hds-wsrp": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hdsi": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-heb": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-herbaria": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-history": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-history-of-science": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hls": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hls/record.json"
+    },
+    "harvard-hls-a2j": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-hls-a2j/record.json"
+    },
+    "harvard-hls-animal-law": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-behavioral-econ": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-chhirj": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hls-clje": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-clje/record.json"
+    },
+    "harvard-hls-clp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-clp/record.json"
+    },
+    "harvard-hls-eals": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-eelp": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-hnmcp": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-hpod": {
+      "decision": "type-unresolved"
+    },
+    "harvard-hls-hrp": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-iemi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-iemi/record.json"
+    },
+    "harvard-hls-iglp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-iglp/record.json"
+    },
+    "harvard-hls-lpe": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-olin": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-olin/record.json"
+    },
+    "harvard-hls-pblcls": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-pcg": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-petrie-flom": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hls-petrie-flom/record.json"
+    },
+    "harvard-hls-pii": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hls-pil": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-pilac": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-pjil": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-plsmw": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-pon": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-sjp": {
+      "decision": "type-unresolved"
+    },
+    "harvard-hls-tax": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hls-ylab": {
+      "decision": "added",
+      "record_path": "organizations/labs/harvard-hls-ylab/record.json"
+    },
+    "harvard-hms": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hms-bcmp": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-bcmp/record.json"
+    },
+    "harvard-hms-bioethics": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hms-bioethics/record.json"
+    },
+    "harvard-hms-cellbio": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-cellbio/record.json"
+    },
+    "harvard-hms-dbmi": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-dbmi/record.json"
+    },
+    "harvard-hms-genetics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-genetics/record.json"
+    },
+    "harvard-hms-ghsm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-ghsm/record.json"
+    },
+    "harvard-hms-hcp": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-hcp/record.json"
+    },
+    "harvard-hms-hits": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hms-hmni": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hms-hmni/record.json"
+    },
+    "harvard-hms-immunology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-immunology/record.json"
+    },
+    "harvard-hms-microbiology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-microbiology/record.json"
+    },
+    "harvard-hms-neurobiology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-neurobiology/record.json"
+    },
+    "harvard-hms-primarycare": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-hms-primarycare/record.json"
+    },
+    "harvard-hms-sysbio": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hms-sysbio/record.json"
+    },
+    "harvard-hms-therapeutics": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "harvard-hqi": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsci": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm-devbio": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm-ohpe": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm-omfs": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm-omii": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsdm-rdbs": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsph": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-hsph-biostatistics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-biostatistics/record.json"
+    },
+    "harvard-hsph-environmental-health": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-environmental-health/record.json"
+    },
+    "harvard-hsph-epidemiology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-epidemiology/record.json"
+    },
+    "harvard-hsph-ghp": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-ghp/record.json"
+    },
+    "harvard-hsph-hpm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-hpm/record.json"
+    },
+    "harvard-hsph-iid": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-iid/record.json"
+    },
+    "harvard-hsph-molecular-metabolism": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-molecular-metabolism/record.json"
+    },
+    "harvard-hsph-nutrition": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-nutrition/record.json"
+    },
+    "harvard-hsph-sbs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-hsph-sbs/record.json"
+    },
+    "harvard-hst": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-huce": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-iop": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-iop/record.json"
+    },
+    "harvard-iqss": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-jchs": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-jchs/record.json"
+    },
+    "harvard-kempner": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-kempner/record.json"
+    },
+    "harvard-linguistics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-lppc": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-math": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-math/record.json"
+    },
+    "harvard-mcb": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-mcz": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-mrsec": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-mrsec/record.json"
+    },
+    "harvard-msi": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-oeb": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-opportunity-insights": {
+      "decision": "type-unresolved"
+    },
+    "harvard-origins": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-peabody": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-philosophy": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-physics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-psychology": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-radcliffe": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-radcliffe/record.json"
+    },
+    "harvard-rowland": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-salata": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/harvard-salata/record.json"
+    },
+    "harvard-scrb": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-scrb/record.json"
+    },
+    "harvard-seas": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas/record.json"
+    },
+    "harvard-seas-applied-math": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-applied-math/record.json"
+    },
+    "harvard-seas-applied-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-applied-physics/record.json"
+    },
+    "harvard-seas-bioengineering": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-bioengineering/record.json"
+    },
+    "harvard-seas-cs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-cs/record.json"
+    },
+    "harvard-seas-ece": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-ece/record.json"
+    },
+    "harvard-seas-ese": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-ese/record.json"
+    },
+    "harvard-seas-msme": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/harvard-seas-msme/record.json"
+    },
+    "harvard-smithsonian-cfa": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-sociology": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-statistics": {
+      "decision": "unchecked-or-partial"
+    },
+    "harvard-weatherhead": {
+      "decision": "unchecked-or-partial"
+    },
+    "health-effects-institute": {
+      "decision": "type-unresolved"
+    },
+    "hks-ash": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-ash/record.json"
+    },
+    "hks-belfer": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-belfer/record.json"
+    },
+    "hks-bloomberg-cities": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-bloomberg-cities/record.json"
+    },
+    "hks-building-state-capability": {
+      "decision": "type-unresolved"
+    },
+    "hks-carr-ryan": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-carr-ryan/record.json"
+    },
+    "hks-centers-index": {
+      "decision": "unchecked-or-partial"
+    },
+    "hks-cid": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-cid/record.json"
+    },
+    "hks-cpl": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-cpl/record.json"
+    },
+    "hks-environmental-economics": {
+      "decision": "unchecked-or-partial"
+    },
+    "hks-epod": {
+      "decision": "unchecked-or-partial"
+    },
+    "hks-growth-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/hks-growth-lab/record.json"
+    },
+    "hks-mrcbg": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-mrcbg/record.json"
+    },
+    "hks-pepg": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "hks-project-on-workforce": {
+      "decision": "type-unresolved"
+    },
+    "hks-public-interest-tech-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/hks-public-interest-tech-lab/record.json"
+    },
+    "hks-reimagining-economy": {
+      "decision": "type-unresolved"
+    },
+    "hks-shorenstein": {
+      "decision": "unchecked-or-partial"
+    },
+    "hks-taubman": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-taubman/record.json"
+    },
+    "hks-wappp": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "hks-wiener": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hks-wiener/record.json"
+    },
+    "hsl-marcus": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/hsl-marcus/record.json"
+    },
+    "ihi": {
+      "decision": "type-unresolved"
+    },
+    "joslin-research": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "lincoln-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/lincoln-institute/record.json"
+    },
+    "mass-taxpayers-foundation": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mass-taxpayers-foundation/record.json"
+    },
+    "massbudget": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/massbudget/record.json"
+    },
+    "massinc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/massinc/record.json"
+    },
+    "meei-research": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "meei-schepens": {
+      "decision": "unchecked-or-partial"
+    },
+    "mgh-ccib": {
+      "decision": "unchecked-or-partial"
+    },
+    "mgh-cgm": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mgh-cgm/record.json"
+    },
+    "mgh-csb": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mgh-csb/record.json"
+    },
+    "mgh-lab-search": {
+      "decision": "hospital-discovery-page-not-an-entity"
+    },
+    "mgh-research-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mgh-research-institute/record.json"
+    },
+    "mgh-wellman": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mgh-wellman/record.json"
+    },
+    "mit-act": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-aeroastro": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-aeroastro/record.json"
+    },
+    "mit-agelab": {
+      "decision": "type-unresolved"
+    },
+    "mit-anthropology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-anthropology/record.json"
+    },
+    "mit-arch-ddf": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-arch-design-intelligence": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-arch-design-intelligence/record.json"
+    },
+    "mit-arch-digital-structures": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-arch-era": {
+      "decision": "type-unresolved"
+    },
+    "mit-arch-self-assembly-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-arch-self-assembly-lab/record.json"
+    },
+    "mit-arch-sustainable-design-lab": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-arch-urban-risk-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-arch-urban-risk-lab/record.json"
+    },
+    "mit-architecture": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-bcs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-bcs/record.json"
+    },
+    "mit-be": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-be/record.json"
+    },
+    "mit-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-biology/record.json"
+    },
+    "mit-blueprint-labs": {
+      "decision": "type-unresolved"
+    },
+    "mit-cams": {
+      "decision": "type-unresolved"
+    },
+    "mit-cast": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-cba": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-cbmm": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cbmm/record.json"
+    },
+    "mit-cci": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cci/record.json"
+    },
+    "mit-ccse": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-ccse/record.json"
+    },
+    "mit-cctr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cctr/record.json"
+    },
+    "mit-cee": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-cee/record.json"
+    },
+    "mit-ceepr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-ceepr/record.json"
+    },
+    "mit-cehs": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cehs/record.json"
+    },
+    "mit-cheme": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-chemistry": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-cis": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cis/record.json"
+    },
+    "mit-cisr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cisr/record.json"
+    },
+    "mit-climate-project": {
+      "decision": "type-unresolved"
+    },
+    "mit-cmsw": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-cmsw/record.json"
+    },
+    "mit-cre": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cre/record.json"
+    },
+    "mit-cs3": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-cs3/record.json"
+    },
+    "mit-csail": {
+      "decision": "existing-identity",
+      "record_path": "organizations/labs/mit-csail/record.json"
+    },
+    "mit-cshub": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-ctl": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-d-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-d-lab/record.json"
+    },
+    "mit-dcm": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-dcm/record.json"
+    },
+    "mit-deshpande": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-deshpande/record.json"
+    },
+    "mit-dmse": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-dmse/record.json"
+    },
+    "mit-dusp": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-dusp/record.json"
+    },
+    "mit-dusp-city-form-lab": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-dusp-civic-data-design": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-dusp-civic-data-design/record.json"
+    },
+    "mit-dusp-colab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-dusp-colab/record.json"
+    },
+    "mit-dusp-data-feminism": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-dusp-data-feminism/record.json"
+    },
+    "mit-dusp-dran": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-dusp-mobility-futures": {
+      "decision": "type-unresolved"
+    },
+    "mit-dusp-political-economy-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-dusp-political-economy-lab/record.json"
+    },
+    "mit-dusp-rchi": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-dusp-resilient-communities": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-eaps": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-eaps/record.json"
+    },
+    "mit-economics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-economics/record.json"
+    },
+    "mit-edgerton": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-edgerton/record.json"
+    },
+    "mit-eecs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-eecs/record.json"
+    },
+    "mit-futuretech": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-genai-consortium": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-global-languages": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-global-languages/record.json"
+    },
+    "mit-haystack": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-haystack/record.json"
+    },
+    "mit-heals": {
+      "decision": "type-unresolved"
+    },
+    "mit-history": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-history/record.json"
+    },
+    "mit-hst": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-hst/record.json"
+    },
+    "mit-ibm-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-ibm-lab/record.json"
+    },
+    "mit-ide": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-ide-research-groups": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-idss": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-imes": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-imes/record.json"
+    },
+    "mit-inm": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-ipc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-ipc/record.json"
+    },
+    "mit-ipri": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-isn": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-isn/record.json"
+    },
+    "mit-iwer": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-iwer/record.json"
+    },
+    "mit-jclinic": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-jpal": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-jwafs": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-jwafs/record.json"
+    },
+    "mit-jwel": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-jwel/record.json"
+    },
+    "mit-kavli": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-koch": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-kuo-sharper": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-kuo-sharper/record.json"
+    },
+    "mit-lcau": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-lcau/record.json"
+    },
+    "mit-lfe": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-lids": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-lincoln-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-lincoln-lab/record.json"
+    },
+    "mit-linguistics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-linguistics/record.json"
+    },
+    "mit-literature": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-literature/record.json"
+    },
+    "mit-lmp": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-lmp/record.json"
+    },
+    "mit-lns": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-mad": {
+      "decision": "type-unresolved"
+    },
+    "mit-math": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-math/record.json"
+    },
+    "mit-mcgovern": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-mcgovern/record.json"
+    },
+    "mit-meche": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-meche/record.json"
+    },
+    "mit-media-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab/record.json"
+    },
+    "mit-media-lab-affective-computing": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-affective-computing/record.json"
+    },
+    "mit-media-lab-biomechatronics": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-biomechatronics/record.json"
+    },
+    "mit-media-lab-camera-culture": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-camera-culture/record.json"
+    },
+    "mit-media-lab-city-science": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-city-science/record.json"
+    },
+    "mit-media-lab-conformable-decoders": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-conformable-decoders/record.json"
+    },
+    "mit-media-lab-constructive-communication": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-constructive-communication/record.json"
+    },
+    "mit-media-lab-critical-matter": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-critical-matter/record.json"
+    },
+    "mit-media-lab-cyborg-psychology": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-cyborg-psychology/record.json"
+    },
+    "mit-media-lab-fluid-interfaces": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-fluid-interfaces/record.json"
+    },
+    "mit-media-lab-future-sketches": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-future-sketches/record.json"
+    },
+    "mit-media-lab-human-dynamics": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-media-lab-lifelong-kindergarten": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-lifelong-kindergarten/record.json"
+    },
+    "mit-media-lab-molecular-machines": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-molecular-machines/record.json"
+    },
+    "mit-media-lab-multisensory-intelligence": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-multisensory-intelligence/record.json"
+    },
+    "mit-media-lab-nano-cybernetic-biotrek": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-nano-cybernetic-biotrek/record.json"
+    },
+    "mit-media-lab-opera-of-the-future": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-opera-of-the-future/record.json"
+    },
+    "mit-media-lab-personal-robots": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-personal-robots/record.json"
+    },
+    "mit-media-lab-responsive-environments": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-responsive-environments/record.json"
+    },
+    "mit-media-lab-sculpting-evolution": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-sculpting-evolution/record.json"
+    },
+    "mit-media-lab-signal-kinetics": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-signal-kinetics/record.json"
+    },
+    "mit-media-lab-social-algorithms": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-social-algorithms/record.json"
+    },
+    "mit-media-lab-space-enabled": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-space-enabled/record.json"
+    },
+    "mit-media-lab-tangible-media": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-tangible-media/record.json"
+    },
+    "mit-media-lab-viral-communications": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-media-lab-viral-communications/record.json"
+    },
+    "mit-mitei": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-mithic": {
+      "decision": "type-unresolved"
+    },
+    "mit-mobility-initiative": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-mrl": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-mrl/record.json"
+    },
+    "mit-mta": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-mta/record.json"
+    },
+    "mit-mtl": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-mtl/record.json"
+    },
+    "mit-nano": {
+      "decision": "type-unresolved"
+    },
+    "mit-nrl": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-nrl/record.json"
+    },
+    "mit-nse": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-orc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-orc/record.json"
+    },
+    "mit-philosophy": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-philosophy/record.json"
+    },
+    "mit-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-physics/record.json"
+    },
+    "mit-picower": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-picower/record.json"
+    },
+    "mit-polisci": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-polisci/record.json"
+    },
+    "mit-psfc": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-quantum": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-quest": {
+      "decision": "type-unresolved"
+    },
+    "mit-raise": {
+      "decision": "type-unresolved"
+    },
+    "mit-rle": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-sap": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sap/record.json"
+    },
+    "mit-school-of-engineering": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-school-of-engineering/record.json"
+    },
+    "mit-school-of-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-school-of-science/record.json"
+    },
+    "mit-schwarzman": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-scsb": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-scsb/record.json"
+    },
+    "mit-sea-grant": {
+      "decision": "type-unresolved"
+    },
+    "mit-senseable-city": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-shass": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-shass/record.json"
+    },
+    "mit-sloan": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan/record.json"
+    },
+    "mit-sloan-applied-cooperation": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-sloan-applied-economics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan-applied-economics/record.json"
+    },
+    "mit-sloan-behavioral-lab": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-sloan-behavioral-lab/record.json"
+    },
+    "mit-sloan-cfi": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-sloan-climate-policy": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-sloan-climate-policy/record.json"
+    },
+    "mit-sloan-cryptoeconomics": {
+      "decision": "added",
+      "record_path": "organizations/labs/mit-sloan-cryptoeconomics/record.json"
+    },
+    "mit-sloan-fsas": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-sloan-gcfp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-sloan-gcfp/record.json"
+    },
+    "mit-sloan-gem": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan-gem/record.json"
+    },
+    "mit-sloan-health-systems": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-sloan-it": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan-it/record.json"
+    },
+    "mit-sloan-leadership": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-sloan-leadership/record.json"
+    },
+    "mit-sloan-sustainability": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "mit-sloan-ties": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan-ties/record.json"
+    },
+    "mit-sloan-wos": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sloan-wos/record.json"
+    },
+    "mit-smart": {
+      "decision": "unchecked-or-partial"
+    },
+    "mit-ssrc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-ssrc/record.json"
+    },
+    "mit-stone-center": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-stone-center/record.json"
+    },
+    "mit-sts": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/mit-sts/record.json"
+    },
+    "mit-trust-center": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/mit-trust-center/record.json"
+    },
+    "mit-whoi-joint-program": {
+      "decision": "unchecked-or-partial"
+    },
+    "nber": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/nber/record.json"
+    },
+    "northeastern-applied-psych": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-applied-psych/record.json"
+    },
+    "northeastern-bari": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "northeastern-barnett": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-barnett/record.json"
+    },
+    "northeastern-bioe": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-biology/record.json"
+    },
+    "northeastern-bouve": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-bouve/record.json"
+    },
+    "northeastern-burnes": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-burnes/record.json"
+    },
+    "northeastern-ccnr": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-cdd": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-cee": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-che": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-chemistry/record.json"
+    },
+    "northeastern-chew": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-chew/record.json"
+    },
+    "northeastern-chphr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-chphr/record.json"
+    },
+    "northeastern-cils": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-coe": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-coe/record.json"
+    },
+    "northeastern-cos": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-cos/record.json"
+    },
+    "northeastern-csd": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-csd/record.json"
+    },
+    "northeastern-csi": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-cssh": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-cssh/record.json"
+    },
+    "northeastern-cyber": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-cyber/record.json"
+    },
+    "northeastern-dmsb": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-dmsb/record.json"
+    },
+    "northeastern-dukakis": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-dukakis/record.json"
+    },
+    "northeastern-eai": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-ece": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-economics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-economics/record.json"
+    },
+    "northeastern-gri": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-icbh": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-icbh/record.json"
+    },
+    "northeastern-ifm": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-ifm/record.json"
+    },
+    "northeastern-insi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-insi/record.json"
+    },
+    "northeastern-khoury": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-khoury/record.json"
+    },
+    "northeastern-kostas": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-kostas/record.json"
+    },
+    "northeastern-math": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-mes": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-mes/record.json"
+    },
+    "northeastern-mie": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-msc": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-nanosi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-nanosi/record.json"
+    },
+    "northeastern-netsi": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "northeastern-nursing": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-nursing/record.json"
+    },
+    "northeastern-pharm-sci": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-pharm-sci/record.json"
+    },
+    "northeastern-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-physics/record.json"
+    },
+    "northeastern-policyschool": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-policyschool/record.json"
+    },
+    "northeastern-polisci": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-polisci/record.json"
+    },
+    "northeastern-psychology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-psychology/record.json"
+    },
+    "northeastern-pt": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-pt/record.json"
+    },
+    "northeastern-public-health": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-public-health/record.json"
+    },
+    "northeastern-qmsi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-qmsi/record.json"
+    },
+    "northeastern-robotics": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-roux": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-roux/record.json"
+    },
+    "northeastern-sccj": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-sccj/record.json"
+    },
+    "northeastern-seis": {
+      "decision": "unchecked-or-partial"
+    },
+    "northeastern-socant": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/northeastern-socant/record.json"
+    },
+    "northeastern-ssehri": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/northeastern-ssehri/record.json"
+    },
+    "pioneer-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/pioneer-institute/record.json"
+    },
+    "ragon": {
+      "decision": "existing-identity",
+      "record_path": "organizations/research-institutes/ragon/record.json"
+    },
+    "tufts-ai": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-allen-center": {
+      "decision": "added",
+      "record_path": "organizations/labs/tufts-allen-center/record.json"
+    },
+    "tufts-anthropology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-anthropology/record.json"
+    },
+    "tufts-as": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-as/record.json"
+    },
+    "tufts-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-biology/record.json"
+    },
+    "tufts-bme": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-bme/record.json"
+    },
+    "tufts-cbe": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-cbe/record.json"
+    },
+    "tufts-cee": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-cee/record.json"
+    },
+    "tufts-cellag": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-cellag/record.json"
+    },
+    "tufts-cgph": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-chemistry/record.json"
+    },
+    "tufts-cierp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-cierp/record.json"
+    },
+    "tufts-cilg": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-cilg/record.json"
+    },
+    "tufts-circle": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-circle/record.json"
+    },
+    "tufts-commhealth": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-commhealth/record.json"
+    },
+    "tufts-conservation-medicine": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-conservation-medicine/record.json"
+    },
+    "tufts-cs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-cs/record.json"
+    },
+    "tufts-csdd": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-cspa": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-cspa/record.json"
+    },
+    "tufts-css": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-css/record.json"
+    },
+    "tufts-ctsi": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-dental": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-dental/record.json"
+    },
+    "tufts-dental-bcts": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-dental-bcts/record.json"
+    },
+    "tufts-digital-planet": {
+      "decision": "type-unresolved"
+    },
+    "tufts-dmcb": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-dmcb/record.json"
+    },
+    "tufts-ece": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-ece/record.json"
+    },
+    "tufts-economics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-economics/record.json"
+    },
+    "tufts-ecs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-ecs/record.json"
+    },
+    "tufts-engineering": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-engineering/record.json"
+    },
+    "tufts-epcshd": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-epcshd/record.json"
+    },
+    "tufts-epsilon": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-epsilon/record.json"
+    },
+    "tufts-feinstein": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-feinstein/record.json"
+    },
+    "tufts-fletcher": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-fletcher/record.json"
+    },
+    "tufts-food-is-medicine": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-friedman": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-friedman/record.json"
+    },
+    "tufts-gdae": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-gdae/record.json"
+    },
+    "tufts-gsbs": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-gsbs/record.json"
+    },
+    "tufts-hitachi": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-hitachi/record.json"
+    },
+    "tufts-hnrca": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-hnrca/record.json"
+    },
+    "tufts-ibgc": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-ibgc/record.json"
+    },
+    "tufts-icdo": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-icdo/record.json"
+    },
+    "tufts-immunology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-immunology/record.json"
+    },
+    "tufts-inscide": {
+      "decision": "program-facility-or-directory-needs-review"
+    },
+    "tufts-leir": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-leir/record.json"
+    },
+    "tufts-math": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-math/record.json"
+    },
+    "tufts-mbm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-mbm/record.json"
+    },
+    "tufts-me": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-me/record.json"
+    },
+    "tufts-medicine": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-medicine/record.json"
+    },
+    "tufts-neuroscience": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-neuroscience/record.json"
+    },
+    "tufts-phcm": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-phcm/record.json"
+    },
+    "tufts-physics": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-polisci": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-polisci/record.json"
+    },
+    "tufts-psychology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-psychology/record.json"
+    },
+    "tufts-sociology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-sociology/record.json"
+    },
+    "tufts-terc": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-tisch": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-tisch/record.json"
+    },
+    "tufts-uep": {
+      "decision": "unchecked-or-partial"
+    },
+    "tufts-vet": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-vet/record.json"
+    },
+    "tufts-vet-cp": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-vet-cp/record.json"
+    },
+    "tufts-vet-idgh": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/tufts-vet-idgh/record.json"
+    },
+    "tufts-wpf": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/tufts-wpf/record.json"
+    },
+    "umass-boston-ai-institute": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-ai-institute/record.json"
+    },
+    "umass-boston-biochemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-biochemistry/record.json"
+    },
+    "umass-boston-biology": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-biology/record.json"
+    },
+    "umass-boston-cgs": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-cgs/record.json"
+    },
+    "umass-boston-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-chemistry/record.json"
+    },
+    "umass-boston-computer-science": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-computer-science/record.json"
+    },
+    "umass-boston-cpct": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-cpct/record.json"
+    },
+    "umass-boston-cpdd": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-cpdd/record.json"
+    },
+    "umass-boston-cpm": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-cpm/record.json"
+    },
+    "umass-boston-csp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-csp/record.json"
+    },
+    "umass-boston-csr": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-csr/record.json"
+    },
+    "umass-boston-cwppp": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-cwppp/record.json"
+    },
+    "umass-boston-data-quantum": {
+      "decision": "unchecked-or-partial"
+    },
+    "umass-boston-engineering": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-engineering/record.json"
+    },
+    "umass-boston-gaston": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-gaston/record.json"
+    },
+    "umass-boston-gerontology": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-gerontology/record.json"
+    },
+    "umass-boston-green-chemistry": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/umass-boston-green-chemistry/record.json"
+    },
+    "umass-boston-mathematics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-mathematics/record.json"
+    },
+    "umass-boston-mccormack": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-mccormack/record.json"
+    },
+    "umass-boston-mopc": {
+      "decision": "type-unresolved"
+    },
+    "umass-boston-physics": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-physics/record.json"
+    },
+    "umass-boston-school-for-environment": {
+      "decision": "added",
+      "record_path": "organizations/academic-units/umass-boston-school-for-environment/record.json"
+    },
+    "umass-boston-ssl": {
+      "decision": "added",
+      "record_path": "organizations/labs/umass-boston-ssl/record.json"
+    },
+    "union-of-concerned-scientists": {
+      "decision": "type-unresolved"
+    },
+    "whitehead": {
+      "decision": "existing-identity",
+      "record_path": "organizations/research-institutes/whitehead/record.json"
+    },
+    "wyss": {
+      "decision": "added",
+      "record_path": "organizations/research-institutes/wyss/record.json"
+    }
+  }
+}

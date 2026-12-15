@@ -1,0 +1,216 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "bu-sargent",
+  "organization_type": "academic_unit",
+  "visibility": "public",
+  "display_name": {
+    "value": "Sargent College of Health & Rehabilitation Sciences",
+    "evidence": [
+      {
+        "source_id": "research-jobs-targets",
+        "locator": "targets.csv row bu-sargent: name, category and start_url"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "website_url": {
+    "value": "https://www.bu.edu/sargent/",
+    "evidence": [
+      {
+        "source_id": "research-jobs-targets",
+        "locator": "targets.csv row bu-sargent: name, category and start_url"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": null,
+      "region": null,
+      "country_code": null
+    },
+    "evidence": [],
+    "review_status": null
+  },
+  "office_areas": [],
+  "focus_areas": {
+    "value": [],
+    "evidence": [],
+    "review_status": null
+  },
+  "recruiting_routes": [],
+  "legal_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "host_organization_id": {
+      "value": "boston-university",
+      "evidence": [
+        {
+          "source_id": "research-jobs-targets",
+          "locator": "targets.csv row bu-sargent: name, category and start_url"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "unit_kind": {
+      "value": "college",
+      "evidence": [
+        {
+          "source_id": "research-jobs-targets",
+          "locator": "targets.csv row bu-sargent: name, category and start_url"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "not_researched",
+    "office_areas": "not_researched",
+    "focus_areas": "not_researched",
+    "recruiting_routes": "not_researched",
+    "legal_name": "not_researched",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.host_organization_id": "populated",
+    "aliases": "not_researched",
+    "external_ids": "not_researched",
+    "subtype_details.unit_kind": "populated"
+  }
+}

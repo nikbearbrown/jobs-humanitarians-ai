@@ -49,7 +49,26 @@
     "evidence": [],
     "review_status": null
   },
-  "recruiting_routes": [],
+  "recruiting_routes": [
+    {
+      "route_type": "shared_or_parent_route",
+      "route_url": "https://www.csail.mit.edu/about/jobs-csail",
+      "scope": "CSAIL recruiting instructions link to MIT’s job search for staff positions. This is not an individual opening.",
+      "evidence": [
+        {
+          "source_id": "csail-official-jobs",
+          "locator": "Jobs at CSAIL: staff positions and MIT job search"
+        }
+      ],
+      "review_status": "source_checked",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "parent",
+      "verified_on": "2026-12-15",
+      "verification_status": "verified",
+      "geography_scope": []
+    }
+  ],
   "legal_name": {
     "value": null,
     "evidence": [],
@@ -161,9 +180,14 @@
   },
   "subtype_details": {
     "host_organization_id": {
-      "value": null,
-      "evidence": [],
-      "review_status": null,
+      "value": "mit",
+      "evidence": [
+        {
+          "source_id": "csail-official-jobs",
+          "locator": "Jobs at CSAIL: staff positions and MIT job search"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -192,7 +216,7 @@
     "headquarters_area": "not_researched",
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
-    "recruiting_routes": "not_researched",
+    "recruiting_routes": "populated",
     "legal_name": "not_researched",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
@@ -203,7 +227,7 @@
     "employee_count": "not_researched",
     "sponsorship_policy": "not_researched",
     "legal_employer_ids": "not_researched",
-    "subtype_details.host_organization_id": "not_researched",
+    "subtype_details.host_organization_id": "populated",
     "subtype_details.research_areas": "not_researched",
     "aliases": "not_researched",
     "external_ids": "not_researched"
