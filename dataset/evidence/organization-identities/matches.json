@@ -133,6 +133,16 @@
     "corroborating_official_url": "https://www.bu.edu/ctsi/"
   },
   {
+    "organization_id": "commonwealth-fusion-systems",
+    "record_path": "organizations/companies/commonwealth-fusion-systems/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/04nj3ht72",
+    "source_name": "Commonwealth Fusion Systems (United States)",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/04nj3ht72; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/04nj3ht72"
+  },
+  {
     "organization_id": "dana-farber-cancer-institute",
     "record_path": "organizations/healthcare-organizations/dana-farber-cancer-institute/record.json",
     "scheme": "ror",
@@ -152,6 +162,16 @@
     "locator": "ROR v2.15: https://ror.org/04378d909; checked names and exact official website",
     "registry_record_url": "https://ror.org/04378d909",
     "corroborating_official_url": "https://www.draper.com/about"
+  },
+  {
+    "organization_id": "form-energy",
+    "record_path": "organizations/companies/form-energy/record.json",
+    "scheme": "ror",
+    "identifier": "https://ror.org/03g6yjn97",
+    "source_name": "Form Energy (United States)",
+    "basis": "exact_registry_name_and_site",
+    "locator": "ROR v2.15: https://ror.org/03g6yjn97; matching name or alias and exact official website",
+    "registry_record_url": "https://ror.org/03g6yjn97"
   },
   {
     "organization_id": "forsyth",

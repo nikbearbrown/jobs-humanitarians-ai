@@ -1,0 +1,1509 @@
+[
+  {
+    "id": "able-innovations",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.ableinnovations.com/careers",
+        "status": "verified",
+        "source": "https://www.ableinnovations.com/"
+      }
+    ],
+    "website": "https://www.ableinnovations.com/"
+  },
+  {
+    "id": "activ-surgical",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.activsurgical.com/"
+  },
+  {
+    "id": "active-surfaces",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.activesurfaces.xyz/careers",
+        "status": "verified",
+        "source": "https://www.activesurfaces.xyz/"
+      }
+    ],
+    "website": "https://www.activesurfaces.xyz/"
+  },
+  {
+    "id": "acumino",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://acumino.ai/jobs/",
+        "status": "verified",
+        "source": "https://acumino.ai/"
+      }
+    ],
+    "website": "https://acumino.ai/"
+  },
+  {
+    "id": "adden-energy",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://addenenergy.com/careers/",
+        "status": "verified",
+        "source": "https://addenenergy.com"
+      }
+    ],
+    "website": "https://addenenergy.com"
+  },
+  {
+    "id": "addis-energy",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://addisenergy.com/careers/",
+        "status": "verified",
+        "source": "https://addisenergy.com/"
+      }
+    ],
+    "website": "https://addisenergy.com/"
+  },
+  {
+    "id": "aeroshield",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://careers.jobscore.com/careers/aeroshieldmaterialsinc",
+        "status": "verified",
+        "source": "https://aeroshield.tech/about-us/"
+      }
+    ],
+    "website": "https://aeroshield.tech/"
+  },
+  {
+    "id": "air-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.airoboticstudio.com/"
+  },
+  {
+    "id": "airanaculus",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://airanaculus.com/careers/",
+        "status": "verified",
+        "source": "https://airanaculus.com/"
+      }
+    ],
+    "website": "https://airanaculus.com/"
+  },
+  {
+    "id": "algorized",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.algorized.com/careers",
+        "status": "verified",
+        "source": "https://www.algorized.com/"
+      }
+    ],
+    "website": "https://www.algorized.com/"
+  },
+  {
+    "id": "almetra",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://www.almetra.ai/"
+  },
+  {
+    "id": "amide",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.amidetech.com/careers/",
+        "status": "verified",
+        "source": "https://www.amidetech.com/"
+      }
+    ],
+    "website": "https://www.amidetech.com/"
+  },
+  {
+    "id": "anthology",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://anthology.bio/careers/",
+        "status": "verified",
+        "source": "https://anthology.bio/"
+      }
+    ],
+    "website": "https://anthology.bio/"
+  },
+  {
+    "id": "apparel-robotics-corporation",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "ascend-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.ascendrobotics.com/"
+  },
+  {
+    "id": "atdev",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://assistivetech.dev/careers",
+        "status": "verified",
+        "source": "https://assistivetech.dev/"
+      }
+    ],
+    "website": "https://assistivetech.dev/"
+  },
+  {
+    "id": "aura-intelligent-systems",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.auraisystems.com/"
+  },
+  {
+    "id": "axiomatic-ai",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://axiomatic.ai/careers/",
+        "status": "verified",
+        "source": "https://axiomatic.ai/"
+      }
+    ],
+    "website": "https://axiomatic.ai/"
+  },
+  {
+    "id": "axoft",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://axoft.us/"
+  },
+  {
+    "id": "biobot-analytics",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "black-i-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.blackirobotics.com/"
+  },
+  {
+    "id": "bloomer-tech",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.bloomertech.com/"
+  },
+  {
+    "id": "bobbin-embedded",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "boost-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.boostrobotics.ai/"
+  },
+  {
+    "id": "boston-metal",
+    "status": "not_reviewed",
+    "routes": []
+  },
+  {
+    "id": "brecourt-solutions",
+    "status": "verified",
+    "routes": [],
+    "website": "https://brecourtsolutions.com/"
+  },
+  {
+    "id": "bridge-appliances",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://www.bridgeappliances.com/"
+  },
+  {
+    "id": "cambridge-terahertz",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.thzcorp.com/careers/",
+        "status": "verified",
+        "source": "https://www.thzcorp.com/"
+      }
+    ],
+    "website": "https://www.thzcorp.com/"
+  },
+  {
+    "id": "canvair",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.canvair.co/"
+  },
+  {
+    "id": "cartesian-systems",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.cartesian.systems/careers",
+        "status": "verified",
+        "source": "https://www.cartesian.systems/"
+      }
+    ],
+    "website": "https://www.cartesian.systems/"
+  },
+  {
+    "id": "cellarray",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.cellarraytech.com/"
+  },
+  {
+    "id": "cellino",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://cellinobio.com/"
+  },
+  {
+    "id": "cerulion",
+    "status": "verified",
+    "routes": [],
+    "website": "https://cerulion.com"
+  },
+  {
+    "id": "chronospace",
+    "status": "verified",
+    "routes": [],
+    "website": "https://chronospace.ai/"
+  },
+  {
+    "id": "cleo",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://ats.rippling.com/cleo-robotics/jobs",
+        "status": "verified",
+        "source": "https://cleorobotics.com/"
+      }
+    ],
+    "website": "https://cleorobotics.com/"
+  },
+  {
+    "id": "cobionix",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.cobionix.com/"
+  },
+  {
+    "id": "code-metal",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.codemetal.ai/"
+  },
+  {
+    "id": "cogniteam",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "commonwealth-fusion-systems",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.cfs.energy/careers/",
+        "status": "verified",
+        "source": "https://www.cfs.energy/"
+      }
+    ],
+    "website": "https://www.cfs.energy/"
+  },
+  {
+    "id": "contactile",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://contactile.com/careers-at-contactile/",
+        "status": "verified",
+        "source": "https://contactile.com"
+      }
+    ],
+    "website": "https://contactile.com"
+  },
+  {
+    "id": "copernic-catalysts",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://coperniccatalysts.com/careers/",
+        "status": "verified",
+        "source": "https://coperniccatalysts.com/"
+      }
+    ],
+    "website": "https://coperniccatalysts.com/"
+  },
+  {
+    "id": "cor-platform",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.corp-ldig.com/home"
+  },
+  {
+    "id": "crabi-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://www.crabi-robotics.com/"
+  },
+  {
+    "id": "craniosense",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.craniosense.com/careers",
+        "status": "verified",
+        "source": "https://www.craniosense.com/"
+      }
+    ],
+    "website": "https://www.craniosense.com/"
+  },
+  {
+    "id": "dawn-industries",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.dawnxr.com/"
+  },
+  {
+    "id": "dephy",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://dephy.com/"
+  },
+  {
+    "id": "droplet-biosciences",
+    "status": "verified",
+    "routes": [],
+    "website": "https://dropletbiosci.com/"
+  },
+  {
+    "id": "dusty-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.dustyrobotics.com/careers",
+        "status": "verified",
+        "source": "https://www.dustyrobotics.com/"
+      }
+    ],
+    "website": "https://www.dustyrobotics.com/"
+  },
+  {
+    "id": "dynocardia",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.dynocardia.care/careers",
+        "status": "verified",
+        "source": "https://www.dynocardia.care/contact-1"
+      }
+    ],
+    "website": "https://www.dynocardia.care/"
+  },
+  {
+    "id": "electrified-thermal-solutions",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://jobs.lever.co/ElectrifiedThermalSolutions",
+        "status": "verified",
+        "source": "https://electrifiedthermal.com/"
+      }
+    ],
+    "website": "https://electrifiedthermal.com/"
+  },
+  {
+    "id": "elementium-materials",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "emvolon",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.emvolon.com/"
+  },
+  {
+    "id": "enigma-aerospace",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "evodenovo",
+    "status": "verified",
+    "routes": [],
+    "website": "https://evodenovo.us/"
+  },
+  {
+    "id": "evoloh",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://evoloh.com/careers",
+        "status": "verified",
+        "source": "https://evoloh.com/"
+      }
+    ],
+    "website": "https://evoloh.com/"
+  },
+  {
+    "id": "finwave",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://finwavesemi.com/about-us/#career",
+        "status": "verified",
+        "source": "https://finwavesemi.com/"
+      }
+    ],
+    "website": "https://finwavesemi.com/"
+  },
+  {
+    "id": "flexxbotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://flexxbotics.com/careers/",
+        "status": "verified",
+        "source": "https://flexxbotics.com/"
+      }
+    ],
+    "website": "https://flexxbotics.com/"
+  },
+  {
+    "id": "foray-bioscience",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://jobs.polymer.co/foray-bioscience",
+        "status": "verified",
+        "source": "https://foraybio.com/"
+      }
+    ],
+    "website": "https://foraybio.com/"
+  },
+  {
+    "id": "form-energy",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://formenergy.com/careers/",
+        "status": "verified",
+        "source": "https://formenergy.com/"
+      },
+      {
+        "url": "https://formenergy.com/form-factory-1/#jobs",
+        "status": "verified",
+        "source": "https://formenergy.com/"
+      }
+    ],
+    "website": "https://formenergy.com/"
+  },
+  {
+    "id": "foundation-alloy",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      },
+      {
+        "url": "https://ats.rippling.com/foundation-alloy/jobs",
+        "status": "verified",
+        "source": "https://foundationalloy.com/"
+      }
+    ],
+    "website": "https://foundationalloy.com/"
+  },
+  {
+    "id": "g5-labs",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://g5labs.ai/"
+  },
+  {
+    "id": "gaia-ai",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.gaia-ai.eco/"
+  },
+  {
+    "id": "gelsight",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.gelsight.com/about/careers/",
+        "status": "verified",
+        "source": "https://www.gelsight.com/"
+      }
+    ],
+    "website": "https://www.gelsight.com/"
+  },
+  {
+    "id": "general-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.general-robotics.com/"
+  },
+  {
+    "id": "glidance",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://jobs.gusto.com/boards/glidance-inc-04116ff7-bba9-4edd-a1c1-bc4cb9b71f56",
+        "status": "verified",
+        "source": "https://www.glidance.io/"
+      }
+    ],
+    "website": "https://www.glidance.io/"
+  },
+  {
+    "id": "greensight",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.greensightag.com/career/career",
+        "status": "verified",
+        "source": "https://www.greensightag.com/"
+      }
+    ],
+    "website": "https://www.greensightag.com/"
+  },
+  {
+    "id": "haply-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.haply.co/careers",
+        "status": "verified",
+        "source": "https://www.haply.co/"
+      }
+    ],
+    "website": "https://www.haply.co/"
+  },
+  {
+    "id": "highland-instruments",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.highlandinstruments.us/"
+  },
+  {
+    "id": "humanoid",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://thehumanoid.ai/careers/",
+        "status": "verified",
+        "source": "https://thehumanoid.ai/"
+      }
+    ],
+    "website": "https://thehumanoid.ai/"
+  },
+  {
+    "id": "hyperlight",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://hyperlightcorp.com/company#career",
+        "status": "verified",
+        "source": "https://hyperlightcorp.com/home"
+      }
+    ],
+    "website": "https://hyperlightcorp.com/home"
+  },
+  {
+    "id": "hypervend",
+    "status": "verified",
+    "routes": [],
+    "website": "https://hypervend.com/"
+  },
+  {
+    "id": "idx20",
+    "status": "verified",
+    "routes": [],
+    "website": "https://idx20.us/"
+  },
+  {
+    "id": "inndura-therapeutics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.inndura.com/"
+  },
+  {
+    "id": "innotech-precision-medicine",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://innotechprecisionmed.com/careers/",
+        "status": "verified",
+        "source": "https://innotechprecisionmed.com/"
+      }
+    ],
+    "website": "https://innotechprecisionmed.com/"
+  },
+  {
+    "id": "isee",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.isee.ai/careers",
+        "status": "verified",
+        "source": "https://www.isee.ai/"
+      }
+    ],
+    "website": "https://www.isee.ai/"
+  },
+  {
+    "id": "kairox-systems",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.kairoxsys.com/careers",
+        "status": "verified",
+        "source": "https://www.kairoxsys.com/careers"
+      }
+    ],
+    "website": "https://www.kairoxsys.com/"
+  },
+  {
+    "id": "kano",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://kanotherapeutics.com/careers/",
+        "status": "verified",
+        "source": "https://kanotherapeutics.com/"
+      }
+    ],
+    "website": "https://kanotherapeutics.com/"
+  },
+  {
+    "id": "kernal-biologics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.kernalbio.com/careers",
+        "status": "verified",
+        "source": "https://www.kernalbio.com/careers"
+      }
+    ],
+    "website": "https://www.kernalbio.com/"
+  },
+  {
+    "id": "kinetic-blocks",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://kineticblocks.com/careers",
+        "status": "verified",
+        "source": "https://kineticblocks.com/"
+      }
+    ],
+    "website": "https://kineticblocks.com/"
+  },
+  {
+    "id": "koi-biotherapeutics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.koibiotherapeutics.com/"
+  },
+  {
+    "id": "kraken-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.krakenrobotics.com/careers/",
+        "status": "verified",
+        "source": "https://www.krakenrobotics.com/"
+      }
+    ],
+    "website": "https://www.krakenrobotics.com/"
+  },
+  {
+    "id": "kytopen",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.kytopen.com/join-us",
+        "status": "verified",
+        "source": "https://www.kytopen.com/"
+      }
+    ],
+    "website": "https://www.kytopen.com/"
+  },
+  {
+    "id": "labyrinthai",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "limax-biosciences",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.limaxbiosciences.com/career",
+        "status": "verified",
+        "source": "https://www.limaxbiosciences.com/"
+      }
+    ],
+    "website": "https://www.limaxbiosciences.com/"
+  },
+  {
+    "id": "logicboots",
+    "status": "verified",
+    "routes": [],
+    "website": "https://logicboots.com"
+  },
+  {
+    "id": "luminous",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://luminousrobotics.com/"
+  },
+  {
+    "id": "macrocycle",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://jobs.polymer.co/macrocycle-technologies",
+        "status": "verified",
+        "source": "https://macrocycle.tech/"
+      }
+    ],
+    "website": "https://macrocycle.tech/"
+  },
+  {
+    "id": "maglev-aero",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "source_unreachable"
+      }
+    ],
+    "website": "https://maglevaero.com/"
+  },
+  {
+    "id": "magnendo",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.magnendo.com/careers",
+        "status": "verified",
+        "source": "https://www.magnendo.com/"
+      }
+    ],
+    "website": "https://www.magnendo.com/"
+  },
+  {
+    "id": "mantel",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://mantelcapture.com/careers/",
+        "status": "verified",
+        "source": "https://mantelcapture.com/"
+      }
+    ],
+    "website": "https://mantelcapture.com/"
+  },
+  {
+    "id": "matrisome-bio",
+    "status": "verified",
+    "routes": [],
+    "website": "https://matrisomebio.com/"
+  },
+  {
+    "id": "mente",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.mentemedical.com/"
+  },
+  {
+    "id": "modalai",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.modalai.com/pages/careers",
+        "status": "verified",
+        "source": "https://www.modalai.com/"
+      }
+    ],
+    "website": "https://www.modalai.com/"
+  },
+  {
+    "id": "mvp-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.mvprobotics.com/join-our-team",
+        "status": "verified",
+        "source": "https://www.mvprobotics.com/"
+      }
+    ],
+    "website": "https://www.mvprobotics.com/"
+  },
+  {
+    "id": "nabla-bio",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.nabla.bio/careers",
+        "status": "verified",
+        "source": "https://www.nabla.bio/careers"
+      }
+    ],
+    "website": "https://www.nabla.bio/"
+  },
+  {
+    "id": "nanopath",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://nanopath.com/careers",
+        "status": "verified",
+        "source": "https://nanopath.com/"
+      }
+    ],
+    "website": "https://nanopath.com/"
+  },
+  {
+    "id": "neurobionics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://neurobionics.io/"
+  },
+  {
+    "id": "nexterity",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.nexterity.tech/"
+  },
+  {
+    "id": "onyx",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.onyxresearch.ai/company#careers",
+        "status": "verified",
+        "source": "https://www.onyxresearch.ai/"
+      }
+    ],
+    "website": "https://www.onyxresearch.ai/"
+  },
+  {
+    "id": "optigon",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.optigon.us/careers",
+        "status": "verified",
+        "source": "https://www.optigon.us/"
+      }
+    ],
+    "website": "https://www.optigon.us/"
+  },
+  {
+    "id": "ori",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.oriliving.com/"
+  },
+  {
+    "id": "osmoses",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://osmoses.com/careers/",
+        "status": "verified",
+        "source": "https://osmoses.com/"
+      }
+    ],
+    "website": "https://osmoses.com/"
+  },
+  {
+    "id": "palmr",
+    "status": "verified",
+    "routes": [],
+    "website": "https://palmr.ai/"
+  },
+  {
+    "id": "pascal",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "pearl-bio",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.pearlbio.com/careers/",
+        "status": "verified",
+        "source": "https://www.pearlbio.com/"
+      }
+    ],
+    "website": "https://www.pearlbio.com/"
+  },
+  {
+    "id": "peke-labs",
+    "status": "verified",
+    "routes": [],
+    "website": "https://pekelabs.com/"
+  },
+  {
+    "id": "phagepro",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.phageproinc.com/"
+  },
+  {
+    "id": "pison-technology",
+    "status": "verified",
+    "routes": [],
+    "website": "https://pison.com/"
+  },
+  {
+    "id": "postera",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://postera.ai/"
+  },
+  {
+    "id": "predicta",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://recruiting.paylocity.com/recruiting/jobs/All/15c2d5ba-73b9-4282-8a1f-87956c3d423c/Predicta-Biosciences",
+        "status": "verified",
+        "source": "https://www.predictabiosciences.com"
+      }
+    ],
+    "website": "https://www.predictabiosciences.com"
+  },
+  {
+    "id": "prosperous-robotics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://prosperousrobotics.com/"
+  },
+  {
+    "id": "quantivly",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://quantivly.com/careers/",
+        "status": "verified",
+        "source": "https://quantivly.com/"
+      }
+    ],
+    "website": "https://quantivly.com/"
+  },
+  {
+    "id": "quera",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.quera.com/careers",
+        "status": "verified",
+        "source": "https://www.quera.com/"
+      }
+    ],
+    "website": "https://www.quera.com/"
+  },
+  {
+    "id": "qunett",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.qunett.com/careers",
+        "status": "verified",
+        "source": "https://www.qunett.com/"
+      }
+    ],
+    "website": "https://www.qunett.com/"
+  },
+  {
+    "id": "ras-labs",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://raslabs.com/"
+  },
+  {
+    "id": "realtime-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://rtr.ai/careers/",
+        "status": "verified",
+        "source": "https://rtr.ai/"
+      }
+    ],
+    "website": "https://rtr.ai/"
+  },
+  {
+    "id": "retail-robotics-solutions-rrs",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "revimo",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.revimo.care/"
+  },
+  {
+    "id": "revolute-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://revoluterobotics.com/"
+  },
+  {
+    "id": "rhoman-aerospace",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.rhoman.aero/"
+  },
+  {
+    "id": "riibotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "navigation_not_reconfirmed"
+      }
+    ],
+    "website": "https://www.riibotics.io"
+  },
+  {
+    "id": "rise-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.riserobotics.com/"
+  },
+  {
+    "id": "robigo",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.robigo.bio/careers",
+        "status": "verified",
+        "source": "https://www.robigo.bio/"
+      }
+    ],
+    "website": "https://www.robigo.bio/"
+  },
+  {
+    "id": "robot-on-rails",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.robotonrails.com/pages/careers.html",
+        "status": "verified",
+        "source": "https://www.robotonrails.com/"
+      }
+    ],
+    "website": "https://www.robotonrails.com/"
+  },
+  {
+    "id": "rowbot-systems",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.rowbot.com/"
+  },
+  {
+    "id": "rstream",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://jobs.polymer.co/rstream",
+        "status": "verified",
+        "source": "https://www.rstreamrecycling.com/contact"
+      }
+    ],
+    "website": "https://www.rstreamrecycling.com/"
+  },
+  {
+    "id": "sanaheal",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://sanaheal.com/careers",
+        "status": "verified",
+        "source": "https://sanaheal.com/"
+      }
+    ],
+    "website": "https://sanaheal.com/"
+  },
+  {
+    "id": "sangtera",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.sangtera.com/careers",
+        "status": "verified",
+        "source": "https://www.sangtera.com/"
+      }
+    ],
+    "website": "https://www.sangtera.com/"
+  },
+  {
+    "id": "scalable-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://scalablerobotics.ai/about-us/careers",
+        "status": "verified",
+        "source": "https://scalablerobotics.ai/"
+      }
+    ],
+    "website": "https://scalablerobotics.ai/"
+  },
+  {
+    "id": "sereact",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://sereact.ai/careers",
+        "status": "verified",
+        "source": "https://sereact.ai/en"
+      }
+    ],
+    "website": "https://sereact.ai/en"
+  },
+  {
+    "id": "simpl-automation",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "skyline-therapeutics",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.skytx.com/join.html",
+        "status": "verified",
+        "source": "https://www.skytx.com/"
+      }
+    ],
+    "website": "https://www.skytx.com/"
+  },
+  {
+    "id": "smartdrone",
+    "status": "verified",
+    "routes": [],
+    "website": "https://smartdrone.com/"
+  },
+  {
+    "id": "sora-fuel",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.sorafuel.com/careers",
+        "status": "verified",
+        "source": "https://www.sorafuel.com/"
+      }
+    ],
+    "website": "https://www.sorafuel.com/"
+  },
+  {
+    "id": "spacerake",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://ats.rippling.com/spacerake/jobs",
+        "status": "verified",
+        "source": "https://spacerake.net/"
+      }
+    ],
+    "website": "https://spacerake.net/"
+  },
+  {
+    "id": "sublime-systems",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "target_http_404"
+      }
+    ],
+    "website": "https://sublime-systems.com/"
+  },
+  {
+    "id": "synthium",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.synthium.xyz/careers",
+        "status": "verified",
+        "source": "https://www.synthium.xyz/"
+      }
+    ],
+    "website": "https://www.synthium.xyz/"
+  },
+  {
+    "id": "tatum-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://tatumrobotics.com/"
+  },
+  {
+    "id": "tennibot",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.tennibot.com/careers/",
+        "status": "verified",
+        "source": "https://www.tennibot.com/careers/"
+      }
+    ],
+    "website": "https://www.tennibot.com/"
+  },
+  {
+    "id": "teradar",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://teradar.com/careers/",
+        "status": "verified",
+        "source": "https://teradar.com/"
+      }
+    ],
+    "website": "https://teradar.com/"
+  },
+  {
+    "id": "terrestrial-bio",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.terrestrialbio.com/careers",
+        "status": "verified",
+        "source": "https://www.terrestrialbio.com/"
+      }
+    ],
+    "website": "https://www.terrestrialbio.com/"
+  },
+  {
+    "id": "thinking-robots",
+    "status": "verified",
+    "routes": [],
+    "website": "https://thinkingrobots.ai/"
+  },
+  {
+    "id": "tp7-ai-robotics",
+    "status": "identity_not_reconfirmed",
+    "routes": []
+  },
+  {
+    "id": "transcend-mechanics",
+    "status": "policy_hold",
+    "routes": []
+  },
+  {
+    "id": "tutor-intelligence",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://tutorintelligence.com/careers",
+        "status": "verified",
+        "source": "https://tutorintelligence.com/"
+      }
+    ],
+    "website": "https://tutorintelligence.com/"
+  },
+  {
+    "id": "ubiros",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.ubiros.com/"
+  },
+  {
+    "id": "untill",
+    "status": "verified",
+    "routes": [],
+    "website": "https://untill.ag/"
+  },
+  {
+    "id": "vectorwave",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.vectorwave.com/careers",
+        "status": "verified",
+        "source": "https://www.vectorwave.com/"
+      }
+    ],
+    "website": "https://www.vectorwave.com/"
+  },
+  {
+    "id": "veir",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://veir.com/careers",
+        "status": "verified",
+        "source": "https://veir.com/"
+      }
+    ],
+    "website": "https://veir.com/"
+  },
+  {
+    "id": "venova-technologies",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.venovatechnologies.com/"
+  },
+  {
+    "id": "via-separations",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://viaseparations.com/careers/",
+        "status": "verified",
+        "source": "https://viaseparations.com/"
+      }
+    ],
+    "website": "https://viaseparations.com/"
+  },
+  {
+    "id": "volta-labs",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.voltalabs.com/careers",
+        "status": "verified",
+        "source": "https://www.voltalabs.com/careers"
+      }
+    ],
+    "website": "https://www.voltalabs.com/"
+  },
+  {
+    "id": "whelix",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://whelix.com/careers",
+        "status": "verified",
+        "source": "https://whelix.com/"
+      }
+    ],
+    "website": "https://whelix.com/"
+  },
+  {
+    "id": "wibotic",
+    "status": "verified",
+    "routes": [
+      {
+        "url": "https://www.wibotic.com/careers/",
+        "status": "verified",
+        "source": "https://www.wibotic.com/"
+      }
+    ],
+    "website": "https://www.wibotic.com/"
+  },
+  {
+    "id": "window-therapeutics",
+    "status": "verified",
+    "routes": [],
+    "website": "https://windowtx.com/"
+  },
+  {
+    "id": "woho",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.woho.us"
+  },
+  {
+    "id": "xyz-robotics",
+    "status": "verified",
+    "routes": [
+      {
+        "status": "not_eligible"
+      }
+    ],
+    "website": "https://www.xyzrobotics.com/"
+  },
+  {
+    "id": "zulusolar",
+    "status": "verified",
+    "routes": [],
+    "website": "https://www.zulusolar.com/"
+  }
+]

@@ -1,6 +1,78 @@
 {
+  "able-innovations": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "activ-surgical": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "active-surfaces": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "acumino": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "adden-energy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "addis-energy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "aeroshield": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "air-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "airanaculus": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "algorized": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "allen-institute-for-ai": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "almetra": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "amide": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "anthology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ascend-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "atdev": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "aura-intelligent-systems": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "axiomatic-ai": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "axoft": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   },
   "bc-biology": {
@@ -275,6 +347,18 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "black-i-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bloomer-tech": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "boost-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "boston-childrens-hospital": {
     "ror": "matched",
     "ipeds": "out_of_scope"
@@ -424,6 +508,14 @@
     "ipeds": "matched"
   },
   "brandeis-volen": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "brecourt-solutions": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "bridge-appliances": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
@@ -620,6 +712,70 @@
     "ipeds": "out_of_scope"
   },
   "burning-glass-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cambridge-terahertz": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "canvair": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cartesian-systems": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cellarray": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cellino": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cerulion": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "chronospace": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cleo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cobionix": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "code-metal": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "commonwealth-fusion-systems": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "contactile": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "copernic-catalysts": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "cor-platform": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "crabi-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "craniosense": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
@@ -1055,12 +1211,96 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "dawn-industries": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dephy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "draper": {
+    "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "droplet-biosciences": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dusty-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "dynocardia": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "electrified-thermal-solutions": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "emvolon": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "evodenovo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "evoloh": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "finwave": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "flexxbotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "foray-bioscience": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "form-energy": {
     "ror": "matched",
     "ipeds": "out_of_scope"
   },
   "forsyth": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "foundation-alloy": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "g5-labs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "gaia-ai": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "gelsight": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "general-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "glidance": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "greensight": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "haply-robotics": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   },
   "harvard-arlotta-lab": {
@@ -1519,6 +1759,10 @@
     "ror": "matched",
     "ipeds": "out_of_scope"
   },
+  "highland-instruments": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "hks-ash": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
@@ -1567,12 +1811,96 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "humanoid": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hyperlight": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "hypervend": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "idx20": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "inndura-therapeutics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "innotech-precision-medicine": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "isee": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "joslin-diabetes-center": {
     "ror": "matched",
     "ipeds": "out_of_scope"
   },
+  "kairox-systems": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "kano": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "kernal-biologics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "kinetic-blocks": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "koi-biotherapeutics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "kraken-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "kytopen": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "limax-biosciences": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "lincoln-institute": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "logicboots": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "luminous": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "macrocycle": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "maglev-aero": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "magnendo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mantel": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   },
   "mass-eye-and-ear": {
@@ -2215,6 +2543,14 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "matrisome-bio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mente": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "mgh-cgm": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
@@ -2683,8 +3019,32 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "modalai": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "mvp-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "nabla-bio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "nanopath": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "nber": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "neurobionics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "nexterity": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   },
   "northeastern-applied-psych": {
@@ -3175,7 +3535,67 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "onyx": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "optigon": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ori": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "osmoses": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "palmr": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "pearl-bio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "peke-labs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "phagepro": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "pioneer-institute": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "pison-technology": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "postera": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "predicta": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "prosperous-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "quantivly": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "quera": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "qunett": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
@@ -3200,6 +3620,110 @@
     "ipeds": "out_of_scope"
   },
   "ragon-institute-of-mass-general-brigham-mit-and-harvard-wong-lab": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ras-labs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "realtime-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "revimo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "revolute-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "rhoman-aerospace": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "riibotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "rise-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "robigo": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "robot-on-rails": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "rowbot-systems": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "rstream": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "sanaheal": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "sangtera": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "scalable-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "sereact": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "skyline-therapeutics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "smartdrone": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "sora-fuel": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "spacerake": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "sublime-systems": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "synthium": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tatum-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "tennibot": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "teradar": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "terrestrial-bio": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "thinking-robots": {
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
@@ -3419,6 +3943,14 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "tutor-intelligence": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "ubiros": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "umass-boston": {
     "ror": "matched",
     "ipeds": "matched"
@@ -3507,8 +4039,36 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "untill": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "us-bureau-of-labor-statistics": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "vectorwave": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "veir": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "venova-technologies": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "via-separations": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "volta-labs": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "whelix": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   },
   "whitehead": {
@@ -3531,8 +4091,28 @@
     "ror": "not_established",
     "ipeds": "out_of_scope"
   },
+  "wibotic": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "window-therapeutics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "woho": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
   "wyss": {
     "ror": "matched",
+    "ipeds": "out_of_scope"
+  },
+  "xyz-robotics": {
+    "ror": "not_established",
+    "ipeds": "out_of_scope"
+  },
+  "zulusolar": {
+    "ror": "not_established",
     "ipeds": "out_of_scope"
   }
 }

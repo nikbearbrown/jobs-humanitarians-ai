@@ -27,6 +27,10 @@ The [Work Lexicon pass](work-lexicon-pass.md) adds checked links to canonical le
 
 The [ROR and IPEDS identity pass](organization-identity-pass.md) links exact organizations and reporting campuses without borrowing parent IDs. See the [checked identity crosswalk](evidence/organization-identities/matches.json).
 
+## Startup directory
+
+The [Startup Jobs pass](startup-directory-pass.md) adds reviewed company identities and direct careers navigation. It is not a vacancy feed.
+
 ## Source attribution
 
 Includes information from the [O*NET® 31.0 Database](https://www.onetcenter.org/db_releases.html) by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Humanitarians AI selected fields, assigned slugs, wrapped source information in JSON, and added some independently sourced records and summaries. USDOL/ETA has not approved, endorsed, or tested these changes. O*NET® is a trademark of USDOL/ETA. See [O*NET database license and exceptions](https://www.onetcenter.org/license_db.html). This snapshot uses 31.0, not the latest release. Other sources are cited per field; short factual summaries are not copies of whole pages or media.

@@ -1,0 +1,950 @@
+[
+  {
+    "source_id": "able-innovations",
+    "status": "added",
+    "record_path": "organizations/companies/able-innovations/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "activ-surgical",
+    "status": "added",
+    "record_path": "organizations/companies/activ-surgical/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "active-surfaces",
+    "status": "added",
+    "record_path": "organizations/companies/active-surfaces/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "acumino",
+    "status": "added",
+    "record_path": "organizations/companies/acumino/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "adden-energy",
+    "status": "added",
+    "record_path": "organizations/companies/adden-energy/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "addis-energy",
+    "status": "added",
+    "record_path": "organizations/companies/addis-energy/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "aeroshield",
+    "status": "added",
+    "record_path": "organizations/companies/aeroshield/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "air-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/air-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "airanaculus",
+    "status": "added",
+    "record_path": "organizations/companies/airanaculus/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "algorized",
+    "status": "added",
+    "record_path": "organizations/companies/algorized/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "almetra",
+    "status": "added",
+    "record_path": "organizations/companies/almetra/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "amide",
+    "status": "added",
+    "record_path": "organizations/companies/amide/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "anthology",
+    "status": "added",
+    "record_path": "organizations/companies/anthology/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "apparel-robotics-corporation",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "ascend-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/ascend-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "atdev",
+    "status": "added",
+    "record_path": "organizations/companies/atdev/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "aura-intelligent-systems",
+    "status": "added",
+    "record_path": "organizations/companies/aura-intelligent-systems/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "axiomatic-ai",
+    "status": "added",
+    "record_path": "organizations/companies/axiomatic-ai/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "axoft",
+    "status": "added",
+    "record_path": "organizations/companies/axoft/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "biobot-analytics",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "black-i-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/black-i-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "bloomer-tech",
+    "status": "added",
+    "record_path": "organizations/companies/bloomer-tech/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "bobbin-embedded",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "boost-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/boost-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "boston-metal",
+    "status": "not_reviewed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "brecourt-solutions",
+    "status": "added",
+    "record_path": "organizations/companies/brecourt-solutions/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "bridge-appliances",
+    "status": "added",
+    "record_path": "organizations/companies/bridge-appliances/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cambridge-terahertz",
+    "status": "added",
+    "record_path": "organizations/companies/cambridge-terahertz/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "canvair",
+    "status": "added",
+    "record_path": "organizations/companies/canvair/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cartesian-systems",
+    "status": "added",
+    "record_path": "organizations/companies/cartesian-systems/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "cellarray",
+    "status": "added",
+    "record_path": "organizations/companies/cellarray/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cellino",
+    "status": "added",
+    "record_path": "organizations/companies/cellino/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cerulion",
+    "status": "added",
+    "record_path": "organizations/companies/cerulion/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "chronospace",
+    "status": "added",
+    "record_path": "organizations/companies/chronospace/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cleo",
+    "status": "added",
+    "record_path": "organizations/companies/cleo/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "cobionix",
+    "status": "added",
+    "record_path": "organizations/companies/cobionix/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "code-metal",
+    "status": "added",
+    "record_path": "organizations/companies/code-metal/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "cogniteam",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "commonwealth-fusion-systems",
+    "status": "added",
+    "record_path": "organizations/companies/commonwealth-fusion-systems/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "contactile",
+    "status": "added",
+    "record_path": "organizations/companies/contactile/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "copernic-catalysts",
+    "status": "added",
+    "record_path": "organizations/companies/copernic-catalysts/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "cor-platform",
+    "status": "added",
+    "record_path": "organizations/companies/cor-platform/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "crabi-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/crabi-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "craniosense",
+    "status": "added",
+    "record_path": "organizations/companies/craniosense/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "dawn-industries",
+    "status": "added",
+    "record_path": "organizations/companies/dawn-industries/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "dephy",
+    "status": "added",
+    "record_path": "organizations/companies/dephy/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "droplet-biosciences",
+    "status": "added",
+    "record_path": "organizations/companies/droplet-biosciences/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "dusty-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/dusty-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "dynocardia",
+    "status": "added",
+    "record_path": "organizations/companies/dynocardia/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "electrified-thermal-solutions",
+    "status": "added",
+    "record_path": "organizations/companies/electrified-thermal-solutions/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "elementium-materials",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "emvolon",
+    "status": "added",
+    "record_path": "organizations/companies/emvolon/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "enigma-aerospace",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "evodenovo",
+    "status": "added",
+    "record_path": "organizations/companies/evodenovo/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "evoloh",
+    "status": "added",
+    "record_path": "organizations/companies/evoloh/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "finwave",
+    "status": "added",
+    "record_path": "organizations/companies/finwave/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "flexxbotics",
+    "status": "added",
+    "record_path": "organizations/companies/flexxbotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "foray-bioscience",
+    "status": "added",
+    "record_path": "organizations/companies/foray-bioscience/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "form-energy",
+    "status": "added",
+    "record_path": "organizations/companies/form-energy/record.json",
+    "routes_published": 2
+  },
+  {
+    "source_id": "foundation-alloy",
+    "status": "added",
+    "record_path": "organizations/companies/foundation-alloy/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "g5-labs",
+    "status": "added",
+    "record_path": "organizations/companies/g5-labs/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "gaia-ai",
+    "status": "added",
+    "record_path": "organizations/companies/gaia-ai/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "gelsight",
+    "status": "added",
+    "record_path": "organizations/companies/gelsight/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "general-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/general-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "glidance",
+    "status": "added",
+    "record_path": "organizations/companies/glidance/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "greensight",
+    "status": "added",
+    "record_path": "organizations/companies/greensight/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "haply-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/haply-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "highland-instruments",
+    "status": "added",
+    "record_path": "organizations/companies/highland-instruments/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "humanoid",
+    "status": "added",
+    "record_path": "organizations/companies/humanoid/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "hyperlight",
+    "status": "added",
+    "record_path": "organizations/companies/hyperlight/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "hypervend",
+    "status": "added",
+    "record_path": "organizations/companies/hypervend/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "idx20",
+    "status": "added",
+    "record_path": "organizations/companies/idx20/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "inndura-therapeutics",
+    "status": "added",
+    "record_path": "organizations/companies/inndura-therapeutics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "innotech-precision-medicine",
+    "status": "added",
+    "record_path": "organizations/companies/innotech-precision-medicine/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "isee",
+    "status": "added",
+    "record_path": "organizations/companies/isee/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "kairox-systems",
+    "status": "added",
+    "record_path": "organizations/companies/kairox-systems/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "kano",
+    "status": "added",
+    "record_path": "organizations/companies/kano/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "kernal-biologics",
+    "status": "added",
+    "record_path": "organizations/companies/kernal-biologics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "kinetic-blocks",
+    "status": "added",
+    "record_path": "organizations/companies/kinetic-blocks/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "koi-biotherapeutics",
+    "status": "added",
+    "record_path": "organizations/companies/koi-biotherapeutics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "kraken-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/kraken-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "kytopen",
+    "status": "added",
+    "record_path": "organizations/companies/kytopen/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "labyrinthai",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "limax-biosciences",
+    "status": "added",
+    "record_path": "organizations/companies/limax-biosciences/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "logicboots",
+    "status": "added",
+    "record_path": "organizations/companies/logicboots/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "luminous",
+    "status": "added",
+    "record_path": "organizations/companies/luminous/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "macrocycle",
+    "status": "added",
+    "record_path": "organizations/companies/macrocycle/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "maglev-aero",
+    "status": "added",
+    "record_path": "organizations/companies/maglev-aero/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "magnendo",
+    "status": "added",
+    "record_path": "organizations/companies/magnendo/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "mantel",
+    "status": "added",
+    "record_path": "organizations/companies/mantel/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "matrisome-bio",
+    "status": "added",
+    "record_path": "organizations/companies/matrisome-bio/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "mente",
+    "status": "added",
+    "record_path": "organizations/companies/mente/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "modalai",
+    "status": "added",
+    "record_path": "organizations/companies/modalai/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "mvp-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/mvp-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "nabla-bio",
+    "status": "added",
+    "record_path": "organizations/companies/nabla-bio/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "nanopath",
+    "status": "added",
+    "record_path": "organizations/companies/nanopath/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "neurobionics",
+    "status": "added",
+    "record_path": "organizations/companies/neurobionics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "nexterity",
+    "status": "added",
+    "record_path": "organizations/companies/nexterity/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "onyx",
+    "status": "added",
+    "record_path": "organizations/companies/onyx/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "optigon",
+    "status": "added",
+    "record_path": "organizations/companies/optigon/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "ori",
+    "status": "added",
+    "record_path": "organizations/companies/ori/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "osmoses",
+    "status": "added",
+    "record_path": "organizations/companies/osmoses/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "palmr",
+    "status": "added",
+    "record_path": "organizations/companies/palmr/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "pascal",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "pearl-bio",
+    "status": "added",
+    "record_path": "organizations/companies/pearl-bio/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "peke-labs",
+    "status": "added",
+    "record_path": "organizations/companies/peke-labs/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "phagepro",
+    "status": "added",
+    "record_path": "organizations/companies/phagepro/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "pison-technology",
+    "status": "added",
+    "record_path": "organizations/companies/pison-technology/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "postera",
+    "status": "added",
+    "record_path": "organizations/companies/postera/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "predicta",
+    "status": "added",
+    "record_path": "organizations/companies/predicta/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "prosperous-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/prosperous-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "quantivly",
+    "status": "added",
+    "record_path": "organizations/companies/quantivly/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "quera",
+    "status": "added",
+    "record_path": "organizations/companies/quera/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "qunett",
+    "status": "added",
+    "record_path": "organizations/companies/qunett/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "ras-labs",
+    "status": "added",
+    "record_path": "organizations/companies/ras-labs/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "realtime-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/realtime-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "retail-robotics-solutions-rrs",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "revimo",
+    "status": "added",
+    "record_path": "organizations/companies/revimo/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "revolute-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/revolute-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "rhoman-aerospace",
+    "status": "added",
+    "record_path": "organizations/companies/rhoman-aerospace/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "riibotics",
+    "status": "added",
+    "record_path": "organizations/companies/riibotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "rise-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/rise-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "robigo",
+    "status": "added",
+    "record_path": "organizations/companies/robigo/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "robot-on-rails",
+    "status": "added",
+    "record_path": "organizations/companies/robot-on-rails/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "rowbot-systems",
+    "status": "added",
+    "record_path": "organizations/companies/rowbot-systems/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "rstream",
+    "status": "added",
+    "record_path": "organizations/companies/rstream/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "sanaheal",
+    "status": "added",
+    "record_path": "organizations/companies/sanaheal/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "sangtera",
+    "status": "added",
+    "record_path": "organizations/companies/sangtera/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "scalable-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/scalable-robotics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "sereact",
+    "status": "added",
+    "record_path": "organizations/companies/sereact/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "simpl-automation",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "skyline-therapeutics",
+    "status": "added",
+    "record_path": "organizations/companies/skyline-therapeutics/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "smartdrone",
+    "status": "added",
+    "record_path": "organizations/companies/smartdrone/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "sora-fuel",
+    "status": "added",
+    "record_path": "organizations/companies/sora-fuel/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "spacerake",
+    "status": "added",
+    "record_path": "organizations/companies/spacerake/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "sublime-systems",
+    "status": "added",
+    "record_path": "organizations/companies/sublime-systems/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "synthium",
+    "status": "added",
+    "record_path": "organizations/companies/synthium/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "tatum-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/tatum-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "tennibot",
+    "status": "added",
+    "record_path": "organizations/companies/tennibot/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "teradar",
+    "status": "added",
+    "record_path": "organizations/companies/teradar/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "terrestrial-bio",
+    "status": "added",
+    "record_path": "organizations/companies/terrestrial-bio/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "thinking-robots",
+    "status": "added",
+    "record_path": "organizations/companies/thinking-robots/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "tp7-ai-robotics",
+    "status": "identity_not_reconfirmed",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "transcend-mechanics",
+    "status": "policy_hold",
+    "record_path": null,
+    "routes_published": 0
+  },
+  {
+    "source_id": "tutor-intelligence",
+    "status": "added",
+    "record_path": "organizations/companies/tutor-intelligence/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "ubiros",
+    "status": "added",
+    "record_path": "organizations/companies/ubiros/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "untill",
+    "status": "added",
+    "record_path": "organizations/companies/untill/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "vectorwave",
+    "status": "added",
+    "record_path": "organizations/companies/vectorwave/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "veir",
+    "status": "added",
+    "record_path": "organizations/companies/veir/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "venova-technologies",
+    "status": "added",
+    "record_path": "organizations/companies/venova-technologies/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "via-separations",
+    "status": "added",
+    "record_path": "organizations/companies/via-separations/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "volta-labs",
+    "status": "added",
+    "record_path": "organizations/companies/volta-labs/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "whelix",
+    "status": "added",
+    "record_path": "organizations/companies/whelix/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "wibotic",
+    "status": "added",
+    "record_path": "organizations/companies/wibotic/record.json",
+    "routes_published": 1
+  },
+  {
+    "source_id": "window-therapeutics",
+    "status": "added",
+    "record_path": "organizations/companies/window-therapeutics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "woho",
+    "status": "added",
+    "record_path": "organizations/companies/woho/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "xyz-robotics",
+    "status": "added",
+    "record_path": "organizations/companies/xyz-robotics/record.json",
+    "routes_published": 0
+  },
+  {
+    "source_id": "zulusolar",
+    "status": "added",
+    "record_path": "organizations/companies/zulusolar/record.json",
+    "routes_published": 0
+  }
+]

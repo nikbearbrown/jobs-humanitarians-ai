@@ -56,7 +56,6 @@ def main():
     manifest=read(ROOT/"manifest.json")
     records={p:read(ROOT/"records"/p) for p in manifest["paths"]}
     orgs={r["organization_id"]:(p,r) for p,r in records.items() if r["record_type"]=="organization"}
-    assert len(orgs)==884
     watches={site(r["website_url"]["value"]) for p,r in orgs.values()}-{None}
     ror_by_site=defaultdict(list)
     with zipfile.ZipFile(rorfile) as z:

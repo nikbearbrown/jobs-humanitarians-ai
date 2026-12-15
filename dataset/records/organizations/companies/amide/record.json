@@ -1,0 +1,233 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "organization",
+  "organization_id": "amide",
+  "organization_type": "company",
+  "visibility": "public",
+  "display_name": {
+    "value": "Amide",
+    "evidence": [
+      {
+        "source_id": "startup-site-amide",
+        "locator": "Recognizable company name in official website text or metadata"
+      },
+      {
+        "source_id": "startup-jobs-pinned-directory",
+        "locator": "Reviewed company key: amide"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": null,
+    "evidence": [],
+    "review_status": null
+  },
+  "website_url": {
+    "value": "https://www.amidetech.com/",
+    "evidence": [
+      {
+        "source_id": "startup-site-amide",
+        "locator": "Recognizable company name in official website text or metadata"
+      },
+      {
+        "source_id": "startup-jobs-pinned-directory",
+        "locator": "Reviewed company key: amide"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "headquarters_area": {
+    "value": {
+      "city": null,
+      "region": null,
+      "country_code": null
+    },
+    "evidence": [],
+    "review_status": null
+  },
+  "office_areas": [],
+  "focus_areas": {
+    "value": [],
+    "evidence": [],
+    "review_status": null
+  },
+  "recruiting_routes": [
+    {
+      "route_type": "official_careers_page",
+      "route_url": "https://www.amidetech.com/careers/",
+      "scope": "Company recruiting navigation. Current vacancies not verified.",
+      "evidence": [
+        {
+          "source_id": "startup-route-amide-1",
+          "locator": "Direct link from company site to a reachable recruiting destination"
+        }
+      ],
+      "review_status": "source_checked",
+      "ats_provider": null,
+      "board_key": null,
+      "link_ownership": "employer",
+      "verified_on": "2026-12-15",
+      "verification_status": "verified",
+      "geography_scope": []
+    }
+  ],
+  "legal_name": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_jurisdiction": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "locations": [],
+  "industry": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "ownership": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "business_stage": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "founded_on": {
+    "value": null,
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "employee_count": {
+    "value": {
+      "value": null,
+      "as_of": null,
+      "scope": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "sponsorship_policy": {
+    "value": {
+      "statement": null,
+      "jurisdiction": null,
+      "applies_to": null,
+      "as_of": null
+    },
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "legal_employer_ids": {
+    "value": [],
+    "evidence": [],
+    "review_status": null,
+    "as_of": null,
+    "verification": {
+      "as_of": null,
+      "authority": null,
+      "method": null
+    }
+  },
+  "subtype_details": {
+    "ticker": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "exchange": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "aliases": [],
+  "external_ids": [],
+  "value_status": {
+    "display_name": "populated",
+    "description": "not_researched",
+    "website_url": "populated",
+    "headquarters_area": "not_researched",
+    "office_areas": "not_researched",
+    "focus_areas": "not_researched",
+    "recruiting_routes": "populated",
+    "legal_name": "not_researched",
+    "legal_jurisdiction": "not_researched",
+    "locations": "not_researched",
+    "industry": "not_researched",
+    "ownership": "not_researched",
+    "business_stage": "not_researched",
+    "founded_on": "not_researched",
+    "employee_count": "not_researched",
+    "sponsorship_policy": "not_researched",
+    "legal_employer_ids": "not_researched",
+    "subtype_details.ticker": "not_researched",
+    "subtype_details.exchange": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "not_researched"
+  }
+}

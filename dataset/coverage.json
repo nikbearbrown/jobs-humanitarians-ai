@@ -186,67 +186,73 @@
   },
   "company": {
     "aliases": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "business_stage": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "description": {
+      "not_researched": 145,
       "populated": 1
     },
     "display_name": {
-      "populated": 1
+      "populated": 146
     },
     "employee_count": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "external_ids": {
-      "populated": 1
+      "not_researched": 143,
+      "populated": 3
     },
     "focus_areas": {
+      "not_researched": 145,
       "populated": 1
     },
     "founded_on": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "headquarters_area": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "industry": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "legal_employer_ids": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "legal_jurisdiction": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "legal_name": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "locations": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "office_areas": {
+      "not_researched": 145,
       "populated": 1
     },
     "ownership": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "recruiting_routes": {
-      "populated": 1
+      "populated": 81,
+      "unknown": 21,
+      "not_researched": 44
     },
     "sponsorship_policy": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "subtype_details.exchange": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "subtype_details.ticker": {
-      "not_researched": 1
+      "not_researched": 146
     },
     "website_url": {
-      "populated": 1
+      "populated": 146
     }
   },
   "course": {

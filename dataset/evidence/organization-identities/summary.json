@@ -1,14 +1,14 @@
 {
-  "organizations_reviewed": 884,
-  "organizations_linked": 41,
-  "published_claims": 49,
+  "organizations_reviewed": 1029,
+  "organizations_linked": 43,
+  "published_claims": 51,
   "by_scheme": {
     "ror": {
-      "matched": 41,
-      "not_established": 843
+      "not_established": 986,
+      "matched": 43
     },
     "ipeds": {
-      "out_of_scope": 876,
+      "out_of_scope": 1021,
       "matched": 8
     }
   },
@@ -17,7 +17,7 @@
       "ror": 1
     },
     "company": {
-      "ror": 1
+      "ror": 3
     },
     "government_agency": {
       "ror": 1
