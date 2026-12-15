@@ -1,0 +1,24 @@
+{
+  "source_revision": "0471612fef3cc22b74fb884d27bff9dbd3770582",
+  "source_csv": "https://github.com/openai/GPTs-are-GPTs/blob/0471612fef3cc22b74fb884d27bff9dbd3770582/data/occ_level.csv",
+  "source_csv_sha256": "40c74f53de40aec91c0017d80690cbba915f83a8bb414bcf2f884692f1749acb",
+  "source_license_url": "https://github.com/openai/GPTs-are-GPTs/blob/0471612fef3cc22b74fb884d27bff9dbd3770582/LICENSE",
+  "source_license_sha256": "d831db55645e47ca8e491c5a0e37f1ee744d7b10bf5aa8d50146c795ac0176c0",
+  "original_license": "MIT",
+  "paper": "https://doi.org/10.1126/science.adj0998",
+  "benchmark_onet_release": "27.2",
+  "jobs_onet_release": "31.0",
+  "match_basis": "exact_full_onet_soc_code_occupation_only",
+  "jobs_occupation_count": 1016,
+  "exact_matches": 923,
+  "no_source_benchmark": 93,
+  "overlap_with_claude": 519,
+  "overlap_with_microsoft_soc_context": 893,
+  "overlap_with_both": 505,
+  "meaning": "Historical hypothetical capability estimates, not observed use, time saved, or job-loss probability.",
+  "scores_definitions": {
+    "direct_e1": "E1",
+    "direct_plus_half_tools_e2": "E1 + 0.5 * E2",
+    "direct_plus_full_tools_e2": "E1 + E2"
+  }
+}

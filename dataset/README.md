@@ -21,7 +21,7 @@ The [O*NET 31.0 occupation pass](onet-occupation-pass.md) adds task statements a
 
 ## AI exposure evidence
 
-The [AI exposure pass](ai-exposure-pass.md) links observed Claude task use and independent Microsoft SOC-group applicability. The measures stay separate.
+The [AI exposure pass](ai-exposure-pass.md) links observed Claude task use, Microsoft SOC-group applicability, and the historical GPTs are GPTs capability benchmark. The measures stay separate.
 
 ## Work lexicon crosswalk
 
