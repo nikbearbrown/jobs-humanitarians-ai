@@ -202,8 +202,8 @@
       "not_researched": 146
     },
     "external_ids": {
-      "not_researched": 143,
-      "populated": 3
+      "not_researched": 121,
+      "populated": 25
     },
     "focus_areas": {
       "not_researched": 145,
@@ -225,7 +225,8 @@
       "not_researched": 146
     },
     "legal_name": {
-      "not_researched": 146
+      "not_researched": 122,
+      "populated": 24
     },
     "locations": {
       "not_researched": 146

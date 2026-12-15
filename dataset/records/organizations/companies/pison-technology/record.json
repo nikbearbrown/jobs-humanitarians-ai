@@ -54,14 +54,27 @@
   },
   "recruiting_routes": [],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Pison Technology, Inc.",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2025q1-d",
+        "locator": "ISSUERS.tsv, accession 0001772585-25-000001; IS_PRIMARYISSUER_FLAG YES, ENTITYNAME and CIK"
+      },
+      {
+        "source_id": "sec-edgar-issuer-0001772585",
+        "locator": "Current issuer name and CIK in EDGAR submissions metadata"
+      },
+      {
+        "source_id": "sec-company-identity-pison-technology",
+        "locator": "Matching full legal name on the company's own website"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-15",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-15",
+      "authority": "SEC EDGAR and official company website",
+      "method": "Primary issuer row joined on full accession; current legal name and issuer CIK corroborated."
     }
   },
   "legal_jurisdiction": {
@@ -187,7 +200,28 @@
     }
   },
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "sec_cik",
+      "identifier": "0001772585",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "sec-form-d-2025q1-d",
+          "locator": "ISSUERS.tsv, accession 0001772585-25-000001; IS_PRIMARYISSUER_FLAG YES, ENTITYNAME and CIK"
+        },
+        {
+          "source_id": "sec-edgar-issuer-0001772585",
+          "locator": "Current issuer name and CIK in EDGAR submissions metadata"
+        },
+        {
+          "source_id": "sec-company-identity-pison-technology",
+          "locator": "Matching full legal name on the company's own website"
+        }
+      ],
+      "review_status": "source_checked"
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "not_researched",
@@ -196,7 +230,7 @@
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "not_researched",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",
@@ -209,6 +243,6 @@
     "subtype_details.ticker": "not_researched",
     "subtype_details.exchange": "not_researched",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

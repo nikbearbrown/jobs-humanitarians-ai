@@ -91,14 +91,27 @@
     }
   ],
   "legal_name": {
-    "value": null,
-    "evidence": [],
-    "review_status": null,
-    "as_of": null,
+    "value": "Form Energy, Inc.",
+    "evidence": [
+      {
+        "source_id": "sec-form-d-2022q4-d",
+        "locator": "ISSUERS.tsv, accession 0001567619-22-018111; IS_PRIMARYISSUER_FLAG YES, ENTITYNAME and CIK"
+      },
+      {
+        "source_id": "sec-edgar-issuer-0001717130",
+        "locator": "Current issuer name and CIK in EDGAR submissions metadata"
+      },
+      {
+        "source_id": "sec-company-identity-form-energy",
+        "locator": "Matching full legal name on the company's own website"
+      }
+    ],
+    "review_status": "source_checked",
+    "as_of": "2026-12-15",
     "verification": {
-      "as_of": null,
-      "authority": null,
-      "method": null
+      "as_of": "2026-12-15",
+      "authority": "SEC EDGAR and official company website",
+      "method": "Primary issuer row joined on full accession; current legal name and issuer CIK corroborated."
     }
   },
   "legal_jurisdiction": {
@@ -236,6 +249,26 @@
         }
       ],
       "review_status": "source_checked"
+    },
+    {
+      "scheme": "sec_cik",
+      "identifier": "0001717130",
+      "jurisdiction": "US",
+      "evidence": [
+        {
+          "source_id": "sec-form-d-2022q4-d",
+          "locator": "ISSUERS.tsv, accession 0001567619-22-018111; IS_PRIMARYISSUER_FLAG YES, ENTITYNAME and CIK"
+        },
+        {
+          "source_id": "sec-edgar-issuer-0001717130",
+          "locator": "Current issuer name and CIK in EDGAR submissions metadata"
+        },
+        {
+          "source_id": "sec-company-identity-form-energy",
+          "locator": "Matching full legal name on the company's own website"
+        }
+      ],
+      "review_status": "source_checked"
     }
   ],
   "value_status": {
@@ -246,7 +279,7 @@
     "office_areas": "not_researched",
     "focus_areas": "not_researched",
     "recruiting_routes": "populated",
-    "legal_name": "not_researched",
+    "legal_name": "populated",
     "legal_jurisdiction": "not_researched",
     "locations": "not_researched",
     "industry": "not_researched",

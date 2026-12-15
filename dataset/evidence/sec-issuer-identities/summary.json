@@ -1,0 +1,19 @@
+{
+  "checked_on": "2026-12-15",
+  "starting_companies": 146,
+  "local_form_d_filing_rows": 568707,
+  "local_quarter_range": [
+    "2014Q1",
+    "2025Q3"
+  ],
+  "companies_with_candidate_filing": 44,
+  "candidate_filings": 126,
+  "official_primary_issuer_rows": 126,
+  "published_matches": 24,
+  "withheld_after_issuer_join": 20,
+  "match_status": {
+    "verified": 24,
+    "exact_legal_name_not_reconfirmed_on_company_site": 20
+  },
+  "verified_ciks_different_from_accession_prefix": 5
+}

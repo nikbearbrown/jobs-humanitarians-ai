@@ -1,0 +1,31 @@
+{
+  "policy_version": "0.1.0",
+  "effective_date": "2026-12-15",
+  "startup_status": {
+    "values": ["qualifies", "does_not_qualify", "unknown"],
+    "maximum_founding_age_years": 5,
+    "requires_independent": true,
+    "requires_privately_held": true,
+    "requires_operating_company": true,
+    "requires_funding": false,
+    "boundary": "On or after the fifth calendar anniversary before the assessment date; if only the founding year is known and it straddles the cutoff, mark unknown.",
+    "unverified_required_fact": "unknown"
+  },
+  "funding_screen": {
+    "purpose": "Prioritize leads for human review, not determine whether a company is hiring.",
+    "funded_flag_values": [true, false, null],
+    "true_means": "At least 500000 USD was reported sold in a verified in-scope offering, or independently confirmed in a comparably recent closed round.",
+    "false_means": "Only this reviewed observation fell below 500000 USD; it does not establish total funding or lack of funds.",
+    "null_means": "No comparable funding observation established.",
+    "strong_signal_min_usd": 500000,
+    "watch_band_min_usd": 250000,
+    "maximum_age_months": 36,
+    "maximum_amount_usd": null,
+    "no_filing_means": "unknown",
+    "funding_date": "First sale date for Form D; closed-round date for verified non-Form-D evidence.",
+    "form_d_amount_field": "Total Amount Sold, not Total Offering Amount",
+    "amendments": "Use the latest linked amendment per offering as of the observation date. Do not sum filings or unrelated offerings.",
+    "employer_evidence_required_separately": true
+  },
+  "source": "https://www.sec.gov/resources-small-businesses/exempt-offerings/filing-form-d-notice"
+}

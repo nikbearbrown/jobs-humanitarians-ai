@@ -643,6 +643,440 @@
     "checked_on": "2026-12-15",
     "reuse": "ROR release CC0 1.0. Identity and website comparison only; GeoNames location fields are not republished."
   },
+  "sec-company-identity-activ-surgical": {
+    "title": "Activ Surgical official company identity",
+    "url": "https://www.activsurgical.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-acumino": {
+    "title": "ACUMINO official company identity",
+    "url": "https://acumino.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-axoft": {
+    "title": "Axoft official company identity",
+    "url": "https://axoft.us/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-cambridge-terahertz": {
+    "title": "Cambridge Terahertz official company identity",
+    "url": "https://www.thzcorp.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-code-metal": {
+    "title": "Code Metal official company identity",
+    "url": "https://www.codemetal.ai/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-commonwealth-fusion-systems": {
+    "title": "Commonwealth Fusion Systems official company identity",
+    "url": "https://www.cfs.energy/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-droplet-biosciences": {
+    "title": "Droplet Biosciences official company identity",
+    "url": "https://dropletbiosci.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-dusty-robotics": {
+    "title": "Dusty Robotics official company identity",
+    "url": "https://www.dustyrobotics.com/terms-of-use",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-electrified-thermal-solutions": {
+    "title": "Electrified Thermal Solutions official company identity",
+    "url": "https://electrifiedthermal.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-foray-bioscience": {
+    "title": "Foray Bioscience official company identity",
+    "url": "https://foraybio.com/pando-terms",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-form-energy": {
+    "title": "Form Energy official company identity",
+    "url": "https://formenergy.com/terms-of-use/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-glidance": {
+    "title": "Glidance official company identity",
+    "url": "https://www.glidance.io/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kernal-biologics": {
+    "title": "Kernal Biologics official company identity",
+    "url": "https://www.kernalbio.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kraken-robotics": {
+    "title": "Kraken Robotics official company identity",
+    "url": "https://www.krakenrobotics.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-kytopen": {
+    "title": "Kytopen official company identity",
+    "url": "https://www.kytopen.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-magnendo": {
+    "title": "Magnendo official company identity",
+    "url": "https://www.magnendo.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-nanopath": {
+    "title": "Nanopath official company identity",
+    "url": "https://nanopath.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-ori": {
+    "title": "Ori official company identity",
+    "url": "https://www.oriliving.com/technical-pages/legal",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-pison-technology": {
+    "title": "Pison Technology official company identity",
+    "url": "https://pison.com/terms-of-use/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-realtime-robotics": {
+    "title": "Realtime Robotics official company identity",
+    "url": "https://rtr.ai/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-tutor-intelligence": {
+    "title": "Tutor Intelligence official company identity",
+    "url": "https://tutorintelligence.com/privacy",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-veir": {
+    "title": "VEIR official company identity",
+    "url": "https://veir.com/suppliertermsandconditions",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-volta-labs": {
+    "title": "Volta Labs official company identity",
+    "url": "https://www.voltalabs.com/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-company-identity-wibotic": {
+    "title": "WiBotic official company identity",
+    "url": "https://www.wibotic.com/privacy-policy/",
+    "source_type": "official_organization_page",
+    "checked_on": "2026-12-15",
+    "reuse": "Company-stated legal name only; no source prose reused."
+  },
+  "sec-edgar-issuer-0001499289": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001499289",
+    "url": "https://data.sec.gov/submissions/CIK0001499289.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001644020": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001644020",
+    "url": "https://data.sec.gov/submissions/CIK0001644020.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001654719": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001654719",
+    "url": "https://data.sec.gov/submissions/CIK0001654719.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001684728": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001684728",
+    "url": "https://data.sec.gov/submissions/CIK0001684728.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001710426": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001710426",
+    "url": "https://data.sec.gov/submissions/CIK0001710426.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001717130": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001717130",
+    "url": "https://data.sec.gov/submissions/CIK0001717130.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001744079": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001744079",
+    "url": "https://data.sec.gov/submissions/CIK0001744079.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001771953": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001771953",
+    "url": "https://data.sec.gov/submissions/CIK0001771953.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001772585": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001772585",
+    "url": "https://data.sec.gov/submissions/CIK0001772585.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001777277": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001777277",
+    "url": "https://data.sec.gov/submissions/CIK0001777277.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001796214": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001796214",
+    "url": "https://data.sec.gov/submissions/CIK0001796214.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001800077": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001800077",
+    "url": "https://data.sec.gov/submissions/CIK0001800077.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001847243": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001847243",
+    "url": "https://data.sec.gov/submissions/CIK0001847243.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001893758": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001893758",
+    "url": "https://data.sec.gov/submissions/CIK0001893758.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001914755": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001914755",
+    "url": "https://data.sec.gov/submissions/CIK0001914755.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001936497": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001936497",
+    "url": "https://data.sec.gov/submissions/CIK0001936497.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001940981": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001940981",
+    "url": "https://data.sec.gov/submissions/CIK0001940981.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001963324": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001963324",
+    "url": "https://data.sec.gov/submissions/CIK0001963324.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0001973958": {
+    "title": "SEC EDGAR submissions, issuer CIK 0001973958",
+    "url": "https://data.sec.gov/submissions/CIK0001973958.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002001452": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002001452",
+    "url": "https://data.sec.gov/submissions/CIK0002001452.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002014349": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002014349",
+    "url": "https://data.sec.gov/submissions/CIK0002014349.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002014351": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002014351",
+    "url": "https://data.sec.gov/submissions/CIK0002014351.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002026763": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002026763",
+    "url": "https://data.sec.gov/submissions/CIK0002026763.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-edgar-issuer-0002069942": {
+    "title": "SEC EDGAR submissions, issuer CIK 0002069942",
+    "url": "https://data.sec.gov/submissions/CIK0002069942.json",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Issuer name and CIK only."
+  },
+  "sec-form-d-2018q1-d": {
+    "title": "SEC 2018Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2018q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2019q3-d": {
+    "title": "SEC 2019Q3_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2019q3_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2021q4-d": {
+    "title": "SEC 2021Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2021q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q1-d": {
+    "title": "SEC 2022Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q2-d": {
+    "title": "SEC 2022Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2022q4-d": {
+    "title": "SEC 2022Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2022q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2023q2-d": {
+    "title": "SEC 2023Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2023q4-d": {
+    "title": "SEC 2023Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2023q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q1-d": {
+    "title": "SEC 2024Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q2-d": {
+    "title": "SEC 2024Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2024q4-d": {
+    "title": "SEC 2024Q4_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2024q4_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q1-d": {
+    "title": "SEC 2025Q1_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q1_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q2-d": {
+    "title": "SEC 2025Q2_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q2_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
+  "sec-form-d-2025q3-d": {
+    "title": "SEC 2025Q3_d Form D data set",
+    "url": "https://www.sec.gov/files/structureddata/data/form-d-data-sets/2025q3_d.zip",
+    "source_type": "government_dataset",
+    "checked_on": "2026-12-15",
+    "reuse": "Named primary-issuer legal name and CIK only. No contacts or funding data."
+  },
   "startup-jobs-pinned-directory": {
     "title": "Startup Jobs reviewed company directory",
     "url": "https://github.com/nikbearbrown/startup-jobs/blob/10277b848a951c7cf48cac1508a5b7435bfffdab/data/companies.json",
