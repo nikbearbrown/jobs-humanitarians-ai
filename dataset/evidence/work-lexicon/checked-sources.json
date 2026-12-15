@@ -1,0 +1,340 @@
+[
+  [
+    "python",
+    "technology",
+    "programming_language",
+    "Python documentation: General FAQ",
+    "https://docs.python.org/3/faq/general.html",
+    "What is Python?",
+    "A general-purpose programming language used to write software across a range of application domains.",
+    [
+      "Writing general-purpose software"
+    ]
+  ],
+  [
+    "project-management",
+    "skill",
+    null,
+    "PMI: What is Project Management?",
+    "https://www.pmi.org/about/what-is-project-management",
+    "Definition and key aspects of project management",
+    "Planning and coordinating project work so that a team can deliver an agreed outcome within constraints.",
+    "Set scope and milestones, coordinate work and monitor progress."
+  ],
+  [
+    "data-visualization",
+    "skill",
+    null,
+    "Tableau: What Is Data Visualization?",
+    "https://www.tableau.com/learn/articles/data-visualization",
+    "Definition and examples",
+    "Choosing visual forms for data so that people can see comparisons, patterns, or changes.",
+    "Choose and label charts to make an important pattern easier to read."
+  ],
+  [
+    "database-design",
+    "skill",
+    null,
+    "Microsoft Support: Database design basics",
+    "https://support.microsoft.com/en-us/access/database-design-basics",
+    "Process, relationships and normalization",
+    "Designing tables, keys and relationships to represent information and limit unnecessary duplication.",
+    "Translate information needs into tables and test whether their relationships support intended queries."
+  ],
+  [
+    "digital-accessibility",
+    "skill",
+    null,
+    "U.S. GSA: ICT accessibility FAQ",
+    "https://www.section508.gov/manage/accessibility-faq/",
+    "What is ICT Accessibility?",
+    "Designing and evaluating digital information and technology so that people with disabilities can perceive, understand, and use it.",
+    "Identify and reduce barriers in digital content and interfaces."
+  ],
+  [
+    "version-control",
+    "skill",
+    null,
+    "Pro Git: About Version Control",
+    "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "About Version Control",
+    "Recording and managing changes to files over time so earlier versions can be recovered or compared.",
+    "Record changes, compare revisions, and recover an earlier state."
+  ],
+  [
+    "design-of-experiments",
+    "skill",
+    null,
+    "NIST/SEMATECH: Process Improvement",
+    "https://www.itl.nist.gov/div898/handbook/pri/pri.htm",
+    "Design of experiments",
+    "Planning structured experiments to determine how changing inputs affects measurable outcomes.",
+    "Decide which factors and levels to vary before data collection."
+  ],
+  [
+    "statistics",
+    "knowledge",
+    null,
+    "NIST/SEMATECH: e-Handbook of Statistical Methods",
+    "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+    "Exploratory data analysis",
+    "Knowledge of methods for summarizing data, assessing variability, and evaluating evidence from observations.",
+    "Exploratory summaries, distributions, and variability"
+  ],
+  [
+    "software-engineering",
+    "knowledge",
+    null,
+    "IEEE Computer Society: SWEBOK V4.0 topics",
+    "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+    "SWEBOK V4.0 knowledge areas",
+    "Knowledge of how software is specified, built, tested, maintained, and managed across its life cycle.",
+    "Requirements, design, construction, testing, and maintenance"
+  ],
+  [
+    "docker",
+    "technology",
+    "platform",
+    "Docker Docs: Docker Engine",
+    "https://docs.docker.com/engine/",
+    "Docker Engine overview",
+    "Container software that builds, manages, and runs applications in isolated environments.",
+    [
+      "Building container images",
+      "Running containerized applications"
+    ]
+  ],
+  [
+    "postgresql",
+    "technology",
+    "tool",
+    "PostgreSQL: About",
+    "https://www.postgresql.org/about/",
+    "Project overview and feature list",
+    "An open-source relational database system that supports SQL, transactions, and extensible database features.",
+    [
+      "Managing relational data",
+      "Running SQL queries"
+    ]
+  ],
+  [
+    "sql",
+    "technology",
+    "programming_language",
+    "PostgreSQL documentation: The SQL Language",
+    "https://www.postgresql.org/docs/current/tutorial-sql.html",
+    "SQL tutorial topics",
+    "A language for defining and querying relational data and for inserting, changing, or deleting records.",
+    [
+      "Querying relational data",
+      "Defining tables and modifying records"
+    ]
+  ],
+  [
+    "numpy",
+    "technology",
+    "library",
+    "NumPy manual: What is NumPy?",
+    "https://numpy.org/doc/stable/user/whatisnumpy.html",
+    "NumPy overview",
+    "A Python library providing multidimensional arrays and operations for numerical computing.",
+    [
+      "Computing with multidimensional arrays",
+      "Vectorizing numeric operations"
+    ]
+  ],
+  [
+    "pandas",
+    "technology",
+    "library",
+    "pandas documentation: Package overview",
+    "https://pandas.pydata.org/docs/getting_started/overview.html",
+    "Package overview",
+    "A Python library for working with labeled data, including tables and time series.",
+    [
+      "Transforming tabular data",
+      "Working with time series"
+    ]
+  ],
+  [
+    "react",
+    "technology",
+    "library",
+    "React: official project documentation",
+    "https://react.dev/",
+    "Build user interfaces out of individual pieces called components",
+    "A JavaScript library for building user interfaces from components.",
+    [
+      "Building component-based user interfaces"
+    ]
+  ],
+  [
+    "typescript",
+    "technology",
+    "programming_language",
+    "TypeScript: official project documentation",
+    "https://www.typescriptlang.org/",
+    "TypeScript language overview",
+    "A language that adds a type system to JavaScript and is converted to JavaScript for execution.",
+    [
+      "Checking types in JavaScript applications"
+    ]
+  ],
+  [
+    "javascript",
+    "technology",
+    "programming_language",
+    "MDN: JavaScript",
+    "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "Language overview",
+    "A programming language used in web browsers and other runtimes to implement application behavior.",
+    [
+      "Implementing browser interactions",
+      "Writing runtime application logic"
+    ]
+  ],
+  [
+    "r",
+    "technology",
+    "programming_language",
+    "R Project: What is R?",
+    "https://www.r-project.org/about.html",
+    "Language and environment",
+    "A programming language and environment for statistical computing and graphics.",
+    [
+      "Statistical modeling",
+      "Statistical graphics"
+    ]
+  ],
+  [
+    "scikit-learn",
+    "technology",
+    "library",
+    "scikit-learn: official documentation",
+    "https://scikit-learn.org/stable/",
+    "Project overview and feature categories",
+    "A Python library for fitting and evaluating machine-learning models and preprocessing data.",
+    [
+      "Training classification and regression models",
+      "Evaluating models and preprocessing data"
+    ]
+  ],
+  [
+    "vue-js",
+    "technology",
+    "framework",
+    "Vue: Introduction",
+    "https://vuejs.org/guide/introduction.html",
+    "What is Vue?",
+    "A JavaScript framework for creating user interfaces using components and reactive state.",
+    [
+      "Building reactive web interfaces"
+    ]
+  ],
+  [
+    "apache-airflow",
+    "technology",
+    "platform",
+    "Apache Airflow: What is Airflow?",
+    "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+    "What is Airflow?",
+    "A platform for defining, scheduling, and monitoring batch workflows.",
+    [
+      "Scheduling data workflows",
+      "Monitoring workflow runs"
+    ]
+  ],
+  [
+    "flask",
+    "technology",
+    "framework",
+    "Pallets: Flask documentation",
+    "https://flask.palletsprojects.com/en/stable/",
+    "Flask introduction",
+    "A lightweight Python framework for building web applications.",
+    [
+      "Building web applications in Python"
+    ]
+  ],
+  [
+    "ruby",
+    "technology",
+    "programming_language",
+    "Ruby: About",
+    "https://www.ruby-lang.org/en/about/",
+    "About Ruby",
+    "A dynamic programming language with an object-oriented design.",
+    [
+      "Writing object-oriented software"
+    ]
+  ],
+  [
+    "swift-language",
+    "technology",
+    "programming_language",
+    "Swift: About",
+    "https://www.swift.org/about/",
+    "About Swift",
+    "A compiled, general-purpose programming language with a focus on safety and performance.",
+    [
+      "Developing software with a compiled language"
+    ]
+  ],
+  [
+    "julia",
+    "technology",
+    "programming_language",
+    "Julia: official project homepage",
+    "https://julialang.org/",
+    "Language overview",
+    "A general-purpose programming language designed for technical and scientific computing.",
+    [
+      "Scientific and numerical computing"
+    ]
+  ],
+  [
+    "selenium",
+    "technology",
+    "framework",
+    "Selenium: Overview",
+    "https://www.selenium.dev/documentation/overview/",
+    "Selenium overview",
+    "A suite of tools for automating browsers, commonly used to test web applications.",
+    [
+      "Automating browser tests"
+    ]
+  ],
+  [
+    "prometheus",
+    "technology",
+    "tool",
+    "Prometheus: Overview",
+    "https://prometheus.io/docs/introduction/overview/",
+    "What is Prometheus?",
+    "A monitoring and alerting system that collects metrics as time series.",
+    [
+      "Collecting service metrics",
+      "Defining alerts from telemetry"
+    ]
+  ],
+  [
+    "certified-associate-in-project-management",
+    "certification",
+    "Project Management Institute",
+    "PMI: Certified Associate in Project Management",
+    "https://www.pmi.org/certifications/certified-associate-capm",
+    "Credential title and overview",
+    "A PMI certification covering foundational knowledge and approaches used in project management.",
+    null
+  ],
+  [
+    "microsoft-certified-azure-solutions-architect-expert",
+    "certification",
+    "Microsoft",
+    "Microsoft Learn: Azure Solutions Architect Expert",
+    "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+    "Credential title and overview",
+    "A Microsoft certification focused on designing cloud and hybrid solutions using Azure.",
+    null
+  ]
+]

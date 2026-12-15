@@ -1,0 +1,143 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "certification",
+  "entity_id": "microsoft-certified-azure-solutions-architect-expert",
+  "visibility": "public",
+  "display_name": {
+    "value": "Microsoft Certified: Azure Solutions Architect Expert",
+    "evidence": [
+      {
+        "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+        "locator": "Credential title and overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A Microsoft certification focused on designing cloud and hybrid solutions using Azure.",
+    "evidence": [
+      {
+        "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+        "locator": "Credential title and overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "issuer_name": {
+      "value": "Microsoft",
+      "evidence": [
+        {
+          "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+          "locator": "Credential title and overview"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "exam_code": {
+      "value": null,
+      "evidence": [],
+      "review_status": null
+    },
+    "issuer_organization_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "renewal": {
+      "value": {
+        "value": null,
+        "unit": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "eligibility": [],
+    "cost": {
+      "value": {
+        "amount": null,
+        "currency": null,
+        "basis": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "scope": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "official_url": {
+      "value": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+      "evidence": [
+        {
+          "source_id": "lex-verified-microsoft-certified-azure-solutions-architect-expert",
+          "locator": "Credential title and overview"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "kwufaumq0z",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/microsoft-certified-azure-solutions-architect-expert.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.issuer_name": "populated",
+    "facts.exam_code": "not_researched",
+    "facts.issuer_organization_id": "not_researched",
+    "facts.renewal": "not_researched",
+    "facts.eligibility": "not_researched",
+    "facts.cost": "not_researched",
+    "facts.scope": "not_researched",
+    "facts.official_url": "populated",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "populated"
+  }
+}

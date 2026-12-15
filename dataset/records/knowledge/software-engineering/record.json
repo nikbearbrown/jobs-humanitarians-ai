@@ -1,0 +1,138 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "knowledge",
+  "entity_id": "software-engineering",
+  "visibility": "public",
+  "display_name": {
+    "value": "Software engineering",
+    "evidence": [
+      {
+        "source_id": "lex-verified-software-engineering",
+        "locator": "SWEBOK V4.0 knowledge areas"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Knowledge of how software is specified, built, tested, maintained, and managed across its life cycle.",
+    "evidence": [
+      {
+        "source_id": "lex-verified-software-engineering",
+        "locator": "SWEBOK V4.0 knowledge areas"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": null,
+        "code": null,
+        "category": null
+      },
+      "evidence": [],
+      "review_status": null
+    },
+    "scope": {
+      "value": "Requirements, design, construction, testing, and maintenance",
+      "evidence": [
+        {
+          "source_id": "lex-verified-software-engineering",
+          "locator": "SWEBOK V4.0 knowledge areas"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "concepts": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "knowing_vs_doing": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "learning_routes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "evidence_examples": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "qmravcc671",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/software-engineering.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.descriptor": "not_researched",
+    "facts.scope": "populated",
+    "facts.concepts": "not_researched",
+    "facts.knowing_vs_doing": "not_researched",
+    "facts.prerequisites": "not_researched",
+    "facts.learning_routes": "not_researched",
+    "facts.evidence_examples": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "populated"
+  }
+}

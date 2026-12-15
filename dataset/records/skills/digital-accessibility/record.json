@@ -1,0 +1,147 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "skill",
+  "entity_id": "digital-accessibility",
+  "visibility": "public",
+  "display_name": {
+    "value": "Digital accessibility",
+    "evidence": [
+      {
+        "source_id": "lex-verified-digital-accessibility",
+        "locator": "What is ICT Accessibility?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "Designing and evaluating digital information and technology so that people with disabilities can perceive, understand, and use it.",
+    "evidence": [
+      {
+        "source_id": "lex-verified-digital-accessibility",
+        "locator": "What is ICT Accessibility?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "descriptor": {
+      "value": {
+        "vocabulary": null,
+        "code": null,
+        "category": null
+      },
+      "evidence": [],
+      "review_status": null
+    },
+    "how_used": {
+      "value": "Identify and reduce barriers in digital content and interfaces.",
+      "evidence": [
+        {
+          "source_id": "lex-verified-digital-accessibility",
+          "locator": "What is ICT Accessibility?"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "techniques": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "prerequisites": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "learning_routes": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "evidence_examples": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "agentic_assistance": {
+      "value": {
+        "task_scope": null,
+        "agent_can_assist": null,
+        "assumptions": [],
+        "conditions": [],
+        "human_review": null,
+        "confidence": null,
+        "validation_method": null,
+        "as_of": null
+      },
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "mgli64p2b6",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/digital-accessibility.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.descriptor": "not_researched",
+    "facts.how_used": "populated",
+    "facts.techniques": "not_researched",
+    "facts.prerequisites": "not_researched",
+    "facts.learning_routes": "not_researched",
+    "facts.evidence_examples": "not_researched",
+    "facts.agentic_assistance": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "populated"
+  }
+}

@@ -57,9 +57,16 @@
       }
     },
     "common_use_cases": {
-      "value": [],
-      "evidence": [],
-      "review_status": null,
+      "value": [
+        "Writing general-purpose software"
+      ],
+      "evidence": [
+        {
+          "source_id": "lex-verified-python",
+          "locator": "What is Python?"
+        }
+      ],
+      "review_status": "source_checked",
       "as_of": null,
       "verification": {
         "as_of": null,
@@ -81,17 +88,30 @@
   },
   "relations": [],
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "pk7cebmtg6",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/python.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
     "facts.technology_kind": "populated",
     "facts.vendor_id": "not_researched",
     "facts.lifecycle_status": "not_researched",
-    "facts.common_use_cases": "not_researched",
+    "facts.common_use_cases": "populated",
     "facts.related_skills": "not_researched",
     "relations": "unknown",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

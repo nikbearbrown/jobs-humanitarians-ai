@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "technology",
+  "entity_id": "numpy",
+  "visibility": "public",
+  "display_name": {
+    "value": "NumPy",
+    "evidence": [
+      {
+        "source_id": "lex-verified-numpy",
+        "locator": "NumPy overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A Python library providing multidimensional arrays and operations for numerical computing.",
+    "evidence": [
+      {
+        "source_id": "lex-verified-numpy",
+        "locator": "NumPy overview"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "technology_kind": {
+      "value": "library",
+      "evidence": [
+        {
+          "source_id": "lex-verified-numpy",
+          "locator": "NumPy overview"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "vendor_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "lifecycle_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "common_use_cases": {
+      "value": [
+        "Computing with multidimensional arrays",
+        "Vectorizing numeric operations"
+      ],
+      "evidence": [
+        {
+          "source_id": "lex-verified-numpy",
+          "locator": "NumPy overview"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "related_skills": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "n5ox69ek44",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/numpy.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.technology_kind": "populated",
+    "facts.vendor_id": "not_researched",
+    "facts.lifecycle_status": "not_researched",
+    "facts.common_use_cases": "populated",
+    "facts.related_skills": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "populated"
+  }
+}

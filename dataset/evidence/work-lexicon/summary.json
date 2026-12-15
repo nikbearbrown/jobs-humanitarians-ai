@@ -1,0 +1,39 @@
+{
+  "lexicon_commit": "5a2b44df6f3af543a7c924d27aefd58047a5009f",
+  "canonical_input_count": 3754,
+  "input_by_kind": {
+    "ability": 67,
+    "credential": 859,
+    "framework": 85,
+    "human-language": 158,
+    "knowledge": 550,
+    "library": 129,
+    "markup-language": 10,
+    "method": 219,
+    "modeling-language": 7,
+    "platform": 219,
+    "programming-language": 112,
+    "skill": 723,
+    "standard": 115,
+    "style-language": 3,
+    "tool": 498
+  },
+  "matched_records": 149,
+  "matched_by_type": {
+    "ability": 52,
+    "certification": 2,
+    "knowledge": 35,
+    "skill": 41,
+    "technology": 19
+  },
+  "match_basis": {
+    "exact_onet_element_id_name_and_family": 120,
+    "primary_source_applied_method": 2,
+    "primary_source_confirmed_identity": 27
+  },
+  "unresolved": {
+    "no_verified_crosswalk_yet": 3605
+  },
+  "independently_sourced_profiles_in_batch": 29,
+  "dataset_record_count": 2060
+}

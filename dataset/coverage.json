@@ -10,7 +10,7 @@
       "populated": 52
     },
     "external_ids": {
-      "not_researched": 52
+      "populated": 52
     },
     "facts.descriptor": {
       "populated": 52
@@ -140,43 +140,47 @@
   },
   "certification": {
     "aliases": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "description": {
-      "populated": 1
+      "populated": 3
     },
     "display_name": {
-      "populated": 1
+      "populated": 3
     },
     "external_ids": {
-      "not_researched": 1
+      "not_researched": 1,
+      "populated": 2
     },
     "facts.cost": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "facts.eligibility": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "facts.exam_code": {
-      "populated": 1
+      "populated": 1,
+      "not_researched": 2
     },
     "facts.issuer_name": {
-      "populated": 1
+      "populated": 3
     },
     "facts.issuer_organization_id": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "facts.official_url": {
-      "not_researched": 1
+      "not_researched": 1,
+      "populated": 2
     },
     "facts.renewal": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "facts.scope": {
-      "not_researched": 1
+      "not_researched": 3
     },
     "relations": {
-      "unknown": 1
+      "unknown": 1,
+      "not_researched": 2
     }
   },
   "company": {
@@ -561,40 +565,43 @@
   },
   "knowledge": {
     "aliases": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "description": {
-      "populated": 33
+      "populated": 35
     },
     "display_name": {
-      "populated": 33
+      "populated": 35
     },
     "external_ids": {
-      "not_researched": 33
+      "populated": 35
     },
     "facts.concepts": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "facts.descriptor": {
-      "populated": 33
+      "populated": 33,
+      "not_researched": 2
     },
     "facts.evidence_examples": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "facts.knowing_vs_doing": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "facts.learning_routes": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "facts.prerequisites": {
-      "not_researched": 33
+      "not_researched": 35
     },
     "facts.scope": {
-      "not_researched": 33
+      "not_researched": 33,
+      "populated": 2
     },
     "relations": {
-      "unknown": 33
+      "unknown": 33,
+      "not_researched": 2
     }
   },
   "lab": {
@@ -956,71 +963,75 @@
   },
   "skill": {
     "aliases": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "description": {
-      "populated": 35
+      "populated": 41
     },
     "display_name": {
-      "populated": 35
+      "populated": 41
     },
     "external_ids": {
-      "not_researched": 35
+      "populated": 41
     },
     "facts.agentic_assistance": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "facts.descriptor": {
-      "populated": 35
+      "populated": 35,
+      "not_researched": 6
     },
     "facts.evidence_examples": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "facts.how_used": {
-      "not_researched": 35
+      "not_researched": 35,
+      "populated": 6
     },
     "facts.learning_routes": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "facts.prerequisites": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "facts.techniques": {
-      "not_researched": 35
+      "not_researched": 41
     },
     "relations": {
-      "unknown": 35
+      "unknown": 35,
+      "not_researched": 6
     }
   },
   "technology": {
     "aliases": {
-      "not_researched": 1
+      "not_researched": 19
     },
     "description": {
-      "populated": 1
+      "populated": 19
     },
     "display_name": {
-      "populated": 1
+      "populated": 19
     },
     "external_ids": {
-      "not_researched": 1
+      "populated": 19
     },
     "facts.common_use_cases": {
-      "not_researched": 1
+      "populated": 19
     },
     "facts.lifecycle_status": {
-      "not_researched": 1
+      "not_researched": 19
     },
     "facts.related_skills": {
-      "not_researched": 1
+      "not_researched": 19
     },
     "facts.technology_kind": {
-      "populated": 1
+      "populated": 19
     },
     "facts.vendor_id": {
-      "not_researched": 1
+      "not_researched": 19
     },
     "relations": {
+      "not_researched": 18,
       "unknown": 1
     }
   },

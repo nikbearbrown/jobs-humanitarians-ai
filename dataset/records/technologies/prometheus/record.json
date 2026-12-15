@@ -1,0 +1,118 @@
+{
+  "schema_version": "0.2.0-public",
+  "record_type": "technology",
+  "entity_id": "prometheus",
+  "visibility": "public",
+  "display_name": {
+    "value": "Prometheus",
+    "evidence": [
+      {
+        "source_id": "lex-verified-prometheus",
+        "locator": "What is Prometheus?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "description": {
+    "value": "A monitoring and alerting system that collects metrics as time series.",
+    "evidence": [
+      {
+        "source_id": "lex-verified-prometheus",
+        "locator": "What is Prometheus?"
+      }
+    ],
+    "review_status": "source_checked"
+  },
+  "facts": {
+    "technology_kind": {
+      "value": "tool",
+      "evidence": [
+        {
+          "source_id": "lex-verified-prometheus",
+          "locator": "What is Prometheus?"
+        }
+      ],
+      "review_status": "source_checked"
+    },
+    "vendor_id": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "lifecycle_status": {
+      "value": null,
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "common_use_cases": {
+      "value": [
+        "Collecting service metrics",
+        "Defining alerts from telemetry"
+      ],
+      "evidence": [
+        {
+          "source_id": "lex-verified-prometheus",
+          "locator": "What is Prometheus?"
+        }
+      ],
+      "review_status": "source_checked",
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    },
+    "related_skills": {
+      "value": [],
+      "evidence": [],
+      "review_status": null,
+      "as_of": null,
+      "verification": {
+        "as_of": null,
+        "authority": null,
+        "method": null
+      }
+    }
+  },
+  "relations": [],
+  "aliases": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "sc05cw6xtg",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/prometheus.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
+  "value_status": {
+    "display_name": "populated",
+    "description": "populated",
+    "facts.technology_kind": "populated",
+    "facts.vendor_id": "not_researched",
+    "facts.lifecycle_status": "not_researched",
+    "facts.common_use_cases": "populated",
+    "facts.related_skills": "not_researched",
+    "relations": "not_researched",
+    "aliases": "not_researched",
+    "external_ids": "populated"
+  }
+}

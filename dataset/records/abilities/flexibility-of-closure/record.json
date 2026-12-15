@@ -85,7 +85,20 @@
   },
   "relations": [],
   "aliases": [],
-  "external_ids": [],
+  "external_ids": [
+    {
+      "scheme": "work_lexicon",
+      "identifier": "jy0dtiz3ve",
+      "jurisdiction": null,
+      "review_status": "source_checked",
+      "evidence": [
+        {
+          "source_id": "ihwl-identity",
+          "locator": "entries/flexibility-of-closure.json: canonical concept ID and preferred name"
+        }
+      ]
+    }
+  ],
   "value_status": {
     "display_name": "populated",
     "description": "populated",
@@ -96,6 +109,6 @@
     "facts.learning_routes": "not_researched",
     "relations": "unknown",
     "aliases": "not_researched",
-    "external_ids": "not_researched"
+    "external_ids": "populated"
   }
 }

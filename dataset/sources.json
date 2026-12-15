@@ -62,6 +62,216 @@
     "checked_on": "2026-12-15",
     "reuse": "Paraphrased factual organization information only."
   },
+  "ihwl-identity": {
+    "title": "Humanitarians AI Irreducibly Human Work Lexicon: pinned concept identities",
+    "url": "https://github.com/nikbearbrown/irreducibly-human-work-lexicon/tree/5a2b44df6f3af543a7c924d27aefd58047a5009f/entries",
+    "source_type": "project_directory_snapshot",
+    "checked_on": "2026-12-15",
+    "reuse": "Stable identifiers and labels only; no model-drafted descriptions, relationships, Wikipedia text or badge imagery copied."
+  },
+  "lex-verified-apache-airflow": {
+    "title": "Apache Airflow: What is Airflow?",
+    "url": "https://airflow.apache.org/docs/apache-airflow/stable/index.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-certified-associate-in-project-management": {
+    "title": "PMI: Certified Associate in Project Management",
+    "url": "https://www.pmi.org/certifications/certified-associate-capm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-data-visualization": {
+    "title": "Tableau: What Is Data Visualization?",
+    "url": "https://www.tableau.com/learn/articles/data-visualization",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-database-design": {
+    "title": "Microsoft Support: Database design basics",
+    "url": "https://support.microsoft.com/en-us/access/database-design-basics",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-design-of-experiments": {
+    "title": "NIST/SEMATECH: Process Improvement",
+    "url": "https://www.itl.nist.gov/div898/handbook/pri/pri.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-digital-accessibility": {
+    "title": "U.S. GSA: ICT accessibility FAQ",
+    "url": "https://www.section508.gov/manage/accessibility-faq/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-docker": {
+    "title": "Docker Docs: Docker Engine",
+    "url": "https://docs.docker.com/engine/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-flask": {
+    "title": "Pallets: Flask documentation",
+    "url": "https://flask.palletsprojects.com/en/stable/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-javascript": {
+    "title": "MDN: JavaScript",
+    "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-julia": {
+    "title": "Julia: official project homepage",
+    "url": "https://julialang.org/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-microsoft-certified-azure-solutions-architect-expert": {
+    "title": "Microsoft Learn: Azure Solutions Architect Expert",
+    "url": "https://learn.microsoft.com/en-us/credentials/certifications/azure-solutions-architect/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-numpy": {
+    "title": "NumPy manual: What is NumPy?",
+    "url": "https://numpy.org/doc/stable/user/whatisnumpy.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-pandas": {
+    "title": "pandas documentation: Package overview",
+    "url": "https://pandas.pydata.org/docs/getting_started/overview.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-postgresql": {
+    "title": "PostgreSQL: About",
+    "url": "https://www.postgresql.org/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-project-management": {
+    "title": "PMI: What is Project Management?",
+    "url": "https://www.pmi.org/about/what-is-project-management",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-prometheus": {
+    "title": "Prometheus: Overview",
+    "url": "https://prometheus.io/docs/introduction/overview/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-python": {
+    "title": "Python documentation: General FAQ",
+    "url": "https://docs.python.org/3/faq/general.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-r": {
+    "title": "R Project: What is R?",
+    "url": "https://www.r-project.org/about.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-react": {
+    "title": "React: official project documentation",
+    "url": "https://react.dev/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-ruby": {
+    "title": "Ruby: About",
+    "url": "https://www.ruby-lang.org/en/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-scikit-learn": {
+    "title": "scikit-learn: official documentation",
+    "url": "https://scikit-learn.org/stable/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-selenium": {
+    "title": "Selenium: Overview",
+    "url": "https://www.selenium.dev/documentation/overview/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-software-engineering": {
+    "title": "IEEE Computer Society: SWEBOK V4.0 topics",
+    "url": "https://www.computer.org/education/bodies-of-knowledge/software-engineering/topics",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-sql": {
+    "title": "PostgreSQL documentation: The SQL Language",
+    "url": "https://www.postgresql.org/docs/current/tutorial-sql.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-statistics": {
+    "title": "NIST/SEMATECH: e-Handbook of Statistical Methods",
+    "url": "https://www.itl.nist.gov/div898/handbook/eda/eda.htm",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-swift-language": {
+    "title": "Swift: About",
+    "url": "https://www.swift.org/about/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-typescript": {
+    "title": "TypeScript: official project documentation",
+    "url": "https://www.typescriptlang.org/",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-version-control": {
+    "title": "Pro Git: About Version Control",
+    "url": "https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
+  "lex-verified-vue-js": {
+    "title": "Vue: Introduction",
+    "url": "https://vuejs.org/guide/introduction.html",
+    "source_type": "primary_source",
+    "checked_on": "2026-12-15",
+    "reuse": "Independent short factual summary and link; no third-party source prose copied."
+  },
   "ma-pe-board": {
     "title": "Massachusetts Board of Registration of Professional Engineers and Land Surveyors",
     "url": "https://www.mass.gov/orgs/board-of-registration-of-professional-engineers-and-land-surveyors",
